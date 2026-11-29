@@ -11771,5 +11771,353 @@
         "date": "2026-11-19"
       }
     ]
+  },
+  {
+    "claimId": "fincrime-week-2026-w48.ofac-iran-designations.001",
+    "guide": "data/fincrime-week/2026-W48.json",
+    "claimText": "On 23 November 2026 OFAC added 8 individuals and 22 entities to the SDN List: 28 tagged IRAN-EO13902, Robust Trading LLC tagged IRAN-EO13871 and H N B Trading Co LLC tagged SDGT and IFSR (Treasury cites E.O. 13224 as amended for it).",
+    "claimType": "regulatory",
+    "verifiedOn": "2026-11-29",
+    "reviewDue": "2027-05-29",
+    "status": "verified",
+    "location": "item ofac-iran-shadow-banking-exchange-houses",
+    "note": "Counted from the Recent Actions announcement and each of the 30 names matched to a record in SDN.CSV downloaded 29 November 2026 (sha256 89b2a6d6d825d3a0a5033c9d523ef8a5e05a0b766ccff1ad934aea7436da49b9). Source dates are publication dates unless stated; accessed 29 November 2026. External review CONDITIONAL PASS 2026-11-29 (ChatGPT, reviewed v3 content: candidate sha256 96ef5c5c345b409e, staged ledger sha256 e6bff8f1a5fed77f); conditions F1 to F3 applied in v4 (candidate sha256 15463100c39e9297, ledger sha256 bcd95c59ae29e841) and accepted as editorial PASS.",
+    "source": {
+      "title": "Iran-related Designations",
+      "url": "https://ofac.treasury.gov/recent-actions/20261123",
+      "publisher": "OFAC",
+      "date": "2026-11-23"
+    },
+    "additionalSources": [
+      {
+        "title": "Operation Economic Outcast Disrupts Iran's Global Shadow Banking Networks",
+        "url": "https://home.treasury.gov/news/press-releases/sb0699",
+        "publisher": "US Department of the Treasury",
+        "date": "2026-11-23"
+      }
+    ]
+  },
+  {
+    "claimId": "fincrime-week-2026-w48.ofac-blocking-effect.001",
+    "guide": "data/fincrime-week/2026-W48.json",
+    "claimText": "Property and interests in property of the designated persons that are in the United States or in the possession or control of US persons are blocked and must be reported to OFAC. Entities directly or indirectly owned 50 percent or more by one or more blocked persons, individually or in the aggregate, are also blocked. OFAC can prohibit or impose strict conditions on US correspondent or payable-through accounts of foreign financial institutions that knowingly conduct or facilitate significant transactions on behalf of persons designated under the relevant authority. This is a potential consequence, not an automatic outcome of every transaction.",
+    "claimType": "regulatory",
+    "verifiedOn": "2026-11-29",
+    "reviewDue": "2027-05-29",
+    "status": "verified",
+    "location": "item ofac-iran-shadow-banking-exchange-houses",
+    "note": "Read from the Sanctions Implications section. The final sentence of the claim is FinCrimeRadar application of the permissive wording (OFAC can prohibit or impose conditions). Source dates are publication dates unless stated; accessed 29 November 2026. External review CONDITIONAL PASS 2026-11-29 (ChatGPT, reviewed v3 content: candidate sha256 96ef5c5c345b409e, staged ledger sha256 e6bff8f1a5fed77f); conditions F1 to F3 applied in v4 (candidate sha256 15463100c39e9297, ledger sha256 bcd95c59ae29e841) and accepted as editorial PASS.",
+    "source": {
+      "title": "Operation Economic Outcast Disrupts Iran's Global Shadow Banking Networks",
+      "url": "https://home.treasury.gov/news/press-releases/sb0699",
+      "publisher": "US Department of the Treasury",
+      "date": "2026-11-23"
+    }
+  },
+  {
+    "claimId": "fincrime-week-2026-w48.fincen-fta.001",
+    "guide": "data/fincrime-week/2026-W48.json",
+    "claimText": "Based on reporting from US financial institutions (Bank Secrecy Act data), FinCEN identified approximately $14.7 billion of financial activity from January 2025 to August 2026 related to potential Iranian shadow banking. Many potential Iran-linked companies had little or no web presence, opaque ownership, co-location or recent incorporation; certain companies sent or received multimillion dollar wires over a short timeframe with missing or incomplete source of funds information or not matching their line of business; the companies did not appear to have everyday operational expenses. The figure describes potential shadow banking activity. It does not establish that the whole amount is illicit proceeds or involves the persons designated on 23 November.",
+    "claimType": "statistic",
+    "verifiedOn": "2026-11-29",
+    "reviewDue": "2027-05-29",
+    "status": "verified",
+    "location": "item ofac-iran-shadow-banking-exchange-houses",
+    "note": "Executive summary and key findings read from the PDF. The news release says 'potentially linked'. The last sentence of the claim is FinCrimeRadar application of the report's 'potential' qualifier. Source dates are publication dates unless stated; accessed 29 November 2026. External review CONDITIONAL PASS 2026-11-29 (ChatGPT, reviewed v3 content: candidate sha256 96ef5c5c345b409e, staged ledger sha256 e6bff8f1a5fed77f); conditions F1 to F3 applied in v4 (candidate sha256 15463100c39e9297, ledger sha256 bcd95c59ae29e841) and accepted as editorial PASS.",
+    "source": {
+      "title": "Iranian Shadow Banking: Update on Trends in Bank Secrecy Act Data",
+      "url": "https://www.fincen.gov/sites/default/files/100/FTA-Iran-Shadow-Banking.pdf",
+      "publisher": "FinCEN",
+      "date": "2026-11-23"
+    },
+    "additionalSources": [
+      {
+        "title": "Treasury Identifies Nearly $15 Billion in Potential Iranian Shadow Banking",
+        "url": "https://www.fincen.gov/news/news-releases/treasury-identifies-nearly-15-billion-potential-iranian-shadow-banking/",
+        "publisher": "FinCEN",
+        "date": "2026-11-23"
+      }
+    ]
+  },
+  {
+    "claimId": "fincrime-week-2026-w48.amla-reliance-consultation.001",
+    "guide": "data/fincrime-week/2026-W48.json",
+    "claimText": "AMLA opened a consultation on 26 November 2026 on draft Guidelines for reliance, outsourcing and third-party arrangements, closing 26 February 2027 with a public hearing on 10 February 2027. Responsibility for AML/CFT compliance remains with the obliged business or professional. The draft does not itself create new obligations.",
+    "claimType": "regulatory",
+    "verifiedOn": "2026-11-29",
+    "reviewDue": "2027-05-29",
+    "status": "verified",
+    "location": "item amla-reliance-outsourcing-consultation",
+    "note": "Opening date and deadline from the AMLA public consultations page, a dynamic listing. The page carries no date, so source.date records the date the page was read. (applies to the consultations page source only) Source dates are publication dates unless stated; accessed 29 November 2026. External review CONDITIONAL PASS 2026-11-29 (ChatGPT, reviewed v3 content: candidate sha256 96ef5c5c345b409e, staged ledger sha256 e6bff8f1a5fed77f); conditions F1 to F3 applied in v4 (candidate sha256 15463100c39e9297, ledger sha256 bcd95c59ae29e841) and accepted as editorial PASS.",
+    "source": {
+      "title": "AMLA consults on draft Guidelines for reliance, outsourcing, and third-party arrangements",
+      "url": "https://www.amla.europa.eu/press-release-amla-consults-draft-guidelines-reliance-outsourcing-and-third-party-arrangements_en",
+      "publisher": "AMLA",
+      "date": "2026-11-26"
+    },
+    "additionalSources": [
+      {
+        "title": "Public Consultations",
+        "url": "https://www.amla.europa.eu/policy/public-consultations_en",
+        "publisher": "AMLA",
+        "date": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "claimId": "fincrime-week-2026-w48.amla-fines-consultation.001",
+    "guide": "data/fincrime-week/2026-W48.json",
+    "claimText": "AMLA opened a consultation on 25 November 2026, closing 25 February 2027, on draft Guidelines for the base amount of AML/CFT fines (gravity, category of obliged entity, legal form and a financial metric, before aggravating and mitigating factors). AMLA says average fines range from EUR 15,000 in one Member State to EUR 10 million in another.",
+    "claimType": "regulatory",
+    "verifiedOn": "2026-11-29",
+    "reviewDue": "2027-05-29",
+    "status": "verified",
+    "location": "item amla-reliance-outsourcing-consultation",
+    "note": "The range is AMLA's statement of empirical evidence, not independently tested. AMLA public consultations page: The page carries no date, so source.date records the date the page was read. Source dates are publication dates unless stated; accessed 29 November 2026. External review CONDITIONAL PASS 2026-11-29 (ChatGPT, reviewed v3 content: candidate sha256 96ef5c5c345b409e, staged ledger sha256 e6bff8f1a5fed77f); conditions F1 to F3 applied in v4 (candidate sha256 15463100c39e9297, ledger sha256 bcd95c59ae29e841) and accepted as editorial PASS.",
+    "source": {
+      "title": "AMLA consults on methodology for setting AML/CFT fines",
+      "url": "https://www.amla.europa.eu/press-release-amla-consults-methodology-setting-amlcft-fines_en",
+      "publisher": "AMLA",
+      "date": "2026-11-25"
+    },
+    "additionalSources": [
+      {
+        "title": "Public Consultations",
+        "url": "https://www.amla.europa.eu/policy/public-consultations_en",
+        "publisher": "AMLA",
+        "date": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "claimId": "fincrime-week-2026-w48.eppo-pecunia.001",
+    "guide": "data/fincrime-week/2026-W48.json",
+    "claimText": "EPPO (Munich) investigation: at least EUR 120 million suspected to have been laundered; more than 300 searches and seizures in 12 countries; 21 arrests in Belgium, Germany and Estonia; at least 22 German shell companies issuing invoices for services not provided; cash withdrawals with part returned; in at least one case cash allegedly used to pay security service workers without proper social security registration; German tax losses estimated at a minimum of EUR 18.9 million. Allegations only, presumption of innocence. The suspected laundering figure and the tax loss estimate measure different things.",
+    "claimType": "enforcement",
+    "verifiedOn": "2026-11-29",
+    "reviewDue": "2027-05-29",
+    "status": "verified",
+    "location": "item eppo-pecunia-laundering-vat-fraud",
+    "note": "Read from the EPPO article in a browser. Source dates are publication dates unless stated; accessed 29 November 2026. External review CONDITIONAL PASS 2026-11-29 (ChatGPT, reviewed v3 content: candidate sha256 96ef5c5c345b409e, staged ledger sha256 e6bff8f1a5fed77f); conditions F1 to F3 applied in v4 (candidate sha256 15463100c39e9297, ledger sha256 bcd95c59ae29e841) and accepted as editorial PASS.",
+    "source": {
+      "title": "Investigation Pecunia: EPPO moves against large-scale money laundering via VAT fraud",
+      "url": "https://www.eppo.europa.eu/media/news/investigation-pecunia-eppo-moves-against-large-scale-money-laundering-vat-fraud-2026-11-26_en",
+      "publisher": "EPPO",
+      "date": "2026-11-26"
+    }
+  },
+  {
+    "claimId": "fincrime-week-2026-w48.ec-22nd-package.001",
+    "guide": "data/fincrime-week/2026-W48.json",
+    "claimText": "On 23 November 2026 the Commission President presented the 22nd package, whose key proposals (not an exhaustive list) are: transaction ban extended to some 60 Russian banks, all removed from SWIFT; crypto and payment network measures including third countries; wider energy services ban including electricity; over 70 more shadow fleet vessels; proposed ban on tankers insured in Russia; proposed visa ban on ex-combatants; prohibition on Europeans holding posts in governing bodies of Russian companies.",
+    "claimType": "regulatory",
+    "verifiedOn": "2026-11-29",
+    "reviewDue": "2027-05-29",
+    "status": "verified",
+    "location": "item eu-russia-22nd-sanctions-package-proposal",
+    "note": "Text read from the Commission Press Corner (STATEMENT/26/2563) and the Cyprus Representation republication. Source dates are publication dates unless stated; accessed 29 November 2026. External review CONDITIONAL PASS 2026-11-29 (ChatGPT, reviewed v3 content: candidate sha256 96ef5c5c345b409e, staged ledger sha256 e6bff8f1a5fed77f); conditions F1 to F3 applied in v4 (candidate sha256 15463100c39e9297, ledger sha256 bcd95c59ae29e841) and accepted as editorial PASS.",
+    "source": {
+      "title": "Statement by the President on the 22nd package of sanctions against Russia",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2563",
+      "publisher": "European Commission",
+      "date": "2026-11-23"
+    },
+    "additionalSources": [
+      {
+        "title": "Statement by President von der Leyen on the 22nd package of sanctions against Russia",
+        "url": "https://cyprus.representation.ec.europa.eu/news/statement-president-von-der-leyen-22nd-package-sanctions-against-russia-2026-11-23_en",
+        "publisher": "European Commission Representation in Cyprus",
+        "date": "2026-11-23"
+      }
+    ]
+  },
+  {
+    "claimId": "fincrime-week-2026-w48.ec-22nd-package-status.001",
+    "guide": "data/fincrime-week/2026-W48.json",
+    "claimText": "The 22nd package is a set of proposed measures, not newly binding sanctions, and requires adoption through the applicable EU procedures; the final legal acts may differ. Article 215 TFEU provides for Council measures where a decision under Chapter 2 of Title V of the Treaty on European Union provides for the reduction of economic and financial relations or for restrictive measures. No adoption of the 22nd package was identified during the source verification pass.",
+    "claimType": "regulatory",
+    "verifiedOn": "2026-11-29",
+    "reviewDue": "2027-05-29",
+    "status": "verified",
+    "location": "item eu-russia-22nd-sanctions-package-proposal",
+    "note": "Council press release listing, a dynamic page, latest entries dated 27 November 2026 when read. The page carries no date, so source.date records the date the page was read. Article 215 read on EUR-Lex (OJ C 202, 7.6.2016). No voting rule is asserted: the CFSP decision and the implementing measures are adopted under different provisions. Article 31(1) TEU excludes the adoption of legislative acts in this chapter, which is why the item refers to adoption procedures. Source dates are publication dates unless stated; accessed 29 November 2026. External review CONDITIONAL PASS 2026-11-29 (ChatGPT, reviewed v3 content: candidate sha256 96ef5c5c345b409e, staged ledger sha256 e6bff8f1a5fed77f); conditions F1 to F3 applied in v4 (candidate sha256 15463100c39e9297, ledger sha256 bcd95c59ae29e841) and accepted as editorial PASS.",
+    "source": {
+      "title": "Press releases and statements",
+      "url": "https://www.consilium.europa.eu/en/press/press-releases/",
+      "publisher": "Council of the European Union",
+      "date": "2026-11-29"
+    },
+    "additionalSources": [
+      {
+        "title": "Consolidated version of the TFEU, Article 215",
+        "url": "https://eur-lex.europa.eu/eli/treaty/tfeu_2016/art_215/oj/eng",
+        "publisher": "EUR-Lex",
+        "date": "2016-06-07"
+      },
+      {
+        "title": "Consolidated version of the Treaty on European Union, Article 31(1)",
+        "url": "https://eur-lex.europa.eu/eli/treaty/teu_2016/oj/eng",
+        "publisher": "EUR-Lex",
+        "date": "2016-06-07"
+      }
+    ]
+  },
+  {
+    "claimId": "fincrime-week-2026-w48.uk-myanmar-designations.001",
+    "guide": "data/fincrime-week/2026-W48.json",
+    "claimText": "On 23 November 2026 the UK designated five Myanmar military officers (MYA0086, MYA0088, MYA0089, MYA0090 under the Myanmar (Sanctions) Regulations 2021 and GHR0218 under the Global Human Rights and International Humanitarian Law Sanctions Regulations 2026), each with asset freeze, travel ban and director disqualification.",
+    "claimType": "regulatory",
+    "verifiedOn": "2026-11-29",
+    "reviewDue": "2027-05-29",
+    "status": "verified",
+    "location": "item uk-myanmar-military-designations-november",
+    "note": "Both notices read; names and IDs match the press release notes to editors. Source dates are publication dates unless stated; accessed 29 November 2026. External review CONDITIONAL PASS 2026-11-29 (ChatGPT, reviewed v3 content: candidate sha256 96ef5c5c345b409e, staged ledger sha256 e6bff8f1a5fed77f); conditions F1 to F3 applied in v4 (candidate sha256 15463100c39e9297, ledger sha256 bcd95c59ae29e841) and accepted as editorial PASS.",
+    "source": {
+      "title": "Sanctions Notice, Myanmar, 23 November 2026",
+      "url": "https://assets.publishing.service.gov.uk/media/6b045944e676615eab145929/Sanctions_Notice__Myanmar__23_November_2026.pdf",
+      "publisher": "FCDO",
+      "date": "2026-11-23"
+    },
+    "additionalSources": [
+      {
+        "title": "Sanctions Notice, Global Human Rights and International Humanitarian Law, 23 November 2026",
+        "url": "https://assets.publishing.service.gov.uk/media/6b046bfc5d1e916c0914593a/Sanctions_Notice__Global_Human_Rights_and_International_Humanitarian_Law__23_November_2026.pdf",
+        "publisher": "FCDO",
+        "date": "2026-11-23"
+      },
+      {
+        "title": "UK leads global action with major new measures against Myanmar military",
+        "url": "https://www.gov.uk/government/news/uk-leads-global-action-with-major-new-measures-against-myanmar-military-following-landmark-genocide-judgment",
+        "publisher": "FCDO",
+        "date": "2026-11-23"
+      }
+    ]
+  },
+  {
+    "claimId": "fincrime-week-2026-w48.uk-myanmar-aviation-fuel.001",
+    "guide": "data/fincrime-week/2026-W48.json",
+    "claimText": "The UK government said it intends to introduce legislation targeting the export and supply of aviation fuel to Myanmar. It is not yet law.",
+    "claimType": "regulatory",
+    "verifiedOn": "2026-11-29",
+    "reviewDue": "2027-05-29",
+    "status": "verified",
+    "location": "item uk-myanmar-military-designations-november",
+    "note": "Stated intention in the press release. Source dates are publication dates unless stated; accessed 29 November 2026. External review CONDITIONAL PASS 2026-11-29 (ChatGPT, reviewed v3 content: candidate sha256 96ef5c5c345b409e, staged ledger sha256 e6bff8f1a5fed77f); conditions F1 to F3 applied in v4 (candidate sha256 15463100c39e9297, ledger sha256 bcd95c59ae29e841) and accepted as editorial PASS.",
+    "source": {
+      "title": "UK leads global action with major new measures against Myanmar military",
+      "url": "https://www.gov.uk/government/news/uk-leads-global-action-with-major-new-measures-against-myanmar-military-following-landmark-genocide-judgment",
+      "publisher": "FCDO",
+      "date": "2026-11-23"
+    }
+  },
+  {
+    "claimId": "fincrime-week-2026-w48.uk-asset-freeze-conditions.001",
+    "guide": "data/fincrime-week/2026-W48.json",
+    "claimText": "A person who knows or has reasonable cause to suspect they possess, control or are dealing with a designated person's funds or economic resources must freeze them, not deal with them or make them available to or for the benefit of the designated person unless a legal exception or OFSI licence applies, and comply with applicable reporting obligations to OFSI. UK financial sanctions apply to all persons within the territory and territorial sea of the UK and to all UK persons wherever they are. Reasonable cause to suspect is an objective test. Asset freezes also reach entities a designated person owns or controls, including by holding more than 50 percent of shares or voting rights, a right to appoint or remove a majority of the board, or a reasonable expectation of being able to ensure the entity's affairs are conducted as that person wishes.",
+    "claimType": "regulatory",
+    "verifiedOn": "2026-11-29",
+    "reviewDue": "2027-05-29",
+    "status": "verified",
+    "location": "item uk-myanmar-military-designations-november",
+    "note": "Read from the section Asset freeze: what you must do. Jurisdiction, objective test and ownership and control read from the general guidance (first published 13 February 2024, last updated 12 May 2026; the source date is first publication). Regulations 11, 50 and 51 of the Myanmar (Sanctions) Regulations 2021 read on legislation.gov.uk (version dated 13 May 2026; source date is the made date). They cover the Myanmar regime designations, not GHR0218. The knowledge or reasonable cause to suspect threshold is not presented as a general defence against civil monetary penalties. Source dates are publication dates unless stated; accessed 29 November 2026. External review CONDITIONAL PASS 2026-11-29 (ChatGPT, reviewed v3 content: candidate sha256 96ef5c5c345b409e, staged ledger sha256 e6bff8f1a5fed77f); conditions F1 to F3 applied in v4 (candidate sha256 15463100c39e9297, ledger sha256 bcd95c59ae29e841) and accepted as editorial PASS.",
+    "source": {
+      "title": "Sanctions Notice, Myanmar, 23 November 2026",
+      "url": "https://assets.publishing.service.gov.uk/media/6b045944e676615eab145929/Sanctions_Notice__Myanmar__23_November_2026.pdf",
+      "publisher": "FCDO",
+      "date": "2026-11-23"
+    },
+    "additionalSources": [
+      {
+        "title": "UK financial sanctions general guidance",
+        "url": "https://www.gov.uk/government/publications/financial-sanctions-general-guidance/uk-financial-sanctions-general-guidance",
+        "publisher": "Office of Financial Sanctions Implementation",
+        "date": "2024-02-13"
+      },
+      {
+        "title": "The Myanmar (Sanctions) Regulations 2021, regulation 11 (asset freeze)",
+        "url": "https://www.legislation.gov.uk/uksi/2021/496/regulation/11",
+        "publisher": "legislation.gov.uk",
+        "date": "2021-04-26"
+      },
+      {
+        "title": "The Myanmar (Sanctions) Regulations 2021, regulation 50 (reporting obligations)",
+        "url": "https://www.legislation.gov.uk/uksi/2021/496/regulation/50",
+        "publisher": "legislation.gov.uk",
+        "date": "2021-04-26"
+      },
+      {
+        "title": "The Myanmar (Sanctions) Regulations 2021, regulation 51 (relevant firm)",
+        "url": "https://www.legislation.gov.uk/uksi/2021/496/regulation/51",
+        "publisher": "legislation.gov.uk",
+        "date": "2021-04-26"
+      }
+    ]
+  },
+  {
+    "claimId": "fincrime-week-2026-w48.uk-existing-fuel-supplier-freezes.001",
+    "guide": "data/fincrime-week/2026-W48.json",
+    "claimText": "Entities connected to Myanmar's aviation fuel supply network, including Shoon Energy Pte Limited (MYA0066), Asia Sun Group Company Limited (MYA0083) and Myan-Oil Company Limited (MYA0081), are already subject to UK asset freezes.",
+    "claimType": "regulatory",
+    "verifiedOn": "2026-11-29",
+    "reviewDue": "2027-05-29",
+    "status": "verified",
+    "location": "item uk-myanmar-military-designations-november",
+    "note": "File report date 26 November 2026, downloaded 29 November 2026 (sha256 31152bd7481de725ebeb3d271dd184f482ea69a43ca0ec99f2b1fa1c2e6e82ae). Designated 27 March 2023 (MYA0066) and 29 October 2024 (MYA0081, MYA0083). New IDs MYA0086, MYA0088, MYA0089, MYA0090 and GHR0218 are present in the same file. These are asset freezes on designated entities, distinct from the proposed legislation. The 29 October 2024 release gives Asia Sun Group's basis as ownership or control by Zaw Min Tun and Myan-Oil's as association with Asia Sun Trading, so neither is described here as a direct supplier. No claim is made about fuel trade prohibitions; the underlying trade regulations were not verified. 26 November is the report date inside the file, not a publication date of the page. Source dates are publication dates unless stated; accessed 29 November 2026. External review CONDITIONAL PASS 2026-11-29 (ChatGPT, reviewed v3 content: candidate sha256 96ef5c5c345b409e, staged ledger sha256 e6bff8f1a5fed77f); conditions F1 to F3 applied in v4 (candidate sha256 15463100c39e9297, ledger sha256 bcd95c59ae29e841) and accepted as editorial PASS.",
+    "source": {
+      "title": "UK Sanctions List (CSV)",
+      "url": "https://sanctionslist.fcdo.gov.uk/docs/UK-Sanctions-List.csv",
+      "publisher": "FCDO",
+      "date": "2026-11-26"
+    },
+    "additionalSources": [
+      {
+        "title": "UK, EU and Canada impose new sanctions targeting Myanmar military regime and its associates",
+        "url": "https://www.gov.uk/government/news/uk-eu-and-canada-impose-new-sanctions-targeting-myanmar-military-regime-and-its-associates",
+        "publisher": "FCDO",
+        "date": "2024-10-29"
+      }
+    ]
+  },
+  {
+    "claimId": "fincrime-week-2026-w48.eu-existing-reliance-responsibility.001",
+    "guide": "data/fincrime-week/2026-W48.json",
+    "claimText": "Existing reliance and outsourcing responsibilities remain applicable while the drafts are consulted on. Under Article 25 of Directive (EU) 2015/849, ultimate responsibility remains with an obliged entity that relies on a third party for customer due diligence. Article 29 treats outsourcing or agency, where the provider is regarded as part of the obliged entity, as outside the third-party reliance rules. AMLA states that responsibility for AML/CFT compliance always remains with the business or professional.",
+    "claimType": "regulatory",
+    "verifiedOn": "2026-11-29",
+    "reviewDue": "2027-05-29",
+    "status": "verified",
+    "location": "item amla-reliance-outsourcing-consultation",
+    "note": "Articles 25 and 29 read from the Official Journal text (OJ L 141, 5.6.2015). National transposition not reviewed. That existing responsibilities continue during consultation is FinCrimeRadar application: a draft does not amend current law. Source dates are publication dates unless stated; accessed 29 November 2026. External review CONDITIONAL PASS 2026-11-29 (ChatGPT, reviewed v3 content: candidate sha256 96ef5c5c345b409e, staged ledger sha256 e6bff8f1a5fed77f); conditions F1 to F3 applied in v4 (candidate sha256 15463100c39e9297, ledger sha256 bcd95c59ae29e841) and accepted as editorial PASS.",
+    "source": {
+      "title": "Directive (EU) 2015/849, Articles 25 and 29",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32015L0849",
+      "publisher": "EUR-Lex",
+      "date": "2015-06-05"
+    },
+    "additionalSources": [
+      {
+        "title": "AMLA consults on draft Guidelines for reliance, outsourcing, and third-party arrangements",
+        "url": "https://www.amla.europa.eu/press-release-amla-consults-draft-guidelines-reliance-outsourcing-and-third-party-arrangements_en",
+        "publisher": "AMLA",
+        "date": "2026-11-26"
+      }
+    ]
+  },
+  {
+    "claimId": "fincrime-week-2026-w48.uk-genocide-recognition.001",
+    "guide": "data/fincrime-week/2026-W48.json",
+    "claimText": "On 23 November 2026 the UK government formally recognised the genocide committed against the Rohingya.",
+    "claimType": "regulatory",
+    "verifiedOn": "2026-11-29",
+    "reviewDue": "2027-05-29",
+    "status": "verified",
+    "location": "item uk-myanmar-military-designations-november",
+    "note": "Read from the opening paragraph of the press release. Source dates are publication dates unless stated; accessed 29 November 2026. External review CONDITIONAL PASS 2026-11-29 (ChatGPT, reviewed v3 content: candidate sha256 96ef5c5c345b409e, staged ledger sha256 e6bff8f1a5fed77f); conditions F1 to F3 applied in v4 (candidate sha256 15463100c39e9297, ledger sha256 bcd95c59ae29e841) and accepted as editorial PASS.",
+    "source": {
+      "title": "UK leads global action with major new measures against Myanmar military following landmark genocide judgment",
+      "url": "https://www.gov.uk/government/news/uk-leads-global-action-with-major-new-measures-against-myanmar-military-following-landmark-genocide-judgment",
+      "publisher": "FCDO",
+      "date": "2026-11-23"
+    }
   }
 ]
