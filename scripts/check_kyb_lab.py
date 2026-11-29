@@ -132,8 +132,11 @@ def main() -> int:
         problems.append("kyb-lab.html contains an ad script or ad slot")
     if 'rel="canonical" href="https://fincrimeradar.org/kyb-lab.html"' not in page:
         problems.append("kyb-lab.html canonical link missing or wrong")
-    if "https://fincrimeradar.org/kyb-lab.html" not in SITEMAP.read_text(encoding="utf-8"):
-        problems.append("sitemap.xml has no entry for kyb-lab.html")
+    # KYB Lab is held out of search while in Beta (noindex, manifest sitemap=false).
+    if '<meta name="robots" content="noindex, follow">' not in page:
+        problems.append("kyb-lab.html noindex robots meta missing or changed")
+    if "kyb-lab" in SITEMAP.read_text(encoding="utf-8"):
+        problems.append("sitemap.xml lists kyb-lab.html, which is noindex and excluded from the sitemap")
     if not (ROOT / "kyb-lab-social-card.png").exists():
         problems.append("kyb-lab-social-card.png is missing")
 
