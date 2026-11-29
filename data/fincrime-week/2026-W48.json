@@ -1,0 +1,152 @@
+{
+  "week": "2026-W48",
+  "period_start": "2026-11-23",
+  "period_end": "2026-11-29",
+  "published_at": "2026-11-29",
+  "author": "Pratik Zanke",
+  "items": [
+    {
+      "id": "ofac-iran-shadow-banking-exchange-houses",
+      "headline": "OFAC designates Iranian exchange houses and front companies as FinCEN maps shadow banking flows",
+      "source_name": "US Department of the Treasury",
+      "source_url": "https://home.treasury.gov/news/press-releases/sb0699",
+      "published_date": "2026-11-23",
+      "jurisdiction": "US",
+      "category": "SANCTIONS",
+      "signal": "ENFORCEMENT",
+      "what_happened": "On 23 November 2026 OFAC added 8 individuals and 22 entities to the SDN List. Treasury said the action targets Iranian exchange houses, a rahbar company (a bank affiliate that manages sanctions evasion networks for its Iran-based clients), front companies and key personnel, with front companies in the United Arab Emirates, Turkey and Hong Kong. 28 of the 30 entries carry the IRAN-EO13902 programme tag. Robust Trading LLC is tagged IRAN-EO13871 and H N B Trading Co LLC is tagged SDGT and IFSR, with Treasury citing E.O. 13224, as amended. The same day FinCEN published a trend analysis identifying, based on reporting from US financial institutions under the Bank Secrecy Act, approximately $14.7 billion of financial activity from January 2025 to August 2026 related to potential Iranian shadow banking.",
+      "why_it_matters": "The designations and the $14.7 billion dataset have different legal and evidential significance. Property interests of designated persons located in the United States or held or controlled by US persons are subject to blocking and reporting requirements. Entities directly or indirectly owned 50 percent or more by one or more blocked persons are also blocked, including where ownership is aggregated. Foreign financial institutions may face restrictions on US correspondent or payable-through accounts if they knowingly conduct or facilitate significant transactions on behalf of persons designated under the relevant authority. These restrictions are a potential sanctions consequence, not an automatic outcome of every transaction. FinCEN's separate analysis identifies potentially associated financial activity and does not establish that the entire amount represents illicit proceeds or transactions involving the newly designated persons.",
+      "radar_implication": "This is FinCrimeRadar analysis. Screen against the SDN entries themselves, including aliases, registration numbers and programme tags, then assess direct and indirect ownership. Use FinCEN's findings to inform monitoring scenarios covering opaque ownership, recent incorporation, shared company addresses, substantial wire transfers with missing or incomplete source of funds information, transactions inconsistent with declared business activities and limited evidence of ordinary operating expenditure. These indicators warrant contextual investigation but do not independently establish a connection to Iran or sanctions evasion.",
+      "primary_source": true,
+      "reviewed": true,
+      "supporting_sources": [
+        {
+          "source_name": "OFAC",
+          "source_url": "https://ofac.treasury.gov/recent-actions/20261123",
+          "note": "Recent Actions announcement and SDN additions, 23 November 2026"
+        },
+        {
+          "source_name": "FinCEN",
+          "source_url": "https://www.fincen.gov/sites/default/files/100/FTA-Iran-Shadow-Banking.pdf",
+          "note": "Financial Trend Analysis, Iranian Shadow Banking: Update on Trends in Bank Secrecy Act Data"
+        },
+        {
+          "source_name": "FinCEN",
+          "source_url": "https://www.fincen.gov/news/news-releases/treasury-identifies-nearly-15-billion-potential-iranian-shadow-banking/",
+          "note": "News release, 23 November 2026"
+        }
+      ]
+    },
+    {
+      "id": "amla-reliance-outsourcing-consultation",
+      "headline": "AMLA consults on reliance and outsourcing, and on a common starting point for AML fines",
+      "source_name": "Anti-Money Laundering Authority",
+      "source_url": "https://www.amla.europa.eu/press-release-amla-consults-draft-guidelines-reliance-outsourcing-and-third-party-arrangements_en",
+      "published_date": "2026-11-26",
+      "jurisdiction": "EUROPE",
+      "category": "AML_CTF",
+      "signal": "REGULATORY",
+      "what_happened": "On 26 November 2026 AMLA opened a consultation on draft Guidelines for reliance, outsourcing and third-party arrangements used to meet AML/CFT obligations. The draft covers the initial risk assessment, written agreements, allocation of responsibilities, identification of critical functions and reliance on customer due diligence carried out by third parties. AMLA states that responsibility for compliance remains with the obliged business or professional. The consultation closes on 26 February 2027 and a public hearing is scheduled for 10 February 2027. A day earlier, on 25 November, AMLA opened a separate consultation on draft Guidelines for determining the base amount of AML/CFT fines, closing on 25 February 2027.",
+      "why_it_matters": "Both documents are drafts out for consultation and do not themselves create new obligations. Existing reliance and outsourcing responsibilities remain applicable. For example, where a firm relies on a third party for customer due diligence, Article 25 of Directive (EU) 2015/849 leaves ultimate responsibility with the relying entity. The fines proposal concerns how supervisors set the starting figure, using the gravity of the breach, the category of obliged entity, its legal form and a financial metric such as turnover, before aggravating and mitigating factors. AMLA says average AML/CFT fines currently range from EUR 15,000 in one Member State to EUR 10 million in another.",
+      "radar_implication": "This is FinCrimeRadar analysis. Firms that outsource screening, monitoring or due diligence can use the draft to check what they hold today: a risk assessment for each arrangement, written terms, named responsibilities, supervisor access to information and a view on which functions are critical. Respond with evidence where proportionality for smaller firms or lower risk cases is the concern.",
+      "primary_source": true,
+      "reviewed": true,
+      "supporting_sources": [
+        {
+          "source_name": "AMLA",
+          "source_url": "https://www.amla.europa.eu/press-release-amla-consults-methodology-setting-amlcft-fines_en",
+          "note": "Press release on the fines methodology consultation, 25 November 2026"
+        },
+        {
+          "source_name": "AMLA",
+          "source_url": "https://www.amla.europa.eu/policy/public-consultations_en",
+          "note": "Public consultations page with opening dates and deadlines"
+        },
+        {
+          "source_name": "EUR-Lex",
+          "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32015L0849",
+          "note": "Directive (EU) 2015/849, Articles 25 and 29"
+        }
+      ]
+    },
+    {
+      "id": "eppo-pecunia-laundering-vat-fraud",
+      "headline": "EPPO moves against suspected laundering service built on fake invoices and underground banking",
+      "source_name": "European Public Prosecutor's Office",
+      "source_url": "https://www.eppo.europa.eu/media/news/investigation-pecunia-eppo-moves-against-large-scale-money-laundering-vat-fraud-2026-11-26_en",
+      "published_date": "2026-11-26",
+      "jurisdiction": "EUROPE",
+      "category": "FINANCIAL_CRIME",
+      "signal": "ENFORCEMENT",
+      "what_happened": "On 26 November 2026 the EPPO announced searches and arrests in an investigation run from Munich into an organised crime group suspected of offering money laundering services through a VAT fraud scheme and an underground banking system. It said at least EUR 120 million is suspected to have been laundered this way. More than 300 searches and seizures took place in 12 countries and 21 suspected members were arrested in Belgium, Germany and Estonia. According to the investigation, the group controlled at least 22 shell companies in Germany that invoiced for services never provided; money paid to them was allegedly withdrawn in cash, with part returned to the buyers of the invoices. In at least one case, according to the EPPO, the cash was allegedly then used to pay workers employed by security service providers without proper social security registration. Tax losses in Germany are estimated at a minimum of EUR 18.9 million.",
+      "why_it_matters": "These are allegations under investigation and the EPPO states that all persons concerned are presumed innocent. The EUR 120 million suspected laundering figure and the EUR 18.9 million tax loss estimate measure different things and should not be added together or swapped. The described pattern joins fictitious invoicing, cash withdrawal and, in at least one case, alleged cash payments to workers without proper social security registration.",
+      "radar_implication": "This is FinCrimeRadar analysis. Test whether monitoring connects incoming business payments for services with rapid cash withdrawal, thin or absent operating costs and clusters of related shell companies. Invoice evidence alone is weak assurance where the question is whether any service was delivered.",
+      "primary_source": true,
+      "reviewed": true
+    },
+    {
+      "id": "eu-russia-22nd-sanctions-package-proposal",
+      "headline": "Commission presents 22nd Russia sanctions package targeting banks, crypto channels and shipping",
+      "source_name": "European Commission",
+      "source_url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2563",
+      "published_date": "2026-11-23",
+      "jurisdiction": "EUROPE",
+      "category": "SANCTIONS",
+      "signal": "WATCH",
+      "what_happened": "On 23 November 2026 the Commission President presented the 22nd package of sanctions against Russia. Key proposals in the statement, which are not an exhaustive list, include extending the transaction ban to some 60 Russian banks and removing all 60 from the SWIFT system, measures against crypto and payment networks including in third countries that help Russia evade sanctions, a wider energy services ban that would for the first time cover electricity services, listing more than 70 further shadow fleet vessels, a proposed ban on all tankers insured in Russia, a proposed visa ban on Russian ex-combatants and a prohibition on Europeans holding posts in the governing bodies of Russian companies.",
+      "why_it_matters": "The Commission's announcement describes proposed measures rather than newly binding sanctions. The package requires adoption through the applicable EU adoption procedures, and the final legal acts may differ from the measures outlined in the statement. No adoption of the 22nd package was identified during the source verification pass for this issue. Institutions should distinguish this proposal from separately adopted amendments to existing Russia sanctions.",
+      "radar_implication": "This is FinCrimeRadar analysis. Do not add the proposed banks or vessels to blocking rules as if adopted. It is reasonable to run an exposure assessment now across Russian banking relationships, crypto and payment intermediaries, energy service contracts and vessel or insurer links, and to wait for the published legal acts before changing controls that depend on exact names and dates.",
+      "primary_source": true,
+      "reviewed": true,
+      "supporting_sources": [
+        {
+          "source_name": "European Commission Representation in Cyprus",
+          "source_url": "https://cyprus.representation.ec.europa.eu/news/statement-president-von-der-leyen-22nd-package-sanctions-against-russia-2026-11-23_en",
+          "note": "Official republication of the statement, 23 November 2026"
+        },
+        {
+          "source_name": "EUR-Lex",
+          "source_url": "https://eur-lex.europa.eu/eli/treaty/tfeu_2016/art_215/oj/eng",
+          "note": "Article 215 TFEU"
+        }
+      ]
+    },
+    {
+      "id": "uk-myanmar-military-designations-november",
+      "headline": "UK designates five Myanmar military officers",
+      "source_name": "Foreign, Commonwealth and Development Office",
+      "source_url": "https://www.gov.uk/government/news/uk-leads-global-action-with-major-new-measures-against-myanmar-military-following-landmark-genocide-judgment",
+      "published_date": "2026-11-23",
+      "jurisdiction": "UK",
+      "category": "SANCTIONS",
+      "signal": "REGULATORY",
+      "what_happened": "On 23 November 2026 the UK announced sanctions on five senior Myanmar military officers, imposing asset freezes, travel bans and director disqualification. Four were designated under the Myanmar (Sanctions) Regulations 2021 (Myat Thet Oo, Myo Min Tun, Kyaw Soe and Kyaw Swar Oo) and one, Myo Htut Hlaing, under the Global Human Rights and International Humanitarian Law Sanctions Regulations 2026. The announcement came alongside UK recognition of genocide against the Rohingya. The government also said it intends to introduce legislation targeting the export and supply of aviation fuel to Myanmar.",
+      "why_it_matters": "The designations are in force and sit on the UK Sanctions List under two different regimes, so screening that filters by regime needs to pick up both. The aviation fuel legislation is a stated intention only. The grounds in the sanctions notices are the Secretary of State's reasonable grounds to suspect, not criminal findings. That the new legislation is not yet in place does not mean aviation fuel dealings are free of sanctions risk. Entities connected to Myanmar's aviation fuel supply network, including Shoon Energy Pte Limited, Asia Sun Group Company Limited and Myan-Oil Company Limited, are already subject to UK asset freezes.",
+      "radar_implication": "This is FinCrimeRadar analysis. Confirm that list updates include unique IDs MYA0086, MYA0088, MYA0089, MYA0090 and GHR0218. Investigate potential screening matches promptly. Where applicable UK sanctions obligations arise, freeze relevant funds or economic resources, prevent prohibited dealings and report to OFSI as required, taking account of applicable statutory exceptions and licences. Monitor the proposed aviation fuel legislation while continuing to apply existing sanctions and trade restrictions.",
+      "primary_source": true,
+      "reviewed": true,
+      "supporting_sources": [
+        {
+          "source_name": "FCDO",
+          "source_url": "https://assets.publishing.service.gov.uk/media/6b045944e676615eab145929/Sanctions_Notice__Myanmar__23_November_2026.pdf",
+          "note": "Sanctions Notice, Myanmar, 23 November 2026"
+        },
+        {
+          "source_name": "FCDO",
+          "source_url": "https://assets.publishing.service.gov.uk/media/6b046bfc5d1e916c0914593a/Sanctions_Notice__Global_Human_Rights_and_International_Humanitarian_Law__23_November_2026.pdf",
+          "note": "Sanctions Notice, Global Human Rights and International Humanitarian Law, 23 November 2026"
+        },
+        {
+          "source_name": "FCDO",
+          "source_url": "https://sanctionslist.fcdo.gov.uk/docs/UK-Sanctions-List.csv",
+          "note": "UK Sanctions List, report date 26 November 2026"
+        },
+        {
+          "source_name": "FCDO",
+          "source_url": "https://www.gov.uk/government/news/uk-eu-and-canada-impose-new-sanctions-targeting-myanmar-military-regime-and-its-associates",
+          "note": "UK, EU and Canada impose new sanctions targeting Myanmar military regime and its associates, 29 October 2024"
+        }
+      ]
+    }
+  ]
+}
