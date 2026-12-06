@@ -1,0 +1,138 @@
+{
+  "week": "2026-W49",
+  "period_start": "2026-11-30",
+  "period_end": "2026-12-06",
+  "published_at": "2026-12-06",
+  "author": "Pratik Zanke",
+  "items": [
+    {
+      "id": "amla-final-bwra-ongoing-monitoring-guidelines",
+      "headline": "AMLA publishes final guidelines on business-wide risk assessment and ongoing monitoring",
+      "source_name": "Anti-Money Laundering Authority",
+      "source_url": "https://www.amla.europa.eu/press-release-amla-publishes-guidelines-assessing-and-monitoring-money-laundering-risks_en",
+      "published_date": "2026-12-02",
+      "jurisdiction": "EUROPE",
+      "category": "AML_CTF",
+      "signal": "REGULATORY",
+      "what_happened": "On 2 December 2026 AMLA announced two sets of guidelines under Regulation (EU) 2024/1624 (AMLR): one on the business-wide risk assessment under Article 10(4) and one on ongoing monitoring of a business relationship under Article 26(5). The two final reports are dated 27 November 2026, five days before the announcement. The business-wide risk assessment guidelines set four minimum requirements: a business and operational overview, identification, assessment and classification of inherent risks, assessment of the quality of AML/CFT and targeted financial sanctions controls, and assessment and classification of residual risks. Both sets of guidelines are stated to apply from 1 January 2028, except for obliged entities referred to in Article 3(3), points (n) and (o), AMLR (football agents and professional football clubs for specified transactions), where they apply from 10 July 2029. The final reports say the guidelines will be translated into the official EU languages, and the issue date in each report is still a placeholder awaiting publication in all languages.",
+      "why_it_matters": "Publication of the final reports is not the same as formal issuance, and neither is the same as application. The reports are final, the guidelines are not yet issued in all EU languages, and they apply from 1 January 2028, after the AMLR itself starts to apply on 10 July 2027. The reports say obliged entities should carry out or update their business-wide risk assessment in full alignment with the guidelines between 1 January 2028 and 31 December 2028, and that from the date the AMLR applies they should begin collecting information and preparing changes to policies, procedures and controls. That is guidance wording (\"should\"), not a statutory deadline written into the AMLR. Once they apply, the guidelines replace the existing EBA guidelines on the same subject, and AMLA and the EBA are to publish a consolidated communication on which EBA guidelines are replaced before 10 July 2027.",
+      "radar_implication": "This is FinCrimeRadar analysis. Firms in scope can treat 2027 as the preparation year: gap-test the current business-wide risk assessment against the four minimum requirements, check that the controls assessment covers targeted financial sanctions as well as money laundering, and confirm how ongoing monitoring outputs feed back into customer risk ratings. Do not rely on the 31 December 2028 date as a general legal deadline until the issued text and any supervisor expectations have been read in the relevant language.",
+      "primary_source": true,
+      "reviewed": true,
+      "supporting_sources": [
+        {
+          "source_name": "AMLA",
+          "source_url": "https://www.amla.europa.eu/document/download/7d7a7071-aa17-4a5d-a726-108047df1a81_en",
+          "note": "Final report on guidelines on the business-wide risk assessment under Article 10(4) AMLR, dated 27 November 2026"
+        },
+        {
+          "source_name": "AMLA",
+          "source_url": "https://www.amla.europa.eu/document/download/566dc3b5-6b3c-433b-80c2-e55d1380fa80_en",
+          "note": "Final report on guidelines on ongoing monitoring under Article 26(5) AMLR, dated 27 November 2026"
+        },
+        {
+          "source_name": "EUR-Lex",
+          "source_url": "https://eur-lex.europa.eu/eli/reg/2024/1624/oj/eng",
+          "note": "Regulation (EU) 2024/1624, Articles 3(3), 10, 26 and 90"
+        }
+      ]
+    },
+    {
+      "id": "fincen-united-bank-limited-uae-section-311-proposal",
+      "headline": "FinCEN proposes cutting United Bank Limited UAE from US correspondent banking, and OFAC designates a branch employee",
+      "source_name": "US Department of the Treasury",
+      "source_url": "https://home.treasury.gov/news/press-releases/sb0702/",
+      "published_date": "2026-12-02",
+      "jurisdiction": "US",
+      "category": "AML_CTF",
+      "signal": "REGULATORY",
+      "what_happened": "On 2 December 2026 Treasury announced that FinCEN had proposed a rule under section 311 of the USA PATRIOT Act finding the United Arab Emirates branches of United Bank Limited (United Bank Limited UAE) to be a financial institution operating outside the United States of primary money laundering concern. If finalised, the rule would prohibit covered US financial institutions from opening or maintaining correspondent accounts for or on behalf of United Bank Limited UAE, require reasonable steps not to process transactions for a foreign bank's US correspondent account that involve it, and require special due diligence on foreign correspondent accounts. The proposal was published in the Federal Register on 4 December 2026 (91 FR 79594) with comments due by 4 January 2027. Treasury said it estimates United Bank Limited UAE has processed over $775 million since January 2024 for companies that are potentially part of Iranian shadow banking networks. Separately, OFAC designated Omer Farooq Butt, a client relationship manager at the bank's Bur Dubai branch, under Executive Order 13902.",
+      "why_it_matters": "This is a proposal, not a binding restriction. It covers only the UAE branches: the proposed definition expressly excludes Pakistan-based United Bank Limited and its operations outside the UAE. The $775 million figure is Treasury's estimate of activity by companies that are potentially part of shadow banking networks, not a finding that each transaction was illicit. The OFAC designation is a distinct action with a different legal effect: it blocks the individual's property and interests in property in the United States or in the possession or control of US persons, while the FinCEN measure, if adopted, would operate on correspondent accounts.",
+      "radar_implication": "This is FinCrimeRadar analysis. US correspondent banks and their respondents can use the proposal to review any exposure to the bank's UAE branches, including nested activity, and to check how they identify transactions that involve it. Screen the designated individual against the SDN entry and aliases. Treat the comment period as the point to raise practical questions about scope, and do not describe the bank as sanctioned.",
+      "primary_source": true,
+      "reviewed": true,
+      "supporting_sources": [
+        {
+          "source_name": "OFAC",
+          "source_url": "https://ofac.treasury.gov/recent-actions/20261202",
+          "note": "Recent Actions entry for 2 December 2026 adding the individual to the SDN List"
+        },
+        {
+          "source_name": "Federal Register",
+          "source_url": "https://www.federalregister.gov/d/2026-24633",
+          "note": "Notice of proposed rulemaking, 91 FR 79594, 4 December 2026"
+        },
+        {
+          "source_name": "GovInfo",
+          "source_url": "https://www.govinfo.gov/app/details/FR-2026-12-04/2026-24633",
+          "note": "Official Federal Register issue of 4 December 2026"
+        }
+      ]
+    },
+    {
+      "id": "fatf-united-states-mutual-evaluation-2026",
+      "headline": "FATF publishes its mutual evaluation of the United States, finding a mature system with gaps in beneficial ownership and gatekeeper coverage",
+      "source_name": "Financial Action Task Force",
+      "source_url": "https://www.fatf-gafi.org/content/fatf-gafi/en/publications/Mutualevaluations/united-states-mer-2026.html",
+      "published_date": "2026-11-30",
+      "jurisdiction": "US",
+      "category": "AML_CTF",
+      "signal": "REGULATORY",
+      "what_happened": "The FATF, the Asia-Pacific Group on Money Laundering and the Caribbean FATF published the mutual evaluation report of the United States, based on an on-site visit in March 2026. FATF's publications listing gives 30 November 2026 as the publication date, while the summary on the report page carries a Paris dateline of 1 December 2026. The reason for the difference is unknown. FATF's summary describes a mature and highly capable system in one of the world's largest and most complex illicit finance environments, but says longstanding gaps in corporate transparency and in the regulation of non-financial professions expose it to criminal abuse. On effectiveness, FATF's ratings table gives the US a high rating on four of the 11 immediate outcomes (international cooperation, confiscation, terrorist financing investigation and prosecution, and proliferation financing sanctions, IO.11), substantial on five, and low on two: preventive measures (IO.4) and legal persons and arrangements (IO.5). The summary's reference to \"substantial results\" on proliferation financing is narrative wording and not the formal IO.11 rating. On technical compliance, the ratings table shows non-compliant ratings for three Recommendations on designated non-financial businesses and professions: customer due diligence (R.22), other measures (R.23) and regulation and supervision (R.28). We give no overall technical compliance totals because the report is inconsistent on Recommendation 24: the ratings table shows it as partially compliant, while the report text is understood to say it was upgraded from non-compliant to largely compliant and to list only five remaining partially compliant Recommendations without it. We have not resolved which version is correct. The US is placed in enhanced follow-up and received a roadmap of Key Recommended Actions to complete within three years, including beneficial ownership transparency and baseline AML/CFT coverage of lawyers, accountants, real estate agents and trust and company service providers that are not covered as financial institutions.",
+      "why_it_matters": "A mutual evaluation is a peer assessment of a country's system at the time of the on-site visit. It does not itself create obligations for firms, and the ratings describe the country's framework rather than any individual institution. FATF's summary credits the US with broad access to financial intelligence (more than 460 agencies can query over 250 million Bank Secrecy Act reports held by FinCEN), 6,441 individual defendants convicted under the six principal federal money laundering statutes between FY2021 and FY2025, and USD 18.1 billion deposited into federal forfeiture funds over the same period. The weaknesses it identifies are specific: a longstanding gap in AML/CFT coverage for a subset of investment advisers; lawyers, accountants and real estate agents outside comprehensive AML/CFT obligations, and trust and company service providers that are not covered as financial institutions (some are covered); supervision of casinos and dealers in precious metals and stones that is not commensurate with risk; and a Corporate Transparency Act beneficial ownership framework that excludes domestic entities and does not capture US persons as beneficial owners of foreign reporting companies, which FATF says addresses only a portion of the highest-risk legal persons. Enhanced follow-up means the US will report back to the FATF on progress.",
+      "radar_implication": "This is FinCrimeRadar analysis. For firms with US counterparties, the practical lesson is about evidence, not about the US being high risk as a whole: for US companies and trusts, a registry or a beneficial ownership filing may not give the ownership picture, so documentary customer due diligence and source of wealth work carry more weight, particularly where lawyers, formation agents or investment advisers sit between the client and the firm. Treat the gatekeeper gaps, including trust and company service providers outside the covered financial institution framework, as a reason to test how intermediaries are used, and do not treat the evaluation as changing any legal requirement or as an automatic trigger for enhanced due diligence. Read the report itself before relying on any single rating.",
+      "primary_source": true,
+      "reviewed": true,
+      "supporting_sources": [
+        {
+          "source_name": "FATF",
+          "source_url": "https://www.fatf-gafi.org/content/dam/fatf-gafi/mer/us-mer-2026.pdf.coredownload.inline.pdf",
+          "note": "Mutual Evaluation Report of the United States, 2026 (PDF, about 5 MB)"
+        },
+        {
+          "source_name": "FATF",
+          "source_url": "https://www.fatf-gafi.org/en/publications.html",
+          "note": "Publications listing showing the 30 November 2026 publication date"
+        }
+      ]
+    },
+    {
+      "id": "uk-russia-sanctions-space-procurement-a7-togo",
+      "headline": "UK sanctions Rassvet satellite developers, procurement suppliers and a Togo-based A7-linked payment operator",
+      "source_name": "UK Foreign, Commonwealth and Development Office",
+      "source_url": "https://www.gov.uk/government/news/uk-targets-kremlins-attempts-to-weaponise-space-with-new-round-of-sanctions",
+      "published_date": "2026-12-02",
+      "jurisdiction": "UK",
+      "category": "SANCTIONS",
+      "signal": "REGULATORY",
+      "what_happened": "On 2 December 2026 the UK added 17 entries to the Russia sanctions list under the Russia (Sanctions) (EU Exit) Regulations 2019: 16 entities and one individual (UK Sanctions List IDs RUS3812 to RUS3828). The FCDO describes the entities as eight suppliers of goods on the G7 Common High Priority list, two companies supporting Russia's information, communications and digital technologies sector, five companies involved in developing the Rassvet satellite system and one financial connectivity target linked to the A7 network. The individual is Maksim Vladimirovich Filchenkov, described as a GRU officer. The A7-linked entity is Maison du Commerce du Togo (RUS3818), also listed as AMANI AI, MCT and Togo Trade House. It is the only entry in the package carrying the correspondent banking and processing payments measure.",
+      "why_it_matters": "The package should not be read as one uniform set of restrictions. All 17 entries carry an asset freeze, trust services sanctions and a director disqualification sanction, and the individual a travel ban. Only RUS3818 also carries the correspondent banking and processing payments measure, and the internet services measure. Under regulation 17A of the 2019 Regulations that measure bars a UK credit or financial institution from establishing or continuing a correspondent banking relationship with, or processing a payment to, from or via, a designated person where the measure applies, and extends to credit or financial institutions owned or controlled by that person, in each case where the institution knows or has reasonable cause to suspect the link. It is subject to the exceptions and licensing provisions in Part 7.",
+      "radar_implication": "This is FinCrimeRadar analysis. Screen all 17 entries including name variations and Cyrillic forms, and apply the heightened correspondent and payment checks to RUS3818 specifically, including payment chains that touch AMANI AI branding. Do not apply the RUS3818 payment prohibition to the other 16 entries. Check ownership and control with the reg 7 test before treating a counterparty as caught.",
+      "primary_source": true,
+      "reviewed": true,
+      "supporting_sources": [
+        {
+          "source_name": "UK Government",
+          "source_url": "https://assets.publishing.service.gov.uk/media/6b0fadd6839d4e6143e04111/Sanctions_Notice__Russia__2_December_2026.pdf",
+          "note": "Russia sanctions notice of 2 December 2026 listing all 17 additions"
+        }
+      ]
+    },
+    {
+      "id": "eppo-water-into-wine-designer-fuel-vat-fraud",
+      "headline": "EPPO moves against a suspected designer fuel VAT and excise fraud network in four countries",
+      "source_name": "European Public Prosecutor's Office",
+      "source_url": "https://www.eppo.europa.eu/media/news/investigation-water-wine-eppo-strikes-against-criminal-organisation-participating-large-scale-vat-2026-12-04_en",
+      "published_date": "2026-12-04",
+      "jurisdiction": "EUROPE",
+      "category": "FINANCIAL_CRIME",
+      "signal": "ENFORCEMENT",
+      "what_happened": "On 4 December 2026 the EPPO announced operation 'Water into Wine', targeting a criminal organisation suspected of a large-scale VAT and excise duty fraud involving designer fuels. Officers carried out over 180 searches in Germany, Latvia, Lithuania and Poland and arrested seven suspects in Germany, Latvia and Lithuania. Luxury cars, mobile phones and 200 tonnes of fuel worth over EUR 5.5 million were seized. According to the investigation, chemically modified products made in Latvia and Lithuania since January 2023 were declared as lubricating oil, then relabelled as regular diesel in Germany. The EPPO reports tax losses of at least EUR 37.9 million in Germany and at least EUR 18 million in Latvia, with losses in Lithuania estimated at EUR 2.5 million. The group is also suspected of laundering proceeds through multiple accounts and by buying cars, gold and jewellery.",
+      "why_it_matters": "The announcement mixes three different things that should be kept apart: quantified tax losses, suspected money laundering, and assets seized. The seized fuel is valued at over EUR 5.5 million and is not a measure of the losses. The laundering is described as suspected. All persons concerned are presumed innocent until proven guilty, and the investigation is ongoing. According to the EPPO, the scheme combined a mislabelled product at the border with a chain of missing traders and false invoices that supported VAT refund claims.",
+      "radar_implication": "This is FinCrimeRadar analysis. For fuel, energy and logistics customers, test whether invoices, declared product descriptions and payment flows agree, and watch for payments from or to missing trader style companies in several Member States. Treat the allegations as allegations when assessing adverse media, and avoid recording the tax loss figures as proven.",
+      "primary_source": true,
+      "reviewed": true,
+      "supporting_sources": []
+    }
+  ]
+}
