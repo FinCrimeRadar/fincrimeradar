@@ -12119,5 +12119,363 @@
       "publisher": "FCDO",
       "date": "2026-11-23"
     }
+  },
+  {
+    "claimId": "fincrime-week-2026-w49.amla-guidelines.001",
+    "guide": "data/fincrime-week/2026-W49.json",
+    "claimText": "On 2 December 2026 AMLA announced two sets of guidelines under Regulation (EU) 2024/1624, on the business-wide risk assessment (Article 10(4)) and on ongoing monitoring (Article 26(5)); the final reports are dated 27 November 2026.",
+    "claimType": "regulatory",
+    "verifiedOn": "2026-12-06",
+    "reviewDue": "2027-06-06",
+    "status": "verified",
+    "location": "item amla-final-bwra-ongoing-monitoring-guidelines",
+    "note": "Press release datePublished 2026-12-02T17:02+01:00; report cover dates 27/11/2026 read from both PDFs. Raw hashes: press release b17e6cab57fe9647, BWRA report e4d86b80b9c8df68, monitoring report 479ddc36f486cc3c. Source dates are publication dates unless stated; accessed 6 December 2026 (UTC, after the 18:00 GMT editorial cutoff). External factual accuracy PASS received 6 December 2026 on candidate sha256 f16e96404b470b67 and staged ledger sha256 17b295f04d73b9f9, reviewer outside Claude Code; MEXC wording clarification then applied as directed.",
+    "source": {
+      "title": "AMLA publishes guidelines for assessing and monitoring money laundering risks",
+      "url": "https://www.amla.europa.eu/press-release-amla-publishes-guidelines-assessing-and-monitoring-money-laundering-risks_en",
+      "publisher": "AMLA",
+      "date": "2026-12-02"
+    },
+    "additionalSources": [
+      {
+        "title": "Final report: guidelines on the business-wide risk assessment under Article 10(4) AMLR",
+        "url": "https://www.amla.europa.eu/document/download/7d7a7071-aa17-4a5d-a726-108047df1a81_en",
+        "publisher": "AMLA",
+        "date": "2026-11-27"
+      },
+      {
+        "title": "Final report: guidelines on ongoing monitoring under Article 26(5) AMLR",
+        "url": "https://www.amla.europa.eu/document/download/566dc3b5-6b3c-433b-80c2-e55d1380fa80_en",
+        "publisher": "AMLA",
+        "date": "2026-11-27"
+      }
+    ]
+  },
+  {
+    "claimId": "fincrime-week-2026-w49.amla-guidelines.002",
+    "guide": "data/fincrime-week/2026-W49.json",
+    "claimText": "Both sets of guidelines are stated to apply from 1 January 2028, except for obliged entities referred to in Article 3(3), points (n) and (o), AMLR (football agents and professional football clubs for specified transactions), where they apply from 10 July 2029. The AMLR applies from 10 July 2027, with the same 10 July 2029 exception.",
+    "claimType": "regulatory",
+    "verifiedOn": "2026-12-06",
+    "reviewDue": "2027-06-06",
+    "status": "verified",
+    "location": "item amla-final-bwra-ongoing-monitoring-guidelines",
+    "note": "Application wording read from section 3.1 paragraph 12 of each report; Article 3(3)(n) and (o) and Article 90 read from the EUR-Lex text (raw hash c979fbb85dd4505d). The press release states 1 January 2028 without the 2029 exception, which is taken from the reports. Source dates are publication dates unless stated; accessed 6 December 2026 (UTC, after the 18:00 GMT editorial cutoff). External factual accuracy PASS received 6 December 2026 on candidate sha256 f16e96404b470b67 and staged ledger sha256 17b295f04d73b9f9, reviewer outside Claude Code; MEXC wording clarification then applied as directed.",
+    "source": {
+      "title": "Final report: guidelines on the business-wide risk assessment under Article 10(4) AMLR",
+      "url": "https://www.amla.europa.eu/document/download/7d7a7071-aa17-4a5d-a726-108047df1a81_en",
+      "publisher": "AMLA",
+      "date": "2026-11-27"
+    },
+    "additionalSources": [
+      {
+        "title": "Final report: guidelines on ongoing monitoring under Article 26(5) AMLR",
+        "url": "https://www.amla.europa.eu/document/download/566dc3b5-6b3c-433b-80c2-e55d1380fa80_en",
+        "publisher": "AMLA",
+        "date": "2026-11-27"
+      },
+      {
+        "title": "Regulation (EU) 2024/1624",
+        "url": "https://eur-lex.europa.eu/eli/reg/2024/1624/oj/eng",
+        "publisher": "EUR-Lex",
+        "date": "2024-06-19"
+      },
+      {
+        "title": "AMLA publishes guidelines for assessing and monitoring money laundering risks",
+        "url": "https://www.amla.europa.eu/press-release-amla-publishes-guidelines-assessing-and-monitoring-money-laundering-risks_en",
+        "publisher": "AMLA",
+        "date": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "claimId": "fincrime-week-2026-w49.amla-guidelines.003",
+    "guide": "data/fincrime-week/2026-W49.json",
+    "claimText": "The business-wide risk assessment report sets four minimum requirements (business and operational overview, inherent risks, quality of AML/CFT and targeted financial sanctions controls, and residual risks) and says obliged entities should carry out or update their assessment in full alignment with the guidelines between 1 January 2028 and 31 December 2028. The issue date in both reports is a placeholder pending publication in all EU official languages.",
+    "claimType": "regulatory",
+    "verifiedOn": "2026-12-06",
+    "reviewDue": "2027-06-06",
+    "status": "verified",
+    "location": "item amla-final-bwra-ongoing-monitoring-guidelines",
+    "note": "MR1 to MR4 read from section 2.5 and the transitional wording from section 3.2 paragraph 13 of the BWRA report. The report text calls them requirements 'proposed' in places; the final report is treated as the source. The 31 December 2028 date is guidance wording (should), not a statutory deadline. Source dates are publication dates unless stated; accessed 6 December 2026 (UTC, after the 18:00 GMT editorial cutoff). External factual accuracy PASS received 6 December 2026 on candidate sha256 f16e96404b470b67 and staged ledger sha256 17b295f04d73b9f9, reviewer outside Claude Code; MEXC wording clarification then applied as directed.",
+    "source": {
+      "title": "Final report: guidelines on the business-wide risk assessment under Article 10(4) AMLR",
+      "url": "https://www.amla.europa.eu/document/download/7d7a7071-aa17-4a5d-a726-108047df1a81_en",
+      "publisher": "AMLA",
+      "date": "2026-11-27"
+    },
+    "additionalSources": [
+      {
+        "title": "AMLA publishes guidelines for assessing and monitoring money laundering risks",
+        "url": "https://www.amla.europa.eu/press-release-amla-publishes-guidelines-assessing-and-monitoring-money-laundering-risks_en",
+        "publisher": "AMLA",
+        "date": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "claimId": "fincrime-week-2026-w49.ubl-uae.001",
+    "guide": "data/fincrime-week/2026-W49.json",
+    "claimText": "On 2 December 2026 FinCEN proposed a rule under section 311 of the USA PATRIOT Act finding the UAE branches of United Bank Limited to be a financial institution operating outside the United States of primary money laundering concern and proposing to prohibit covered US financial institutions from opening or maintaining correspondent accounts for or on behalf of it. The proposal was published at 91 FR 79594 on 4 December 2026, with comments due by 4 January 2027. It is a proposal and not in force.",
+    "claimType": "regulatory",
+    "verifiedOn": "2026-12-06",
+    "reviewDue": "2027-06-06",
+    "status": "verified",
+    "location": "item fincen-united-bank-limited-uae-section-311-proposal",
+    "note": "Federal Register API metadata and NPRM text read in full (raw hashes: API 760a9ac258aa4386, NPRM PDF bf5f0632b4c5434c). Docket FINCEN-2026-0331. Treasury says the comment period closes 30 days after Federal Register publication; the Federal Register states 4 January 2027 and that date is used. Source dates are publication dates unless stated; accessed 6 December 2026 (UTC, after the 18:00 GMT editorial cutoff). External factual accuracy PASS received 6 December 2026 on candidate sha256 f16e96404b470b67 and staged ledger sha256 17b295f04d73b9f9, reviewer outside Claude Code; MEXC wording clarification then applied as directed.",
+    "source": {
+      "title": "Proposal of Special Measure Regarding United Bank Limited UAE as a Financial Institution Operating Outside of the United States of Primary Money Laundering Concern, 91 FR 79594",
+      "url": "https://www.federalregister.gov/d/2026-24633",
+      "publisher": "Federal Register",
+      "date": "2026-12-04"
+    },
+    "additionalSources": [
+      {
+        "title": "Operation Economic Outcast Targets UAE Branches of Pakistan-Based Bank",
+        "url": "https://home.treasury.gov/news/press-releases/sb0702/",
+        "publisher": "US Department of the Treasury",
+        "date": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "claimId": "fincrime-week-2026-w49.ubl-uae.002",
+    "guide": "data/fincrime-week/2026-W49.json",
+    "claimText": "The proposed definition covers United Bank Limited UAE only, being the bank's branches and other offices in the UAE (as of the proposal, five Dubai branches, one in Abu Dhabi and one in Sharjah). Pakistan-based United Bank Limited and its operations in countries other than the UAE are expressly excluded.",
+    "claimType": "regulatory",
+    "verifiedOn": "2026-12-06",
+    "reviewDue": "2027-06-06",
+    "status": "verified",
+    "location": "item fincen-united-bank-limited-uae-section-311-proposal",
+    "note": "Read from the NPRM summary, preamble section on definitions and proposed 31 CFR 1010.669(a)(1). Source dates are publication dates unless stated; accessed 6 December 2026 (UTC, after the 18:00 GMT editorial cutoff). External factual accuracy PASS received 6 December 2026 on candidate sha256 f16e96404b470b67 and staged ledger sha256 17b295f04d73b9f9, reviewer outside Claude Code; MEXC wording clarification then applied as directed.",
+    "source": {
+      "title": "Proposal of Special Measure Regarding United Bank Limited UAE as a Financial Institution Operating Outside of the United States of Primary Money Laundering Concern, 91 FR 79594",
+      "url": "https://www.federalregister.gov/d/2026-24633",
+      "publisher": "Federal Register",
+      "date": "2026-12-04"
+    },
+    "additionalSources": [
+      {
+        "title": "Operation Economic Outcast Targets UAE Branches of Pakistan-Based Bank",
+        "url": "https://home.treasury.gov/news/press-releases/sb0702/",
+        "publisher": "US Department of the Treasury",
+        "date": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "claimId": "fincrime-week-2026-w49.ubl-uae.003",
+    "guide": "data/fincrime-week/2026-W49.json",
+    "claimText": "Treasury estimates that since January 2024 United Bank Limited UAE has processed over $775 million for companies that are potentially part of Iranian shadow banking networks. The proposal says FinCEN identified 18 potential Iranian shadow banking front companies transacting over USD 775 million through accounts at the bank since January 2024.",
+    "claimType": "statistic",
+    "verifiedOn": "2026-12-06",
+    "reviewDue": "2027-06-06",
+    "status": "verified",
+    "location": "item fincen-united-bank-limited-uae-section-311-proposal",
+    "note": "Treasury wording kept with its 'potentially' qualifier and attributed to Treasury. The figure is an estimate of potential activity and not a finding that each transaction was illicit. Not independently reproducible: the NPRM says it relies on non-public information. Source dates are publication dates unless stated; accessed 6 December 2026 (UTC, after the 18:00 GMT editorial cutoff). External factual accuracy PASS received 6 December 2026 on candidate sha256 f16e96404b470b67 and staged ledger sha256 17b295f04d73b9f9, reviewer outside Claude Code; MEXC wording clarification then applied as directed.",
+    "source": {
+      "title": "Operation Economic Outcast Targets UAE Branches of Pakistan-Based Bank",
+      "url": "https://home.treasury.gov/news/press-releases/sb0702/",
+      "publisher": "US Department of the Treasury",
+      "date": "2026-12-02"
+    },
+    "additionalSources": [
+      {
+        "title": "Proposal of Special Measure Regarding United Bank Limited UAE as a Financial Institution Operating Outside of the United States of Primary Money Laundering Concern, 91 FR 79594",
+        "url": "https://www.federalregister.gov/d/2026-24633",
+        "publisher": "Federal Register",
+        "date": "2026-12-04"
+      }
+    ]
+  },
+  {
+    "claimId": "fincrime-week-2026-w49.ubl-uae.004",
+    "guide": "data/fincrime-week/2026-W49.json",
+    "claimText": "On 2 December 2026 OFAC added Omer Farooq Butt (a.k.a. Umar Farooq Butt), a client relationship manager at the Bur Dubai branch of United Bank Limited UAE, to the SDN List under the IRAN-EO13902 tag. This designation is separate from the FinCEN proposal and does not designate the bank.",
+    "claimType": "regulatory",
+    "verifiedOn": "2026-12-06",
+    "reviewDue": "2027-06-06",
+    "status": "verified",
+    "location": "item fincen-united-bank-limited-uae-section-311-proposal",
+    "note": "Reconciled to SDN.CSV (uid 59177, tag IRAN-EO13902, sha256 f97466c0c602c092) and ALT.CSV (alias BUTT, Umar Farooq) downloaded 6 December 2026. Treasury says the individual used the position to facilitate evasion; that is Treasury's allegation. Source dates are publication dates unless stated; accessed 6 December 2026 (UTC, after the 18:00 GMT editorial cutoff). External factual accuracy PASS received 6 December 2026 on candidate sha256 f16e96404b470b67 and staged ledger sha256 17b295f04d73b9f9, reviewer outside Claude Code; MEXC wording clarification then applied as directed.",
+    "source": {
+      "title": "Iran-related Designation",
+      "url": "https://ofac.treasury.gov/recent-actions/20261202",
+      "publisher": "OFAC",
+      "date": "2026-12-02"
+    },
+    "additionalSources": [
+      {
+        "title": "Operation Economic Outcast Targets UAE Branches of Pakistan-Based Bank",
+        "url": "https://home.treasury.gov/news/press-releases/sb0702/",
+        "publisher": "US Department of the Treasury",
+        "date": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "claimId": "fincrime-week-2026-w49.mexc-extension.001",
+    "guide": "data/fincrime-week/2026-W49.json",
+    "claimText": "On 4 December 2026 FinCEN extended by 30 days, from 10 December 2026 to 9 January 2027, the effective date of its order prohibiting certain transmittals of funds involving MEXC Global, and stated that all other provisions of the order remain unchanged.",
+    "claimType": "regulatory",
+    "verifiedOn": "2026-12-06",
+    "reviewDue": "2027-06-06",
+    "status": "verified",
+    "location": "item fincen-mexc-effective-date-extension",
+    "note": "Order text read in full (raw hash 537f0bc6a7324b59), press release hash ce4021aa18d66233, original order metadata from the Federal Register API (effective_on 2026-12-10). Source dates are publication dates unless stated; accessed 6 December 2026 (UTC, after the 18:00 GMT editorial cutoff). External factual accuracy PASS received 6 December 2026 on candidate sha256 f16e96404b470b67 and staged ledger sha256 17b295f04d73b9f9, reviewer outside Claude Code; MEXC wording clarification then applied as directed.",
+    "source": {
+      "title": "FinCEN Extends Effective Date of Order Prohibiting Certain Transmittals of Funds Involving MEXC Global",
+      "url": "https://www.fincen.gov/news/news-releases/fincen-extends-effective-date-order-prohibiting-certain-transmittals-funds-involving-mexc-global/",
+      "publisher": "FinCEN",
+      "date": "2026-12-04"
+    },
+    "additionalSources": [
+      {
+        "title": "Imposition of Special Measure Prohibiting Certain Transmittal of Funds Involving MEXC Global; Extension of Effective Date",
+        "url": "https://www.fincen.gov/sites/default/files/100/MEXC-9714-Extension-of-Effective-Date.pdf",
+        "publisher": "FinCEN",
+        "date": "2026-12-04"
+      },
+      {
+        "title": "Imposition of Special Measure Prohibiting the Transmittal of Funds Involving MEXC Global, 91 FR 72420",
+        "url": "https://www.federalregister.gov/d/2026-22962",
+        "publisher": "Federal Register",
+        "date": "2026-11-10"
+      }
+    ]
+  },
+  {
+    "claimId": "fincrime-week-2026-w49.mexc-extension.002",
+    "guide": "data/fincrime-week/2026-W49.json",
+    "claimText": "The original MEXC Global order was published in the Federal Register on 10 November 2026 at 91 FR 72420 under section 9714(a) of the Combating Russian Money Laundering Act; as of about 20:05 UTC on 6 December 2026, we had not found the amending order in the Federal Register, and FinCEN's copy said it was pending publication.",
+    "claimType": "regulatory",
+    "verifiedOn": "2026-12-06",
+    "reviewDue": "2027-06-06",
+    "status": "verified",
+    "location": "item fincen-mexc-effective-date-extension",
+    "note": "Federal Register API searches for 'MEXC Global' with publication date from 2026-12-01 and for FinCEN documents 2026-11-23 to 2026-12-07 returned no amending order (raw hash 389d34762cb49f66). This is a search result at one point in time, not proof of non-publication. Source dates are publication dates unless stated; accessed 6 December 2026 (UTC, after the 18:00 GMT editorial cutoff). External factual accuracy PASS received 6 December 2026 on candidate sha256 f16e96404b470b67 and staged ledger sha256 17b295f04d73b9f9, reviewer outside Claude Code; MEXC wording clarification then applied as directed.",
+    "source": {
+      "title": "Imposition of Special Measure Prohibiting the Transmittal of Funds Involving MEXC Global, 91 FR 72420",
+      "url": "https://www.federalregister.gov/d/2026-22962",
+      "publisher": "Federal Register",
+      "date": "2026-11-10"
+    },
+    "additionalSources": [
+      {
+        "title": "Imposition of Special Measure Prohibiting Certain Transmittal of Funds Involving MEXC Global; Extension of Effective Date",
+        "url": "https://www.fincen.gov/sites/default/files/100/MEXC-9714-Extension-of-Effective-Date.pdf",
+        "publisher": "FinCEN",
+        "date": "2026-12-04"
+      }
+    ]
+  },
+  {
+    "claimId": "fincrime-week-2026-w49.uk-russia-package.001",
+    "guide": "data/fincrime-week/2026-W49.json",
+    "claimText": "On 2 December 2026 the UK added 17 entries to its Russia sanctions list, being 16 entities and one individual (IDs RUS3812 to RUS3828), all designated on 2 December 2026 under the Russia (Sanctions) (EU Exit) Regulations 2019 with an asset freeze, trust services sanctions and a director disqualification sanction; the individual also carries a travel ban.",
+    "claimType": "regulatory",
+    "verifiedOn": "2026-12-06",
+    "reviewDue": "2027-06-06",
+    "status": "verified",
+    "location": "item uk-russia-sanctions-space-procurement-a7-togo",
+    "note": "All 17 notice entries reconciled to UK-Sanctions-List.csv (Report Date 02-Dec-2026, hash 48d2080750c8fedf). Discrepancy: the list shows Last Updated 01/12/2026 for RUS3817 and RUS3818 while the notice states 02/12/2026; Date Designated is 02/12/2026 for all. Cause not established. Source dates are publication dates unless stated; accessed 6 December 2026 (UTC, after the 18:00 GMT editorial cutoff). External factual accuracy PASS received 6 December 2026 on candidate sha256 f16e96404b470b67 and staged ledger sha256 17b295f04d73b9f9, reviewer outside Claude Code; MEXC wording clarification then applied as directed.",
+    "source": {
+      "title": "Sanctions Notice: Russia, 2 December 2026",
+      "url": "https://assets.publishing.service.gov.uk/media/6b0fadd6839d4e6143e04111/Sanctions_Notice__Russia__2_December_2026.pdf",
+      "publisher": "UK Government",
+      "date": "2026-12-02"
+    },
+    "additionalSources": [
+      {
+        "title": "UK targets Kremlin's attempts to weaponise space with new round of sanctions",
+        "url": "https://www.gov.uk/government/news/uk-targets-kremlins-attempts-to-weaponise-space-with-new-round-of-sanctions",
+        "publisher": "UK Foreign, Commonwealth and Development Office",
+        "date": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "claimId": "fincrime-week-2026-w49.uk-russia-package.002",
+    "guide": "data/fincrime-week/2026-W49.json",
+    "claimText": "Maison du Commerce du Togo (RUS3818), also listed as AMANI AI, MCT and Togo Trade House, is the only entry in the package subject to the correspondent banking and processing payments measure (and the internet services measure). The statement of reasons associates it with A7 LIMITED LIABILITY COMPANY and says it has provided financial services or funds to A7.",
+    "claimType": "regulatory",
+    "verifiedOn": "2026-12-06",
+    "reviewDue": "2027-06-06",
+    "status": "verified",
+    "location": "item uk-russia-sanctions-space-procurement-a7-togo",
+    "note": "Sanctions Imposed and statement of reasons read from the notice and matched to the list rows; the correspondent banking measure appears on no other RUS3812 to RUS3828 entry. Source dates are publication dates unless stated; accessed 6 December 2026 (UTC, after the 18:00 GMT editorial cutoff). External factual accuracy PASS received 6 December 2026 on candidate sha256 f16e96404b470b67 and staged ledger sha256 17b295f04d73b9f9, reviewer outside Claude Code; MEXC wording clarification then applied as directed.",
+    "source": {
+      "title": "Sanctions Notice: Russia, 2 December 2026",
+      "url": "https://assets.publishing.service.gov.uk/media/6b0fadd6839d4e6143e04111/Sanctions_Notice__Russia__2_December_2026.pdf",
+      "publisher": "UK Government",
+      "date": "2026-12-02"
+    },
+    "additionalSources": [
+      {
+        "title": "UK targets Kremlin's attempts to weaponise space with new round of sanctions",
+        "url": "https://www.gov.uk/government/news/uk-targets-kremlins-attempts-to-weaponise-space-with-new-round-of-sanctions",
+        "publisher": "UK Foreign, Commonwealth and Development Office",
+        "date": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "claimId": "fincrime-week-2026-w49.uk-russia-package.003",
+    "guide": "data/fincrime-week/2026-W49.json",
+    "claimText": "Regulation 17A of the Russia (Sanctions) (EU Exit) Regulations 2019 prohibits a UK credit or financial institution from establishing or continuing a correspondent banking relationship with a designated person, or a credit or financial institution owned or controlled (within the meaning of regulation 7) by that person, and from processing payments to, from or via such a person, where it knows or has reasonable cause to suspect the link, subject to Part 7 exceptions and licences.",
+    "claimType": "regulatory",
+    "verifiedOn": "2026-12-06",
+    "reviewDue": "2027-06-06",
+    "status": "verified",
+    "location": "item uk-russia-sanctions-space-procurement-a7-togo",
+    "note": "Read from the legislation.gov.uk XML as served on 6 December 2026 (hash 146f749d478109c2); the revised text is not an authoritative point-in-time version. The prohibition applies to a person designated for the purposes of that regulation. Source dates are publication dates unless stated; accessed 6 December 2026 (UTC, after the 18:00 GMT editorial cutoff). External factual accuracy PASS received 6 December 2026 on candidate sha256 f16e96404b470b67 and staged ledger sha256 17b295f04d73b9f9, reviewer outside Claude Code; MEXC wording clarification then applied as directed.",
+    "source": {
+      "title": "The Russia (Sanctions) (EU Exit) Regulations 2019, regulation 17A",
+      "url": "https://www.legislation.gov.uk/uksi/2019/855",
+      "publisher": "legislation.gov.uk",
+      "date": "2026-12-06"
+    },
+    "additionalSources": [
+      {
+        "title": "Sanctions Notice: Russia, 2 December 2026",
+        "url": "https://assets.publishing.service.gov.uk/media/6b0fadd6839d4e6143e04111/Sanctions_Notice__Russia__2_December_2026.pdf",
+        "publisher": "UK Government",
+        "date": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "claimId": "fincrime-week-2026-w49.eppo-water-into-wine.001",
+    "guide": "data/fincrime-week/2026-W49.json",
+    "claimText": "On 4 December 2026 the EPPO reported over 180 searches in Germany, Latvia, Lithuania and Poland and seven arrests in Germany, Latvia and Lithuania in an investigation into a suspected designer fuel VAT and excise duty fraud, with luxury cars, phones and 200 tonnes of fuel worth over EUR 5.5 million seized.",
+    "claimType": "enforcement",
+    "verifiedOn": "2026-12-06",
+    "reviewDue": "2027-06-06",
+    "status": "verified",
+    "location": "item eppo-water-into-wine-designer-fuel-vat-fraud",
+    "note": "Press release read in full (raw hash 7815efedcb6ea260); datePublished 2026-12-04T09:50+01:00. Allegations only; the EPPO states all persons concerned are presumed innocent. Source dates are publication dates unless stated; accessed 6 December 2026 (UTC, after the 18:00 GMT editorial cutoff). External factual accuracy PASS received 6 December 2026 on candidate sha256 f16e96404b470b67 and staged ledger sha256 17b295f04d73b9f9, reviewer outside Claude Code; MEXC wording clarification then applied as directed.",
+    "source": {
+      "title": "Investigation 'Water into Wine': EPPO strikes against criminal organisation participating in large-scale VAT and excise fraud",
+      "url": "https://www.eppo.europa.eu/media/news/investigation-water-wine-eppo-strikes-against-criminal-organisation-participating-large-scale-vat-2026-12-04_en",
+      "publisher": "European Public Prosecutor's Office",
+      "date": "2026-12-04"
+    }
+  },
+  {
+    "claimId": "fincrime-week-2026-w49.eppo-water-into-wine.002",
+    "guide": "data/fincrime-week/2026-W49.json",
+    "claimText": "The EPPO reports tax losses of at least EUR 37.9 million in Germany and at least EUR 18 million in Latvia, with losses in Lithuania estimated at EUR 2.5 million, and says the organisation is suspected of laundering its profits through multiple accounts and by investing in cars, gold and jewels.",
+    "claimType": "statistic",
+    "verifiedOn": "2026-12-06",
+    "reviewDue": "2027-06-06",
+    "status": "verified",
+    "location": "item eppo-water-into-wine-designer-fuel-vat-fraud",
+    "note": "Loss figures are EPPO's reported figures from an ongoing investigation and the Lithuanian figure is an estimate. Laundering is described as suspected. The seized fuel value is not a loss figure. Source dates are publication dates unless stated; accessed 6 December 2026 (UTC, after the 18:00 GMT editorial cutoff). External factual accuracy PASS received 6 December 2026 on candidate sha256 f16e96404b470b67 and staged ledger sha256 17b295f04d73b9f9, reviewer outside Claude Code; MEXC wording clarification then applied as directed.",
+    "source": {
+      "title": "Investigation 'Water into Wine': EPPO strikes against criminal organisation participating in large-scale VAT and excise fraud",
+      "url": "https://www.eppo.europa.eu/media/news/investigation-water-wine-eppo-strikes-against-criminal-organisation-participating-large-scale-vat-2026-12-04_en",
+      "publisher": "European Public Prosecutor's Office",
+      "date": "2026-12-04"
+    }
   }
 ]
