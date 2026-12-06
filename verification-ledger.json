@@ -12314,62 +12314,6 @@
     ]
   },
   {
-    "claimId": "fincrime-week-2026-w49.mexc-extension.001",
-    "guide": "data/fincrime-week/2026-W49.json",
-    "claimText": "On 4 December 2026 FinCEN extended by 30 days, from 10 December 2026 to 9 January 2027, the effective date of its order prohibiting certain transmittals of funds involving MEXC Global, and stated that all other provisions of the order remain unchanged.",
-    "claimType": "regulatory",
-    "verifiedOn": "2026-12-06",
-    "reviewDue": "2027-06-06",
-    "status": "verified",
-    "location": "item fincen-mexc-effective-date-extension",
-    "note": "Order text read in full (raw hash 537f0bc6a7324b59), press release hash ce4021aa18d66233, original order metadata from the Federal Register API (effective_on 2026-12-10). Source dates are publication dates unless stated; accessed 6 December 2026 (UTC, after the 18:00 GMT editorial cutoff). External factual accuracy PASS received 6 December 2026 on candidate sha256 f16e96404b470b67 and staged ledger sha256 17b295f04d73b9f9, reviewer outside Claude Code; MEXC wording clarification then applied as directed.",
-    "source": {
-      "title": "FinCEN Extends Effective Date of Order Prohibiting Certain Transmittals of Funds Involving MEXC Global",
-      "url": "https://www.fincen.gov/news/news-releases/fincen-extends-effective-date-order-prohibiting-certain-transmittals-funds-involving-mexc-global/",
-      "publisher": "FinCEN",
-      "date": "2026-12-04"
-    },
-    "additionalSources": [
-      {
-        "title": "Imposition of Special Measure Prohibiting Certain Transmittal of Funds Involving MEXC Global; Extension of Effective Date",
-        "url": "https://www.fincen.gov/sites/default/files/100/MEXC-9714-Extension-of-Effective-Date.pdf",
-        "publisher": "FinCEN",
-        "date": "2026-12-04"
-      },
-      {
-        "title": "Imposition of Special Measure Prohibiting the Transmittal of Funds Involving MEXC Global, 91 FR 72420",
-        "url": "https://www.federalregister.gov/d/2026-22962",
-        "publisher": "Federal Register",
-        "date": "2026-11-10"
-      }
-    ]
-  },
-  {
-    "claimId": "fincrime-week-2026-w49.mexc-extension.002",
-    "guide": "data/fincrime-week/2026-W49.json",
-    "claimText": "The original MEXC Global order was published in the Federal Register on 10 November 2026 at 91 FR 72420 under section 9714(a) of the Combating Russian Money Laundering Act; as of about 20:05 UTC on 6 December 2026, we had not found the amending order in the Federal Register, and FinCEN's copy said it was pending publication.",
-    "claimType": "regulatory",
-    "verifiedOn": "2026-12-06",
-    "reviewDue": "2027-06-06",
-    "status": "verified",
-    "location": "item fincen-mexc-effective-date-extension",
-    "note": "Federal Register API searches for 'MEXC Global' with publication date from 2026-12-01 and for FinCEN documents 2026-11-23 to 2026-12-07 returned no amending order (raw hash 389d34762cb49f66). This is a search result at one point in time, not proof of non-publication. Source dates are publication dates unless stated; accessed 6 December 2026 (UTC, after the 18:00 GMT editorial cutoff). External factual accuracy PASS received 6 December 2026 on candidate sha256 f16e96404b470b67 and staged ledger sha256 17b295f04d73b9f9, reviewer outside Claude Code; MEXC wording clarification then applied as directed.",
-    "source": {
-      "title": "Imposition of Special Measure Prohibiting the Transmittal of Funds Involving MEXC Global, 91 FR 72420",
-      "url": "https://www.federalregister.gov/d/2026-22962",
-      "publisher": "Federal Register",
-      "date": "2026-11-10"
-    },
-    "additionalSources": [
-      {
-        "title": "Imposition of Special Measure Prohibiting Certain Transmittal of Funds Involving MEXC Global; Extension of Effective Date",
-        "url": "https://www.fincen.gov/sites/default/files/100/MEXC-9714-Extension-of-Effective-Date.pdf",
-        "publisher": "FinCEN",
-        "date": "2026-12-04"
-      }
-    ]
-  },
-  {
     "claimId": "fincrime-week-2026-w49.uk-russia-package.001",
     "guide": "data/fincrime-week/2026-W49.json",
     "claimText": "On 2 December 2026 the UK added 17 entries to its Russia sanctions list, being 16 entities and one individual (IDs RUS3812 to RUS3828), all designated on 2 December 2026 under the Russia (Sanctions) (EU Exit) Regulations 2019 with an asset freeze, trust services sanctions and a director disqualification sanction; the individual also carries a travel ban.",
@@ -12477,5 +12421,222 @@
       "publisher": "European Public Prosecutor's Office",
       "date": "2026-12-04"
     }
+  },
+  {
+    "claimId": "fincrime-week-2026-w49.fatf-us-mer.001",
+    "guide": "data/fincrime-week/2026-W49.json",
+    "claimText": "The FATF, APG and CFATF published the mutual evaluation report of the United States 2026, based on an on-site visit in March 2026. The FATF publications listing shows a publication date of 30 November 2026 and the report page summary carries a Paris dateline of 1 December 2026; the reason for the difference is unknown.",
+    "claimType": "regulatory",
+    "verifiedOn": "2026-12-06",
+    "reviewDue": "2027-06-06",
+    "status": "verified",
+    "location": "item fatf-united-states-mutual-evaluation-2026",
+    "note": "Both dates recorded exactly as shown. Item published_date is 2026-11-30, matching the FATF publications listing, as directed by the reviewer. The 1 December dateline is preserved in the text and the reason for the difference is unknown. Read in Chrome on the FATF report page on 6 December 2026 (about 20:21 UTC). The report page was read by the author in Chrome; the author had not read the PDF. Source dates are publication dates unless stated; accessed 6 December 2026. External factual accuracy PASS received on FATF v2 proposal (item sha256 23c14c436b7ac51d89373caad4133566a08107a0cf5dd3d1b1f7d33671b47847, claims sha256 f0340297391a6485041bc0bf542a3456bb8ee7c93d71f370c1726c90ac27c5a8), reviewer outside Claude Code. The author had not read the report PDF; the external reviewer checked the relevant PDF passages.",
+    "source": {
+      "title": "FATF/APG/CFATF Mutual Evaluation Report of the United States 2026",
+      "url": "https://www.fatf-gafi.org/content/fatf-gafi/en/publications/Mutualevaluations/united-states-mer-2026.html",
+      "publisher": "FATF",
+      "date": "2026-11-30"
+    },
+    "additionalSources": [
+      {
+        "title": "FATF publications listing",
+        "url": "https://www.fatf-gafi.org/en/publications.html",
+        "publisher": "FATF",
+        "date": "2026-11-30"
+      },
+      {
+        "title": "Mutual Evaluation Report of the United States, 2026 (PDF)",
+        "url": "https://www.fatf-gafi.org/content/dam/fatf-gafi/mer/us-mer-2026.pdf.coredownload.inline.pdf",
+        "publisher": "FATF",
+        "date": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "claimId": "fincrime-week-2026-w49.fatf-us-mer.002",
+    "guide": "data/fincrime-week/2026-W49.json",
+    "claimText": "FATF's summary says the United States overall has a mature and highly capable system to tackle one of the world's largest and most complex illicit finance environments, but that longstanding gaps in corporate transparency and in the regulation of non-financial sector professions expose the system to criminal abuse.",
+    "claimType": "regulatory",
+    "verifiedOn": "2026-12-06",
+    "reviewDue": "2027-06-06",
+    "status": "verified",
+    "location": "item fatf-united-states-mutual-evaluation-2026",
+    "note": "FATF assessment, attributed to FATF in the story text. Wording paraphrases the report page summary. Read in Chrome on the FATF report page on 6 December 2026 (about 20:21 UTC). The report page was read by the author in Chrome; the author had not read the PDF. Source dates are publication dates unless stated; accessed 6 December 2026. External factual accuracy PASS received on FATF v2 proposal (item sha256 23c14c436b7ac51d89373caad4133566a08107a0cf5dd3d1b1f7d33671b47847, claims sha256 f0340297391a6485041bc0bf542a3456bb8ee7c93d71f370c1726c90ac27c5a8), reviewer outside Claude Code. The author had not read the report PDF; the external reviewer checked the relevant PDF passages.",
+    "source": {
+      "title": "FATF/APG/CFATF Mutual Evaluation Report of the United States 2026",
+      "url": "https://www.fatf-gafi.org/content/fatf-gafi/en/publications/Mutualevaluations/united-states-mer-2026.html",
+      "publisher": "FATF",
+      "date": "2026-11-30"
+    },
+    "additionalSources": [
+      {
+        "title": "FATF publications listing",
+        "url": "https://www.fatf-gafi.org/en/publications.html",
+        "publisher": "FATF",
+        "date": "2026-11-30"
+      },
+      {
+        "title": "Mutual Evaluation Report of the United States, 2026 (PDF)",
+        "url": "https://www.fatf-gafi.org/content/dam/fatf-gafi/mer/us-mer-2026.pdf.coredownload.inline.pdf",
+        "publisher": "FATF",
+        "date": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "claimId": "fincrime-week-2026-w49.fatf-us-mer.003",
+    "guide": "data/fincrime-week/2026-W49.json",
+    "claimText": "In FATF's effectiveness ratings table the United States is rated high on four immediate outcomes (IO.2, IO.8, IO.9 and IO.11), substantial on five (IO.1, IO.3, IO.6, IO.7 and IO.10), moderate on none and low on two (IO.4 and IO.5). The summary's phrase 'substantial results' on proliferation financing is narrative wording, not the formal IO.11 rating.",
+    "claimType": "regulatory",
+    "verifiedOn": "2026-12-06",
+    "reviewDue": "2027-06-06",
+    "status": "verified",
+    "location": "item fatf-united-states-mutual-evaluation-2026",
+    "note": "Counted from the Effectiveness ratings widget on the report page (IO1 SE, IO2 HE, IO3 SE, IO4 LE, IO5 LE, IO6 SE, IO7 SE, IO8 HE, IO9 HE, IO10 SE, IO11 HE). IO.11 stays high as the formal table rating, per the reviewer; the narrative phrase is not a rating. Read in Chrome on the FATF report page on 6 December 2026 (about 20:21 UTC). The report page was read by the author in Chrome; the author had not read the PDF. Source dates are publication dates unless stated; accessed 6 December 2026. External factual accuracy PASS received on FATF v2 proposal (item sha256 23c14c436b7ac51d89373caad4133566a08107a0cf5dd3d1b1f7d33671b47847, claims sha256 f0340297391a6485041bc0bf542a3456bb8ee7c93d71f370c1726c90ac27c5a8), reviewer outside Claude Code. The author had not read the report PDF; the external reviewer checked the relevant PDF passages.",
+    "source": {
+      "title": "FATF/APG/CFATF Mutual Evaluation Report of the United States 2026",
+      "url": "https://www.fatf-gafi.org/content/fatf-gafi/en/publications/Mutualevaluations/united-states-mer-2026.html",
+      "publisher": "FATF",
+      "date": "2026-11-30"
+    },
+    "additionalSources": [
+      {
+        "title": "FATF publications listing",
+        "url": "https://www.fatf-gafi.org/en/publications.html",
+        "publisher": "FATF",
+        "date": "2026-11-30"
+      },
+      {
+        "title": "Mutual Evaluation Report of the United States, 2026 (PDF)",
+        "url": "https://www.fatf-gafi.org/content/dam/fatf-gafi/mer/us-mer-2026.pdf.coredownload.inline.pdf",
+        "publisher": "FATF",
+        "date": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "claimId": "fincrime-week-2026-w49.fatf-us-mer.004",
+    "guide": "data/fincrime-week/2026-W49.json",
+    "claimText": "The report's technical compliance ratings table shows non-compliant ratings for Recommendations 22, 23 and 28 and a partially compliant rating for Recommendation 24, but the report text is understood to say that Recommendation 24 was upgraded from non-compliant to largely compliant and lists only five remaining partially compliant Recommendations without it. This inconsistency is unresolved and no technical compliance totals are stated.",
+    "claimType": "regulatory",
+    "verifiedOn": "2026-12-06",
+    "reviewDue": "2027-06-06",
+    "status": "verified",
+    "location": "item fatf-united-states-mutual-evaluation-2026",
+    "note": "UNRESOLVED INCONSISTENCY, deliberately not resolved. Table (report page ratings widget, read by us): R.24 PC. Text (report PDF, relayed by the external reviewer, NOT read by us): R.24 upgraded from NC to LC, and only five PC Recommendations remain, not including R.24. The widget as we read it shows seven PC (R.1, R.8, R.12, R.16, R.20, R.24, R.25), which also differs from five. Needs authoritative clarification from FATF (Secretariat or erratum) before any total or any R.24 rating is stated. Only the three NC ratings (R.22, R.23, R.28) are stated. Read in Chrome on the FATF report page on 6 December 2026 (about 20:21 UTC). The report page was read by the author in Chrome; the author had not read the PDF. Source dates are publication dates unless stated; accessed 6 December 2026. External factual accuracy PASS received on FATF v2 proposal (item sha256 23c14c436b7ac51d89373caad4133566a08107a0cf5dd3d1b1f7d33671b47847, claims sha256 f0340297391a6485041bc0bf542a3456bb8ee7c93d71f370c1726c90ac27c5a8), reviewer outside Claude Code. The author had not read the report PDF; the external reviewer checked the relevant PDF passages.",
+    "source": {
+      "title": "FATF/APG/CFATF Mutual Evaluation Report of the United States 2026",
+      "url": "https://www.fatf-gafi.org/content/fatf-gafi/en/publications/Mutualevaluations/united-states-mer-2026.html",
+      "publisher": "FATF",
+      "date": "2026-11-30"
+    },
+    "additionalSources": [
+      {
+        "title": "FATF publications listing",
+        "url": "https://www.fatf-gafi.org/en/publications.html",
+        "publisher": "FATF",
+        "date": "2026-11-30"
+      },
+      {
+        "title": "Mutual Evaluation Report of the United States, 2026 (PDF)",
+        "url": "https://www.fatf-gafi.org/content/dam/fatf-gafi/mer/us-mer-2026.pdf.coredownload.inline.pdf",
+        "publisher": "FATF",
+        "date": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "claimId": "fincrime-week-2026-w49.fatf-us-mer.005",
+    "guide": "data/fincrime-week/2026-W49.json",
+    "claimText": "Based on its effectiveness and technical compliance ratings the United States is placed in enhanced follow-up and will report back to the FATF on progress. It received a roadmap of Key Recommended Actions to complete within three years, including action on transparency and beneficial ownership and on the gap in baseline AML/CFT coverage of lawyers, accountants, real estate agents and trust and company service providers that are not covered as financial institutions.",
+    "claimType": "regulatory",
+    "verifiedOn": "2026-12-06",
+    "reviewDue": "2027-06-06",
+    "status": "verified",
+    "location": "item fatf-united-states-mutual-evaluation-2026",
+    "note": "From the 'Further action' section of the report page summary; the TCSP qualification (those not covered as financial institutions) is per the reviewer's reading of the PDF and was checked by the external reviewer against the PDF and not read by the author. Read in Chrome on the FATF report page on 6 December 2026 (about 20:21 UTC). The report page was read by the author in Chrome; the author had not read the PDF. Source dates are publication dates unless stated; accessed 6 December 2026. External factual accuracy PASS received on FATF v2 proposal (item sha256 23c14c436b7ac51d89373caad4133566a08107a0cf5dd3d1b1f7d33671b47847, claims sha256 f0340297391a6485041bc0bf542a3456bb8ee7c93d71f370c1726c90ac27c5a8), reviewer outside Claude Code. The author had not read the report PDF; the external reviewer checked the relevant PDF passages.",
+    "source": {
+      "title": "FATF/APG/CFATF Mutual Evaluation Report of the United States 2026",
+      "url": "https://www.fatf-gafi.org/content/fatf-gafi/en/publications/Mutualevaluations/united-states-mer-2026.html",
+      "publisher": "FATF",
+      "date": "2026-11-30"
+    },
+    "additionalSources": [
+      {
+        "title": "FATF publications listing",
+        "url": "https://www.fatf-gafi.org/en/publications.html",
+        "publisher": "FATF",
+        "date": "2026-11-30"
+      },
+      {
+        "title": "Mutual Evaluation Report of the United States, 2026 (PDF)",
+        "url": "https://www.fatf-gafi.org/content/dam/fatf-gafi/mer/us-mer-2026.pdf.coredownload.inline.pdf",
+        "publisher": "FATF",
+        "date": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "claimId": "fincrime-week-2026-w49.fatf-us-mer.006",
+    "guide": "data/fincrime-week/2026-W49.json",
+    "claimText": "FATF's summary identifies these gaps: AML/CFT coverage for a subset of investment advisers despite high sector risk; lawyers, accountants and real estate agents outside comprehensive AML/CFT obligations, and trust and company service providers outside the covered financial institution framework (the report says some are covered as financial institutions); supervision of casinos and dealers in precious metals and stones not commensurate with risk; and a Corporate Transparency Act beneficial ownership framework that excludes domestic entities and does not capture US persons as beneficial owners of foreign reporting companies, so that it addresses only a portion of the highest-risk legal persons.",
+    "claimType": "regulatory",
+    "verifiedOn": "2026-12-06",
+    "reviewDue": "2027-06-06",
+    "status": "verified",
+    "location": "item fatf-united-states-mutual-evaluation-2026",
+    "note": "Limbs taken from the IO.3/IO.4 and IO.5 paragraphs of the report page summary, then qualified per the reviewer: (a) the beneficial ownership finding is that the framework excludes domestic entities and does not capture US persons as beneficial owners of foreign reporting companies, not that US persons are excluded from beneficial ownership reporting in every context; (b) the TCSP gap applies only outside the covered financial institution framework. Both qualifications come from the reviewer's reading of the PDF and were checked by the external reviewer against the PDF and not read by the author. FATF finding only; no view is taken on US domestic law. Read in Chrome on the FATF report page on 6 December 2026 (about 20:21 UTC). The report page was read by the author in Chrome; the author had not read the PDF. Source dates are publication dates unless stated; accessed 6 December 2026. External factual accuracy PASS received on FATF v2 proposal (item sha256 23c14c436b7ac51d89373caad4133566a08107a0cf5dd3d1b1f7d33671b47847, claims sha256 f0340297391a6485041bc0bf542a3456bb8ee7c93d71f370c1726c90ac27c5a8), reviewer outside Claude Code. The author had not read the report PDF; the external reviewer checked the relevant PDF passages.",
+    "source": {
+      "title": "FATF/APG/CFATF Mutual Evaluation Report of the United States 2026",
+      "url": "https://www.fatf-gafi.org/content/fatf-gafi/en/publications/Mutualevaluations/united-states-mer-2026.html",
+      "publisher": "FATF",
+      "date": "2026-11-30"
+    },
+    "additionalSources": [
+      {
+        "title": "FATF publications listing",
+        "url": "https://www.fatf-gafi.org/en/publications.html",
+        "publisher": "FATF",
+        "date": "2026-11-30"
+      },
+      {
+        "title": "Mutual Evaluation Report of the United States, 2026 (PDF)",
+        "url": "https://www.fatf-gafi.org/content/dam/fatf-gafi/mer/us-mer-2026.pdf.coredownload.inline.pdf",
+        "publisher": "FATF",
+        "date": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "claimId": "fincrime-week-2026-w49.fatf-us-mer.007",
+    "guide": "data/fincrime-week/2026-W49.json",
+    "claimText": "FATF's report states that more than 460 agencies can directly query over 250 million Bank Secrecy Act reports held by FinCEN, that 6,441 individual defendants were convicted under the six principal federal money laundering statutes between FY2021 and FY2025, and that USD 18.1 billion was deposited into federal forfeiture funds between FY2021 and FY2025.",
+    "claimType": "statistic",
+    "verifiedOn": "2026-12-06",
+    "reviewDue": "2027-06-06",
+    "status": "verified",
+    "location": "item fatf-united-states-mutual-evaluation-2026",
+    "note": "Figures are FATF's, from the IO.6, IO.7 and IO.8 paragraphs of the report page summary; not independently reproduced. The report page summary says 'convictions'; the reviewer states the report says individual defendants were convicted, and the claim follows the reviewer. Checked by the external reviewer against the PDF. Read in Chrome on the FATF report page on 6 December 2026 (about 20:21 UTC). The report page was read by the author in Chrome; the author had not read the PDF. Source dates are publication dates unless stated; accessed 6 December 2026. External factual accuracy PASS received on FATF v2 proposal (item sha256 23c14c436b7ac51d89373caad4133566a08107a0cf5dd3d1b1f7d33671b47847, claims sha256 f0340297391a6485041bc0bf542a3456bb8ee7c93d71f370c1726c90ac27c5a8), reviewer outside Claude Code. The author had not read the report PDF; the external reviewer checked the relevant PDF passages.",
+    "source": {
+      "title": "FATF/APG/CFATF Mutual Evaluation Report of the United States 2026",
+      "url": "https://www.fatf-gafi.org/content/fatf-gafi/en/publications/Mutualevaluations/united-states-mer-2026.html",
+      "publisher": "FATF",
+      "date": "2026-11-30"
+    },
+    "additionalSources": [
+      {
+        "title": "FATF publications listing",
+        "url": "https://www.fatf-gafi.org/en/publications.html",
+        "publisher": "FATF",
+        "date": "2026-11-30"
+      },
+      {
+        "title": "Mutual Evaluation Report of the United States, 2026 (PDF)",
+        "url": "https://www.fatf-gafi.org/content/dam/fatf-gafi/mer/us-mer-2026.pdf.coredownload.inline.pdf",
+        "publisher": "FATF",
+        "date": "2026-11-30"
+      }
+    ]
   }
 ]
