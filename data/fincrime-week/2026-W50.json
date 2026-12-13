@@ -1,0 +1,127 @@
+{
+  "week": "2026-W50",
+  "period_start": "2026-12-07",
+  "period_end": "2026-12-13",
+  "published_at": "2026-12-13",
+  "author": "Pratik Zanke",
+  "items": [
+    {
+      "id": "fincen-marijuana-guidance-fin-2026-g001",
+      "headline": "FinCEN replaces its 2014 marijuana banking guidance and sets a three-year enforcement policy with conditions",
+      "source_name": "FinCEN",
+      "source_url": "https://www.fincen.gov/news/news-releases/fincen-issues-guidance-statement-enforcement-policy-concerning-bsa-obligations-financial-institutions-serving-marijuana-related-businesses",
+      "published_date": "2026-12-10",
+      "jurisdiction": "US",
+      "category": "AML_CTF",
+      "signal": "REGULATORY",
+      "what_happened": "On 10 December 2026 FinCEN issued guidance FIN-2026-G001 on Bank Secrecy Act obligations for institutions serving businesses associated with marijuana-related activities, together with a separate statement of enforcement policy. The guidance supersedes and replaces FinCEN's 2014 guidance (FIN-2014-G001) and states that it neither alters existing BSA legal or regulatory requirements nor establishes supervisory expectations. It says a customer's marijuana-related activity does not, alone, establish that the activity is illegal, and that an institution need not file a SAR solely because a customer manufactures, distributes or dispenses qualifying Schedule III marijuana, provided it reasonably determines through appropriate customer due diligence that the activity is authorised under federal and state law. Independently applicable SAR requirements continue to apply: a SAR may still be required where the institution knows, suspects or has reason to suspect activity outside a DEA registration or state licence, or other activity meeting the regulatory standard. The enforcement statement commits FinCEN, in respect of qualifying financial services provided in the three years following publication, not to take supervisory action (including citing any violation of law) or pursue civil enforcement against a BSA institution solely because it provides financial services to an entity with an appropriate DEA registration to conduct activities regarding FDA-approved drug products containing marijuana and marijuana subject to state-issued licences for medical purposes, or because it processes or receives bona fide service fees from such a business. An institution may rely on the commitment only if it is currently in compliance with the applicable BSA compliance programme requirement, continues to make reasonable efforts to comply (including filing SARs consistent with the guidance and conducting appropriate customer due diligence), and has not been the subject of a final enforcement action by FinCEN or its primary federal regulator in the prior 24 months involving violations of BSA requirements administered by the named agencies. The statement does not remove other legal obligations or affect criminal matters or the civil or regulatory matters of other agencies.",
+      "why_it_matters": "This is not blanket immunity. On its wording the commitment is FinCEN's own, it is tied to entities with an appropriate DEA registration and to the medical and FDA-approved scope, it applies to qualifying services provided during the three years following publication, and it is conditional on the institution's own compliance record. The statement does not say what happens to those services once the period ends, and this article does not assume either way. The guidance separates three situations for SAR purposes: activity authorised under federal and state law, activity prohibited federally but permitted by the state, and activity prohibited under both. Customers that merely supply or serve marijuana-related businesses need not be treated as marijuana-related businesses by that fact alone, but ordinary risk-based due diligence still applies.",
+      "radar_implication": "This is FinCrimeRadar analysis. Banks and money services businesses with cannabis exposure can map each customer to the guidance's three categories and keep on file evidence of both the DEA registration and any state licence. They answer different questions: reliance on the enforcement commitment turns on an appropriate DEA registration, so a state licence alone does not establish eligibility, although the licence and its scope remain relevant to customer due diligence and the SAR assessment. The compliance programme and 24-month enforcement history conditions are worth testing before anyone assumes the commitment applies. That is a recommendation, not something either document prescribes.",
+      "primary_source": true,
+      "reviewed": true,
+      "supporting_sources": [
+        {
+          "source_name": "FinCEN",
+          "source_url": "https://www.fincen.gov/sites/default/files/100/FinCEN-Guidance-FIN-2026-G001.pdf",
+          "note": "Guidance FIN-2026-G001, issued 10 December 2026, five pages"
+        },
+        {
+          "source_name": "FinCEN",
+          "source_url": "https://www.fincen.gov/sites/default/files/100/Statement-of-Enforcement-FinCEN.pdf",
+          "note": "Statement of Enforcement Policy Related to Schedule III Marijuana-Related Businesses, 10 December 2026, two pages"
+        }
+      ]
+    },
+    {
+      "id": "uk-fraud-digital-age-interim-response",
+      "headline": "Home Office responds to 20 Fisher fraud recommendations and outlines future reforms",
+      "source_name": "Home Office",
+      "source_url": "https://www.gov.uk/government/publications/tackling-fraud-in-the-digital-age/tackling-fraud-in-the-digital-age",
+      "published_date": "2026-12-11",
+      "jurisdiction": "UK",
+      "category": "FRAUD",
+      "signal": "WATCH",
+      "what_happened": "On 11 December 2026 the Home Office published Tackling Fraud in the Digital Age, its interim response to Part Two of Jonathan Fisher KC's Independent Review of Disclosure and Fraud Offences (Fraud in the Digital Age, published 14 July 2026, 47 recommendations). The paper responds to 20 of them (4, 6, 7, 8, 10, 11, 12a, 13, 14, 15, 16, 17, 18, 19, 24, 25, 26, 27, 44 and 47) and says a full response on all 47 will follow in due course. Current measures: for Recommendations 25 and 26 the government says existing sanctions powers under the Sanctions and Anti-Money Laundering Act 2018 and the Immigration Rules are sufficient, and for Recommendation 47 it points to Lord Hanson's existing ministerial lead. Policy commitments: a Money Laundering Prosecutions Review, to complete within FY 2027/28, takes in Recommendations 6 and 7; an identity repair solution is being explored (Recommendation 4); the Home Office has committed to publish a Fraud Victims Charter by the end of 2027 and to establish an Economic Crime Data Centre, which is a planned capability and not yet an operating body. Proposals not taken forward as framed: the paper does not commit to a new identity impersonation offence, which it would consider only if evidence shows a legislative gap; on Report Fraud (8) it describes an aspiration of a response within 14 days on average, with victims notified within 28 days where that is missed; and it does not regard trade agreements as the right vehicle for operational cooperation on evidence, asset recovery or extradition (27). Potential future reforms: an SFO whistleblower incentivisation scheme, which the government supports and is consulting on until 8 January 2027, and consideration of legislation to strengthen the SFO's information-sharing powers (13).",
+      "why_it_matters": "Four things need to be kept apart: current measures, policy commitments, proposals not taken forward as framed, and potential future reforms. On its face the paper changes no present legal obligation. In discussing information sharing the government says the principal issue is not an absence of legal gateways but the ambiguity, inconsistency and fragmented nature of the framework, and it cites the crime and taxation exemption in the Data Protection Act 2018 and the information-sharing provisions of the Economic Crime and Corporate Transparency Act 2023 in support. That is the government's characterisation. It is not a statement that those provisions allow unrestricted sharing, and any sharing still has to meet its own legal conditions. The Economic Crime Data Centre is described as something the Home Office has committed to establish.",
+      "radar_implication": "This is FinCrimeRadar analysis. The paper creates no new duty for firms on its face. The items to track are the response to the Economic Crime Information Sharing call for evidence, the scope of the Money Laundering Prosecutions Review (including whether a summary-only offence for allowing an account to be used by another person returns), and the final shape of the SFO whistleblower scheme. Fraud and mule account teams should read the full response, when it arrives, before planning any change.",
+      "primary_source": true,
+      "reviewed": true,
+      "supporting_sources": []
+    },
+    {
+      "id": "ofac-baranskyi-iran-maritime-network",
+      "headline": "OFAC sanctions the Baranskyi Iranian oil shipping network and identifies two tankers as blocked property",
+      "source_name": "US Department of the Treasury",
+      "source_url": "https://home.treasury.gov/news/press-releases/sb0706",
+      "published_date": "2026-12-08",
+      "jurisdiction": "US",
+      "category": "SANCTIONS",
+      "signal": "ENFORCEMENT",
+      "what_happened": "On 8 December 2026 Treasury announced sanctions against what it describes as a global network of illicit shipping facilitators connected to Viktor Baranskyi, which it says has transported Iranian oil, and identified two vessels as blocked property. The designations described in the press release were imposed under Executive Order 13902 (Iranian petroleum and other sectors) and Executive Order 13224, as amended (counter-terrorism). The release names Baranskyi, his relatives Alina Samson and Ludmila Romanovscaia, Zolos Shipping SRL and eleven shell companies in Moldova, Hong Kong and the United Kingdom, the Greek chartering firm Allied Chartering S.A. and four of its staff, and other facilitators in the United Arab Emirates and elsewhere. The two vessels are SALUTE LEGEND (IMO 9174622) and HAO FAN (IMO 9258167). Those descriptions of conduct are Treasury's allegations. The complete OFAC Recent Actions notice for 8 December is wider than the maritime network package. It adds 35 entries to the SDN List: 11 individuals, 22 entities and 2 vessels. The 22 entities include Lakan Prison in Rasht, Iran (tagged CAATSA - IRAN), which the press release does not describe. The same notice separately records three deletions from the SDN List (3NOD Digital Hong Kong Limited and two Distribuidora y Comercializadora ATAF entries). The press release also mentions earlier designations, including Ivan Obukhov and Sepehr Energy Jahan Nama Pars Company, which are not new.",
+      "why_it_matters": "The legal effect comes from the SDN List entries and OFAC's authorities, not from the press release narrative. As Treasury's release describes it, all property and interests in property of the designated or blocked persons that are in the United States or in the possession or control of US persons are blocked and must be reported to OFAC. Entities owned, directly or indirectly, individually or in the aggregate, 50 percent or more by one or more blocked persons are also blocked. OFAC's regulations generally prohibit transactions by US persons or within or transiting the United States involving blocked property unless authorised by a general or specific OFAC licence or exempt, and non-US persons are prohibited from causing US persons to violate US sanctions. Treasury also says OFAC can prohibit or impose strict conditions on opening or maintaining a US correspondent or payable-through account for a foreign financial institution that knowingly conducts or facilitates a significant transaction on behalf of a person designated under the relevant authority. That is a power OFAC may exercise, not an automatic consequence of designation. Eight of the shell companies are UK limited partnerships with Edinburgh addresses in the notice, which is a reminder that UK incorporation does not mean a UK designation. This review did not establish whether the UK has designated any of these persons.",
+      "radar_implication": "This is FinCrimeRadar analysis. Screening teams should ingest the complete authoritative sanctions update for 8 December, including all 22 entities, the 2 vessels and the 3 deletions, and should not rebuild their lists from the maritime network narrative, which is not identical to the full notice. Beyond list screening, the useful controls are ownership-layering checks on limited partnership and SRL customers with shipping or crewing business, review of charter and ship-management payment flows involving Greek chartering intermediaries, and 50 percent rule analysis on counterparties, including aggregated ownership. Treat the press release narrative as Treasury's allegation and as context, not as a finding about any named person.",
+      "primary_source": true,
+      "reviewed": true,
+      "supporting_sources": [
+        {
+          "source_name": "OFAC",
+          "source_url": "https://ofac.treasury.gov/recent-actions/20261208",
+          "note": "Recent Actions notice of 8 December 2026 listing the SDN additions and deletions"
+        }
+      ]
+    },
+    {
+      "id": "fca-grosvenor-funding-annex-1-registration-refusals",
+      "headline": "FCA refuses Annex 1 registration to two Grosvenor bridging lenders",
+      "source_name": "Financial Conduct Authority",
+      "source_url": "https://www.fca.org.uk/news/news-stories/grosvenor-funding-ltd-and-grosvenor-funding-north-west-limited-refused-annex-1-registration",
+      "published_date": "2026-12-11",
+      "jurisdiction": "UK",
+      "category": "AML_CTF",
+      "signal": "REGULATORY",
+      "what_happened": "On 11 December 2026 the FCA announced that it had refused applications by Grosvenor Funding Ltd and Grosvenor Funding (North West) Limited to register as Annex 1 financial institutions under the Money Laundering Regulations 2017. The decision was made on 7 December 2026. The FCA says each firm must immediately stop lending activity. It describes the firms as incorporated in 2017 and 2019 and as providers of short-term bridging finance secured over property, tells regulated firms dealing with them to consider whether they can still do so, and refers to its 2024 letter to CEOs on anti-money laundering compliance among Annex 1 businesses. The announcement gives no grounds for the refusals and no appeal status, and this review did not locate a decision notice for either firm.",
+      "why_it_matters": "Registration under the Money Laundering Regulations is distinct from authorisation to undertake regulated activities. The regulations provide different grounds for refusing registration. Regulation 93(1)(b) identifies refusal decisions under regulation 59(1) as appealable to the Upper Tribunal. The FCA announcement does not identify the precise statutory grounds used for these refusals or disclose whether either firm has appealed. The announcement should not be treated as a finding of money laundering or misconduct.",
+      "radar_implication": "This is FinCrimeRadar analysis. Funders, introducers, brokers, solicitors and valuers with exposure to either firm can review that exposure now, without treating the refusal as proof of wrongdoing. The announcement does not address how existing loans are to be administered, so counterparties need to establish that directly. More broadly, the FCA is signalling close scrutiny of unregulated lender applications.",
+      "primary_source": true,
+      "reviewed": true,
+      "supporting_sources": [
+        {
+          "source_name": "legislation.gov.uk",
+          "source_url": "https://www.legislation.gov.uk/uksi/2017/692/regulation/55",
+          "note": "Regulation 55 of the Money Laundering Regulations 2017, Annex 1 financial institutions register and definition"
+        },
+        {
+          "source_name": "legislation.gov.uk",
+          "source_url": "https://www.legislation.gov.uk/uksi/2017/692/regulation/58",
+          "note": "Regulation 58, fit and proper test for registration"
+        },
+        {
+          "source_name": "legislation.gov.uk",
+          "source_url": "https://www.legislation.gov.uk/uksi/2017/692/regulation/59",
+          "note": "Regulation 59, refusal of registration"
+        },
+        {
+          "source_name": "legislation.gov.uk",
+          "source_url": "https://www.legislation.gov.uk/uksi/2017/692/regulation/93",
+          "note": "Regulation 93, appeals to the Upper Tribunal"
+        }
+      ]
+    },
+    {
+      "id": "eppo-water-into-wine-berlin-conviction",
+      "headline": "Berlin court sentences fuel trader to four years in Water into Wine investigation",
+      "source_name": "European Public Prosecutor's Office",
+      "source_url": "https://www.eppo.europa.eu/media/news/germany-fuel-trader-sentenced-four-years-vat-evasion-water-wine-investigation-2026-12-10_en",
+      "published_date": "2026-12-10",
+      "jurisdiction": "EUROPE",
+      "category": "FINANCIAL_CRIME",
+      "signal": "ENFORCEMENT",
+      "what_happened": "On 10 December 2026 the EPPO announced that the Regional Court of Berlin had sentenced a fuel trader to four years of imprisonment for VAT evasion, following an EPPO indictment, and had ordered the confiscation of approximately EUR 16.4 million in proceeds from the family-owned company that the defendant co-managed with his father. The court found the defendant guilty of 11 counts of VAT evasion. According to the EPPO, the company bought chemically modified designer fuels from suppliers that did not pay VAT, resold them as regular diesel, and deducted input VAT in 11 monthly returns between January and November 2024. The court found that by January 2024 at the latest the defendant had recognised that the suppliers were evading tax and continued trading. His father was not a defendant in these proceedings. The EPPO says the conviction concerns one part of the wider Water into Wine investigation and that the judgment may be challenged by an appeal on points of law before the Federal Court of Justice.",
+      "why_it_matters": "The finding turns on knowledge. The EPPO lists the warning signs the court relied on: suspicious delivery documents, frequent changes of supplier companies and contacts, and unusually low prices. These are the same indicators that missing trader and carousel typologies produce in onboarding and transaction monitoring. The EUR 16.4 million is a confiscation order against company proceeds, not a measure of tax loss. This is a first-instance judgment as reported by the EPPO, which may be appealed, and the judgment itself has not been read. No finding is reported against any other suspect in the wider investigation, who remain presumed innocent.",
+      "radar_implication": "This is FinCrimeRadar analysis. Financial institutions serving fuel, commodity and wholesale traders should assess whether supplier changes, unusually low pricing and inconsistent commercial documentation are captured as investigation triggers. Record how identified warning signs were investigated and resolved. The conviction is a distinct judicial development within the wider investigation reported in W49 and does not establish the guilt of other suspects.",
+      "primary_source": true,
+      "reviewed": true,
+      "supporting_sources": []
+    }
+  ]
+}

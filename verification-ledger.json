@@ -12638,5 +12638,653 @@
         "date": "2026-11-30"
       }
     ]
+  },
+  {
+    "claimId": "fincrime-week-2026-w50.fincen-mrb.001",
+    "guide": "data/fincrime-week/2026-W50.json",
+    "claimText": "On 10 December 2026 FinCEN issued guidance FIN-2026-G001 on Bank Secrecy Act obligations for financial institutions serving businesses associated with marijuana-related activities; it supersedes and replaces FinCEN's prior marijuana guidance (FIN-2014-G001, 14 February 2014) and states that it neither alters existing BSA legal or regulatory requirements nor establishes supervisory expectations.",
+    "claimType": "regulatory",
+    "verifiedOn": "2026-12-13",
+    "reviewDue": "2027-06-13",
+    "status": "verified",
+    "location": "item fincen-marijuana-guidance-fin-2026-g001",
+    "note": "Read in full (5 pages): issue date and identifier on page 1 title block, supersession sentence and footnote 1 on page 1, no-alteration sentence on page 1. Release page dated December 10, 2026 (no time shown). External review PASS received 13 December 2026 on the exact v2 artefacts (candidate sha256 35d39c5b8c6b73816b4070f9d3e433f746fcee12f68b837ae81b63b6b47efd1c, staged ledger sha256 81955963769c636606d412ef9297924f4f6c0d14b00a99ec8cce93b5447c2776), reviewer outside Claude Code. Source dates are publication dates unless stated; accessed 13 December 2026.",
+    "source": {
+      "title": "FinCEN Guidance FIN-2026-G001",
+      "url": "https://www.fincen.gov/sites/default/files/100/FinCEN-Guidance-FIN-2026-G001.pdf",
+      "publisher": "FinCEN",
+      "date": "2026-12-10"
+    },
+    "additionalSources": [
+      {
+        "title": "FinCEN Issues Guidance and Statement of Enforcement Policy Concerning BSA Obligations for Financial Institutions Serving Marijuana-Related Businesses",
+        "url": "https://www.fincen.gov/news/news-releases/fincen-issues-guidance-statement-enforcement-policy-concerning-bsa-obligations-financial-institutions-serving-marijuana-related-businesses",
+        "publisher": "FinCEN",
+        "date": "2026-12-10"
+      }
+    ]
+  },
+  {
+    "claimId": "fincrime-week-2026-w50.fincen-mrb.002",
+    "guide": "data/fincrime-week/2026-W50.json",
+    "claimText": "The guidance states that a financial institution is not required to file a SAR solely because a customer engages in marijuana-related activity, and need not file solely because a customer manufactures, distributes or dispenses qualifying Schedule III marijuana if it reasonably determines, based on appropriate customer due diligence, that the activity is authorised under federal and state law; a SAR may be required where it knows, suspects or has reason to suspect activity outside a DEA registration or state licence.",
+    "claimType": "regulatory",
+    "verifiedOn": "2026-12-13",
+    "reviewDue": "2027-06-13",
+    "status": "verified",
+    "location": "item fincen-marijuana-guidance-fin-2026-g001",
+    "note": "Guidance pages 3 to 4. Supports the article's statements on SAR logic and on independently applicable SAR requirements continuing. Guidance cites 31 CFR 1020.320 and 1020.210(a)(2)(v) as examples (bank rules); other institution types are not separately analysed here. External review PASS received 13 December 2026 on the exact v2 artefacts (candidate sha256 35d39c5b8c6b73816b4070f9d3e433f746fcee12f68b837ae81b63b6b47efd1c, staged ledger sha256 81955963769c636606d412ef9297924f4f6c0d14b00a99ec8cce93b5447c2776), reviewer outside Claude Code. Source dates are publication dates unless stated; accessed 13 December 2026.",
+    "source": {
+      "title": "FinCEN Guidance FIN-2026-G001",
+      "url": "https://www.fincen.gov/sites/default/files/100/FinCEN-Guidance-FIN-2026-G001.pdf",
+      "publisher": "FinCEN",
+      "date": "2026-12-10"
+    }
+  },
+  {
+    "claimId": "fincrime-week-2026-w50.fincen-mrb.003",
+    "guide": "data/fincrime-week/2026-W50.json",
+    "claimText": "FinCEN's statement of enforcement policy commits FinCEN, in respect of financial services within its scope provided in the three-year period following publication, not to take supervisory action (including citing any violation of law) and not to pursue civil enforcement against a BSA-covered institution solely because it (1) provides financial services to an entity with an appropriate DEA registration to conduct activities regarding FDA-approved drug products containing marijuana and marijuana subject to state-issued licences for medical purposes, or (2) otherwise processes or receives bona fide service fees from any such business.",
+    "claimType": "regulatory",
+    "verifiedOn": "2026-12-13",
+    "reviewDue": "2027-06-13",
+    "status": "verified",
+    "location": "item fincen-marijuana-guidance-fin-2026-g001",
+    "note": "Statement page 1, read in full (2 pages). Amended per editorial A1: the three-year period is stated as a period in which qualifying services are provided, and the policy scope includes bona fide service fees. The statement does not say what happens to those services after the period; the claim asserts nothing about that. Issued in consultation with the staffs of the Federal Reserve, FDIC, NCUA and OCC; the commitment is stated as FinCEN's. External review PASS received 13 December 2026 on the exact v2 artefacts (candidate sha256 35d39c5b8c6b73816b4070f9d3e433f746fcee12f68b837ae81b63b6b47efd1c, staged ledger sha256 81955963769c636606d412ef9297924f4f6c0d14b00a99ec8cce93b5447c2776), reviewer outside Claude Code. Source dates are publication dates unless stated; accessed 13 December 2026.",
+    "source": {
+      "title": "Statement of Enforcement Policy Related to Schedule III Marijuana-Related Businesses",
+      "url": "https://www.fincen.gov/sites/default/files/100/Statement-of-Enforcement-FinCEN.pdf",
+      "publisher": "FinCEN",
+      "date": "2026-12-10"
+    }
+  },
+  {
+    "claimId": "fincrime-week-2026-w50.fincen-mrb.004",
+    "guide": "data/fincrime-week/2026-W50.json",
+    "claimText": "An institution may rely on the enforcement commitment only if it (1) is currently in compliance with an applicable BSA compliance programme requirement and continues to engage in reasonable efforts to comply with the BSA and its implementing regulations, including by filing SARs consistent with FinCEN's guidance and conducting appropriate customer due diligence, and (2) has not been the subject of a final enforcement action with FinCEN or its primary federal regulator within the prior 24 months that involves violations of BSA requirements administered by one of the named agencies; the policy does not remove other legal obligations, including the BSA requirements that continue to apply, or affect criminal matters or civil or regulatory matters of agencies other than FinCEN.",
+    "claimType": "regulatory",
+    "verifiedOn": "2026-12-13",
+    "reviewDue": "2027-06-13",
+    "status": "verified",
+    "location": "item fincen-marijuana-guidance-fin-2026-g001",
+    "note": "Statement pages 1 to 2 and footnote 3 (defines BSA requirements for this purpose). Amended per editorial A1 to state the two conditions and the continuing obligations in the statement's own terms. External review PASS received 13 December 2026 on the exact v2 artefacts (candidate sha256 35d39c5b8c6b73816b4070f9d3e433f746fcee12f68b837ae81b63b6b47efd1c, staged ledger sha256 81955963769c636606d412ef9297924f4f6c0d14b00a99ec8cce93b5447c2776), reviewer outside Claude Code. Source dates are publication dates unless stated; accessed 13 December 2026.",
+    "source": {
+      "title": "Statement of Enforcement Policy Related to Schedule III Marijuana-Related Businesses",
+      "url": "https://www.fincen.gov/sites/default/files/100/Statement-of-Enforcement-FinCEN.pdf",
+      "publisher": "FinCEN",
+      "date": "2026-12-10"
+    }
+  },
+  {
+    "claimId": "fincrime-week-2026-w50.fincen-mrb.005",
+    "guide": "data/fincrime-week/2026-W50.json",
+    "claimText": "The guidance identifies itself as FIN-2026-G001 (title block and URL), while footnote 1 of the enforcement statement cites it as FIN-2026-G0001; both documents are dated 10 December 2026.",
+    "claimType": "process-record",
+    "verifiedOn": "2026-12-13",
+    "reviewDue": "2027-06-13",
+    "status": "verified",
+    "location": "item fincen-marijuana-guidance-fin-2026-g001",
+    "note": "Identifier discrepancy confirmed by reading both PDFs. Per editorial A1 it is retained in this ledger only and is no longer stated in the public article. Raw PDF sha256: guidance 19ee98d53c30d4e3dc8b0e17ab9b35df1004416414753a54c1d2b54fe19f7ca3, statement d5555cf37adb4f736f1742c5fb99e5fdddef903bcea7fecef425f6232c3cc6ae. External review PASS received 13 December 2026 on the exact v2 artefacts (candidate sha256 35d39c5b8c6b73816b4070f9d3e433f746fcee12f68b837ae81b63b6b47efd1c, staged ledger sha256 81955963769c636606d412ef9297924f4f6c0d14b00a99ec8cce93b5447c2776), reviewer outside Claude Code. Source dates are publication dates unless stated; accessed 13 December 2026.",
+    "source": {
+      "title": "Statement of Enforcement Policy Related to Schedule III Marijuana-Related Businesses",
+      "url": "https://www.fincen.gov/sites/default/files/100/Statement-of-Enforcement-FinCEN.pdf",
+      "publisher": "FinCEN",
+      "date": "2026-12-10"
+    },
+    "additionalSources": [
+      {
+        "title": "FinCEN Guidance FIN-2026-G001",
+        "url": "https://www.fincen.gov/sites/default/files/100/FinCEN-Guidance-FIN-2026-G001.pdf",
+        "publisher": "FinCEN",
+        "date": "2026-12-10"
+      }
+    ]
+  },
+  {
+    "claimId": "fincrime-week-2026-w50.fincen-mrb.006",
+    "guide": "data/fincrime-week/2026-W50.json",
+    "claimText": "FinCEN's guidance states that on 23 April 2026 the DEA announced an order placing certain qualifying marijuana drug products in Schedule III (91 FR 22714, 28 April 2026), applying to the extent products are FDA-approved or subject to a state-issued licence for medical purposes, and that a DEA proposed rule to move all marijuana to Schedule III is pending.",
+    "claimType": "regulatory",
+    "verifiedOn": "2026-12-13",
+    "reviewDue": "2027-06-13",
+    "status": "verified",
+    "location": "item fincen-marijuana-guidance-fin-2026-g001",
+    "note": "Attributed to FinCEN's description only (guidance page 1 to 2, footnotes 4 to 9). The Federal Register order and the DEA proposal were not independently retrieved in this pass. Not stated as FinCrimeRadar's own finding in the item text. External review PASS received 13 December 2026 on the exact v2 artefacts (candidate sha256 35d39c5b8c6b73816b4070f9d3e433f746fcee12f68b837ae81b63b6b47efd1c, staged ledger sha256 81955963769c636606d412ef9297924f4f6c0d14b00a99ec8cce93b5447c2776), reviewer outside Claude Code. Source dates are publication dates unless stated; accessed 13 December 2026.",
+    "source": {
+      "title": "FinCEN Guidance FIN-2026-G001",
+      "url": "https://www.fincen.gov/sites/default/files/100/FinCEN-Guidance-FIN-2026-G001.pdf",
+      "publisher": "FinCEN",
+      "date": "2026-12-10"
+    }
+  },
+  {
+    "claimId": "fincrime-week-2026-w50.uk-fraud.001",
+    "guide": "data/fincrime-week/2026-W50.json",
+    "claimText": "On 11 December 2026 the Home Office published Tackling Fraud in the Digital Age, its interim response to Part Two of the Independent Review of Disclosure and Fraud Offences (Fraud in the Digital Age, published 14 July 2026, 47 recommendations), responding to Recommendations 4, 6, 7, 8, 10, 11, 12a, 13, 14, 15, 16, 17, 18, 19, 24, 25, 26, 27, 44 and 47 (20 recommendations) and stating that a full response on all 47 will be published in due course.",
+    "claimType": "regulatory",
+    "verifiedOn": "2026-12-13",
+    "reviewDue": "2027-06-13",
+    "status": "verified",
+    "location": "item uk-fraud-digital-age-interim-response",
+    "note": "Paragraphs 6 to 8. GOV.UK structured data datePublished 2026-12-11T10:04:45+00:00, dateModified 10:04:00; a separate updated-at meta tag reads 2026-12-11T15:56:10+00:00 and the difference is unexplained. Policy paper, Home Office, foreword by Lord Hanson. External review PASS received 13 December 2026 on the exact v2 artefacts (candidate sha256 35d39c5b8c6b73816b4070f9d3e433f746fcee12f68b837ae81b63b6b47efd1c, staged ledger sha256 81955963769c636606d412ef9297924f4f6c0d14b00a99ec8cce93b5447c2776), reviewer outside Claude Code. Source dates are publication dates unless stated; accessed 13 December 2026.",
+    "source": {
+      "title": "Tackling Fraud in the Digital Age: interim response",
+      "url": "https://www.gov.uk/government/publications/tackling-fraud-in-the-digital-age/tackling-fraud-in-the-digital-age",
+      "publisher": "Home Office",
+      "date": "2026-12-11"
+    }
+  },
+  {
+    "claimId": "fincrime-week-2026-w50.uk-fraud.002",
+    "guide": "data/fincrime-week/2026-W50.json",
+    "claimText": "On Recommendation 4 the interim response does not commit to a summary-only identity-based impersonation offence; it says the government is exploring an identity repair solution, will evaluate it, and will consider a standalone offence if a legislative gap remains.",
+    "claimType": "regulatory",
+    "verifiedOn": "2026-12-13",
+    "reviewDue": "2027-06-13",
+    "status": "verified",
+    "location": "item uk-fraud-digital-age-interim-response",
+    "note": "Paragraphs 9 to 16. External review PASS received 13 December 2026 on the exact v2 artefacts (candidate sha256 35d39c5b8c6b73816b4070f9d3e433f746fcee12f68b837ae81b63b6b47efd1c, staged ledger sha256 81955963769c636606d412ef9297924f4f6c0d14b00a99ec8cce93b5447c2776), reviewer outside Claude Code. Source dates are publication dates unless stated; accessed 13 December 2026.",
+    "source": {
+      "title": "Tackling Fraud in the Digital Age: interim response",
+      "url": "https://www.gov.uk/government/publications/tackling-fraud-in-the-digital-age/tackling-fraud-in-the-digital-age",
+      "publisher": "Home Office",
+      "date": "2026-12-11"
+    }
+  },
+  {
+    "claimId": "fincrime-week-2026-w50.uk-fraud.003",
+    "guide": "data/fincrime-week/2026-W50.json",
+    "claimText": "The interim response brings Recommendations 6 and 7 (low-level money laundering) within a Money Laundering Prosecutions Review that the government says will be completed within FY 2027/28.",
+    "claimType": "regulatory",
+    "verifiedOn": "2026-12-13",
+    "reviewDue": "2027-06-13",
+    "status": "verified",
+    "location": "item uk-fraud-digital-age-interim-response",
+    "note": "Paragraphs 17 to 20. The proposed summary-only offence is the Review's recommendation, not government policy. External review PASS received 13 December 2026 on the exact v2 artefacts (candidate sha256 35d39c5b8c6b73816b4070f9d3e433f746fcee12f68b837ae81b63b6b47efd1c, staged ledger sha256 81955963769c636606d412ef9297924f4f6c0d14b00a99ec8cce93b5447c2776), reviewer outside Claude Code. Source dates are publication dates unless stated; accessed 13 December 2026.",
+    "source": {
+      "title": "Tackling Fraud in the Digital Age: interim response",
+      "url": "https://www.gov.uk/government/publications/tackling-fraud-in-the-digital-age/tackling-fraud-in-the-digital-age",
+      "publisher": "Home Office",
+      "date": "2026-12-11"
+    }
+  },
+  {
+    "claimId": "fincrime-week-2026-w50.uk-fraud.004",
+    "guide": "data/fincrime-week/2026-W50.json",
+    "claimText": "On Report Fraud (Recommendation 8) the interim response describes an aspiration that the average case receives a response within 14 days, says victims will be notified within 28 days of submission where the 14-day target is missed, and gives an indicative figure of about 60 percent of cases responded to within 24 to 48 hours that it says remains subject to review and validation.",
+    "claimType": "regulatory",
+    "verifiedOn": "2026-12-13",
+    "reviewDue": "2027-06-13",
+    "status": "verified",
+    "location": "item uk-fraud-digital-age-interim-response",
+    "note": "Paragraphs 21 to 26. The response does not adopt the 14-day service standard as framed in the recommendation. Also commits to a Fraud Victims Charter by the end of 2027. External review PASS received 13 December 2026 on the exact v2 artefacts (candidate sha256 35d39c5b8c6b73816b4070f9d3e433f746fcee12f68b837ae81b63b6b47efd1c, staged ledger sha256 81955963769c636606d412ef9297924f4f6c0d14b00a99ec8cce93b5447c2776), reviewer outside Claude Code. Source dates are publication dates unless stated; accessed 13 December 2026.",
+    "source": {
+      "title": "Tackling Fraud in the Digital Age: interim response",
+      "url": "https://www.gov.uk/government/publications/tackling-fraud-in-the-digital-age/tackling-fraud-in-the-digital-age",
+      "publisher": "Home Office",
+      "date": "2026-12-11"
+    }
+  },
+  {
+    "claimId": "fincrime-week-2026-w50.uk-fraud.005",
+    "guide": "data/fincrime-week/2026-W50.json",
+    "claimText": "The interim response says the government supports introducing an SFO whistleblower incentivisation scheme and is consulting on its design within a broader whistleblowing consultation that opened on 12 October 2026 and runs until 8 January 2027; the text under Recommendations 15 to 18 does not state a separate position on Recommendations 16, 17 or 18.",
+    "claimType": "regulatory",
+    "verifiedOn": "2026-12-13",
+    "reviewDue": "2027-06-13",
+    "status": "verified",
+    "location": "item uk-fraud-digital-age-interim-response",
+    "note": "Paragraphs 40 to 43. External review PASS received 13 December 2026 on the exact v2 artefacts (candidate sha256 35d39c5b8c6b73816b4070f9d3e433f746fcee12f68b837ae81b63b6b47efd1c, staged ledger sha256 81955963769c636606d412ef9297924f4f6c0d14b00a99ec8cce93b5447c2776), reviewer outside Claude Code. Source dates are publication dates unless stated; accessed 13 December 2026.",
+    "source": {
+      "title": "Tackling Fraud in the Digital Age: interim response",
+      "url": "https://www.gov.uk/government/publications/tackling-fraud-in-the-digital-age/tackling-fraud-in-the-digital-age",
+      "publisher": "Home Office",
+      "date": "2026-12-11"
+    }
+  },
+  {
+    "claimId": "fincrime-week-2026-w50.uk-fraud.006",
+    "guide": "data/fincrime-week/2026-W50.json",
+    "claimText": "The interim response says existing sanctions powers under the Sanctions and Anti-Money Laundering Act 2018 and the Immigration Rules are sufficient on Recommendations 25 and 26, says trade agreements are not the appropriate vehicle for operational cooperation on evidence gathering, asset recovery or extradition (Recommendation 27), and on Recommendation 47 states that the lead role has been fulfilled by Lord Hanson since 2024 rather than creating a new fraud czar.",
+    "claimType": "regulatory",
+    "verifiedOn": "2026-12-13",
+    "reviewDue": "2027-06-13",
+    "status": "verified",
+    "location": "item uk-fraud-digital-age-interim-response",
+    "note": "Paragraphs 56 to 61, 62 to 66, 72 to 74. Amended per editorial A2 to name the statutory regime the paper cites (paragraphs 57 and 59). External review PASS received 13 December 2026 on the exact v2 artefacts (candidate sha256 35d39c5b8c6b73816b4070f9d3e433f746fcee12f68b837ae81b63b6b47efd1c, staged ledger sha256 81955963769c636606d412ef9297924f4f6c0d14b00a99ec8cce93b5447c2776), reviewer outside Claude Code. Source dates are publication dates unless stated; accessed 13 December 2026.",
+    "source": {
+      "title": "Tackling Fraud in the Digital Age: interim response",
+      "url": "https://www.gov.uk/government/publications/tackling-fraud-in-the-digital-age/tackling-fraud-in-the-digital-age",
+      "publisher": "Home Office",
+      "date": "2026-12-11"
+    }
+  },
+  {
+    "claimId": "fincrime-week-2026-w50.uk-fraud.007",
+    "guide": "data/fincrime-week/2026-W50.json",
+    "claimText": "The interim response states that the Home Office has committed to establishing the Economic Crime Data Centre as a central coordination capability that will provide shared standards, data governance and guidance for economic crime data sharing, and that the response to the Economic Crime Information Sharing call for evidence (9 March to 18 May 2026) will be published in due course.",
+    "claimType": "regulatory",
+    "verifiedOn": "2026-12-13",
+    "reviewDue": "2027-06-13",
+    "status": "verified",
+    "location": "item uk-fraud-digital-age-interim-response",
+    "note": "Paragraphs 32 to 34. Wording is prospective; no statement that the Centre is operating. External review PASS received 13 December 2026 on the exact v2 artefacts (candidate sha256 35d39c5b8c6b73816b4070f9d3e433f746fcee12f68b837ae81b63b6b47efd1c, staged ledger sha256 81955963769c636606d412ef9297924f4f6c0d14b00a99ec8cce93b5447c2776), reviewer outside Claude Code. Source dates are publication dates unless stated; accessed 13 December 2026.",
+    "source": {
+      "title": "Tackling Fraud in the Digital Age: interim response",
+      "url": "https://www.gov.uk/government/publications/tackling-fraud-in-the-digital-age/tackling-fraud-in-the-digital-age",
+      "publisher": "Home Office",
+      "date": "2026-12-11"
+    }
+  },
+  {
+    "claimId": "fincrime-week-2026-w50.uk-fraud.008",
+    "guide": "data/fincrime-week/2026-W50.json",
+    "claimText": "On Recommendation 13 the interim response says the government will consider how legislation could strengthen the Serious Fraud Office's information-sharing powers, as set out in the Economic Crime Plan 2026 to 2029; it does not commit to amend section 3 of the Criminal Justice Act 1987.",
+    "claimType": "regulatory",
+    "verifiedOn": "2026-12-13",
+    "reviewDue": "2027-06-13",
+    "status": "verified",
+    "location": "item uk-fraud-digital-age-interim-response",
+    "note": "Paragraphs 36 to 39. External review PASS received 13 December 2026 on the exact v2 artefacts (candidate sha256 35d39c5b8c6b73816b4070f9d3e433f746fcee12f68b837ae81b63b6b47efd1c, staged ledger sha256 81955963769c636606d412ef9297924f4f6c0d14b00a99ec8cce93b5447c2776), reviewer outside Claude Code. Source dates are publication dates unless stated; accessed 13 December 2026.",
+    "source": {
+      "title": "Tackling Fraud in the Digital Age: interim response",
+      "url": "https://www.gov.uk/government/publications/tackling-fraud-in-the-digital-age/tackling-fraud-in-the-digital-age",
+      "publisher": "Home Office",
+      "date": "2026-12-11"
+    }
+  },
+  {
+    "claimId": "fincrime-week-2026-w50.uk-fraud.009",
+    "guide": "data/fincrime-week/2026-W50.json",
+    "claimText": "The interim response states that the Home Office has committed to publishing a Fraud Victims Charter by the end of 2027.",
+    "claimType": "regulatory",
+    "verifiedOn": "2026-12-13",
+    "reviewDue": "2027-06-13",
+    "status": "verified",
+    "location": "item uk-fraud-digital-age-interim-response",
+    "note": "Paragraph 26. Added per editorial A2 because the public article now states it. External review PASS received 13 December 2026 on the exact v2 artefacts (candidate sha256 35d39c5b8c6b73816b4070f9d3e433f746fcee12f68b837ae81b63b6b47efd1c, staged ledger sha256 81955963769c636606d412ef9297924f4f6c0d14b00a99ec8cce93b5447c2776), reviewer outside Claude Code. Source dates are publication dates unless stated; accessed 13 December 2026.",
+    "source": {
+      "title": "Tackling Fraud in the Digital Age: interim response",
+      "url": "https://www.gov.uk/government/publications/tackling-fraud-in-the-digital-age/tackling-fraud-in-the-digital-age",
+      "publisher": "Home Office",
+      "date": "2026-12-11"
+    }
+  },
+  {
+    "claimId": "fincrime-week-2026-w50.uk-fraud.010",
+    "guide": "data/fincrime-week/2026-W50.json",
+    "claimText": "In discussing information sharing the interim response says the principal issue is not an absence of legal gateways or willingness from participants but the ambiguity, inconsistency and fragmented nature of the framework, and cites the crime and taxation exemption under the Data Protection Act 2018 and the information-sharing provisions of the Economic Crime and Corporate Transparency Act 2023 as demonstrating that.",
+    "claimType": "regulatory",
+    "verifiedOn": "2026-12-13",
+    "reviewDue": "2027-06-13",
+    "status": "verified",
+    "location": "item uk-fraud-digital-age-interim-response",
+    "note": "Paragraph 30. This is the government's characterisation, attributed as such in the article. It is not a statement that the provisions permit unrestricted sharing. The Acts themselves were not read in this pass. External review PASS received 13 December 2026 on the exact v2 artefacts (candidate sha256 35d39c5b8c6b73816b4070f9d3e433f746fcee12f68b837ae81b63b6b47efd1c, staged ledger sha256 81955963769c636606d412ef9297924f4f6c0d14b00a99ec8cce93b5447c2776), reviewer outside Claude Code. Source dates are publication dates unless stated; accessed 13 December 2026.",
+    "source": {
+      "title": "Tackling Fraud in the Digital Age: interim response",
+      "url": "https://www.gov.uk/government/publications/tackling-fraud-in-the-digital-age/tackling-fraud-in-the-digital-age",
+      "publisher": "Home Office",
+      "date": "2026-12-11"
+    }
+  },
+  {
+    "claimId": "fincrime-week-2026-w50.ofac-baranskyi.001",
+    "guide": "data/fincrime-week/2026-W50.json",
+    "claimText": "On 8 December 2026 Treasury announced sanctions against what it describes as a global network of illicit shipping facilitators connected to Viktor Baranskyi, with designations imposed under Executive Order 13902 and Executive Order 13224, as amended, and identified two vessels as blocked property; the descriptions of conduct are Treasury's allegations.",
+    "claimType": "enforcement",
+    "verifiedOn": "2026-12-13",
+    "reviewDue": "2027-06-13",
+    "status": "verified",
+    "location": "item ofac-baranskyi-iran-maritime-network",
+    "note": "Full press release read. Amended per editorial A3 to attribute allegations to Treasury and to describe the maritime network announcement separately from the complete Recent Actions notice. Release dated December 8, 2026, no time shown. External review PASS received 13 December 2026 on the exact v2 artefacts (candidate sha256 35d39c5b8c6b73816b4070f9d3e433f746fcee12f68b837ae81b63b6b47efd1c, staged ledger sha256 81955963769c636606d412ef9297924f4f6c0d14b00a99ec8cce93b5447c2776), reviewer outside Claude Code. Source dates are publication dates unless stated; accessed 13 December 2026.",
+    "source": {
+      "title": "Operation Economic Outcast Targets Major Oil Network",
+      "url": "https://home.treasury.gov/news/press-releases/sb0706",
+      "publisher": "US Department of the Treasury",
+      "date": "2026-12-08"
+    },
+    "additionalSources": [
+      {
+        "title": "Recent Actions, 8 December 2026: Iran-related Designations; Counter Terrorism Designations and Designation Removal; Counter Narcotics and Russia-related Designations Removals",
+        "url": "https://ofac.treasury.gov/recent-actions/20261208",
+        "publisher": "OFAC",
+        "date": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "claimId": "fincrime-week-2026-w50.ofac-baranskyi.002",
+    "guide": "data/fincrime-week/2026-W50.json",
+    "claimText": "The complete OFAC Recent Actions notice of 8 December 2026 adds 35 entries to the SDN List: 11 individuals, 22 entities and 2 vessels; the 22 entities include Lakan Prison, so Lakan Prison is not an addition outside the total of 35.",
+    "claimType": "enforcement",
+    "verifiedOn": "2026-12-13",
+    "reviewDue": "2027-06-13",
+    "status": "verified",
+    "location": "item ofac-baranskyi-iran-maritime-network",
+    "note": "Counted from the notice text by script; 35 of 35 matched in the raw SDN XML. The press release prose names 21 of the 22 entities; the 22nd is Lakan Prison. Amended per editorial A3. External review PASS received 13 December 2026 on the exact v2 artefacts (candidate sha256 35d39c5b8c6b73816b4070f9d3e433f746fcee12f68b837ae81b63b6b47efd1c, staged ledger sha256 81955963769c636606d412ef9297924f4f6c0d14b00a99ec8cce93b5447c2776), reviewer outside Claude Code. Source dates are publication dates unless stated; accessed 13 December 2026.",
+    "source": {
+      "title": "Recent Actions, 8 December 2026: Iran-related Designations; Counter Terrorism Designations and Designation Removal; Counter Narcotics and Russia-related Designations Removals",
+      "url": "https://ofac.treasury.gov/recent-actions/20261208",
+      "publisher": "OFAC",
+      "date": "2026-12-08"
+    }
+  },
+  {
+    "claimId": "fincrime-week-2026-w50.ofac-baranskyi.003",
+    "guide": "data/fincrime-week/2026-W50.json",
+    "claimText": "Each of the 35 additions in the 8 December 2026 notice is present in the raw SDN List export (publication date 10 December 2026, 19,635 records) with the programme tags shown in the notice (IRAN-EO13902, SDGT, IFSR, CAATSA - IRAN), SDN uids 59310 to 59359, and the three deleted entries are absent.",
+    "claimType": "process-record",
+    "verifiedOn": "2026-12-13",
+    "reviewDue": "2027-06-13",
+    "status": "verified",
+    "location": "item ofac-baranskyi-iran-maritime-network",
+    "note": "Reconciliation run 13 December 2026 against SDN.XML and SDN.CSV from the OFAC Sanctions List Service. Several surnames returned multiple hits; matches were selected by programme tag and confirmed to be the only hits inside the new uid block. Results in sdn_reconciliation.json. SDN.CSV sha256 recorded in the evidence manifest. The list was fetched after the action and reflects the published list at that time only. External review PASS received 13 December 2026 on the exact v2 artefacts (candidate sha256 35d39c5b8c6b73816b4070f9d3e433f746fcee12f68b837ae81b63b6b47efd1c, staged ledger sha256 81955963769c636606d412ef9297924f4f6c0d14b00a99ec8cce93b5447c2776), reviewer outside Claude Code. Source dates are publication dates unless stated; accessed 13 December 2026.",
+    "source": {
+      "title": "Recent Actions, 8 December 2026: Iran-related Designations; Counter Terrorism Designations and Designation Removal; Counter Narcotics and Russia-related Designations Removals",
+      "url": "https://ofac.treasury.gov/recent-actions/20261208",
+      "publisher": "OFAC",
+      "date": "2026-12-08"
+    },
+    "additionalSources": [
+      {
+        "title": "Operation Economic Outcast Targets Major Oil Network",
+        "url": "https://home.treasury.gov/news/press-releases/sb0706",
+        "publisher": "US Department of the Treasury",
+        "date": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "claimId": "fincrime-week-2026-w50.ofac-baranskyi.004",
+    "guide": "data/fincrime-week/2026-W50.json",
+    "claimText": "The notice includes the addition of Lakan Prison (Rasht, Iran) under the CAATSA - IRAN tag, counted within the 22 entities, and separately records three deletions from the SDN List (3NOD Digital Hong Kong Limited under RUSSIA-EO14024 and two Distribuidora y Comercializadora ATAF entries under SDGT and ILLICIT-DRUGS-EO14059); the press release text does not describe these entries.",
+    "claimType": "enforcement",
+    "verifiedOn": "2026-12-13",
+    "reviewDue": "2027-06-13",
+    "status": "verified",
+    "location": "item ofac-baranskyi-iran-maritime-network",
+    "note": "Press release text searched for Lakan, 3NOD and ATAF with no match. Absence from the release text is an observation about the release, not about OFAC's reasons. The deletions are list changes separate from the 35 additions. Amended per editorial A3. External review PASS received 13 December 2026 on the exact v2 artefacts (candidate sha256 35d39c5b8c6b73816b4070f9d3e433f746fcee12f68b837ae81b63b6b47efd1c, staged ledger sha256 81955963769c636606d412ef9297924f4f6c0d14b00a99ec8cce93b5447c2776), reviewer outside Claude Code. Source dates are publication dates unless stated; accessed 13 December 2026.",
+    "source": {
+      "title": "Recent Actions, 8 December 2026: Iran-related Designations; Counter Terrorism Designations and Designation Removal; Counter Narcotics and Russia-related Designations Removals",
+      "url": "https://ofac.treasury.gov/recent-actions/20261208",
+      "publisher": "OFAC",
+      "date": "2026-12-08"
+    }
+  },
+  {
+    "claimId": "fincrime-week-2026-w50.ofac-baranskyi.005",
+    "guide": "data/fincrime-week/2026-W50.json",
+    "claimText": "Treasury identified the tanker SALUTE LEGEND (IMO 9174622) as blocked property in which Powerful Super Limited has an interest, and the tanker HAO FAN (IMO 9258167) as blocked property in which Sapphire Maritime Ltd has an interest, both under Executive Order 13902.",
+    "claimType": "enforcement",
+    "verifiedOn": "2026-12-13",
+    "reviewDue": "2027-06-13",
+    "status": "verified",
+    "location": "item ofac-baranskyi-iran-maritime-network",
+    "note": "IMO numbers confirmed in the raw SDN CSV vessel remarks (uids 59316 and 59312). External review PASS received 13 December 2026 on the exact v2 artefacts (candidate sha256 35d39c5b8c6b73816b4070f9d3e433f746fcee12f68b837ae81b63b6b47efd1c, staged ledger sha256 81955963769c636606d412ef9297924f4f6c0d14b00a99ec8cce93b5447c2776), reviewer outside Claude Code. Source dates are publication dates unless stated; accessed 13 December 2026.",
+    "source": {
+      "title": "Operation Economic Outcast Targets Major Oil Network",
+      "url": "https://home.treasury.gov/news/press-releases/sb0706",
+      "publisher": "US Department of the Treasury",
+      "date": "2026-12-08"
+    },
+    "additionalSources": [
+      {
+        "title": "Recent Actions, 8 December 2026: Iran-related Designations; Counter Terrorism Designations and Designation Removal; Counter Narcotics and Russia-related Designations Removals",
+        "url": "https://ofac.treasury.gov/recent-actions/20261208",
+        "publisher": "OFAC",
+        "date": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "claimId": "fincrime-week-2026-w50.ofac-baranskyi.006",
+    "guide": "data/fincrime-week/2026-W50.json",
+    "claimText": "OFAC designated Allied Chartering S.A. under Executive Order 13224, as amended, for having materially assisted Sepehr Energy Jahan Nama Pars Company, and designated Alexandros Stergiopoulos, Ioannis Flouris, Labrini Christoforidi and Ariadne Ialaia for acting on its behalf, Kirill Vladimirovich Averin for material assistance to it, and Victoria Shipping Ventures LLC FZ as owned or controlled by Flouris.",
+    "claimType": "enforcement",
+    "verifiedOn": "2026-12-13",
+    "reviewDue": "2027-06-13",
+    "status": "verified",
+    "location": "item ofac-baranskyi-iran-maritime-network",
+    "note": "Press release section on the Greek firm and notice entries cross-read. External review PASS received 13 December 2026 on the exact v2 artefacts (candidate sha256 35d39c5b8c6b73816b4070f9d3e433f746fcee12f68b837ae81b63b6b47efd1c, staged ledger sha256 81955963769c636606d412ef9297924f4f6c0d14b00a99ec8cce93b5447c2776), reviewer outside Claude Code. Source dates are publication dates unless stated; accessed 13 December 2026.",
+    "source": {
+      "title": "Operation Economic Outcast Targets Major Oil Network",
+      "url": "https://home.treasury.gov/news/press-releases/sb0706",
+      "publisher": "US Department of the Treasury",
+      "date": "2026-12-08"
+    },
+    "additionalSources": [
+      {
+        "title": "Recent Actions, 8 December 2026: Iran-related Designations; Counter Terrorism Designations and Designation Removal; Counter Narcotics and Russia-related Designations Removals",
+        "url": "https://ofac.treasury.gov/recent-actions/20261208",
+        "publisher": "OFAC",
+        "date": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "claimId": "fincrime-week-2026-w50.ofac-baranskyi.007",
+    "guide": "data/fincrime-week/2026-W50.json",
+    "claimText": "The press release refers to parties designated or identified before 8 December 2026, including Ivan Obukhov, Sepehr Energy Jahan Nama Pars Company, Marinova Freight Limited, Louis Marine Shipholding Enterprises S.A., Concepto Screen SAL Off-Shore, the vessels NATSUMI and BELLA 1 (identified on 10 June 2024), and these are not new designations.",
+    "claimType": "enforcement",
+    "verifiedOn": "2026-12-13",
+    "reviewDue": "2027-06-13",
+    "status": "verified",
+    "location": "item ofac-baranskyi-iran-maritime-network",
+    "note": "Dates of earlier actions other than 10 June 2024 are not given in the release and were not checked. External review PASS received 13 December 2026 on the exact v2 artefacts (candidate sha256 35d39c5b8c6b73816b4070f9d3e433f746fcee12f68b837ae81b63b6b47efd1c, staged ledger sha256 81955963769c636606d412ef9297924f4f6c0d14b00a99ec8cce93b5447c2776), reviewer outside Claude Code. Source dates are publication dates unless stated; accessed 13 December 2026.",
+    "source": {
+      "title": "Operation Economic Outcast Targets Major Oil Network",
+      "url": "https://home.treasury.gov/news/press-releases/sb0706",
+      "publisher": "US Department of the Treasury",
+      "date": "2026-12-08"
+    }
+  },
+  {
+    "claimId": "fincrime-week-2026-w50.ofac-baranskyi.008",
+    "guide": "data/fincrime-week/2026-W50.json",
+    "claimText": "Treasury's press release states that all property and interests in property of the designated or blocked persons that are in the United States or in the possession or control of US persons are blocked and must be reported to OFAC; that entities owned, directly or indirectly, individually or in the aggregate, 50 percent or more by one or more blocked persons are also blocked; that OFAC's regulations generally prohibit transactions by US persons or within or transiting the United States involving blocked property unless authorised by a general or specific licence or exempt; that non-US persons are prohibited from causing US persons to violate US sanctions; and that OFAC can prohibit or impose strict conditions on opening or maintaining a US correspondent or payable-through account of a foreign financial institution that knowingly conducts or facilitates any significant transaction on behalf of a person designated under the relevant authority.",
+    "claimType": "enforcement",
+    "verifiedOn": "2026-12-13",
+    "reviewDue": "2027-06-13",
+    "status": "verified",
+    "location": "item ofac-baranskyi-iran-maritime-network",
+    "note": "Source is the 'Sanctions Implications' section of the press release, which describes OFAC's regulations and authorities. The underlying OFAC regulations and executive orders were not read in this pass. The correspondent account statement describes a power, not an automatic consequence. Added per editorial A3 to cover the blocking, reporting and ownership assertions in the article. External review PASS received 13 December 2026 on the exact v2 artefacts (candidate sha256 35d39c5b8c6b73816b4070f9d3e433f746fcee12f68b837ae81b63b6b47efd1c, staged ledger sha256 81955963769c636606d412ef9297924f4f6c0d14b00a99ec8cce93b5447c2776), reviewer outside Claude Code. Source dates are publication dates unless stated; accessed 13 December 2026.",
+    "source": {
+      "title": "Operation Economic Outcast Targets Major Oil Network",
+      "url": "https://home.treasury.gov/news/press-releases/sb0706",
+      "publisher": "US Department of the Treasury",
+      "date": "2026-12-08"
+    },
+    "additionalSources": [
+      {
+        "title": "Recent Actions, 8 December 2026: Iran-related Designations; Counter Terrorism Designations and Designation Removal; Counter Narcotics and Russia-related Designations Removals",
+        "url": "https://ofac.treasury.gov/recent-actions/20261208",
+        "publisher": "OFAC",
+        "date": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "claimId": "fincrime-week-2026-w50.fca-grosvenor.001",
+    "guide": "data/fincrime-week/2026-W50.json",
+    "claimText": "On 11 December 2026 the FCA announced that it had refused applications by Grosvenor Funding Ltd and Grosvenor Funding (North West) Limited to register as Annex 1 financial institutions under the Money Laundering Regulations 2017, a decision it states was made on 7 December 2026.",
+    "claimType": "regulatory",
+    "verifiedOn": "2026-12-13",
+    "reviewDue": "2027-06-13",
+    "status": "verified",
+    "location": "item fca-grosvenor-funding-annex-1-registration-refusals",
+    "note": "Page shows First published and Last updated 11/12/2026; page metadata article:published_time 2026-12-11T11:58:43+00:00; the RSS feed lists the item at 13:02 on that date. The difference is unexplained and the date is stated without a time. External review PASS received 13 December 2026 on the exact v2 artefacts (candidate sha256 35d39c5b8c6b73816b4070f9d3e433f746fcee12f68b837ae81b63b6b47efd1c, staged ledger sha256 81955963769c636606d412ef9297924f4f6c0d14b00a99ec8cce93b5447c2776), reviewer outside Claude Code. Source dates are publication dates unless stated; accessed 13 December 2026.",
+    "source": {
+      "title": "Grosvenor Funding Ltd and Grosvenor Funding (North West) Limited refused Annex 1 registration",
+      "url": "https://www.fca.org.uk/news/news-stories/grosvenor-funding-ltd-and-grosvenor-funding-north-west-limited-refused-annex-1-registration",
+      "publisher": "FCA",
+      "date": "2026-12-11"
+    }
+  },
+  {
+    "claimId": "fincrime-week-2026-w50.fca-grosvenor.002",
+    "guide": "data/fincrime-week/2026-W50.json",
+    "claimText": "The FCA states that each firm must immediately stop lending activity, that the firms were incorporated in 2017 and 2019 and provided short-term bridging finance secured over property, and that regulated firms dealing with them should consider whether they can still do so.",
+    "claimType": "regulatory",
+    "verifiedOn": "2026-12-13",
+    "reviewDue": "2027-06-13",
+    "status": "verified",
+    "location": "item fca-grosvenor-funding-annex-1-registration-refusals",
+    "note": "The announcement does not address existing loans. External review PASS received 13 December 2026 on the exact v2 artefacts (candidate sha256 35d39c5b8c6b73816b4070f9d3e433f746fcee12f68b837ae81b63b6b47efd1c, staged ledger sha256 81955963769c636606d412ef9297924f4f6c0d14b00a99ec8cce93b5447c2776), reviewer outside Claude Code. Source dates are publication dates unless stated; accessed 13 December 2026.",
+    "source": {
+      "title": "Grosvenor Funding Ltd and Grosvenor Funding (North West) Limited refused Annex 1 registration",
+      "url": "https://www.fca.org.uk/news/news-stories/grosvenor-funding-ltd-and-grosvenor-funding-north-west-limited-refused-annex-1-registration",
+      "publisher": "FCA",
+      "date": "2026-12-11"
+    }
+  },
+  {
+    "claimId": "fincrime-week-2026-w50.fca-grosvenor.003",
+    "guide": "data/fincrime-week/2026-W50.json",
+    "claimText": "The FCA announcement does not state the grounds for the refusals or whether either firm has referred the decision to the Upper Tribunal, and no decision notice for either firm was located in this review.",
+    "claimType": "process-record",
+    "verifiedOn": "2026-12-13",
+    "reviewDue": "2027-06-13",
+    "status": "verified",
+    "location": "item fca-grosvenor-funding-annex-1-registration-refusals",
+    "note": "Negative finding limited to: the FCA news story, the FCA site search page and the FCA RSS feed. The FCA publications search returned HTTP 403 to automated requests, so decision-notice pages were not checked directly. A search hit for grosvenor_fsl.pdf is an unrelated FSA final notice to Grosvenor Financial Services Limited. External review PASS received 13 December 2026 on the exact v2 artefacts (candidate sha256 35d39c5b8c6b73816b4070f9d3e433f746fcee12f68b837ae81b63b6b47efd1c, staged ledger sha256 81955963769c636606d412ef9297924f4f6c0d14b00a99ec8cce93b5447c2776), reviewer outside Claude Code. Source dates are publication dates unless stated; accessed 13 December 2026.",
+    "source": {
+      "title": "Grosvenor Funding Ltd and Grosvenor Funding (North West) Limited refused Annex 1 registration",
+      "url": "https://www.fca.org.uk/news/news-stories/grosvenor-funding-ltd-and-grosvenor-funding-north-west-limited-refused-annex-1-registration",
+      "publisher": "FCA",
+      "date": "2026-12-11"
+    }
+  },
+  {
+    "claimId": "fincrime-week-2026-w50.fca-grosvenor.004",
+    "guide": "data/fincrime-week/2026-W50.json",
+    "claimText": "Under regulation 55(2) of the Money Laundering Regulations 2017 an Annex 1 financial institution is a financial institution within regulation 10(2)(a) that is not a money service business, an authorised person, a bill payment service provider or a telecommunication, digital and IT payment service provider.",
+    "claimType": "definition",
+    "verifiedOn": "2026-12-13",
+    "reviewDue": "2027-06-13",
+    "status": "verified",
+    "location": "item fca-grosvenor-funding-annex-1-registration-refusals",
+    "note": "Primary text on legislation.gov.uk as revised at 13 December 2026. Basis for the registration versus authorisation distinction in the item text. External review PASS received 13 December 2026 on the exact v2 artefacts (candidate sha256 35d39c5b8c6b73816b4070f9d3e433f746fcee12f68b837ae81b63b6b47efd1c, staged ledger sha256 81955963769c636606d412ef9297924f4f6c0d14b00a99ec8cce93b5447c2776), reviewer outside Claude Code. Source dates are publication dates unless stated; accessed 13 December 2026.",
+    "source": {
+      "title": "Money Laundering, Terrorist Financing and Transfer of Funds (Information on the Payer) Regulations 2017, regulation 55",
+      "url": "https://www.legislation.gov.uk/uksi/2017/692/regulation/55",
+      "publisher": "legislation.gov.uk",
+      "date": "2017-06-26"
+    }
+  },
+  {
+    "claimId": "fincrime-week-2026-w50.fca-grosvenor.005",
+    "guide": "data/fincrime-week/2026-W50.json",
+    "claimText": "Regulation 58 (a fit and proper test that requires refusal, applied to Annex 1 institutions by regulation 58(2)) and regulation 59(1) (discretionary grounds) provide different grounds for refusing registration, and regulation 93(1)(b) identifies a decision under regulation 59(1) to refuse to register an applicant as appealable to the Upper Tribunal.",
+    "claimType": "regulatory",
+    "verifiedOn": "2026-12-13",
+    "reviewDue": "2027-06-13",
+    "status": "verified",
+    "location": "item fca-grosvenor-funding-annex-1-registration-refusals",
+    "note": "Statutory background read from regulations 58, 59 and 93 as revised on legislation.gov.uk at 13 December 2026. Narrowed per editorial A4: the procedure (regulation 59(3) and (4)) and publication provisions (regulation 59(6) and (7)) are no longer stated in the article. The FCA has not said which provision it relied on, so no appeal right is asserted for either firm. External review PASS received 13 December 2026 on the exact v2 artefacts (candidate sha256 35d39c5b8c6b73816b4070f9d3e433f746fcee12f68b837ae81b63b6b47efd1c, staged ledger sha256 81955963769c636606d412ef9297924f4f6c0d14b00a99ec8cce93b5447c2776), reviewer outside Claude Code. Source dates are publication dates unless stated; accessed 13 December 2026.",
+    "source": {
+      "title": "Money Laundering, Terrorist Financing and Transfer of Funds (Information on the Payer) Regulations 2017, regulation 93",
+      "url": "https://www.legislation.gov.uk/uksi/2017/692/regulation/93",
+      "publisher": "legislation.gov.uk",
+      "date": "2017-06-26"
+    },
+    "additionalSources": [
+      {
+        "title": "Money Laundering, Terrorist Financing and Transfer of Funds (Information on the Payer) Regulations 2017, regulation 58",
+        "url": "https://www.legislation.gov.uk/uksi/2017/692/regulation/58",
+        "publisher": "legislation.gov.uk",
+        "date": "2017-06-26"
+      },
+      {
+        "title": "Money Laundering, Terrorist Financing and Transfer of Funds (Information on the Payer) Regulations 2017, regulation 59",
+        "url": "https://www.legislation.gov.uk/uksi/2017/692/regulation/59",
+        "publisher": "legislation.gov.uk",
+        "date": "2017-06-26"
+      }
+    ]
+  },
+  {
+    "claimId": "fincrime-week-2026-w50.eppo-wiw.001",
+    "guide": "data/fincrime-week/2026-W50.json",
+    "claimText": "On 10 December 2026 the EPPO announced that the Regional Court of Berlin had sentenced a fuel trader to four years of imprisonment for VAT evasion, following an EPPO indictment, and had found the defendant guilty of 11 counts of VAT evasion.",
+    "claimType": "enforcement",
+    "verifiedOn": "2026-12-13",
+    "reviewDue": "2027-06-13",
+    "status": "verified",
+    "location": "item eppo-water-into-wine-berlin-conviction",
+    "note": "Read through Claude in Chrome on 13 December 2026 (about 20:22 UTC) because curl failed six times. Text transcribed from the tool output, not raw bytes. Defendant is not named in the EPPO release. External review PASS received 13 December 2026 on the exact v2 artefacts (candidate sha256 35d39c5b8c6b73816b4070f9d3e433f746fcee12f68b837ae81b63b6b47efd1c, staged ledger sha256 81955963769c636606d412ef9297924f4f6c0d14b00a99ec8cce93b5447c2776), reviewer outside Claude Code. Source dates are publication dates unless stated; accessed 13 December 2026.",
+    "source": {
+      "title": "Germany: Fuel trader sentenced to four years for VAT evasion in Water into Wine investigation",
+      "url": "https://www.eppo.europa.eu/media/news/germany-fuel-trader-sentenced-four-years-vat-evasion-water-wine-investigation-2026-12-10_en",
+      "publisher": "EPPO",
+      "date": "2026-12-10"
+    }
+  },
+  {
+    "claimId": "fincrime-week-2026-w50.eppo-wiw.002",
+    "guide": "data/fincrime-week/2026-W50.json",
+    "claimText": "The court ordered the confiscation of approximately EUR 16.4 million in proceeds from the family-owned company co-managed by the defendant and his father.",
+    "claimType": "enforcement",
+    "verifiedOn": "2026-12-13",
+    "reviewDue": "2027-06-13",
+    "status": "verified",
+    "location": "item eppo-water-into-wine-berlin-conviction",
+    "note": "Figure is a confiscation order, not a tax loss figure. External review PASS received 13 December 2026 on the exact v2 artefacts (candidate sha256 35d39c5b8c6b73816b4070f9d3e433f746fcee12f68b837ae81b63b6b47efd1c, staged ledger sha256 81955963769c636606d412ef9297924f4f6c0d14b00a99ec8cce93b5447c2776), reviewer outside Claude Code. Source dates are publication dates unless stated; accessed 13 December 2026.",
+    "source": {
+      "title": "Germany: Fuel trader sentenced to four years for VAT evasion in Water into Wine investigation",
+      "url": "https://www.eppo.europa.eu/media/news/germany-fuel-trader-sentenced-four-years-vat-evasion-water-wine-investigation-2026-12-10_en",
+      "publisher": "EPPO",
+      "date": "2026-12-10"
+    }
+  },
+  {
+    "claimId": "fincrime-week-2026-w50.eppo-wiw.003",
+    "guide": "data/fincrime-week/2026-W50.json",
+    "claimText": "According to the EPPO, the company deducted input VAT on the purchases in 11 monthly VAT returns between January and November 2024 despite warning signs including suspicious delivery documents, frequent changes of supplier companies and contacts, and unusually low prices, and the court found that by January 2024 at the latest the defendant had recognised that the suppliers were evading taxes but continued the business.",
+    "claimType": "enforcement",
+    "verifiedOn": "2026-12-13",
+    "reviewDue": "2027-06-13",
+    "status": "verified",
+    "location": "item eppo-water-into-wine-berlin-conviction",
+    "note": "EPPO's account of the court's findings; the judgment itself was not read. External review PASS received 13 December 2026 on the exact v2 artefacts (candidate sha256 35d39c5b8c6b73816b4070f9d3e433f746fcee12f68b837ae81b63b6b47efd1c, staged ledger sha256 81955963769c636606d412ef9297924f4f6c0d14b00a99ec8cce93b5447c2776), reviewer outside Claude Code. Source dates are publication dates unless stated; accessed 13 December 2026.",
+    "source": {
+      "title": "Germany: Fuel trader sentenced to four years for VAT evasion in Water into Wine investigation",
+      "url": "https://www.eppo.europa.eu/media/news/germany-fuel-trader-sentenced-four-years-vat-evasion-water-wine-investigation-2026-12-10_en",
+      "publisher": "EPPO",
+      "date": "2026-12-10"
+    }
+  },
+  {
+    "claimId": "fincrime-week-2026-w50.eppo-wiw.004",
+    "guide": "data/fincrime-week/2026-W50.json",
+    "claimText": "The EPPO states that the defendant's father was not the defendant in these proceedings, that the conviction concerns one part of the wider Water into Wine investigation, and that the judgment may be challenged by an appeal on points of law before the Federal Court of Justice.",
+    "claimType": "enforcement",
+    "verifiedOn": "2026-12-13",
+    "reviewDue": "2027-06-13",
+    "status": "verified",
+    "location": "item eppo-water-into-wine-berlin-conviction",
+    "note": "Whether an appeal has been lodged was not established. External review PASS received 13 December 2026 on the exact v2 artefacts (candidate sha256 35d39c5b8c6b73816b4070f9d3e433f746fcee12f68b837ae81b63b6b47efd1c, staged ledger sha256 81955963769c636606d412ef9297924f4f6c0d14b00a99ec8cce93b5447c2776), reviewer outside Claude Code. Source dates are publication dates unless stated; accessed 13 December 2026.",
+    "source": {
+      "title": "Germany: Fuel trader sentenced to four years for VAT evasion in Water into Wine investigation",
+      "url": "https://www.eppo.europa.eu/media/news/germany-fuel-trader-sentenced-four-years-vat-evasion-water-wine-investigation-2026-12-10_en",
+      "publisher": "EPPO",
+      "date": "2026-12-10"
+    }
+  },
+  {
+    "claimId": "fincrime-week-2026-w50.eppo-wiw.005",
+    "guide": "data/fincrime-week/2026-W50.json",
+    "claimText": "The EPPO release of 10 December 2026 says the designer fuels were manufactured in Latvia and Hungary, while the EPPO release of 4 December 2026 as summarised in the published W49 item says they were made in Latvia and Lithuania.",
+    "claimType": "process-record",
+    "verifiedOn": "2026-12-13",
+    "reviewDue": "2027-06-13",
+    "status": "verified",
+    "location": "item eppo-water-into-wine-berlin-conviction",
+    "note": "Cross-issue discrepancy between two EPPO publications, recorded and not resolved. The release owner states both source texts have been independently checked; this session read only the 10 December article. The W50 item does not state the manufacturing countries and W49 is not amended without evidence that the original statement was erroneous. External review PASS received 13 December 2026 on the exact v2 artefacts (candidate sha256 35d39c5b8c6b73816b4070f9d3e433f746fcee12f68b837ae81b63b6b47efd1c, staged ledger sha256 81955963769c636606d412ef9297924f4f6c0d14b00a99ec8cce93b5447c2776), reviewer outside Claude Code. Source dates are publication dates unless stated; accessed 13 December 2026.",
+    "source": {
+      "title": "Germany: Fuel trader sentenced to four years for VAT evasion in Water into Wine investigation",
+      "url": "https://www.eppo.europa.eu/media/news/germany-fuel-trader-sentenced-four-years-vat-evasion-water-wine-investigation-2026-12-10_en",
+      "publisher": "EPPO",
+      "date": "2026-12-10"
+    }
   }
 ]
