@@ -13286,5 +13286,842 @@
       "publisher": "EPPO",
       "date": "2026-12-10"
     }
+  },
+  {
+    "claimId": "fincrime-week-2026-w51.mx.001",
+    "guide": "data/fincrime-week/2026-W51.json",
+    "claimText": "The FATF published the FATF/GAFILAT Mutual Evaluation Report of Mexico 2026 on 17 December 2026.",
+    "claimType": "regulatory",
+    "verifiedOn": "2026-12-20",
+    "reviewDue": "2027-06-20",
+    "status": "verified",
+    "location": "item fatf-gafilat-mexico-mutual-evaluation-2026",
+    "note": "FATF report page shows the dateline 'Paris 17 December 2026' and the publications list shows 17 Dec 2026. Page source also carries content management modification timestamps of 14, 15 and 16 December 2026 on page components; these are edit times, not publication dates, and the '16 December inventory date' from the research handoff could not be tied to any FATF publication date. The PDF cover says December 2026 only. Source dates are publication dates unless stated; accessed 20 December 2026 between about 20:50 and 21:20 GMT, after the 18:30 GMT cutoff. Independent review PENDING, not promoted.",
+    "source": {
+      "title": "FATF/GAFILAT Mutual Evaluation Report of Mexico 2026",
+      "url": "https://www.fatf-gafi.org/en/publications/Mutualevaluations/mexico-mer-2026.html",
+      "publisher": "FATF",
+      "date": "2026-12-17"
+    },
+    "additionalSources": [
+      {
+        "title": "Mutual Evaluation Report of Mexico 2026 (PDF, sha256 d12abf33b1f49e5a1b1d436a47f92256ebf766dc6574facd309abba0b02b43e1)",
+        "url": "https://www.fatf-gafi.org/content/dam/fatf-gafi/mer/mexico-mer-2026.pdf.coredownload.pdf",
+        "publisher": "FATF",
+        "date": "2026-12-17"
+      }
+    ]
+  },
+  {
+    "claimId": "fincrime-week-2026-w51.mx.002",
+    "guide": "data/fincrime-week/2026-W51.json",
+    "claimText": "The assessment covers measures in place during an on-site visit from 9 to 27 March 2026, so the report describes a March 2026 position.",
+    "claimType": "regulatory",
+    "verifiedOn": "2026-12-20",
+    "reviewDue": "2027-06-20",
+    "status": "verified",
+    "location": "item fatf-gafilat-mexico-mutual-evaluation-2026",
+    "note": "PDF Executive summary paragraph 1 (page 3), Roadmap paragraph 1 (page 14) and Preface (page 18) all give 9 to 27 March 2026. The web page summary says 'March 2026'. Source dates are publication dates unless stated; accessed 20 December 2026 between about 20:50 and 21:20 GMT, after the 18:30 GMT cutoff. Independent review PENDING, not promoted.",
+    "source": {
+      "title": "FATF/GAFILAT Mutual Evaluation Report of Mexico 2026",
+      "url": "https://www.fatf-gafi.org/content/dam/fatf-gafi/mer/mexico-mer-2026.pdf.coredownload.pdf",
+      "publisher": "FATF",
+      "date": "2026-12-17"
+    }
+  },
+  {
+    "claimId": "fincrime-week-2026-w51.mx.003",
+    "guide": "data/fincrime-week/2026-W51.json",
+    "claimText": "Mexico is rated low on IO.4, IO.5, IO.7 and IO.8, moderate on IO.1, IO.3, IO.10 and IO.11, and substantial on IO.2, IO.6 and IO.9, with no outcome rated high.",
+    "claimType": "regulatory",
+    "verifiedOn": "2026-12-20",
+    "reviewDue": "2027-06-20",
+    "status": "verified",
+    "location": "item fatf-gafilat-mexico-mutual-evaluation-2026",
+    "note": "Web page effectiveness table (IO1 ME, IO2 SE, IO3 ME, IO4 LE, IO5 LE, IO6 SE, IO7 LE, IO8 LE, IO9 SE, IO10 ME, IO11 ME) and PDF ratings table on page 6 agree on all 11. The counts in the sentence are the author's tally of those 11 ratings. Source dates are publication dates unless stated; accessed 20 December 2026 between about 20:50 and 21:20 GMT, after the 18:30 GMT cutoff. Independent review PENDING, not promoted.",
+    "source": {
+      "title": "FATF/GAFILAT Mutual Evaluation Report of Mexico 2026",
+      "url": "https://www.fatf-gafi.org/en/publications/Mutualevaluations/mexico-mer-2026.html",
+      "publisher": "FATF",
+      "date": "2026-12-17"
+    },
+    "additionalSources": [
+      {
+        "title": "Mutual Evaluation Report of Mexico 2026 (PDF, sha256 d12abf33b1f49e5a1b1d436a47f92256ebf766dc6574facd309abba0b02b43e1)",
+        "url": "https://www.fatf-gafi.org/content/dam/fatf-gafi/mer/mexico-mer-2026.pdf.coredownload.pdf",
+        "publisher": "FATF",
+        "date": "2026-12-17"
+      }
+    ]
+  },
+  {
+    "claimId": "fincrime-week-2026-w51.mx.004",
+    "guide": "data/fincrime-week/2026-W51.json",
+    "claimText": "Mexico is rated partially compliant on R.15, R.20, R.22, R.23, R.24, R.25, R.28 and R.32.",
+    "claimType": "regulatory",
+    "verifiedOn": "2026-12-20",
+    "reviewDue": "2027-06-20",
+    "status": "verified",
+    "location": "item fatf-gafilat-mexico-mutual-evaluation-2026",
+    "note": "Each rating checked in two places: the web page technical compliance table and the Annex A 'Weighting and conclusion' sentence for that Recommendation in the PDF (R.15 PC, R.20 PC, R.22 PC, R.23 PC, R.24 PC, R.25 PC, R.28 PC, R.32 PC). The PDF summary table on page 6 extracts garbled, so Annex A was used for reconciliation. No totals are published. Source dates are publication dates unless stated; accessed 20 December 2026 between about 20:50 and 21:20 GMT, after the 18:30 GMT cutoff. Independent review PENDING, not promoted.",
+    "source": {
+      "title": "FATF/GAFILAT Mutual Evaluation Report of Mexico 2026",
+      "url": "https://www.fatf-gafi.org/en/publications/Mutualevaluations/mexico-mer-2026.html",
+      "publisher": "FATF",
+      "date": "2026-12-17"
+    },
+    "additionalSources": [
+      {
+        "title": "Mutual Evaluation Report of Mexico 2026 (PDF, sha256 d12abf33b1f49e5a1b1d436a47f92256ebf766dc6574facd309abba0b02b43e1)",
+        "url": "https://www.fatf-gafi.org/content/dam/fatf-gafi/mer/mexico-mer-2026.pdf.coredownload.pdf",
+        "publisher": "FATF",
+        "date": "2026-12-17"
+      }
+    ]
+  },
+  {
+    "claimId": "fincrime-week-2026-w51.mx.005",
+    "guide": "data/fincrime-week/2026-W51.json",
+    "claimText": "The executive summary names organised crime and corruption as the notable ML threats generating significant illicit proceeds and driving Mexico's risk profile.",
+    "claimType": "regulatory",
+    "verifiedOn": "2026-12-20",
+    "reviewDue": "2027-06-20",
+    "status": "verified",
+    "location": "item fatf-gafilat-mexico-mutual-evaluation-2026",
+    "note": "PDF Executive summary key finding (a), page 3. Source dates are publication dates unless stated; accessed 20 December 2026 between about 20:50 and 21:20 GMT, after the 18:30 GMT cutoff. Independent review PENDING, not promoted.",
+    "source": {
+      "title": "FATF/GAFILAT Mutual Evaluation Report of Mexico 2026",
+      "url": "https://www.fatf-gafi.org/content/dam/fatf-gafi/mer/mexico-mer-2026.pdf.coredownload.pdf",
+      "publisher": "FATF",
+      "date": "2026-12-17"
+    }
+  },
+  {
+    "claimId": "fincrime-week-2026-w51.mx.006",
+    "guide": "data/fincrime-week/2026-W51.json",
+    "claimText": "The executive summary says enforcement outcomes are not commensurate with Mexico's risk profile, that ML investigations, prosecutions and convictions remain limited, that effort is focused predominantly on simpler forms of laundering, and that action against sophisticated laundering networks, professional facilitators and complex corporate structures is limited.",
+    "claimType": "regulatory",
+    "verifiedOn": "2026-12-20",
+    "reviewDue": "2027-06-20",
+    "status": "verified",
+    "location": "item fatf-gafilat-mexico-mutual-evaluation-2026",
+    "note": "PDF Executive summary key finding (h), page 4. Source dates are publication dates unless stated; accessed 20 December 2026 between about 20:50 and 21:20 GMT, after the 18:30 GMT cutoff. Independent review PENDING, not promoted.",
+    "source": {
+      "title": "FATF/GAFILAT Mutual Evaluation Report of Mexico 2026",
+      "url": "https://www.fatf-gafi.org/content/dam/fatf-gafi/mer/mexico-mer-2026.pdf.coredownload.pdf",
+      "publisher": "FATF",
+      "date": "2026-12-17"
+    }
+  },
+  {
+    "claimId": "fincrime-week-2026-w51.mx.007",
+    "guide": "data/fincrime-week/2026-W51.json",
+    "claimText": "The executive summary says asset recovery results rely largely on operational seizures rather than proactive financial investigations.",
+    "claimType": "regulatory",
+    "verifiedOn": "2026-12-20",
+    "reviewDue": "2027-06-20",
+    "status": "verified",
+    "location": "item fatf-gafilat-mexico-mutual-evaluation-2026",
+    "note": "PDF Executive summary key finding (i), page 4. Source dates are publication dates unless stated; accessed 20 December 2026 between about 20:50 and 21:20 GMT, after the 18:30 GMT cutoff. Independent review PENDING, not promoted.",
+    "source": {
+      "title": "FATF/GAFILAT Mutual Evaluation Report of Mexico 2026",
+      "url": "https://www.fatf-gafi.org/content/dam/fatf-gafi/mer/mexico-mer-2026.pdf.coredownload.pdf",
+      "publisher": "FATF",
+      "date": "2026-12-17"
+    }
+  },
+  {
+    "claimId": "fincrime-week-2026-w51.mx.008",
+    "guide": "data/fincrime-week/2026-W51.json",
+    "claimText": "The executive summary says Mexico has recently adopted legislation establishing a beneficial ownership register, that timely access to accurate and up-to-date beneficial ownership information remains a significant weakness, and the IO.5 analysis says the register is not yet operational.",
+    "claimType": "regulatory",
+    "verifiedOn": "2026-12-20",
+    "reviewDue": "2027-06-20",
+    "status": "verified",
+    "location": "item fatf-gafilat-mexico-mutual-evaluation-2026",
+    "note": "Executive summary key finding (f), page 4; IO.5 chapter, in the core issue discussion of beneficial ownership ('Although Mexico adopted legislation establishing a BO register, the system is not yet operational') and the paragraph before 483 ('this register is not yet operational'). Paragraph numbers not isolated. Source dates are publication dates unless stated; accessed 20 December 2026 between about 20:50 and 21:20 GMT, after the 18:30 GMT cutoff. Independent review PENDING, not promoted. Round 1 independent review (ChatGPT/Codex) required this correction; corrected 20 December 2026.",
+    "source": {
+      "title": "FATF/GAFILAT Mutual Evaluation Report of Mexico 2026",
+      "url": "https://www.fatf-gafi.org/content/dam/fatf-gafi/mer/mexico-mer-2026.pdf.coredownload.pdf",
+      "publisher": "FATF",
+      "date": "2026-12-17"
+    }
+  },
+  {
+    "claimId": "fincrime-week-2026-w51.mx.009",
+    "guide": "data/fincrime-week/2026-W51.json",
+    "claimText": "The executive summary says virtual asset service provider regulation and supervision remain underdeveloped.",
+    "claimType": "regulatory",
+    "verifiedOn": "2026-12-20",
+    "reviewDue": "2027-06-20",
+    "status": "verified",
+    "location": "item fatf-gafilat-mexico-mutual-evaluation-2026",
+    "note": "PDF Executive summary key finding (d), page 3. Source dates are publication dates unless stated; accessed 20 December 2026 between about 20:50 and 21:20 GMT, after the 18:30 GMT cutoff. Independent review PENDING, not promoted.",
+    "source": {
+      "title": "FATF/GAFILAT Mutual Evaluation Report of Mexico 2026",
+      "url": "https://www.fatf-gafi.org/content/dam/fatf-gafi/mer/mexico-mer-2026.pdf.coredownload.pdf",
+      "publisher": "FATF",
+      "date": "2026-12-17"
+    }
+  },
+  {
+    "claimId": "fincrime-week-2026-w51.mx.010",
+    "guide": "data/fincrime-week/2026-W51.json",
+    "claimText": "The executive summary describes the Financial Intelligence Unit (UIF) as the strength of Mexico's AML/CFT system.",
+    "claimType": "regulatory",
+    "verifiedOn": "2026-12-20",
+    "reviewDue": "2027-06-20",
+    "status": "verified",
+    "location": "item fatf-gafilat-mexico-mutual-evaluation-2026",
+    "note": "PDF Executive summary key finding (g), page 4. Source dates are publication dates unless stated; accessed 20 December 2026 between about 20:50 and 21:20 GMT, after the 18:30 GMT cutoff. Independent review PENDING, not promoted.",
+    "source": {
+      "title": "FATF/GAFILAT Mutual Evaluation Report of Mexico 2026",
+      "url": "https://www.fatf-gafi.org/content/dam/fatf-gafi/mer/mexico-mer-2026.pdf.coredownload.pdf",
+      "publisher": "FATF",
+      "date": "2026-12-17"
+    }
+  },
+  {
+    "claimId": "fincrime-week-2026-w51.mx.011",
+    "guide": "data/fincrime-week/2026-W51.json",
+    "claimText": "The report states that the Key Recommended Actions roadmap was adopted by the FATF Plenary in October 2026 and that Mexico is placed in enhanced follow-up.",
+    "claimType": "regulatory",
+    "verifiedOn": "2026-12-20",
+    "reviewDue": "2027-06-20",
+    "status": "verified",
+    "location": "item fatf-gafilat-mexico-mutual-evaluation-2026",
+    "note": "PDF Roadmap of key recommended actions, paragraph 3, page 14. Source dates are publication dates unless stated; accessed 20 December 2026 between about 20:50 and 21:20 GMT, after the 18:30 GMT cutoff. Independent review PENDING, not promoted.",
+    "source": {
+      "title": "FATF/GAFILAT Mutual Evaluation Report of Mexico 2026",
+      "url": "https://www.fatf-gafi.org/content/dam/fatf-gafi/mer/mexico-mer-2026.pdf.coredownload.pdf",
+      "publisher": "FATF",
+      "date": "2026-12-17"
+    }
+  },
+  {
+    "claimId": "fincrime-week-2026-w51.mx.012",
+    "guide": "data/fincrime-week/2026-W51.json",
+    "claimText": "The report does not refer to the FATF list of jurisdictions under increased monitoring.",
+    "claimType": "process-record",
+    "verifiedOn": "2026-12-20",
+    "reviewDue": "2027-06-20",
+    "status": "verified",
+    "location": "item fatf-gafilat-mexico-mutual-evaluation-2026",
+    "note": "Text search of the extracted PDF for 'increased monitoring', 'grey list', 'black list' and 'call for action' found no use of those terms (the only 'grey' hit is the report's formatting heading for non-reassessed Recommendations). This records the absence of a reference in the report; it is not a statement about any FATF listing process. Source dates are publication dates unless stated; accessed 20 December 2026 between about 20:50 and 21:20 GMT, after the 18:30 GMT cutoff. Independent review PENDING, not promoted.",
+    "source": {
+      "title": "FATF/GAFILAT Mutual Evaluation Report of Mexico 2026",
+      "url": "https://www.fatf-gafi.org/content/dam/fatf-gafi/mer/mexico-mer-2026.pdf.coredownload.pdf",
+      "publisher": "FATF",
+      "date": "2026-12-17"
+    }
+  },
+  {
+    "claimId": "fincrime-week-2026-w51.mx.013",
+    "guide": "data/fincrime-week/2026-W51.json",
+    "claimText": "The FATF and GAFILAT Secretariats supported the assessment team and the report is branded FATF/GAFILAT.",
+    "claimType": "regulatory",
+    "verifiedOn": "2026-12-20",
+    "reviewDue": "2027-06-20",
+    "status": "verified",
+    "location": "item fatf-gafilat-mexico-mutual-evaluation-2026",
+    "note": "PDF Preface page 18 ('with the support from the FATF and GAFILAT Secretariats'), page footers 'FATF/GAFILAT 2026', web page title. The PDF copyright line reads FATF/OECD 2026. Source dates are publication dates unless stated; accessed 20 December 2026 between about 20:50 and 21:20 GMT, after the 18:30 GMT cutoff. Independent review PENDING, not promoted.",
+    "source": {
+      "title": "FATF/GAFILAT Mutual Evaluation Report of Mexico 2026",
+      "url": "https://www.fatf-gafi.org/content/dam/fatf-gafi/mer/mexico-mer-2026.pdf.coredownload.pdf",
+      "publisher": "FATF",
+      "date": "2026-12-17"
+    }
+  },
+  {
+    "claimId": "fincrime-week-2026-w51.eu.001",
+    "guide": "data/fincrime-week/2026-W51.json",
+    "claimText": "Council Regulation (EU) 2026/2846 of 17 December 2026 amends Regulation (EU) No 833/2014; it appears at OJ L, 2026/2846 of 17.12.2026 and, under its Article 2, enters into force on the day following its publication in the Official Journal.",
+    "claimType": "regulatory",
+    "verifiedOn": "2026-12-20",
+    "reviewDue": "2027-06-20",
+    "status": "verified",
+    "location": "item eu-22nd-russia-sanctions-package-kyrgyzstan-crypto-ban",
+    "note": "Regulation title block and Article 2 read in Chrome on EUR-Lex; extract: 'Article 2 This Regulation shall enter into force on the day following that of its publication in the Official Journal of the European Union.' The independent reviewer could not retrieve EUR-Lex pages in round 1. Source dates are publication dates unless stated; accessed 20 December 2026 between about 20:50 and 21:20 GMT, after the 18:30 GMT cutoff. Independent review PENDING, not promoted. Round 1 independent review (ChatGPT/Codex) required this correction; corrected 20 December 2026.",
+    "source": {
+      "title": "Council Regulation (EU) 2026/2846",
+      "url": "https://eur-lex.europa.eu/eli/reg/2026/2846/oj/eng",
+      "publisher": "Council of the EU",
+      "date": "2026-12-17"
+    }
+  },
+  {
+    "claimId": "fincrime-week-2026-w51.eu.002",
+    "guide": "data/fincrime-week/2026-W51.json",
+    "claimText": "Article 1 point (20) of Council Decision (CFSP) 2026/2847 amends Article 9 of Decision 2014/512/CFSP by replacing the date '31 July 2027' with '19 December 2029' in paragraph 1 and adding a paragraph 3 requiring the measures to be reviewed at regular intervals and at least every 12 months.",
+    "claimType": "regulatory",
+    "verifiedOn": "2026-12-20",
+    "reviewDue": "2027-06-20",
+    "status": "verified",
+    "location": "item eu-22nd-russia-sanctions-package-kyrgyzstan-crypto-ban",
+    "note": "Decision text read in Chrome on EUR-Lex; verbatim extract: '(20) Article 9 is amended as follows: (a) in paragraph 1, the date 31 July 2027 is replaced by that of 19 December 2029; (b) the following paragraph is added: 3. The measures in this Decision shall be reviewed at regular intervals and at least every 12 months.' A recital in the Decision says Decision 2014/512/CFSP should be prolonged by 36 months. The Commission describes the effect as extending duration from 12 to 36 months, and the reviewer reports the Council says economic sanctions are extended for 36 months until December 2029. The legal text is the authority. Source dates are publication dates unless stated; accessed 20 December 2026 between about 20:50 and 21:20 GMT, after the 18:30 GMT cutoff. Independent review PENDING, not promoted. Round 1 independent review (ChatGPT/Codex) required this correction; corrected 20 December 2026.",
+    "source": {
+      "title": "Council Decision (CFSP) 2026/2847",
+      "url": "https://eur-lex.europa.eu/eli/dec/2026/2847/oj/eng",
+      "publisher": "Council of the EU",
+      "date": "2026-12-17"
+    }
+  },
+  {
+    "claimId": "fincrime-week-2026-w51.eu.003",
+    "guide": "data/fincrime-week/2026-W51.json",
+    "claimText": "Recital (17) of Decision (CFSP) 2026/2847 and the matching recital of Regulation (EU) 2026/2846 state that Kyrgyz authorities have systematically and persistently failed to prevent crypto-asset services and platforms being used in circumvention, and that it is appropriate to add Kyrgyzstan to the annex prohibiting all transactions with crypto-asset service providers and exchange or transfer platforms established in that country.",
+    "claimType": "regulatory",
+    "verifiedOn": "2026-12-20",
+    "reviewDue": "2027-06-20",
+    "status": "verified",
+    "location": "item eu-22nd-russia-sanctions-package-kyrgyzstan-crypto-ban",
+    "note": "Recitals read in Chrome on EUR-Lex (Decision recital (17); Regulation recital number not isolated). The annex entry itself, its exact scope and any exemptions or transitional provisions were NOT isolated or read, so this claim does not establish the operative prohibition wording. The Commission and, per the reviewer, the Council both describe the first activation of the crypto anti-circumvention tool. Source dates are publication dates unless stated; accessed 20 December 2026 between about 20:50 and 21:20 GMT, after the 18:30 GMT cutoff. Independent review PENDING, not promoted. Round 1 independent review (ChatGPT/Codex) required this correction; corrected 20 December 2026.",
+    "source": {
+      "title": "Council Regulation (EU) 2026/2846",
+      "url": "https://eur-lex.europa.eu/eli/reg/2026/2846/oj/eng",
+      "publisher": "Council of the EU",
+      "date": "2026-12-17"
+    }
+  },
+  {
+    "claimId": "fincrime-week-2026-w51.eu.004",
+    "guide": "data/fincrime-week/2026-W51.json",
+    "claimText": "Recital (17) of Decision (CFSP) 2026/2847 says transactions using the crypto-asset A7A5, established by entities operating in Kyrgyzstan, have been prohibited since 25 November 2025 under Annex XXVI to Decision 2014/512/CFSP; the Regulation's recital gives the corresponding reference as Annex LIII to Regulation (EU) No 833/2014.",
+    "claimType": "regulatory",
+    "verifiedOn": "2026-12-20",
+    "reviewDue": "2027-06-20",
+    "status": "verified",
+    "location": "item eu-22nd-russia-sanctions-package-kyrgyzstan-crypto-ban",
+    "note": "Recitals read in Chrome on EUR-Lex. The operative A7A5 prohibition wording in the annexes was not read. Source dates are publication dates unless stated; accessed 20 December 2026 between about 20:50 and 21:20 GMT, after the 18:30 GMT cutoff. Independent review PENDING, not promoted. Round 1 independent review (ChatGPT/Codex) required this correction; corrected 20 December 2026.",
+    "source": {
+      "title": "Council Regulation (EU) 2026/2846",
+      "url": "https://eur-lex.europa.eu/eli/reg/2026/2846/oj/eng",
+      "publisher": "Council of the EU",
+      "date": "2026-12-17"
+    }
+  },
+  {
+    "claimId": "fincrime-week-2026-w51.eu.005",
+    "guide": "data/fincrime-week/2026-W51.json",
+    "claimText": "The Commission's summary says the package imposes asset freeze and travel ban measures on a further 82 individuals and 81 entities, 163 listings in total; the Commission also gives a cumulative total of over 4,800 designations, which the candidate does not use.",
+    "claimType": "statistic",
+    "verifiedOn": "2026-12-20",
+    "reviewDue": "2027-06-20",
+    "status": "verified",
+    "location": "item eu-22nd-russia-sanctions-package-kyrgyzstan-crypto-ban",
+    "note": "Commission page dated 17 December 2026. The reviewer reports the Council confirms 163 additional listings. The text does not say entities are subject to travel bans and the candidate words it as asset freeze and, where applicable, travel ban measures. Counts not recounted from the annexes. Source dates are publication dates unless stated; accessed 20 December 2026 between about 20:50 and 21:20 GMT, after the 18:30 GMT cutoff. Independent review PENDING, not promoted. Round 1 independent review (ChatGPT/Codex) required this correction; corrected 20 December 2026.",
+    "source": {
+      "title": "EU adopts 22nd package of sanctions against Russia",
+      "url": "https://finance.ec.europa.eu/news/eu-adopts-22nd-package-sanctions-against-russia-2026-12-17_en",
+      "publisher": "European Commission",
+      "date": "2026-12-17"
+    }
+  },
+  {
+    "claimId": "fincrime-week-2026-w51.eu.006",
+    "guide": "data/fincrime-week/2026-W51.json",
+    "claimText": "The Commission's summary reports transaction bans on 64 additional Russian financial institutions; per the independent reviewer, the Council timeline reports 63 additional Russian credit and financial institutions and the Council press release refers to 64 institutions in wording that also includes third-country institutions. The candidate states no count.",
+    "claimType": "statistic",
+    "verifiedOn": "2026-12-20",
+    "reviewDue": "2027-06-20",
+    "status": "verified",
+    "location": "item eu-22nd-russia-sanctions-package-kyrgyzstan-crypto-ban",
+    "note": "Source discrepancy preserved as required by round 1 review. Author read only the Commission page; the Council figures are the reviewer's report of the Council press release and timeline and have not been confirmed by the author. Classification and count were not established from the legal annexes. Source dates are publication dates unless stated; accessed 20 December 2026 between about 20:50 and 21:20 GMT, after the 18:30 GMT cutoff. Independent review PENDING, not promoted. Round 1 independent review (ChatGPT/Codex) required this correction; corrected 20 December 2026.",
+    "source": {
+      "title": "EU adopts 22nd package of sanctions against Russia",
+      "url": "https://finance.ec.europa.eu/news/eu-adopts-22nd-package-sanctions-against-russia-2026-12-17_en",
+      "publisher": "European Commission",
+      "date": "2026-12-17"
+    }
+  },
+  {
+    "claimId": "fincrime-week-2026-w51.eu.007",
+    "guide": "data/fincrime-week/2026-W51.json",
+    "claimText": "The Commission's summary and, per the independent reviewer, the Council both report 74 additional vessels listed; the Commission reports an EU total of over 735 while the Council reports 735 with 11 vessels delisted. The candidate states the 74 additions and no total.",
+    "claimType": "statistic",
+    "verifiedOn": "2026-12-20",
+    "reviewDue": "2027-06-20",
+    "status": "verified",
+    "location": "item eu-22nd-russia-sanctions-package-kyrgyzstan-crypto-ban",
+    "note": "Source discrepancy preserved as required by round 1 review. Author read the Commission page only. The 12 shadow fleet enablers figure is the Commission's. Source dates are publication dates unless stated; accessed 20 December 2026 between about 20:50 and 21:20 GMT, after the 18:30 GMT cutoff. Independent review PENDING, not promoted. Round 1 independent review (ChatGPT/Codex) required this correction; corrected 20 December 2026.",
+    "source": {
+      "title": "EU adopts 22nd package of sanctions against Russia",
+      "url": "https://finance.ec.europa.eu/news/eu-adopts-22nd-package-sanctions-against-russia-2026-12-17_en",
+      "publisher": "European Commission",
+      "date": "2026-12-17"
+    }
+  },
+  {
+    "claimId": "fincrime-week-2026-w51.eu.008",
+    "guide": "data/fincrime-week/2026-W51.json",
+    "claimText": "The Commission's summary says a transaction ban is imposed on 19 crypto and payment platforms in Russia and third countries and that seven entities involved in crypto infrastructure in Russia are listed.",
+    "claimType": "statistic",
+    "verifiedOn": "2026-12-20",
+    "reviewDue": "2027-06-20",
+    "status": "verified",
+    "location": "item eu-22nd-russia-sanctions-package-kyrgyzstan-crypto-ban",
+    "note": "Commission page, financial measures section. Not recounted from the annexes. Source dates are publication dates unless stated; accessed 20 December 2026 between about 20:50 and 21:20 GMT, after the 18:30 GMT cutoff. Independent review PENDING, not promoted.",
+    "source": {
+      "title": "EU adopts 22nd package of sanctions against Russia",
+      "url": "https://finance.ec.europa.eu/news/eu-adopts-22nd-package-sanctions-against-russia-2026-12-17_en",
+      "publisher": "European Commission",
+      "date": "2026-12-17"
+    }
+  },
+  {
+    "claimId": "fincrime-week-2026-w51.eu.009",
+    "guide": "data/fincrime-week/2026-W51.json",
+    "claimText": "The Commission describes the Kyrgyzstan measure as the first activation of the crypto anti-circumvention tool and says a list of crypto wallet addresses linked to targeted persons and entities will be published.",
+    "claimType": "regulatory",
+    "verifiedOn": "2026-12-20",
+    "reviewDue": "2027-06-20",
+    "status": "verified",
+    "location": "item eu-22nd-russia-sanctions-package-kyrgyzstan-crypto-ban",
+    "note": "Commission page. The wallet address list was not seen. 'First activation' is the Commission's characterisation. Source dates are publication dates unless stated; accessed 20 December 2026 between about 20:50 and 21:20 GMT, after the 18:30 GMT cutoff. Independent review PENDING, not promoted.",
+    "source": {
+      "title": "EU adopts 22nd package of sanctions against Russia",
+      "url": "https://finance.ec.europa.eu/news/eu-adopts-22nd-package-sanctions-against-russia-2026-12-17_en",
+      "publisher": "European Commission",
+      "date": "2026-12-17"
+    }
+  },
+  {
+    "claimId": "fincrime-week-2026-w51.eu.010",
+    "guide": "data/fincrime-week/2026-W51.json",
+    "claimText": "The author could not access the Council press release (bot challenge); the independent reviewer later accessed the Council press release and sanctions timeline, and the candidate lists them as supporting sources.",
+    "claimType": "process-record",
+    "verifiedOn": "2026-12-20",
+    "reviewDue": "2027-06-20",
+    "status": "verified",
+    "location": "item eu-22nd-russia-sanctions-package-kyrgyzstan-crypto-ban",
+    "note": "consilium.europa.eu returned a bot-challenge page ('Just a moment') to Chrome and HTTP 403 to curl for the author in both rounds; the challenge was not bypassed. The reviewer's retrieval is recorded in eu.011 and was not repeated by the author. Original access limitation is unchanged. Source dates are publication dates unless stated; accessed 20 December 2026 between about 20:50 and 21:20 GMT, after the 18:30 GMT cutoff. Independent review PENDING, not promoted. Round 1 independent review (ChatGPT/Codex) required this correction; corrected 20 December 2026.",
+    "source": {
+      "title": "Council of the EU press releases",
+      "url": "https://www.consilium.europa.eu/en/press/press-releases/",
+      "publisher": "Council of the EU",
+      "date": "2026-12-20"
+    }
+  },
+  {
+    "claimId": "fincrime-week-2026-w51.sfo.001",
+    "guide": "data/fincrime-week/2026-W51.json",
+    "claimText": "On 16 December 2026 the Serious Fraud Office announced an investigation into individuals at Evri over an alleged significant fraud.",
+    "claimType": "enforcement",
+    "verifiedOn": "2026-12-20",
+    "reviewDue": "2027-06-20",
+    "status": "verified",
+    "location": "item sfo-evri-investigation-failure-to-prevent-fraud",
+    "note": "GOV.UK content API shows first published 2026-12-16T12:43Z; the release text says 'today (16 Dec)'. Source dates are publication dates unless stated; accessed 20 December 2026 between about 20:50 and 21:20 GMT, after the 18:30 GMT cutoff. Independent review PENDING, not promoted.",
+    "source": {
+      "title": "Investigation into fraud at courier company Evri",
+      "url": "https://www.gov.uk/government/news/investigation-into-fraud-at-courier-company-evri",
+      "publisher": "Serious Fraud Office",
+      "date": "2026-12-16"
+    }
+  },
+  {
+    "claimId": "fincrime-week-2026-w51.sfo.002",
+    "guide": "data/fincrime-week/2026-W51.json",
+    "claimText": "The SFO says it is examining claims that individuals defrauded couriers by manipulating how parcels were categorised, and that it is suspected parcels were dishonestly categorised by the wrong weight or size, inflating the company's revenue at the expense of couriers who received lower pay.",
+    "claimType": "enforcement",
+    "verifiedOn": "2026-12-20",
+    "reviewDue": "2027-06-20",
+    "status": "verified",
+    "location": "item sfo-evri-investigation-failure-to-prevent-fraud",
+    "note": "Release text. Allegation and suspicion only. Source dates are publication dates unless stated; accessed 20 December 2026 between about 20:50 and 21:20 GMT, after the 18:30 GMT cutoff. Independent review PENDING, not promoted.",
+    "source": {
+      "title": "Investigation into fraud at courier company Evri",
+      "url": "https://www.gov.uk/government/news/investigation-into-fraud-at-courier-company-evri",
+      "publisher": "Serious Fraud Office",
+      "date": "2026-12-16"
+    }
+  },
+  {
+    "claimId": "fincrime-week-2026-w51.sfo.003",
+    "guide": "data/fincrime-week/2026-W51.json",
+    "claimText": "Investigators searched two residential properties, arrested two men on suspicion of fraud offences, and compelled Evri to provide material at its headquarters on the outskirts of Leeds.",
+    "claimType": "enforcement",
+    "verifiedOn": "2026-12-20",
+    "reviewDue": "2027-06-20",
+    "status": "verified",
+    "location": "item sfo-evri-investigation-failure-to-prevent-fraud",
+    "note": "Release text. The SFO announcement did not report any charges. Source dates are publication dates unless stated; accessed 20 December 2026 between about 20:50 and 21:20 GMT, after the 18:30 GMT cutoff. Independent review PENDING, not promoted.",
+    "source": {
+      "title": "Investigation into fraud at courier company Evri",
+      "url": "https://www.gov.uk/government/news/investigation-into-fraud-at-courier-company-evri",
+      "publisher": "Serious Fraud Office",
+      "date": "2026-12-16"
+    }
+  },
+  {
+    "claimId": "fincrime-week-2026-w51.sfo.004",
+    "guide": "data/fincrime-week/2026-W51.json",
+    "claimText": "The SFO says it is also investigating whether Evri failed to prevent the fraud under the failure to prevent fraud offence in the Economic Crime and Corporate Transparency Act 2023, and that it is believed to be the first public example of an investigation into that offence.",
+    "claimType": "enforcement",
+    "verifiedOn": "2026-12-20",
+    "reviewDue": "2027-06-20",
+    "status": "verified",
+    "location": "item sfo-evri-investigation-failure-to-prevent-fraud",
+    "note": "Release text. 'Believed to be the first public example' is the SFO's own qualified statement and is not restated as a definitive historical fact. The SFO also describes the offence as requiring reasonable fraud prevention procedures; the statute frames those procedures as a defence (see sfo.006). Source dates are publication dates unless stated; accessed 20 December 2026 between about 20:50 and 21:20 GMT, after the 18:30 GMT cutoff. Independent review PENDING, not promoted. Round 1 independent review (ChatGPT/Codex) required this correction; corrected 20 December 2026.",
+    "source": {
+      "title": "Investigation into fraud at courier company Evri",
+      "url": "https://www.gov.uk/government/news/investigation-into-fraud-at-courier-company-evri",
+      "publisher": "Serious Fraud Office",
+      "date": "2026-12-16"
+    }
+  },
+  {
+    "claimId": "fincrime-week-2026-w51.fin.001",
+    "guide": "data/fincrime-week/2026-W51.json",
+    "claimText": "FinCEN issued the Financial Trend Analysis on 18 December 2026, announced in a Treasury press release.",
+    "claimType": "regulatory",
+    "verifiedOn": "2026-12-20",
+    "reviewDue": "2027-06-20",
+    "status": "verified",
+    "location": "item fincen-identity-related-suspicious-activity-trend-analysis",
+    "note": "Treasury release page time tag 2026-12-18T19:00Z. The PDF itself carries no date on its face. Source dates are publication dates unless stated; accessed 20 December 2026 between about 20:50 and 21:20 GMT, after the 18:30 GMT cutoff. Independent review PENDING, not promoted.",
+    "source": {
+      "title": "FinCEN Analysis Reveals $319 Billion Linked to Identity-Related Suspicious Activity",
+      "url": "https://home.treasury.gov/news/press-releases/sb0718",
+      "publisher": "U.S. Department of the Treasury",
+      "date": "2026-12-18"
+    }
+  },
+  {
+    "claimId": "fincrime-week-2026-w51.fin.002",
+    "guide": "data/fincrime-week/2026-W51.json",
+    "claimText": "In 2025 FinCEN received about 5 million BSA reports totalling more than about $950 billion in suspicious activity, or 3.1 percent of US GDP, of which about 2.3 million reports totalling about $319 billion noted identity-related suspicious activity, 46 percent of all 2025 BSA reports.",
+    "claimType": "statistic",
+    "verifiedOn": "2026-12-20",
+    "reviewDue": "2027-06-20",
+    "status": "verified",
+    "location": "item fincen-identity-related-suspicious-activity-trend-analysis",
+    "note": "FTA executive summary page 1 (the report uses a tilde for approximation). Treasury release gives the same figures. Source dates are publication dates unless stated; accessed 20 December 2026 between about 20:50 and 21:20 GMT, after the 18:30 GMT cutoff. Independent review PENDING, not promoted.",
+    "source": {
+      "title": "Financial Trend Analysis: Identity-Related Suspicious Activity Trends in Bank Secrecy Act Data between 2019 and 2025 (PDF sha256 65224e1a1b0373f00f6d292082a70d619465746404c32d5baa1984c05c4c25aa)",
+      "url": "https://www.fincen.gov/sites/default/files/100/FTA-Fraud-Dominates-Threat-Landscape.pdf",
+      "publisher": "FinCEN",
+      "date": "2026-12-18"
+    },
+    "additionalSources": [
+      {
+        "title": "FinCEN Analysis Reveals $319 Billion Linked to Identity-Related Suspicious Activity",
+        "url": "https://home.treasury.gov/news/press-releases/sb0718",
+        "publisher": "U.S. Department of the Treasury",
+        "date": "2026-12-18"
+      }
+    ]
+  },
+  {
+    "claimId": "fincrime-week-2026-w51.fin.003",
+    "guide": "data/fincrime-week/2026-W51.json",
+    "claimText": "FinCEN Appendix 3 Table 3 reports approximately 2.04 million fraud-related BSA reports and approximately $243 billion in fraud-related reported suspicious activity for 2025 (the executive summary rounds the report count to about 2 million).",
+    "claimType": "statistic",
+    "verifiedOn": "2026-12-20",
+    "reviewDue": "2027-06-20",
+    "status": "verified",
+    "location": "item fincen-identity-related-suspicious-activity-trend-analysis",
+    "note": "Table 3 (2025 row, volume about 2.04 M, value about $243 B) read from the extracted text; the key findings text on page 5 also says about 2.04 million incidents totalling about $243 billion in 2025. The executive summary and key findings also state that fraud was 83 percent of volume and 66 percent of value of identity-related BSA reports. Those two percentages are NOT used in the candidate because they do not reconcile with Table 2 (about 2.28 M reports and about $319 B identity-related for 2025), which implies about 89.5 percent and about 76.2 percent; those implied figures are the reviewer's and author's arithmetic and are not FinCEN statistics. Tables 3, 4 and 5 give 2025 fraud, money laundering and cyber values of about $243 B, $109 B and $16.5 B. The author notes only that FinCEN's methodology says typologies are not mutually exclusive and that its aggregate typology dataset (about 19.9 M reports, about $2.6 T) includes duplicate filings while its de-duplicated identity-related dataset is about 16 M reports and about $2.1 T; FinCEN does not state which denominator the 83 and 66 percent use, so none is asserted. Source dates are publication dates unless stated; accessed 20 December 2026 between about 20:50 and 21:20 GMT, after the 18:30 GMT cutoff. Independent review PENDING, not promoted. Round 1 independent review (ChatGPT/Codex) required this correction; corrected 20 December 2026.",
+    "source": {
+      "title": "Financial Trend Analysis: Identity-Related Suspicious Activity Trends in Bank Secrecy Act Data between 2019 and 2025: Fraud Dominates Threat Landscape",
+      "url": "https://www.fincen.gov/sites/default/files/100/FTA-Fraud-Dominates-Threat-Landscape.pdf",
+      "publisher": "FinCEN",
+      "date": "2026-12-18"
+    }
+  },
+  {
+    "claimId": "fincrime-week-2026-w51.fin.004",
+    "guide": "data/fincrime-week/2026-W51.json",
+    "claimText": "Account takeover was the fastest growing typology over the 2019 to 2025 review period, by volume (268.5 percent) and by value (425 percent), with about 237,000 reports totalling about $25.14 billion in 2025.",
+    "claimType": "statistic",
+    "verifiedOn": "2026-12-20",
+    "reviewDue": "2027-06-20",
+    "status": "verified",
+    "location": "item fincen-identity-related-suspicious-activity-trend-analysis",
+    "note": "FTA Overview of Key Findings (page 4 onward) and the later account takeover section (about $25.1 billion). Table 10 percentage change in value, 7-year change column, extracts garbled but the text statements are explicit. Source dates are publication dates unless stated; accessed 20 December 2026 between about 20:50 and 21:20 GMT, after the 18:30 GMT cutoff. Independent review PENDING, not promoted.",
+    "source": {
+      "title": "Financial Trend Analysis: Identity-Related Suspicious Activity Trends in Bank Secrecy Act Data between 2019 and 2025 (PDF sha256 65224e1a1b0373f00f6d292082a70d619465746404c32d5baa1984c05c4c25aa)",
+      "url": "https://www.fincen.gov/sites/default/files/100/FTA-Fraud-Dominates-Threat-Landscape.pdf",
+      "publisher": "FinCEN",
+      "date": "2026-12-18"
+    },
+    "additionalSources": [
+      {
+        "title": "FinCEN Analysis Reveals $319 Billion Linked to Identity-Related Suspicious Activity",
+        "url": "https://home.treasury.gov/news/press-releases/sb0718",
+        "publisher": "U.S. Department of the Treasury",
+        "date": "2026-12-18"
+      }
+    ]
+  },
+  {
+    "claimId": "fincrime-week-2026-w51.fin.005",
+    "guide": "data/fincrime-week/2026-W51.json",
+    "claimText": "The 425 percent figure is the change between 2019 and 2025 in the total suspicious activity value reported on account takeover typology BSA reports, counted by filing date, and is not a measure of losses or confirmed criminal proceeds.",
+    "claimType": "process-record",
+    "verifiedOn": "2026-12-20",
+    "reviewDue": "2027-06-20",
+    "status": "verified",
+    "location": "item fincen-identity-related-suspicious-activity-trend-analysis",
+    "note": "Established from FTA footnote 3 (trends reflect identification and reporting by filing date), Table 10 title ('Percentage Change in Value of BSA Reports by 14 Typologies, 2019-2025') and the 'A Note on BSA Data' box. This is the author's reading of what the metric measures, to be confirmed by the reviewer. Source dates are publication dates unless stated; accessed 20 December 2026 between about 20:50 and 21:20 GMT, after the 18:30 GMT cutoff. Independent review PENDING, not promoted.",
+    "source": {
+      "title": "Financial Trend Analysis: Identity-Related Suspicious Activity Trends in Bank Secrecy Act Data between 2019 and 2025: Fraud Dominates Threat Landscape",
+      "url": "https://www.fincen.gov/sites/default/files/100/FTA-Fraud-Dominates-Threat-Landscape.pdf",
+      "publisher": "FinCEN",
+      "date": "2026-12-18"
+    }
+  },
+  {
+    "claimId": "fincrime-week-2026-w51.fin.006",
+    "guide": "data/fincrime-week/2026-W51.json",
+    "claimText": "From 2019 to 2025 cyber incident suspicious activity value rose 332.7 percent and volume rose 241.7 percent, and abuse of access was the fastest growing money laundering typology by volume, rising 233.5 percent.",
+    "claimType": "statistic",
+    "verifiedOn": "2026-12-20",
+    "reviewDue": "2027-06-20",
+    "status": "verified",
+    "location": "item fincen-identity-related-suspicious-activity-trend-analysis",
+    "note": "FTA key findings. The Treasury release rounds these to 333, 242 and 234 percent. Source dates are publication dates unless stated; accessed 20 December 2026 between about 20:50 and 21:20 GMT, after the 18:30 GMT cutoff. Independent review PENDING, not promoted.",
+    "source": {
+      "title": "Financial Trend Analysis: Identity-Related Suspicious Activity Trends in Bank Secrecy Act Data between 2019 and 2025: Fraud Dominates Threat Landscape",
+      "url": "https://www.fincen.gov/sites/default/files/100/FTA-Fraud-Dominates-Threat-Landscape.pdf",
+      "publisher": "FinCEN",
+      "date": "2026-12-18"
+    }
+  },
+  {
+    "claimId": "fincrime-week-2026-w51.fin.007",
+    "guide": "data/fincrime-week/2026-W51.json",
+    "claimText": "FinCEN states that suspicious activity reporting reflects only activity identified and reported by institutions, can include completed and attempted transactions, inbound and outbound transactions, and errors, and should not be considered a complete representation of any type of suspicious activity.",
+    "claimType": "regulatory",
+    "verifiedOn": "2026-12-20",
+    "reviewDue": "2027-06-20",
+    "status": "verified",
+    "location": "item fincen-identity-related-suspicious-activity-trend-analysis",
+    "note": "FTA 'A Note on BSA Data' box, page 4. Source dates are publication dates unless stated; accessed 20 December 2026 between about 20:50 and 21:20 GMT, after the 18:30 GMT cutoff. Independent review PENDING, not promoted.",
+    "source": {
+      "title": "Financial Trend Analysis: Identity-Related Suspicious Activity Trends in Bank Secrecy Act Data between 2019 and 2025: Fraud Dominates Threat Landscape",
+      "url": "https://www.fincen.gov/sites/default/files/100/FTA-Fraud-Dominates-Threat-Landscape.pdf",
+      "publisher": "FinCEN",
+      "date": "2026-12-18"
+    }
+  },
+  {
+    "claimId": "fincrime-week-2026-w51.fin.008",
+    "guide": "data/fincrime-week/2026-W51.json",
+    "claimText": "The FTA was prepared with the Department of Homeland Security Science and Technology Directorate under section 6206 of the Anti-Money Laundering Act of 2020 and states that it does not impose additional regulatory obligations.",
+    "claimType": "regulatory",
+    "verifiedOn": "2026-12-20",
+    "reviewDue": "2027-06-20",
+    "status": "verified",
+    "location": "item fincen-identity-related-suspicious-activity-trend-analysis",
+    "note": "FTA front matter (page i) and terminology note (page 3). Source dates are publication dates unless stated; accessed 20 December 2026 between about 20:50 and 21:20 GMT, after the 18:30 GMT cutoff. Independent review PENDING, not promoted.",
+    "source": {
+      "title": "Financial Trend Analysis: Identity-Related Suspicious Activity Trends in Bank Secrecy Act Data between 2019 and 2025: Fraud Dominates Threat Landscape",
+      "url": "https://www.fincen.gov/sites/default/files/100/FTA-Fraud-Dominates-Threat-Landscape.pdf",
+      "publisher": "FinCEN",
+      "date": "2026-12-18"
+    }
+  },
+  {
+    "claimId": "fincrime-week-2026-w51.fin.009",
+    "guide": "data/fincrime-week/2026-W51.json",
+    "claimText": "FinCEN examined about 28.5 million BSA reports filed from January 2019 to December 2025 and identified about 16 million identity-related reports totalling about $2.1 trillion in suspicious activity after de-duplication.",
+    "claimType": "statistic",
+    "verifiedOn": "2026-12-20",
+    "reviewDue": "2027-06-20",
+    "status": "verified",
+    "location": "item fincen-identity-related-suspicious-activity-trend-analysis",
+    "note": "FTA Scope and Methodology (page 2 and Appendix 1). Source dates are publication dates unless stated; accessed 20 December 2026 between about 20:50 and 21:20 GMT, after the 18:30 GMT cutoff. Independent review PENDING, not promoted.",
+    "source": {
+      "title": "Financial Trend Analysis: Identity-Related Suspicious Activity Trends in Bank Secrecy Act Data between 2019 and 2025: Fraud Dominates Threat Landscape",
+      "url": "https://www.fincen.gov/sites/default/files/100/FTA-Fraud-Dominates-Threat-Landscape.pdf",
+      "publisher": "FinCEN",
+      "date": "2026-12-18"
+    }
+  },
+  {
+    "claimId": "fincrime-week-2026-w51.am.001",
+    "guide": "data/fincrime-week/2026-W51.json",
+    "claimText": "On 18 December 2026 AMLA launched a public consultation on draft Guidelines on risk factors and suspicious indicators, which close on 19 March 2027 at 23:59 CET.",
+    "claimType": "regulatory",
+    "verifiedOn": "2026-12-20",
+    "reviewDue": "2027-06-20",
+    "status": "verified",
+    "location": "item amla-draft-guidelines-risk-factors-suspicious-indicators-consultation",
+    "note": "AMLA news listing time tag 2026-12-18T12:00Z; consultation page shows status Open, opening date 18 December 2026, deadline 19 March 2027 23:59 (CET). Source dates are publication dates unless stated; accessed 20 December 2026 between about 20:50 and 21:20 GMT, after the 18:30 GMT cutoff. Independent review PENDING, not promoted.",
+    "source": {
+      "title": "Press Release: AMLA consults on new EU-wide risk factor guidelines",
+      "url": "https://www.amla.europa.eu/press-release-amla-consults-new-eu-wide-risk-factor-guidelines_en",
+      "publisher": "AMLA",
+      "date": "2026-12-18"
+    },
+    "additionalSources": [
+      {
+        "title": "Consultation page",
+        "url": "https://www.amla.europa.eu/policy/public-consultations/consultation-amla-guidelines-risk-factors_en",
+        "publisher": "AMLA",
+        "date": "2026-12-18"
+      }
+    ]
+  },
+  {
+    "claimId": "fincrime-week-2026-w51.am.002",
+    "guide": "data/fincrime-week/2026-W51.json",
+    "claimText": "The draft Guidelines bring together seven mandates under Regulation (EU) 2024/1624, Articles 20(3), 32(1), 34(5), 37(3), 40(2), 42(2) and 69(5).",
+    "claimType": "regulatory",
+    "verifiedOn": "2026-12-20",
+    "reviewDue": "2027-06-20",
+    "status": "verified",
+    "location": "item amla-draft-guidelines-risk-factors-suspicious-indicators-consultation",
+    "note": "Press release text ('seven mandates') and consultation page reference document title listing the seven articles. Article content was not checked against the Regulation. Source dates are publication dates unless stated; accessed 20 December 2026 between about 20:50 and 21:20 GMT, after the 18:30 GMT cutoff. Independent review PENDING, not promoted.",
+    "source": {
+      "title": "Press Release: AMLA consults on new EU-wide risk factor guidelines",
+      "url": "https://www.amla.europa.eu/press-release-amla-consults-new-eu-wide-risk-factor-guidelines_en",
+      "publisher": "AMLA",
+      "date": "2026-12-18"
+    },
+    "additionalSources": [
+      {
+        "title": "Consultation page",
+        "url": "https://www.amla.europa.eu/policy/public-consultations/consultation-amla-guidelines-risk-factors_en",
+        "publisher": "AMLA",
+        "date": "2026-12-18"
+      }
+    ]
+  },
+  {
+    "claimId": "fincrime-week-2026-w51.am.003",
+    "guide": "data/fincrime-week/2026-W51.json",
+    "claimText": "AMLA says the draft covers politically exposed persons, assessment of a customer's net worth for personalised services and risks associated with geographic areas outside the EU, with dedicated provisions for crypto-asset service providers on transactions involving self-hosted wallets and correspondent services, and EU-level risk factors for some non-financial sectors for the first time.",
+    "claimType": "regulatory",
+    "verifiedOn": "2026-12-20",
+    "reviewDue": "2027-06-20",
+    "status": "verified",
+    "location": "item amla-draft-guidelines-risk-factors-suspicious-indicators-consultation",
+    "note": "Press release text. Source dates are publication dates unless stated; accessed 20 December 2026 between about 20:50 and 21:20 GMT, after the 18:30 GMT cutoff. Independent review PENDING, not promoted.",
+    "source": {
+      "title": "Press Release: AMLA consults on new EU-wide risk factor guidelines",
+      "url": "https://www.amla.europa.eu/press-release-amla-consults-new-eu-wide-risk-factor-guidelines_en",
+      "publisher": "AMLA",
+      "date": "2026-12-18"
+    }
+  },
+  {
+    "claimId": "fincrime-week-2026-w51.am.004",
+    "guide": "data/fincrime-week/2026-W51.json",
+    "claimText": "AMLA will hold a public hearing on the draft Guidelines on Friday 5 February 2027, from 09:30 to 12:30 CET.",
+    "claimType": "regulatory",
+    "verifiedOn": "2026-12-20",
+    "reviewDue": "2027-06-20",
+    "status": "verified",
+    "location": "item amla-draft-guidelines-risk-factors-suspicious-indicators-consultation",
+    "note": "AMLA event page 'Public Hearing on the draft Guidelines on risk factors' (URL dated 2027-02-05) states 'Friday 5 February 2027, 09:30 - 12:30 (CET)', read by the author in round 2; the press release and consultation page give '5 February' without a year. The year uncertainty recorded in round 1 is closed. Source dates are publication dates unless stated; accessed 20 December 2026 between about 20:50 and 21:20 GMT, after the 18:30 GMT cutoff. Independent review PENDING, not promoted. Round 1 independent review (ChatGPT/Codex) required this correction; corrected 20 December 2026.",
+    "source": {
+      "title": "Public Hearing on the draft Guidelines on risk factors",
+      "url": "https://www.amla.europa.eu/events/public-hearing-draft-guidelines-risk-factors-2027-02-05_en",
+      "publisher": "AMLA",
+      "date": "2026-12-18"
+    },
+    "additionalSources": [
+      {
+        "title": "Press Release: AMLA consults on new EU-wide risk factor guidelines",
+        "url": "https://www.amla.europa.eu/press-release-amla-consults-new-eu-wide-risk-factor-guidelines_en",
+        "publisher": "AMLA",
+        "date": "2026-12-18"
+      }
+    ]
+  },
+  {
+    "claimId": "fincrime-week-2026-w51.am.005",
+    "guide": "data/fincrime-week/2026-W51.json",
+    "claimText": "On 15 December 2026 AMLA published its 2026 thematic risk report on ML/TF in the EU crypto-asset sector, which identifies fraud as the most prevalent threat and finds supervisory practices still vary widely across Member States.",
+    "claimType": "regulatory",
+    "verifiedOn": "2026-12-20",
+    "reviewDue": "2027-06-20",
+    "status": "verified",
+    "location": "item amla-draft-guidelines-risk-factors-suspicious-indicators-consultation",
+    "note": "AMLA news listing time tag 2026-12-15T12:00Z and the announcement page. The full report PDF was not read, only AMLA's announcement text. Source dates are publication dates unless stated; accessed 20 December 2026 between about 20:50 and 21:20 GMT, after the 18:30 GMT cutoff. Independent review PENDING, not promoted.",
+    "source": {
+      "title": "AMLA Crypto Report: assessing ML/TF risks in the EU crypto-assets sector",
+      "url": "https://www.amla.europa.eu/amla-crypto-report-assessing-mltf-risks-eu-crypto-assets-sector_en",
+      "publisher": "AMLA",
+      "date": "2026-12-15"
+    }
+  },
+  {
+    "claimId": "fincrime-week-2026-w51.fin.010",
+    "guide": "data/fincrime-week/2026-W51.json",
+    "claimText": "The executive summary percentages (fraud 83 percent of identity-related volume and 66 percent of value) do not reconcile with the Appendix 3 Table 2 and Table 3 totals for 2025, and the denominator FinCEN used has not been established, so the candidate does not publish them.",
+    "claimType": "process-record",
+    "verifiedOn": "2026-12-20",
+    "reviewDue": "2027-06-20",
+    "status": "verified",
+    "location": "item fincen-identity-related-suspicious-activity-trend-analysis",
+    "note": "Discrepancy record opened by the independent reviewer in round 1 and checked by the author against the PDF text: Table 2 2025 about 2.28 M and about $319 B; Table 3 2025 about 2.04 M and about $243 B; implied 89.5 and 76.2 percent differ from 83 and 66. Category values 243 + 109 + 16.5 give about 65.9 percent for value, which matches 66, but the reconciliation of volume and the basis of the denominator are unconfirmed by FinCEN. Open question for FinCEN or any reviewer with the underlying data. Source dates are publication dates unless stated; accessed 20 December 2026 between about 20:50 and 21:20 GMT, after the 18:30 GMT cutoff. Independent review PENDING, not promoted.",
+    "source": {
+      "title": "Financial Trend Analysis: Identity-Related Suspicious Activity Trends in Bank Secrecy Act Data between 2019 and 2025: Fraud Dominates Threat Landscape",
+      "url": "https://www.fincen.gov/sites/default/files/100/FTA-Fraud-Dominates-Threat-Landscape.pdf",
+      "publisher": "FinCEN",
+      "date": "2026-12-18"
+    }
+  },
+  {
+    "claimId": "fincrime-week-2026-w51.eu.011",
+    "guide": "data/fincrime-week/2026-W51.json",
+    "claimText": "In round 1 the independent reviewer reported that the Council press release of 17 December 2026 and its sanctions timeline state that EU economic sanctions are extended by 36 months to December 2029, report 163 additional listings and describe the first activation of the crypto anti-circumvention measure against Kyrgyzstan; the author has not read either page.",
+    "claimType": "process-record",
+    "verifiedOn": "2026-12-20",
+    "reviewDue": "2027-06-20",
+    "status": "verified",
+    "location": "item eu-22nd-russia-sanctions-package-kyrgyzstan-crypto-ban",
+    "note": "Reviewer retrieval recorded from the round 1 review text; not independently confirmed by the author, whose access was blocked. Treat as pending confirmation by a person with access. Source dates are publication dates unless stated; accessed 20 December 2026 between about 20:50 and 21:20 GMT, after the 18:30 GMT cutoff. Independent review PENDING, not promoted.",
+    "source": {
+      "title": "Council of the EU press release, 22nd package of sanctions",
+      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/17/22nd-package-of-sanctions-eu-extends-sanctions-for-three-more-years-and-cuts-off-russia-s-financial-networks-revenue-streams-and-access-to-the-eu/",
+      "publisher": "Council of the EU",
+      "date": "2026-12-17"
+    },
+    "additionalSources": [
+      {
+        "title": "Council timeline of sanctions against Russia",
+        "url": "https://www.consilium.europa.eu/en/policies/sanctions-against-russia/timeline-sanctions-against-russia/",
+        "publisher": "Council of the EU",
+        "date": "2026-12-17"
+      }
+    ]
+  },
+  {
+    "claimId": "fincrime-week-2026-w51.sfo.005",
+    "guide": "data/fincrime-week/2026-W51.json",
+    "claimText": "Evri said on 16 December 2026 that it takes the matter extremely seriously and is co-operating with the Serious Fraud Office in relation to its enquiries, and that it cannot comment further on an ongoing matter.",
+    "claimType": "enforcement",
+    "verifiedOn": "2026-12-20",
+    "reviewDue": "2027-06-20",
+    "status": "verified",
+    "location": "item sfo-evri-investigation-failure-to-prevent-fraud",
+    "note": "Evri press page 'Our response to the SFO investigation', dated Dec 16, 2026, read by the author in round 2 (curl, HTTP 200). First retrieved by the independent reviewer in round 1. Source dates are publication dates unless stated; accessed 20 December 2026 between about 20:50 and 21:20 GMT, after the 18:30 GMT cutoff. Independent review PENDING, not promoted.",
+    "source": {
+      "title": "Our response to the SFO investigation",
+      "url": "https://www.evri.com/press/our-response-to-the-sfo-investigation",
+      "publisher": "Evri",
+      "date": "2026-12-16"
+    }
+  },
+  {
+    "claimId": "fincrime-week-2026-w51.sfo.006",
+    "guide": "data/fincrime-week/2026-W51.json",
+    "claimText": "Section 199 of the Economic Crime and Corporate Transparency Act 2023 makes a relevant body that is a large organisation guilty of an offence if an associated person (an employee, agent or subsidiary undertaking, or a person who otherwise performs services for or on behalf of the body) commits a fraud offence intending to benefit, directly or indirectly, the body or a person to whom the associate provides services on its behalf, and gives the body a defence if it proves it had such prevention procedures in place as it was reasonable to expect or that it was not reasonable to expect any.",
+    "claimType": "regulatory",
+    "verifiedOn": "2026-12-20",
+    "reviewDue": "2027-06-20",
+    "status": "verified",
+    "location": "item sfo-evri-investigation-failure-to-prevent-fraud",
+    "note": "legislation.gov.uk section 199, latest available revised version, read by the author in round 2: subsections (1), (3), (4), (5), (7) (and (2) for subsidiaries of a parent). Subsection (3) removes liability under (1)(b) where the body itself was or was meant to be the victim. Large organisation tests are in sections 201 and 202 and were not read. First pointed out by the independent reviewer in round 1. Source dates are publication dates unless stated; accessed 20 December 2026 between about 20:50 and 21:20 GMT, after the 18:30 GMT cutoff. Independent review PENDING, not promoted.",
+    "source": {
+      "title": "Economic Crime and Corporate Transparency Act 2023, section 199",
+      "url": "https://www.legislation.gov.uk/ukpga/2023/56/section/199",
+      "publisher": "UK Parliament (legislation.gov.uk)",
+      "date": "2023-10-26"
+    }
   }
 ]
