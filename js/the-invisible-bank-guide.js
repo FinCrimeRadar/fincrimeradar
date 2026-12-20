@@ -40,6 +40,10 @@
       var open = mobileNav.classList.toggle('open');
       menuButton.setAttribute('aria-expanded', String(open));
     });
+    // The shared site chrome can also close the menu (outside tap), so keep aria-expanded in step with the class.
+    new MutationObserver(function () {
+      menuButton.setAttribute('aria-expanded', String(mobileNav.classList.contains('open')));
+    }).observe(mobileNav, { attributes: true, attributeFilter: ['class'] });
   }
 
   // Each decision form owns one option-analysis set. The counterfactual sits inside the Scenario B
@@ -59,6 +63,8 @@
     });
     var set = analysisSet(form);
     if (set) {
+      // Changing the choice withdraws the verdict and the analyses until the decision is recorded again.
+      set.removeAttribute('data-revealed');
       set.querySelectorAll('.ib-optfb').forEach(function (block) {
         block.removeAttribute('data-selected');
       });

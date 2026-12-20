@@ -136,6 +136,7 @@ def check_reveal_and_change(cdp: CDP) -> None:
           focusOk: Boolean(target) && focused === target.id && link.getAttribute('href') === '#' + target.id};
         radios.find(r => r !== pick).checked = true; form.dispatchEvent(new Event('change', {bubbles: true}));
         const fb = form.querySelector('.ib-feedback');
+        result.hiddenAgain = getComputedStyle(set).display === 'none';
         result.cleared = [fb.textContent, fb.getAttribute('data-state'), form.querySelectorAll('.ib-option[data-selected]').length, set.querySelectorAll('.ib-optfb[data-selected]').length];
         out.push(result);
       });
@@ -147,6 +148,7 @@ def check_reveal_and_change(cdp: CDP) -> None:
         require(item["buttonBefore"] != "none", f"{sid} Record button must show with script on")
         require(item["after"] != "none" and item["visible"] == item["blocks"] == 3 and item["marked"] == 1, f"{sid} Record must reveal three analyses and mark one: {item}")
         require(item["focusOk"], f"{sid} feedback link must focus the chosen analysis: {item}")
+        require(item["hiddenAgain"] is True, f"{sid} a change after Record must withdraw the analyses: {item}")
         require(item["cleared"] == ["", None, 0, 0], f"{sid} a change after Record must clear the verdict: {item}")
     print("OK: analyses hidden until Record, revealed with the choice marked, focus link works, change clears the verdict")
 
@@ -378,7 +380,10 @@ def run() -> None:
     server = QuietServer(("127.0.0.1", 0), lambda *args: ProbeHandler(*args, directory=str(ROOT)))
     threading.Thread(target=server.serve_forever, daemon=True).start()
     site_port = server.server_address[1]
-    debug_port = 9443
+    import socket
+    with socket.socket() as probe:
+        probe.bind(("127.0.0.1", 0))
+        debug_port = probe.getsockname()[1]
     profile = Path(tempfile.mkdtemp(prefix="ib-chrome-"))
     downloads = Path(tempfile.mkdtemp(prefix="ib-downloads-"))
     process = subprocess.Popen([
@@ -395,6 +400,7 @@ def run() -> None:
                 time.sleep(0.15)
         else:
             raise RuntimeError("headless Chrome did not start")
+        require(process.poll() is None, "the spawned Chrome exited; refusing to drive a browser this run did not start")
         tab = requests.put(f"http://127.0.0.1:{debug_port}/json/new?about:blank", timeout=5).json()
         cdp = CDP(tab["webSocketDebuggerUrl"])
         for method in ("Page.enable", "Runtime.enable", "Network.enable"):

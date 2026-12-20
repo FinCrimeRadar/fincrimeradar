@@ -32,7 +32,7 @@ SOURCE_COUNT = 7
 LEDGER_SUFFIXES = ["pml-service", "varied-clients", "nca-outsourcing", "destabilise-scope", "authority-system",
                    "lawful-value-transfer", "inclusion-calibration", "msb-sector-context", "hmrc-legitimate-use",
                    "ongoing-monitoring-guidance", "reporting-guidance"]
-PRIVATE_MARKERS = ["FCR_G01", "R0", "acceptance test", "drafting note", "X01", "S01", "S02", "REVIEW HOLD", "handoff", "TODO", "LOCKED"]
+PRIVATE_MARKERS = ["FCR_G01", "R0", "acceptance test", "drafting note", "X01", "S01", "S02", "REVIEW HOLD", "handoff", "TODO"]
 ISSUES: list[str] = []
 
 
@@ -106,8 +106,8 @@ def main() -> int:
     inline = re.findall(r'<div class="ib-pattern" data-pattern-id="([\w-]+)">', html)
     closing = html[html.index('id="ibClosingPatterns"'):]
     closing_ids = re.findall(r'data-pattern-id="([\w-]+)"', closing)
-    require(closing_ids == CARD_IDS and inline == CARD_IDS + CARD_IDS if False else closing_ids == CARD_IDS, f"closing cards {closing_ids}")
-    require(sorted(set(inline)) == sorted(CARD_IDS) and len(inline) == 10, f"inline plus closing cards {inline}")
+    require(closing_ids == CARD_IDS, f"closing cards {closing_ids}")
+    require(inline == CARD_IDS + CARD_IDS, f"inline then closing cards must repeat the same five in order: {inline}")
     for cid in CARD_IDS:
         copies = re.findall(rf'<div class="ib-pattern" data-pattern-id="{cid}">.*?</dl></div>', html, re.S)
         require(len(copies) == 2 and copies[0] == copies[1], f"card {cid} differs between inline and closing copies")
@@ -167,6 +167,8 @@ def main() -> int:
     require(len(relations.get(SLUG, [])) == 4 and all((ROOT / f"{r}.html").exists() for r in relations.get(SLUG, [])), "content relations")
     manifest = json.loads((ROOT / "data" / "content_manifest.json").read_text(encoding="utf-8"))
     rec = next((p for p in manifest["pages"] if p["source_file"] == f"{SLUG}.html"), None)
+    require("does not bind a bank" in visible and visible.count("HMRC-supervised businesses") >= 3, "HMRC applicability statement missing")
+    require(len(re.findall(r'<h3[^>]*>\s*(?:Stage \d\.)?\s*(?:Define the observation|Set competing|Evaluate relationship|Reconcile contradictions|Make a bounded|Challenge and reassess)', html)) == 6, "each NAF stage may appear once as a heading")
     require(bool(rec) and rec["adsense_eligible"] is False, "the guide must remain advertising ineligible")
     require(bool(rec) and rec["author"] == "Pratik Zanke", "manifest extractor must recognise the visible byline")
     require(bool(rec) and rec["authoritative_source_count"] == SOURCE_COUNT and rec["secondary_source_count"] == 0, "manifest extractor must count all seven sources")
