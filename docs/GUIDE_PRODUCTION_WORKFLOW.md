@@ -14,7 +14,7 @@ This workflow applies to new publications using these public formats:
 
 The APP Scam Decision Framework established the first experimental workflow. Experiment 01 took approximately two days from concept to verified production. That was acceptable for the first format experiment, but it is too slow for the normal publishing cadence.
 
-The normal target is approximately 2.5 to 4 hours of active workflow, subject to legal, regulatory and research complexity.
+The historical normal target is approximately 2.5 to 4 hours of active workflow, subject to legal, regulatory and research complexity. Flagship guides now also carry the mandatory Visual Intelligence Standard in `GUIDE_STANDARD.md`; plan and measure their visual production separately rather than compressing research, accessibility or independent review to meet the historical target.
 
 ## 2. Core responsibility split
 
@@ -27,6 +27,9 @@ GPT or Codex owns:
 - Regulatory interpretation
 - Differentiation thesis
 - Product design and editorial formulation
+- Flagship visual direction, seven-deliverable asset brief and reader-facing purpose for each visual
+- Original AI-generated hero and contextual artwork production or coordination, using the approved visual brief rather than decorating after implementation
+- Evidence status, captions, accessible equivalents, and provenance for the visual package
 - Information architecture
 - Scenario and interaction design
 - Acceptance criteria and test specification
@@ -48,6 +51,8 @@ Claude Code owns:
 - Sitemap and content relations
 - Verification ledger integration
 - Social assets
+- Integration of the approved visual assets and deterministic snapshots/diagrams, optimisation, responsive delivery and the internal visual asset record
+- Visual content, file size, accessibility and privacy checks; report missing or unapproved assets rather than silently substituting placeholders
 - Automated tests
 - Targeted deterministic checks during each atomic task, and full integration regression once implementation is complete
 - Browser, accessibility and responsive checks
@@ -72,6 +77,7 @@ A fresh GPT or Codex context owns one independent adversarial release review cov
 - Verification ledger precision
 - Diff scope
 - Public terminology and internal terminology leakage
+- Flagship Visual Intelligence Standard coverage, factual accuracy and uncertainty of claim-bearing visuals, generated/fictional disclosure, asset provenance, privacy/rights, accessible equivalents and visual performance
 
 ### Claude Code remediation
 
@@ -83,11 +89,11 @@ This sequence is proven by Experiments 01 to 03, most fully by Experiments 02 an
 
 ### 01. Select
 
-Choose the topic and public format.
+Choose the topic and public format. Record whether it is a flagship; every guide in the approved ten-guide 2027 programme and subsequent new flagship guides must meet the Visual Intelligence Standard. Select the reader-facing visual approach without changing the public format, site theme, or rendering treatment.
 
 ### 02. Research
 
-Refresh primary sources and verify them directly before drafting any claim.
+Refresh primary sources and verify them directly before drafting any claim. Identify which proposed visual assertions require source-pack and ledger coverage. Determine whether any actual primary-source capture is lawful, useful and appropriate; otherwise use clearly labelled fictional or deterministic examples. Do not obtain private or customer data for AI image generation.
 
 ### 03. Establish originality thesis
 
@@ -95,15 +101,15 @@ Identify the original FinCrimeRadar angle and confirm it clears the Guide Qualit
 
 ### 04. Lock analytical model
 
-Fix the analytical model, scenarios, interaction pattern and information architecture before drafting. Reopening the model after drafting begins is a specification failure, not a normal editing step.
+Fix the analytical model, scenarios, interaction pattern and information architecture before drafting. For flagships, lock the seven-role visual brief alongside the analytical model: hero, two contextual illustrations, two investigation snapshots, one analytical framework diagram and one existing social card. For each, identify the reader question, intended placement, origin, evidence state, accessibility treatment, draft caption and any source/data dependency. Reopening the model after drafting begins is a specification failure, not a normal editing step.
 
 ### 05. Draft
 
-Complete the substantive editorial draft before repository implementation begins.
+Complete the substantive editorial draft before repository implementation begins. Generate the original AI editorial artwork against the locked brief and prepare the fictional case data or verified source-capture specification. Design snapshots and diagrams from the final evidence and analytical model, not from invented AI text. Record provenance and approval in the internal visual asset record; review for artefacts, inaccurate cues, unintended personal data and misleading depictions. Do not pass unapproved artwork or unresolved exceptions to implementation as if complete.
 
 ### 06. Create Requirement Coverage Matrix
 
-Produce one Claude Code implementation contract listing every requirement the publication must satisfy. This is the "one complete implementation contract" referenced in section 2.
+Produce one Claude Code implementation contract listing every requirement the publication must satisfy. This is the "one complete implementation contract" referenced in section 2. For a flagship, enumerate the seven visual deliverables as traceable requirements, specify asset paths or components, evidence and claim checks, captions, alt text or textual equivalents, performance budgets, responsive behaviour, social-card reuse and acceptance tests. Attach approved generated artwork or its accessible handoff location; record any explicitly approved equivalent or exception. Do not invent a new asset pipeline or public manifest simply to satisfy this requirement.
 
 ### 07. Divide into atomic tasks
 
@@ -115,11 +121,11 @@ Assign every requirement in the Requirement Coverage Matrix to exactly one task.
 
 ### 09. Implement sequentially
 
-Implement the atomic tasks in order, one at a time.
+Implement the atomic tasks in order, one at a time. Integrate the approved visual package using existing asset and component conventions. Create the precise snapshot/diagram content from verified or fictional data, apply captions/labels and textual alternatives, optimise static assets and reserve dimensions. Update the internal visual asset record with final paths, dimensions, sizes and origin. No temporary imagery, fabricated official records or unresolved visual placeholders may remain at release.
 
 ### 10. Run targeted checks per task
 
-Run targeted, deterministic checks during each individual task: the smallest checks that actually prove that task's requirements. See the regression discipline lesson in section 5.
+Run targeted, deterministic checks during each individual task: the smallest checks that actually prove that task's requirements. For visual tasks, verify role coverage, final asset references, file format/size/dimensions, labels, alt text, accessible equivalents and the correctness of each claim-bearing visual. Inspect actual image output and relevant responsive layouts, including the hero, rather than inferring success from file existence. See the regression discipline lesson in section 5.
 
 ### 11. Run full integration regression
 
@@ -127,7 +133,7 @@ Once implementation is complete, run the full regression suite: this publication
 
 ### 12. Independent adversarial release review
 
-A fresh GPT or Codex context performs one independent adversarial release review.
+A fresh GPT or Codex context performs one independent adversarial release review. For a flagship, the reviewer must inspect the actual rendered visual package and the final visual asset record, not just the brief or image filenames. Flag unsupported or misleading depictions, inaccurate data or relationships, missing labels or provenance, unreadable visuals, accessibility/performance defects and unapproved missing deliverables. Review material legal or regulatory propositions in visuals under the existing `CLAUDE.md` review gate.
 
 ### 13. Consolidated remediation
 
@@ -135,7 +141,7 @@ Claude Code applies one consolidated remediation pass addressing the review's fi
 
 ### 14. Final release verification
 
-Re-run the full regression suite against the exact revision about to be committed.
+Re-run the full regression suite against the exact revision about to be committed. Confirm the final visual package is complete and synchronised with all remediated claims and scenarios, every asset resolves, no placeholder or sensitive data remains, and all relevant visual quality gates in section 8 pass. A missing required or unapproved visual, fabricated or misleading evidence, unresolved claim defect, or material accessibility/performance regression blocks release.
 
 ### 15. Commit and release
 
@@ -143,7 +149,7 @@ Inspect the diff, commit, and push according to the repository's current workflo
 
 ### 16. Verify production
 
-Verify the production URL, metadata, sources, mobile rendering, consent behaviour and discovery against the live site, not just the local working tree.
+Verify the production URL, metadata, sources, mobile rendering, consent behaviour and discovery against the live site, not just the local working tree. Check the deployed hero, contextual illustrations, snapshots, framework diagram and Open Graph/social card for correct URLs, loading, appearance and parity with the approved revision. Confirm mobile readability and no layout instability. Inspect the actual served content and image availability, not HTTP status alone; record any unverified live check as outstanding before claiming release closure.
 
 ## 4. Target production time
 
@@ -154,7 +160,7 @@ Verify the production URL, metadata, sources, mobile rendering, consent behaviou
 | Independent adversarial review | 20 to 45 minutes |
 | Remediation and release | 20 to 45 minutes |
 
-Normal target: approximately 2.5 to 4 hours of active workflow.
+Historical baseline: approximately 2.5 to 4 hours of active workflow before mandatory flagship visuals. Include a separate visual production and validation estimate at selection, track actual time on the first guides under the new standard, and revisit the baseline using measured results. Do not sacrifice verification or ship placeholders to hit the target.
 
 Longer cycles are acceptable for:
 
@@ -268,6 +274,12 @@ Every release should apply the relevant recurring checks:
 - Knowledge Hub discovery
 - Public guide count consistency
 - Social asset validity
+- Flagship visual package coverage against `GUIDE_STANDARD.md` and the internal visual asset record, with any exceptions explicitly approved
+- Visual claim, data, uncertainty, source-version and final-content reconciliation
+- Visible AI-generated and fictional/illustrative disclosures where required, lawful attribution of real captures, and no unintended personal data, misleading official artefacts or placeholders
+- Informative alt text, accessible textual equivalents, legibility at 200 percent zoom and required device widths, colour-independent meaning and no image-dependent material reasoning
+- Local asset paths, responsive image delivery, compression/zoom quality, actual dimensions, size budgets, layout stability, loading and no unnecessary external dependencies
+- Deployed visual asset and social card parity with the approved publication, including actual rendered appearance
 - Internal terminology leakage
 - Consent-gated telemetry
 - No sensitive telemetry
