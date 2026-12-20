@@ -28,10 +28,10 @@ IMAGES = {
     "the-invisible-bank-partial-view": (83656, 32246),
     "the-invisible-bank-family-context": (125872, 54220),
 }
-SOURCE_COUNT = 7
+SOURCE_COUNT = 8
 LEDGER_SUFFIXES = ["pml-service", "varied-clients", "nca-outsourcing", "destabilise-scope", "authority-system",
                    "lawful-value-transfer", "inclusion-calibration", "msb-sector-context", "hmrc-legitimate-use",
-                   "ongoing-monitoring-guidance", "reporting-guidance"]
+                   "ongoing-monitoring-guidance", "reporting-guidance", "hmrc-guidance-scope"]
 PRIVATE_MARKERS = ["FCR_G01", "R0", "acceptance test", "drafting note", "X01", "S01", "S02", "REVIEW HOLD", "handoff", "TODO"]
 ISSUES: list[str] = []
 
@@ -167,7 +167,7 @@ def main() -> int:
     require(len(relations.get(SLUG, [])) == 4 and all((ROOT / f"{r}.html").exists() for r in relations.get(SLUG, [])), "content relations")
     manifest = json.loads((ROOT / "data" / "content_manifest.json").read_text(encoding="utf-8"))
     rec = next((p for p in manifest["pages"] if p["source_file"] == f"{SLUG}.html"), None)
-    require("does not bind a bank" in visible and visible.count("HMRC-supervised businesses") >= 3, "HMRC applicability statement missing")
+    require(visible.count("sectors HMRC supervises") >= 3 and "govern a bank's actions" in visible and "FCA" not in visible, "HMRC applicability statement must cite source 8 and make no standalone supervision assertion")
     require(len(re.findall(r'<h3[^>]*>\s*(?:Stage \d\.)?\s*(?:Define the observation|Set competing|Evaluate relationship|Reconcile contradictions|Make a bounded|Challenge and reassess)', html)) == 6, "each NAF stage may appear once as a heading")
     require(bool(rec) and rec["adsense_eligible"] is False, "the guide must remain advertising ineligible")
     require(bool(rec) and rec["author"] == "Pratik Zanke", "manifest extractor must recognise the visible byline")
