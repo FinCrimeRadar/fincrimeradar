@@ -14169,7 +14169,7 @@
     "claimId": "the-invisible-bank-guide.nca-outsourcing.001",
     "guide": "the-invisible-bank-guide",
     "claimText": "The NCA states that many organised crime groups outsource the money laundering part of their operating model to dedicated networks.",
-    "claimType": "statistic",
+    "claimType": "regulatory",
     "verifiedOn": "2026-12-20",
     "reviewDue": "2027-06-20",
     "status": "verified",

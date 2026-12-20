@@ -48,7 +48,7 @@ def main() -> int:
     visible = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", text))
 
     # Punctuation and internal labels
-    require(not re.search("[–—]", html + js), "en or em dash present")
+    require(not re.search("[\\u2013\\u2014]", html + js), "en or em dash present")
     for marker in PRIVATE_MARKERS:
         if marker in ("R0", "S01", "S02", "X01"):
             require(not re.search(rf"\b{marker}\d*\b", visible), f"internal label {marker} on the public page")
@@ -167,11 +167,13 @@ def main() -> int:
     require(len(relations.get(SLUG, [])) == 4 and all((ROOT / f"{r}.html").exists() for r in relations.get(SLUG, [])), "content relations")
     manifest = json.loads((ROOT / "data" / "content_manifest.json").read_text(encoding="utf-8"))
     rec = next((p for p in manifest["pages"] if p["source_file"] == f"{SLUG}.html"), None)
-    require(visible.count("sectors HMRC supervises") >= 3 and "govern a bank's actions" in visible and "FCA" not in visible, "HMRC applicability statement must cite source 8 and make no standalone supervision assertion")
+    require(visible.count("sectors HMRC supervises") >= 3 and "govern" in visible, "HMRC applicability statement must be present and cite source 8")
+    require("FCA" not in visible, "no standalone statement about who supervises banks")
+    require("is not indicative" not in visible and "for its duration" not in visible, "wording must match the ledger claims for FATF paragraphs 201 to 203 and HMRC monitoring")
     require(len(re.findall(r'<h3[^>]*>\s*(?:Stage \d\.)?\s*(?:Define the observation|Set competing|Evaluate relationship|Reconcile contradictions|Make a bounded|Challenge and reassess)', html)) == 6, "each NAF stage may appear once as a heading")
     require(bool(rec) and rec["adsense_eligible"] is False, "the guide must remain advertising ineligible")
     require(bool(rec) and rec["author"] == "Pratik Zanke", "manifest extractor must recognise the visible byline")
-    require(bool(rec) and rec["authoritative_source_count"] == SOURCE_COUNT and rec["secondary_source_count"] == 0, "manifest extractor must count all seven sources")
+    require(bool(rec) and rec["authoritative_source_count"] == SOURCE_COUNT and rec["secondary_source_count"] == 0, "manifest extractor must count all eight sources")
     require(not re.search(r"<h[23][^>]*>\s*Sources?\b", html[:html.index('id="sources"')]), "no heading before the Sources section may read as Sources")
     require(not re.search(r"adsbygoogle|googlesyndication|ca-pub", html + js), "no advertising code on this guide")
 

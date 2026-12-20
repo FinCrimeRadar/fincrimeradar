@@ -2446,7 +2446,7 @@
       "editorial_review_status": "in_review",
       "regulatory_review_status": "in_review",
       "date_reviewed": "2026-12-20",
-      "review_evidence": "PR 54. External AI-assisted manual adversarial review (ChatGPT/Codex) of commit 05474ff, verdict PASS subject to release governance, 20 December 2026. No human approval recorded yet.",
+      "review_evidence": "PR 54. External AI-assisted manual adversarial review (ChatGPT/Codex) of commit 05474ff, verdict PASS subject to release governance, 20 December 2026. Later changes are NOT covered by that PASS: the AMLG1100 scope source and HMRC applicability wording (a4e739a) and the follow-up wording fixes. A fresh external review of the final PR head is required. No human approval recorded. Merging this record publishes the page, so merge only on founder approval.",
       "approved_by": null,
       "regulatory_blockers": []
     },
