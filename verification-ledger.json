@@ -14123,5 +14123,230 @@
       "publisher": "UK Parliament (legislation.gov.uk)",
       "date": "2023-10-26"
     }
+  },
+  {
+    "claimId": "the-invisible-bank-guide.pml-service.001",
+    "guide": "the-invisible-bank-guide",
+    "claimText": "FATF describes professional money launderers as individuals, organisations or networks who, for a fee, help criminals launder the proceeds of crime.",
+    "claimType": "definition",
+    "verifiedOn": "2026-12-20",
+    "reviewDue": "2027-06-20",
+    "status": "verified",
+    "location": "section pml; source [1]",
+    "note": "Read by the author on 20 December 2026 at the publication page. Quoted wording on the FATF 2018 publication page (Paris, 26 July 2018). Wording kept close to the source: 'for a fee, help criminals launder'.",
+    "source": {
+      "title": "FATF, Professional Money Laundering",
+      "url": "https://www.fatf-gafi.org/en/publications/Methodsandtrends/Professional-money-laundering.html",
+      "publisher": "FATF",
+      "date": "2018-07-26"
+    }
+  },
+  {
+    "claimId": "the-invisible-bank-guide.varied-clients.001",
+    "guide": "the-invisible-bank-guide",
+    "claimText": "FATF explains that professional money launderers may serve varied criminal clients and may operate legitimate businesses or serve legitimate customers.",
+    "claimType": "regulatory",
+    "verifiedOn": "2026-12-20",
+    "reviewDue": "2027-06-20",
+    "status": "verified",
+    "location": "section pml; source [1]",
+    "note": "Read on 20 December 2026 by an external AI-assisted review (ChatGPT/Codex), which retrieved the report PDF and confirmed the pinpoint. This is not an independent human review. Not read directly by the author, whose scripted fetch of the PDF returned HTTP 403. Pinpoints: Executive Summary (printed page 6) and Section II, Key Characteristics (printed pages 10 and 11). They support the proposition that professional money launderers may serve different criminal clients, serve legitimate clients and also take part in legitimate businesses.",
+    "source": {
+      "title": "FATF, Professional Money Laundering (report PDF), Executive Summary p.6 and Section II Key Characteristics pp.10 to 11",
+      "url": "https://www.fatf-gafi.org/content/dam/fatf-gafi/reports/Professional-Money-Laundering.pdf.coredownload.pdf",
+      "publisher": "FATF",
+      "date": "2018-07-26"
+    },
+    "additionalSources": [
+      {
+        "title": "FATF, Professional Money Laundering (publication page)",
+        "url": "https://www.fatf-gafi.org/en/publications/Methodsandtrends/Professional-money-laundering.html",
+        "publisher": "FATF"
+      }
+    ]
+  },
+  {
+    "claimId": "the-invisible-bank-guide.nca-outsourcing.001",
+    "guide": "the-invisible-bank-guide",
+    "claimText": "The NCA states that many organised crime groups outsource the money laundering part of their operating model to dedicated networks.",
+    "claimType": "regulatory",
+    "verifiedOn": "2026-12-20",
+    "reviewDue": "2027-06-20",
+    "status": "verified",
+    "location": "section pml; source [3]",
+    "note": "source.date is the read date because the page carries no single publication date. Read by the author on 20 December 2026 at the NCA page. Source says 'Many organised crime groups outsource the money laundering aspect of their operating model to dedicated networks that generate profits from providing these services'. The word 'many' is retained in the guide. No quantity is claimed.",
+    "source": {
+      "title": "National Strategic Assessment 2026: Serious and Organised Crime Finance",
+      "url": "https://www.nationalcrimeagency.gov.uk/nsa-domains-2026/nsa-soc-finance-2026",
+      "publisher": "National Crime Agency",
+      "date": "2026-12-20"
+    }
+  },
+  {
+    "claimId": "the-invisible-bank-guide.destabilise-scope.001",
+    "guide": "the-invisible-bank-guide",
+    "claimText": "The NCA describes Operation DESTABILISE as an investigation into professional money laundering networks affecting the UK that serve a variety of serious organised crime groups.",
+    "claimType": "enforcement",
+    "verifiedOn": "2026-12-20",
+    "reviewDue": "2027-06-20",
+    "status": "verified",
+    "location": "section pml; source [3]",
+    "note": "source.date is the read date because the page carries no single publication date. Read on 20 December 2026. Source text describes an NCA-led investigation since 2022 targeting Russian-speaking professional money laundering networks affecting the UK that service a variety of SOC groups and upstream threat actors, with arrest and seizure figures. The guide deliberately uses attribution and broad scope only: no dates, arrest or seizure figures, nor any language or community characteristic, and it does not describe any finding about an ordinary customer.",
+    "source": {
+      "title": "National Strategic Assessment 2026: Serious and Organised Crime Finance",
+      "url": "https://www.nationalcrimeagency.gov.uk/nsa-domains-2026/nsa-soc-finance-2026",
+      "publisher": "National Crime Agency",
+      "date": "2026-12-20"
+    }
+  },
+  {
+    "claimId": "the-invisible-bank-guide.authority-system.001",
+    "guide": "the-invisible-bank-guide",
+    "claimText": "FATF's September 2026 report describes broader system-wide disruption as good practice in the responses of competent authorities to professional money laundering and underground banking (paragraphs 158 to 160).",
+    "claimType": "regulatory",
+    "verifiedOn": "2026-12-20",
+    "reviewDue": "2027-06-20",
+    "status": "verified",
+    "location": "section pml, scenario A and quiz Q2; source [2]",
+    "note": "Read on 20 December 2026 by an external AI-assisted review (ChatGPT/Codex), which retrieved the report PDF and confirmed the pinpoint. This is not an independent human review. Not read directly by the author, whose scripted fetch of the PDF returned HTTP 403. Pinpoint: paragraphs 158 to 160, printed page 48. The good practice is addressed to competent authorities. The guide keeps that distinct from FinCrimeRadar's own institutional investigation model and does not present it as a requirement on a private institution.",
+    "source": {
+      "title": "FATF, Investigating Professional Money Laundering, Underground Banking, and the Use of Hawala and Other Similar Service Providers (report PDF), paragraphs 158 to 160, p.48",
+      "url": "https://www.fatf-gafi.org/content/dam/fatf-gafi/reports/pml-underground-banking-hawala-fatf-report-2026.pdf.coredownload.pdf",
+      "publisher": "FATF",
+      "date": "2026-09-03"
+    },
+    "additionalSources": [
+      {
+        "title": "FATF, September 2026 report (publication page)",
+        "url": "https://www.fatf-gafi.org/en/publications/Methodsandtrends/pml-underground-banking-hawala-hossps.html",
+        "publisher": "FATF"
+      }
+    ]
+  },
+  {
+    "claimId": "the-invisible-bank-guide.lawful-value-transfer.001",
+    "guide": "the-invisible-bank-guide",
+    "claimText": "FATF's publication page says hawala and similar service providers may serve legitimate remittance and value-transfer needs, and may also be exploited by criminal actors.",
+    "claimType": "regulatory",
+    "verifiedOn": "2026-12-20",
+    "reviewDue": "2027-06-20",
+    "status": "verified",
+    "location": "sections inclusion, scenario B, FAQ; source [2]",
+    "note": "Read by the author on 20 December 2026 at the publication page. Abstract wording on the FATF September 2026 publication page.",
+    "source": {
+      "title": "FATF, Investigating Professional Money Laundering, Underground Banking, and the Use of Hawala and Other Similar Service Providers",
+      "url": "https://www.fatf-gafi.org/en/publications/Methodsandtrends/pml-underground-banking-hawala-hossps.html",
+      "publisher": "FATF",
+      "date": "2026-09-03"
+    }
+  },
+  {
+    "claimId": "the-invisible-bank-guide.inclusion-calibration.001",
+    "guide": "the-invisible-bank-guide",
+    "claimText": "FATF's 2026 report says use of such a system alone does not establish money laundering or terrorist financing, and that organised criminal exploitation is to be distinguished from legitimate financial needs (paragraphs 201 to 203).",
+    "claimType": "regulatory",
+    "verifiedOn": "2026-12-20",
+    "reviewDue": "2027-06-20",
+    "status": "verified",
+    "location": "section inclusion; source [2]",
+    "note": "Read on 20 December 2026 by an external AI-assisted review (ChatGPT/Codex), which retrieved the report PDF and confirmed the pinpoint. This is not an independent human review. Not read directly by the author, whose scripted fetch of the PDF returned HTTP 403. Pinpoint: paragraphs 201 to 203, printed page 63.",
+    "source": {
+      "title": "FATF, Investigating Professional Money Laundering, Underground Banking, and the Use of Hawala and Other Similar Service Providers (report PDF), paragraphs 201 to 203, p.63",
+      "url": "https://www.fatf-gafi.org/content/dam/fatf-gafi/reports/pml-underground-banking-hawala-fatf-report-2026.pdf.coredownload.pdf",
+      "publisher": "FATF",
+      "date": "2026-09-03"
+    },
+    "additionalSources": [
+      {
+        "title": "FATF, September 2026 report (publication page)",
+        "url": "https://www.fatf-gafi.org/en/publications/Methodsandtrends/pml-underground-banking-hawala-hossps.html",
+        "publisher": "FATF"
+      }
+    ]
+  },
+  {
+    "claimId": "the-invisible-bank-guide.msb-sector-context.001",
+    "guide": "the-invisible-bank-guide",
+    "claimText": "The UK 2025 national risk assessment recognises the financial access role of money service businesses (paragraph 5.109) while assessing the sector's overall money laundering risk as high (paragraph 5.111).",
+    "claimType": "regulatory",
+    "verifiedOn": "2026-12-20",
+    "reviewDue": "2027-06-20",
+    "status": "verified",
+    "location": "section inclusion; source [4]",
+    "note": "PDF read on 20 December 2026 (163 pages). Paragraph 5.109: money service businesses play an important role in providing services to communities and people unable or choosing not to access mainstream services. Paragraph 5.111: overall risk within the sector remains high. Printed page 95. gov.uk publication date 17 July 2025 confirmed. Paragraph 5.111 concerns the sector's money laundering risk (external AI-assisted review clarification, 20 December 2026).",
+    "source": {
+      "title": "National Risk Assessment of Money Laundering and Terrorist Financing 2025, Money Service Businesses, paragraphs 5.109 and 5.111",
+      "url": "https://www.gov.uk/government/publications/national-risk-assessment-of-money-laundering-and-terrorist-financing-2025",
+      "publisher": "HM Treasury",
+      "date": "2025-07-17"
+    }
+  },
+  {
+    "claimId": "the-invisible-bank-guide.hmrc-legitimate-use.001",
+    "guide": "the-invisible-bank-guide",
+    "claimText": "HMRC's money service business guidance says informal value transfer systems are often used for legitimate purposes but present heightened money laundering and terrorist financing risks.",
+    "claimType": "regulatory",
+    "verifiedOn": "2026-12-20",
+    "reviewDue": "2027-06-20",
+    "status": "verified",
+    "location": "sections inclusion, FAQ; source [5]",
+    "note": "Read on 20 December 2026, section 1.1 of AMLG2400. The same page also states that a business offering such services by way of business in the UK must register. That perimeter statement is deliberately not used in the guide. Discrepancy recorded: the research pack gave a manual update date of 13 October 2026, whereas the page metadata read on 20 December 2026 shows 2026-09-30. The guide therefore cites the read date only and gives no update date.",
+    "source": {
+      "title": "HMRC, AMLG2400 Money Service Business Guidance, section 1.1",
+      "url": "https://www.gov.uk/hmrc-internal-manuals/anti-money-laundering-guidance-for-supervised-businesses/amlg2400",
+      "publisher": "HMRC",
+      "date": "2026-09-30"
+    }
+  },
+  {
+    "claimId": "the-invisible-bank-guide.ongoing-monitoring-guidance.001",
+    "guide": "the-invisible-bank-guide",
+    "claimText": "HMRC guidance tells supervised businesses they must continue to monitor transactions for consistency with their knowledge of the customer and risk profile, and advises them to take action where transactions appear unusual or inconsistent with expected activity, or where there are doubts about information previously obtained.",
+    "claimType": "regulatory",
+    "verifiedOn": "2026-12-20",
+    "reviewDue": "2027-06-20",
+    "status": "verified",
+    "location": "sections guardrail, scenarios, counterfactual, quiz Q3; source [6]",
+    "note": "source.date is the read date because the page carries no single publication date. Read in full on 20 December 2026, AMLG11411 section 14.11. This is guidance for all supervised sectors, not a statement of statutory conditions. The guide uses it for the continuing monitoring duty and action on doubts only. Modal precision (external AI-assisted review, 20 December 2026): the source states the monitoring requirement as 'must continue to monitor'; the action triggers are advice ('take action where'), and the guide words them that way. Applicability (final review, 20 December 2026): this is HMRC guidance written for the sectors HMRC supervises; scope evidence is the-invisible-bank-guide.hmrc-guidance-scope.001 (AMLG1100 section 1.1, Source 8). The guide uses it as an analogue for bank scenarios and states that applicable law, supervisory guidance and institutional procedures govern a bank's actions. It makes no standalone assertion about who supervises banks.",
+    "source": {
+      "title": "HMRC, AMLG11411 Ongoing monitoring of business relationships, section 14.11",
+      "url": "https://www.gov.uk/hmrc-internal-manuals/anti-money-laundering-guidance-for-supervised-businesses/amlg11411",
+      "publisher": "HMRC",
+      "date": "2026-12-20"
+    }
+  },
+  {
+    "claimId": "the-invisible-bank-guide.reporting-guidance.001",
+    "guide": "the-invisible-bank-guide",
+    "claimText": "HMRC guidance describes the disclosure obligations, nominated officer assessment and the low suspicion threshold, and says you do not have to have evidence that money laundering is taking place in order to have a suspicion.",
+    "claimType": "regulatory",
+    "verifiedOn": "2026-12-20",
+    "reviewDue": "2027-06-20",
+    "status": "verified",
+    "location": "sections guardrail, FAQ, quiz Q6; source [7]",
+    "note": "source.date is the read date because the page carries no single publication date. Read on 20 December 2026, AMLG11100 section 11. Source says 'You do not have to have evidence that money laundering or terrorist financing is taking place to have suspicion or have knowledge of the underlying criminality' and that the threshold for suspicion is very low but must be based on facts or context. The guide does not state the full conditions or exceptions of the Proceeds of Crime Act 2002 sections 330 and 331 (read on legislation.gov.uk on 20 December 2026: the offences turn on several conditions, a required disclosure, a reasonable excuse defence and other provisions) and adds no statutory claim. Clarification (external AI-assisted review, 20 December 2026): the separation of network attribution from the reporting and control process is FinCrimeRadar's analytical application, not an HMRC statement about investigating networks. Applicability (final review, 20 December 2026): this is HMRC guidance written for the sectors HMRC supervises; scope evidence is the-invisible-bank-guide.hmrc-guidance-scope.001 (AMLG1100 section 1.1, Source 8). The guide uses it as an analogue for bank scenarios and states that applicable law, supervisory guidance and institutional procedures govern a bank's actions. It makes no standalone assertion about who supervises banks.",
+    "source": {
+      "title": "HMRC, AMLG11100 Reporting Suspicious Activity, section 11",
+      "url": "https://www.gov.uk/hmrc-internal-manuals/anti-money-laundering-guidance-for-supervised-businesses/amlg11100",
+      "publisher": "HMRC",
+      "date": "2026-12-20"
+    }
+  },
+  {
+    "claimId": "the-invisible-bank-guide.hmrc-guidance-scope.001",
+    "guide": "the-invisible-bank-guide",
+    "claimText": "HMRC's AMLG1100 says the guidance is for businesses in the nine sectors it lists that are supervised by HMRC, and that businesses supervised by another body should follow that supervisor's guidance.",
+    "claimType": "regulatory",
+    "verifiedOn": "2026-12-20",
+    "reviewDue": "2027-06-20",
+    "status": "verified",
+    "location": "sections guardrail, option analyses, answer notes, limits; source [8]",
+    "note": "Read by the author on 20 December 2026 (HTTP 200). Section 1.1 'Who is this Guidance for?' states the guidance is for businesses in the nine listed sectors supervised by HMRC. The introduction says businesses registered with, but not supervised by, HMRC should follow the AML guidance issued by their supervisor as well as this guidance. Used only to scope the HMRC passages in the guide. Not to be confused with AMLG11100 (Source 7). source.date is the page's updated date shown in the page metadata (2026-12-03). The guide makes no standalone claim about who supervises any bank.",
+    "source": {
+      "title": "HMRC, AMLG1100 Guidance for all sectors: Introduction, section 1.1 Who is this Guidance for?",
+      "url": "https://www.gov.uk/hmrc-internal-manuals/anti-money-laundering-guidance-for-supervised-businesses/amlg1100",
+      "publisher": "HMRC",
+      "date": "2026-12-03"
+    }
   }
 ]
