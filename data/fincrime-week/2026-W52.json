@@ -1,0 +1,133 @@
+{
+  "week": "2026-W52",
+  "period_start": "2026-12-21",
+  "period_end": "2026-12-27",
+  "published_at": "2026-12-28",
+  "author": "Pratik Zanke",
+  "items": [
+    {
+      "id": "fincen-whistleblower-final-rule-awards",
+      "headline": "FinCEN finalises its whistleblower rule, with a general award range of 10 to 30 percent of collected sanctions in Bank Secrecy Act and sanctions cases above USD 1 million",
+      "source_name": "Federal Register (FinCEN)",
+      "source_url": "https://www.federalregister.gov/documents/2026/12/23/2026-26205/whistleblower-incentives-and-protections",
+      "published_date": "2026-12-23",
+      "jurisdiction": "US",
+      "category": "AML_CTF",
+      "signal": "REGULATORY",
+      "what_happened": "On 21 December 2026 the US Treasury announced that FinCEN had issued a final rule to operationalise payouts for whistleblower tips, and the rule was published in the Federal Register on 23 December 2026 at 91 FR 85902, revising 31 CFR 1010.930. It takes effect on 22 January 2027, and Treasury says FinCEN expects to begin issuing payouts in June 2027. The programme covers information about violations of the Bank Secrecy Act, the sanctions statutes the rule lists (chapter 35 and sections 4305 and 4312 of title 50 of the US Code, which the rule summary describes as the International Emergency Economic Powers Act and the Trading With the Enemy Act) and the Foreign Narcotics Kingpin Designation Act, including conspiracies to violate them. To be eligible for an award a whistleblower must have voluntarily provided original information, must have been its original source, and the information must have led to the successful enforcement of a covered action or related action. A covered action is a single judicial or administrative action brought by Treasury or the Department of Justice under a covered statute, or for a conspiracy to violate one, that has been successfully enforced and results in monetary sanctions exceeding USD 1 million. In applying that threshold FinCEN does not count sanctions the whistleblower agreed or was ordered to pay, and actions brought by the Internal Revenue Service, or under authority delegated to it in 31 CFR 1010.810(c) and (g), are not covered actions. FinCEN may treat two or more actions as a single covered action where they arise from substantially the same facts, are enforced at substantially the same time and together exceed the threshold. Monetary sanctions means penalties, fines, settlement payments, disgorgement and interest, and excludes forfeiture, restitution and victim compensation. The general aggregate award range for eligible whistleblowers is not less than 10 percent and not more than 30 percent of the monetary sanctions collected, not of those merely imposed. Collected amounts exclude sums paid by the whistleblower or by an entity whose liability rests substantially on conduct the whistleblower directed, planned, initiated or controlled, and the rule allows an award below 10 percent of a related action where another government whistleblower programme pays or may pay the whistleblower and the combined total will not be less than 10 percent. Where 30 percent of the collected sanctions is USD 15 million or less, the rule provides for the maximum award unless paying it would undermine the integrity or objectives of the programme. Awards are paid from FinCEN's Financial Integrity Fund, which the statute makes available without further appropriation, and a payment is subject to the amounts available in that fund. Certain people who learn information through an entity's own audit, compliance or violation-reporting processes, including officers, directors, trustees, partners and employees whose principal duties are audit or compliance, must wait at least 120 calendar days after obtaining the information before giving it to FinCEN to be eligible for an award. The rule was proposed on 1 April 2026 at 91 FR 16328.",
+      "why_it_matters": "The rule turns a statutory scheme into a procedure with an award range, eligibility tests and a threshold. The USD 1 million test is applied to the covered action across the Bank Secrecy Act and the listed sanctions statutes, so a sanctions case and a Bank Secrecy Act case are measured in the same way. The 10 to 30 percent range is the general range for eligible whistleblowers and has exceptions, and an award is paid only to the extent sanctions are collected. The 120 day provision is a condition of award eligibility for the people it names. It does not stop anyone reporting misconduct, and it does not displace any other reporting obligation they have.",
+      "radar_implication": "This is FinCrimeRadar analysis. Firms may want to test whether internal escalation routes, speak-up channels and non-retaliation arrangements would stand up if a compliance or audit employee considered going to FinCEN after the waiting period, and whether the firm's own response to internal reports is documented. Whether the rule changes a firm's legal obligations is a question for counsel. The rule text sets the programme's conditions. It does not set what firms should do.",
+      "primary_source": true,
+      "reviewed": true,
+      "supporting_sources": [
+        {
+          "source_name": "US Department of the Treasury",
+          "source_url": "https://home.treasury.gov/news/press-releases/sb0719",
+          "note": "Treasury press release of 21 December 2026"
+        },
+        {
+          "source_name": "Federal Register",
+          "source_url": "https://www.federalregister.gov/documents/full_text/text/2026/12/23/2026-26205.txt",
+          "note": "Full text including 31 CFR 1010.930"
+        },
+        {
+          "source_name": "US Code",
+          "source_url": "https://uscode.house.gov/us/usc/119-120/t31/s5323/",
+          "note": "31 U.S.C. 5323, including the Financial Integrity Fund at subsection (b)(3)"
+        }
+      ]
+    },
+    {
+      "id": "persia-international-bank-administration-ofsi-licence",
+      "headline": "Persia International Bank, a UK bank under sanctions since September 2025, enters administration, and OFSI issues a licence for insolvency payments",
+      "source_name": "Financial Services Compensation Scheme",
+      "source_url": "https://www.fscs.org.uk/making-a-claim/failed-firms/persia-international-bank-plc/",
+      "published_date": "2026-12-23",
+      "jurisdiction": "UK",
+      "category": "SANCTIONS",
+      "signal": "ENFORCEMENT",
+      "what_happened": "On 22 December 2026 the FCA said Persia International Bank plc had notified the Bank of England and the Prudential Regulation Authority of its intention to apply to the court for an administration order. The FCA describes the bank as a UK subsidiary jointly owned by Bank Mellat and Bank Tejarat that has been subject to UK sanctions since 29 September 2025, including restrictions on its assets. The same day the Bank of England said the board had notified it that it had made a petition to the court, and that the Bank and the PRA were minded not to object. The Bank of England says UK sanctions were reintroduced on the bank on 29 September 2025 under the Iran (Sanctions) (Nuclear) (EU Exit) Regulations 2019, and that the PRA imposed business restrictions on the same date, including on accepting deposits. Subject to the court's decision, it said eligible deposits would be paid by the Financial Services Compensation Scheme up to GBP 120,000, or GBP 240,000 for joint accounts where permitted, in line with applicable sanctions. On 23 December 2026 the FSCS recorded that the bank entered administration that day and is in default for the purposes of the scheme's rules, and said it is working with the administrators in accordance with the applicable sanctions regulations and the scheme rules. Also on 23 December OFSI issued General Licence INT/2026/11801274, Insolvency related payments and activities: Persia International Bank Plc, under regulation 40 of the Iran Regulations. It permits a person, including an insolvency practitioner and the bank or a UK subsidiary of it, to make, receive or process payments or take other action in connection with the insolvency proceedings, and permits a relevant institution to process payments made in accordance with it. Funds or economic resources may not be made available to or for the benefit of a designated person, which includes an entity owned or controlled by a person designated under the Iran Regulations, unless the funds are transferred into a frozen account, meaning a UK account with a relevant institution held or controlled by a designated person, and any economic resources are frozen in the UK. None may be made available to a person who is located in, ordinarily resident in, incorporated or constituted under the law of, or domiciled in Iran, and no payment may be made in cash. A person making payments under the licence must give HM Treasury written notice when making payments and must supply its current contact details within 14 days of the first payment, and that notice is not verification by HM Treasury that the activity is permitted. Separately, anyone who undertakes activities under the licence, including making payments or physically moving cash assets for safekeeping, must keep accurate, complete and readable records for at least six years. The licence does not authorise an act the person knows or has reasonable grounds to suspect will result in funds or economic resources being dealt with or made available in breach of the Iran Regulations, save as permitted under that licence or other licences granted under those Regulations. It takes effect on 23 December 2026, expires at 23:59 on 22 December 2031, and HM Treasury may vary, revoke or suspend it at any time.",
+      "why_it_matters": "A sanctioned bank cannot simply be wound up like any other, because the insolvency itself involves payments that may otherwise be prohibited by the asset freeze. The licence is the mechanism that makes the process workable, and it is narrow. It does not lift the sanctions on the bank or on anyone else, it is not a general permission to transact, and its conditions apply to anyone relying on it. The notification requirement applies to persons making payments under the licence, while the record keeping requirement applies to persons undertaking activities under it. The official statements also differ in what they say and when: the FCA speaks of an intention to apply, the Bank of England of a petition made, and the FSCS of administration on 23 December.",
+      "radar_implication": "This is FinCrimeRadar analysis. Firms that hold or process payments connected to the bank, or act for creditors, insolvency practitioners or depositors, may want to check which legs of a payment fall inside the licence, how the frozen account condition and the Iran connection conditions would be applied to the counterparties, and who owns the notification, the 14 day contact details and the six year records. Reliance on the licence is for the person relying on it to establish.",
+      "primary_source": true,
+      "reviewed": true,
+      "supporting_sources": [
+        {
+          "source_name": "OFSI",
+          "source_url": "https://www.gov.uk/government/publications/ofsi-general-licence-int202611801274",
+          "note": "General Licence INT/2026/11801274, 23 December 2026"
+        },
+        {
+          "source_name": "Financial Conduct Authority",
+          "source_url": "https://www.fca.org.uk/news/statements/persia-international-bank-plc-intention-enter-administration",
+          "note": "FCA statement of 22 December 2026, intention to apply for administration"
+        },
+        {
+          "source_name": "Bank of England",
+          "source_url": "https://www.bankofengland.co.uk/news/2026/december/bank-of-england-statement-persia-international-bank-plc",
+          "note": "Bank of England statement of 22 December 2026, petition made"
+        }
+      ]
+    },
+    {
+      "id": "sfo-closes-thales-investigation",
+      "headline": "SFO closes its Thales investigation, saying there is no realistic prospect of conviction",
+      "source_name": "Serious Fraud Office",
+      "source_url": "https://www.gov.uk/sfo-cases/thales-group",
+      "published_date": "2026-12-22",
+      "jurisdiction": "UK",
+      "category": "CORRUPTION",
+      "signal": "ENFORCEMENT",
+      "what_happened": "On 22 December 2026 the Serious Fraud Office updated its Thales Group case page to say it has closed its investigation following a detailed review and discussions with counterparts at the French Parquet National Financier. It says the decision was made because there is no realistic prospect of conviction, that it applies the Code for Crown Prosecutors, which requires both a realistic prospect of conviction and that a prosecution is in the public interest, and that Thales fully co-operated with the investigation. The SFO announced the investigation in November 2024 as one into suspected bribery and corruption at Thales, conducted jointly with the Parquet National Financier in their respective jurisdictions. The case page does not say what has happened to the French investigation.",
+      "why_it_matters": "A closure on the evidential test is not a finding that no offence occurred, and it is not an exoneration. The SFO has not published its reasons beyond the test it applied, and it has said nothing about the French side. The item is a reminder that a publicly announced investigation can end without charge, and that the announcement and the closure are the only official statements here.",
+      "radar_implication": "This is FinCrimeRadar analysis. For firms with a relationship with Thales entities, the closure is one fact to record in the file next to whatever the firm already holds, such as adverse media or earlier risk assessments. It does not by itself settle a risk rating either way. The SFO's statement should be quoted as the SFO's, and no wider conclusion about the underlying allegations should be drawn from it.",
+      "primary_source": true,
+      "reviewed": true,
+      "supporting_sources": [
+        {
+          "source_name": "Serious Fraud Office",
+          "source_url": "https://www.gov.uk/government/news/sfo-announces-bribery-investigation-into-defence-firm",
+          "note": "SFO announcement of the investigation, November 2024"
+        }
+      ]
+    },
+    {
+      "id": "doj-scam-center-strike-force-su-yuanmiao-extradition",
+      "headline": "US prosecutors announce the extradition from Japan of an alleged scam compound leader and a superseding indictment that includes money laundering conspiracy",
+      "source_name": "US Attorney's Office, District of Columbia",
+      "source_url": "https://www.justice.gov/usao-dc/pr/scam-center-strike-force-announces-extradition-chinese-scam-boss-who-ran-notorious-scam",
+      "published_date": "2026-12-22",
+      "jurisdiction": "US",
+      "category": "FRAUD",
+      "signal": "ENFORCEMENT",
+      "what_happened": "Confirmed procedural events. On 22 December 2026 the US Attorney's Office for the District of Columbia announced, through its Scam Center Strike Force, that Su Yuanmiao, 37, of Fujian, China, had arrived in the United States the previous evening after extradition from Japan, and that a superseding indictment had been unsealed charging him and other Chinese nationals with conspiracy to commit wire fraud, wire fraud, conspiracy to commit money laundering, and aiding and abetting. The release says co-defendants Huang Xingshan and Jiang Wen Jie were previously charged by complaint in January 2026 and are under arrest in Thailand, with other defendants' names under seal. The release does not report a plea or a trial date. Alleged conduct. The Office alleges that Su led an organisation that ran cyber-enabled cryptocurrency investment fraud from compounds in Burma and elsewhere. According to the indictment as described in the release, the defendants operated within KK Park near Myawaddy in about 2023 and 2024, moved to Baoli Park and then to Shunda Park, which operated until about November 2025 when it was seized by the Karen National Liberation Army, and later relocated operations to Cambodia and elsewhere. These are allegations made by prosecutors. They have not been proved, and a defendant is presumed innocent unless and until proved guilty.",
+      "why_it_matters": "The confirmed events are the extradition and the unsealing of the superseding indictment. Everything about the conduct is the prosecutors' account of what the indictment alleges, and the release names no financial institution and reports no control failure.",
+      "radar_implication": "This is FinCrimeRadar analysis. The case is a typology reference for investment scam proceeds, not a new obligation. Teams that already monitor for cryptocurrency investment fraud proceeds and for payments linked to Southeast Asian scam compounds can use it as a current example, taking care to describe the facts as allegations.",
+      "primary_source": true,
+      "reviewed": true,
+      "supporting_sources": []
+    },
+    {
+      "id": "treasury-genius-act-state-similarity-final-rule",
+      "headline": "Treasury finalises GENIUS Act principles for State stablecoin regimes, treating AML, CFT and sanctions programme requirements as uniform, with a transitional safe harbour for existing State-approved issuers",
+      "source_name": "US Department of the Treasury",
+      "source_url": "https://home.treasury.gov/news/press-releases/sb0721",
+      "published_date": "2026-12-23",
+      "jurisdiction": "US",
+      "category": "CRYPTO",
+      "signal": "REGULATORY",
+      "what_happened": "On 23 December 2026 the US Treasury announced a final rule implementing section 4(c) of the GENIUS Act. It sets broad-based principles for deciding whether a State-level regulatory regime is substantially similar to the federal framework, and adds a transitional safe harbour that lets certain existing State-licensed issuers continue for up to twelve months while the State certification process runs. Under the Act, payment stablecoin issuers with consolidated total outstanding issuance of up to USD 10 billion may opt for a State regime if it is substantially similar, and a State submits a certification to the Stablecoin Certification Review Committee. Treasury says it will announce when the Committee will begin accepting certifications. The rule text, as released, requires a State regime to meet or exceed the section 4(a) standards. Uniform requirements must be fully enforceable by the State regulator and implemented consistently with or above the federal framework in all substantive respects, with no material deviation in definitions or interpretations, the same overall structure and methodology, and material differences only where they give greater protection or reduce risk, and a State regime may differ from the federal framework only on non-substantive matters of form or procedure. The rule's appendix classifies the Act's AML, CFT and sanctions compliance programme requirements in section 4(a)(5) as a uniform requirement, and the rule's definition of the federal framework includes Treasury interpretations, regulations and orders for that provision. A State may add its own requirements only if they do not conflict with the Act, the rule or other federal law and do not undermine substantial similarity. The preamble says that adding specific requirements or safe harbours on matters such as transaction tracing is outside this rulemaking, and refers to a separate FinCEN and OFAC notice of proposed rulemaking, 91 FR 18582 of 10 April 2026, so this rule does not itself set the detailed programme requirements. The safe harbour in 12 CFR 1523.4(d) is available to an issuer legally established under State law that was approved by a State regulator before 1 December 2026 and issued stablecoins under that approval, provided its new issuance stays de minimis, meaning consistent with its ordinary course of business as of 1 December 2026 and not above 200 percent of its new issuance between 1 December 2025 and 30 November 2026, so the numerical ceiling alone does not establish eligibility. The relief concerns the issuance restriction in section 3(a) of the GENIUS Act. The safe harbour provision does not mention AML or sanctions obligations and does not remove them. The transition period ends at the earliest of the first anniversary of the effective date of section 3(a) of the Act, the Committee's approval or final denial of the State's certification, the issuer ceasing to be State-approved, or the issuer ceasing to meet the de minimis condition. The version of the rule released by Treasury states that the rule takes effect on the date of Federal Register publication, except the safe harbour, which takes effect on 18 January 2027, and says it is pending publication in the Federal Register. We did not find it published in the Federal Register as of 28 December 2026.",
+      "why_it_matters": "The rule decides how far a State can depart from the federal framework. State regimes must meet the federal requirements in all substantive respects. Limited differences are permitted where they provide greater protection or reduce risk, preserve substantial similarity and do not conflict with applicable federal law. For AML, CFT and sanctions compliance programme requirements the rule classifies them as uniform. That is a statement about State similarity, not a statement of what the programme must contain, which sits in the separate FinCEN and OFAC rulemaking the preamble refers to. The safe harbour is qualified: it depends on pre-December 2026 State approval, a de minimis limit that combines the ordinary course of business condition with the 200 percent ceiling, and a transition period with several end points. It relieves the section 3(a) issuance restriction only and does not remove AML or sanctions compliance obligations. It should not be read as a general permission, and the rule as a whole should not be described as in force on 23 December.",
+      "radar_implication": "This is FinCrimeRadar analysis. Banks, exchanges and payment firms that deal with State-licensed stablecoin issuers may want to establish which issuers are relying on the transitional safe harbour and which regime applies to each, and to keep issuer due diligence aligned with the federal AML and sanctions requirements the rule treats as uniform. What the detailed programme requirements will be depends on the separate FinCEN and OFAC rulemaking.",
+      "primary_source": true,
+      "reviewed": true,
+      "supporting_sources": [
+        {
+          "source_name": "US Department of the Treasury",
+          "source_url": "https://home.treasury.gov/system/files/136/TreasuryStateSimilarityFinalRule.pdf",
+          "note": "Final rule text as released for Federal Register publication, 12 CFR parts 1520, 1521 and 1523"
+        }
+      ]
+    }
+  ]
+}
