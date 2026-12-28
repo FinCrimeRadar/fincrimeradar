@@ -475,18 +475,27 @@ test('27c. stripping removes only the external script and reports inline units f
 });
 
 // ---- stablecoin series contradiction ----
-test('28. every stablecoin page that still calls Guide 1 forthcoming carries a blocker', () => {
+test('28. the Guide 1 series contradiction is resolved and stays resolved', () => {
   const root = join(import.meta.dirname, '..');
   const m = loadManifest(root);
+  const guide1 = m.pages.find((x) => x.url === '/stablecoin-series-guide-1.html');
+  assert.ok(guide1, 'Guide 1 is in the manifest');
+  assert.equal(guide1.status, 'published');
+  assert.equal(guide1.indexable, true);
   const affected = ['/a7a5-sanctions-evasion-guide.html', '/freezing-a-stablecoin-guide.html', '/stablecoin-financial-crime-guide.html', '/systemic-stablecoins-guide.html', '/why-stablecoins-compliance-priority-guide.html'];
+  const contradiction = /Only the FCA authorisation guide remains forthcoming|referenced here by name only|where one hasn't shipped yet|Guide 1[^<.]{0,120}(forthcoming|coming soon)|(forthcoming|coming soon)[^<.]{0,120}Guide 1/i;
   for (const u of affected) {
     const r = m.pages.find((x) => x.url === u);
-    assert.ok(r.regulatory_blockers.some((b) => /Guide 1/.test(b) && /forthcoming/.test(b)), u);
-    assert.equal(r.adsense_eligible, false);
+    assert.ok(r, u);
+    const html = readFileSync(join(root, r.source_file), 'utf8');
+    assert.ok(html.includes('href="/stablecoin-series-guide-1.html"'), `${u} links to Guide 1`);
+    assert.ok(!contradiction.test(html), `${u} has no contradictory publication reference`);
+    assert.ok(!r.regulatory_blockers.some((b) => /Guide 1/.test(b) && /forthcoming|coming soon/.test(b)), `${u} carries no obsolete Guide 1 blocker`);
+    assert.equal(r.adsense_eligible, false, `${u} stays ineligible for advertising`);
   }
   const report = validateSite(root);
-  const named = report.review_blockers.filter((b) => b.blockers.some((x) => /Guide 1/.test(x))).map((b) => b.url).sort();
-  assert.deepEqual(named, [...affected].sort());
+  const named = report.review_blockers.filter((b) => b.blockers.some((x) => /Guide 1/.test(x))).map((b) => b.url);
+  assert.deepEqual(named, []);
 });
 
 test('29. the real repository has zero eligible pages and zero advertising artefacts', () => {
