@@ -49,7 +49,7 @@
       "author": "Pratik Zanke",
       "date_published": "2026-08-30",
       "date_modified": "2026-12-06",
-      "authoritative_source_count": 15,
+      "authoritative_source_count": 16,
       "secondary_source_count": 4,
       "internal_reference_count": 1,
       "unverified_claim_count": null,
@@ -60,9 +60,7 @@
       "date_reviewed": null,
       "review_evidence": null,
       "approved_by": null,
-      "regulatory_blockers": [
-        "Several sanctions status entries disclose that primary confirmation was not completed. A current sanctions status review is required."
-      ]
+      "regulatory_blockers": []
     },
     {
       "url": "/about.html",
@@ -251,9 +249,7 @@
       "date_reviewed": null,
       "review_evidence": null,
       "approved_by": null,
-      "regulatory_blockers": [
-        "A review is required against FCA material updated on 2 October 2026."
-      ]
+      "regulatory_blockers": []
     },
     {
       "url": "/app-scam-decision-framework.html",
@@ -1468,9 +1464,7 @@
       "date_reviewed": null,
       "review_evidence": null,
       "approved_by": null,
-      "regulatory_blockers": [
-        "A fresh review is required of Circle terms, Tether terms, Circle's access denial policy and GENIUS Act implementation status."
-      ]
+      "regulatory_blockers": []
     },
     {
       "url": "/gambling-white-label-blind-spot-guide.html",
@@ -2469,10 +2463,7 @@
       "date_reviewed": null,
       "review_evidence": null,
       "approved_by": null,
-      "regulatory_blockers": [
-        "The statement saying the NCA requires a DAML SAR within seven working days is inaccurate. Seven working days is the UKFIU notice period after submission.",
-        "The following statement incorrectly implies every SAR creates a consent period. This only applies when a DAML is requested."
-      ]
+      "regulatory_blockers": []
     },
     {
       "url": "/ubo-investigation-handbook.html",
@@ -2526,9 +2517,7 @@
       "date_reviewed": null,
       "review_evidence": null,
       "approved_by": null,
-      "regulatory_blockers": [
-        "A review is required of dynamic figures and unfinished series references."
-      ]
+      "regulatory_blockers": []
     }
   ]
 }

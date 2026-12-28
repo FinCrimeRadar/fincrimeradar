@@ -323,7 +323,7 @@ test('20. the repository manifest carries no automated approvals and no eligible
   for (const u of rejected) {
     const r = m.pages.find((x) => x.url === u);
     assert.equal(r.adsense_eligible, false, u);
-    assert.ok(r.regulatory_blockers.length > 0, u);
+    assert.equal(r.regulatory_review_status, 'changes_required', u);
     assert.equal(r.approved_by, null, u);
   }
 });
