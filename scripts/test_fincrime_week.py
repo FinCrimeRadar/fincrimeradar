@@ -350,6 +350,289 @@ class RenderingTests(unittest.TestCase):
         self.assertNotRegex(article, r"(?m)^[ \t]+$")
 
 
+# ---------------- generate_fincrime_week.py: supporting_sources ----------------
+
+class SupportingSourcesTests(unittest.TestCase):
+    def setUp(self):
+        self.tmpdir = tempfile.mkdtemp()
+
+    def tearDown(self):
+        shutil.rmtree(self.tmpdir, ignore_errors=True)
+
+    def validate(self, supporting):
+        item = make_item(supporting_sources=supporting)
+        path = write_issue_file(self.tmpdir, "2026-W37.json", make_issue(items=[item]))
+        return gen.validate_file(path)
+
+    def assert_rejected(self, supporting):
+        with self.assertRaises(gen.ValidationError) as ctx:
+            self.validate(supporting)
+        self.assertTrue(ctx.exception.field.startswith("supporting_sources"))
+        return ctx.exception
+
+    GOOD = {"source_name": "Bank of England", "source_url": "https://www.bankofengland.co.uk/x", "note": "Statement"}
+
+    def test_absent_field_still_valid(self):
+        path = write_issue_file(self.tmpdir, "2026-W37.json", make_issue())
+        self.assertEqual(gen.validate_file(path)["week"], "2026-W37")
+
+    def test_empty_list_valid(self):
+        self.validate([])
+
+    def test_valid_entries_pass_and_note_is_optional(self):
+        self.validate([self.GOOD, {"source_name": "OFSI", "source_url": "https://www.gov.uk/y"}])
+
+    def test_not_a_list_rejected(self):
+        self.assert_rejected({"source_name": "x"})
+
+    def test_entry_not_an_object_rejected(self):
+        self.assert_rejected(["https://www.gov.uk/y"])
+
+    def test_unknown_key_rejected(self):
+        self.assert_rejected([dict(self.GOOD, url="https://www.gov.uk/z")])
+
+    def test_missing_or_blank_name_rejected(self):
+        self.assert_rejected([{"source_url": "https://www.gov.uk/y"}])
+        self.assert_rejected([dict(self.GOOD, source_name="   ")])
+
+    def test_missing_url_rejected(self):
+        self.assert_rejected([{"source_name": "x"}])
+
+    def test_unsafe_or_non_https_urls_rejected(self):
+        for bad in (
+            "javascript:alert(1)",
+            "data:text/html,<script>1</script>",
+            "http://www.gov.uk/y",
+            "//www.gov.uk/y",
+            "https:///path",
+            "https://www.gov.uk/a b",
+            "https://www.gov.uk/a\nb",
+            "https://user:pw@www.gov.uk/y",
+            "https://user@www.gov.uk/y",
+            "https://www.gov.uk\\@evil.example/y",
+            "https://www.gov.uk\\evil.example/y",
+            "https://www.gov.uk%40evil.example/y",
+            "https://www.gov.uk%2f@evil.example/y",
+            "https://[::1/y",
+            "https://[not-an-ip]/y",
+            "https://[]/y",
+            "https://www.gov.uk:abc/y",
+            "https://www.gov.uk:99999/y",
+            "https://www.gov.uk:-1/y",
+            "https://www.gov.uk:/y",
+            "https://www.gov.uk:0443/y",
+            "https://[::1]:/y",
+            "https://[1.2.3.4]/y",
+            "https://www.gov\u200b.uk/y",
+            "https://www.gov\u00ad.uk/y",
+            "https://www.gov.uk/\u202ey",
+            "https://www.gov.uk/a\u00a0b",
+            "https://" + ".".join(["a" * 60] * 5) + "/y",
+            "https://-bad-.example/y",
+            "https://exa_mple.com/y",
+            "https://a..b/y",
+            "https://[abc]/y",
+            "https://[abc/y",
+            "https://999.1.1.1/y",
+            "https://www.gov.uk:0/y",
+            "https://0x7f000001/a",
+            "https://127.0.0.0x1/a",
+            "https://foo.127/a",
+            "https://2130706433/a",
+            "https://127.1/a",
+            "https://0177.0.0.1/a",
+            "https://foo.0x7f/a",
+            "https://a.com../y",
+            "https://xn--a/y",
+            "https://[::1]x/y",
+            "https://[::1]:abc/y",
+            "",
+            None,
+            42,
+        ):
+            with self.subTest(url=bad):
+                self.assert_rejected([dict(self.GOOD, source_url=bad)])
+
+    def test_duplicate_url_within_list_rejected(self):
+        self.assert_rejected([self.GOOD, dict(self.GOOD, source_name="Again")])
+
+    def test_duplicate_detection_normalises_trivial_variants(self):
+        primary = "https://www.fca.org.uk/news/press-releases/example"
+        for variant in (primary + "/", primary + "#top", "https://WWW.FCA.ORG.UK/news/press-releases/example"):
+            with self.subTest(url=variant):
+                self.assert_rejected([dict(self.GOOD, source_url=variant)])
+        self.assert_rejected([self.GOOD, dict(self.GOOD, source_url=self.GOOD["source_url"] + "/")])
+        self.validate([dict(self.GOOD, source_url=primary + "?page=2")])
+
+    def test_idn_percent_case_and_trailing_dot_normalised_for_duplicates(self):
+        self.assert_rejected([dict(self.GOOD, source_url="https://b\u00fccher.example/x%2f"), dict(self.GOOD, source_url="https://xn--bcher-kva.example/x%2F")])
+        self.assert_rejected([self.GOOD, dict(self.GOOD, source_url="https://www.bankofengland.co.uk./x")])
+
+    def test_primary_duplicates_use_normalised_key(self):
+        items = [make_item(id="a", source_url="https://x.gov/a"), make_item(id="b", source_url="https://X.gov:443/a/")]
+        path = write_issue_file(self.tmpdir, "2026-W37.json", make_issue(items=items))
+        with self.assertRaises(gen.ValidationError) as ctx:
+            gen.validate_file(path)
+        self.assertEqual(ctx.exception.field, "source_url")
+
+    def test_unhashable_or_non_string_enum_and_text_fields_raise_validation_error(self):
+        for field in ("category", "signal", "headline", "source_name", "jurisdiction", "what_happened"):
+            for bad in (["x"], {"x": 1}, 5):
+                with self.subTest(field=field, value=bad):
+                    path = write_issue_file(self.tmpdir, "2026-W37.json", make_issue(items=[make_item(**{field: bad})]))
+                    with self.assertRaises(gen.ValidationError) as ctx:
+                        gen.validate_file(path)
+                    self.assertEqual(ctx.exception.field, field)
+
+    def test_malformed_top_level_shapes_raise_validation_error(self):
+        path = os.path.join(self.tmpdir, "2026-W37.json")
+        with open(path, "w", encoding="utf-8") as f:
+            json.dump([], f)
+        with self.assertRaises(gen.ValidationError):
+            gen.validate_file(path)
+        for field, bad in (("week", 2026), ("author", ["x"]), ("published_at", 5), ("period_start", {})):
+            with self.subTest(field=field):
+                p2 = write_issue_file(self.tmpdir, "2026-W37.json", make_issue(**{field: bad}))
+                with self.assertRaises(gen.ValidationError) as ctx:
+                    gen.validate_file(p2)
+                self.assertEqual(ctx.exception.field, field)
+
+    def test_key_strips_one_slash_and_decodes_unreserved_escapes(self):
+        self.validate([dict(self.GOOD, source_url="https://x.gov/a/"), dict(self.GOOD, source_url="https://x.gov/a//")])
+        self.assert_rejected([dict(self.GOOD, source_url="https://x.gov/%7Ea"), dict(self.GOOD, source_url="https://x.gov/~a")])
+
+    def test_primary_source_must_be_boolean(self):
+        for bad in ("false", "no", 0, 1, [True]):
+            with self.subTest(value=bad):
+                path = write_issue_file(self.tmpdir, "2026-W37.json", make_issue(items=[make_item(primary_source=bad)]))
+                with self.assertRaises(gen.ValidationError) as ctx:
+                    gen.validate_file(path)
+                self.assertEqual(ctx.exception.field, "primary_source")
+
+    def test_semicolon_path_parameters_stay_distinct(self):
+        a = "https://www.gov.uk/doc;v=1"
+        b = "https://www.gov.uk/doc;v=2"
+        self.validate([dict(self.GOOD, source_url=a), dict(self.GOOD, source_url=b)])
+        self.assert_rejected([dict(self.GOOD, source_url=a), dict(self.GOOD, source_url=a + "/")])
+
+    def test_default_https_port_is_normalised_for_duplicates(self):
+        self.assert_rejected([dict(self.GOOD, source_url="https://www.fca.org.uk:443/news/press-releases/example")])
+        self.assert_rejected([self.GOOD, dict(self.GOOD, source_url="https://www.bankofengland.co.uk:443/x")])
+        self.validate([dict(self.GOOD, source_url="https://www.fca.org.uk:8443/news/press-releases/example")])
+
+    def test_url_repeating_primary_source_rejected(self):
+        self.assert_rejected([dict(self.GOOD, source_url="https://www.fca.org.uk/news/press-releases/example")])
+
+    def test_non_string_note_rejected(self):
+        self.assert_rejected([dict(self.GOOD, note=5)])
+
+    def test_explicit_null_note_rejected(self):
+        self.assert_rejected([dict(self.GOOD, note=None)])
+
+    def test_explicit_null_supporting_sources_rejected(self):
+        self.assert_rejected(None)
+
+    def test_valid_urls_preserved(self):
+        for good in (
+            "https://www.gov.uk/y?a=1&b=%20c#frag",
+            "https://www.gov.uk:8443/y",
+            "https://home.treasury.gov/system/files/136/TreasuryStateSimilarityFinalRule.pdf",
+            "https://[2001:db8::1]/y",
+            "https://xn--bcher-kva.example/y",
+            "https://www.gov.uk./y",
+            "https://b\u00fccher.example/y",
+            "https://1.2.3.4/y",
+            "https://127.0.0.1/y",
+            "https://foo.example1/y",
+            "https://123.example/y",
+        ):
+            with self.subTest(url=good):
+                self.validate([dict(self.GOOD, source_url=good)])
+
+    def test_malformed_input_never_escapes_as_uncaught_exception(self):
+        for bad in ("https://[::1/y", "https://[bad]/y", "https://h:99999/y", "https://u:p@h/y", "https:\\\\h/y"):
+            with self.subTest(url=bad):
+                exc = self.assert_rejected([dict(self.GOOD, source_url=bad)])
+                self.assertIn("supporting_sources[1]", str(exc))
+                self.assertIn("item-1", str(exc))
+
+    def test_malformed_primary_types_raise_contextual_validation_error(self):
+        for field, bad in (
+            ("source_url", ["https://www.fca.org.uk/x"]),
+            ("source_url", {"u": "https://www.fca.org.uk/x"}),
+            ("source_url", 42),
+            ("id", ["a"]),
+            ("id", {"a": 1}),
+            ("id", 7),
+        ):
+            with self.subTest(field=field, value=bad):
+                path = write_issue_file(self.tmpdir, "2026-W37.json", make_issue(items=[make_item(**{field: bad})]))
+                with self.assertRaises(gen.ValidationError) as ctx:
+                    gen.validate_file(path)
+                self.assertEqual(ctx.exception.field, field)
+                self.assertIn(field, str(ctx.exception))
+
+    def test_non_object_item_raises_validation_error(self):
+        for bad in ("text", ["x"], 5):
+            with self.subTest(item=bad):
+                path = write_issue_file(self.tmpdir, "2026-W37.json", make_issue(items=[bad]))
+                with self.assertRaises(gen.ValidationError) as ctx:
+                    gen.validate_file(path)
+                self.assertEqual(ctx.exception.field, "item")
+
+    def test_primary_source_url_uses_same_hardening(self):
+        for bad in ("https://[::1/y", "https://u:p@www.fca.org.uk/x", "https://www.fca.org.uk\\x", "https://www.fca.org.uk:99999/x", "https://0x7f000001/a", "https://foo.127/a"):
+            with self.subTest(url=bad):
+                path = write_issue_file(self.tmpdir, "2026-W37.json", make_issue(items=[make_item(source_url=bad)]))
+                with self.assertRaises(gen.ValidationError) as ctx:
+                    gen.validate_file(path)
+                self.assertEqual(ctx.exception.field, "source_url")
+
+    def test_render_absent_and_empty_produce_no_supporting_markup(self):
+        for supporting in (None, []):
+            item = make_item() if supporting is None else make_item(supporting_sources=supporting)
+            html_out = gen.render_item_full(item)
+            self.assertNotIn("fcw-supporting", html_out)
+            self.assertNotIn("Supporting sources", html_out)
+
+    def test_render_absent_matches_previous_markup(self):
+        html_out = gen.render_item_full(make_item())
+        self.assertTrue(html_out.rstrip().endswith("</div>\n    </article>"))
+
+    def test_render_lists_links_with_notes(self):
+        item = make_item(supporting_sources=[self.GOOD, {"source_name": "OFSI", "source_url": "https://www.gov.uk/y"}])
+        html_out = gen.render_item_full(item)
+        self.assertIn('<h4 class="fcw-supporting-title">Supporting sources</h4>', html_out)
+        self.assertIn('<a href="https://www.bankofengland.co.uk/x" rel="noopener" target="_blank">Bank of England</a>', html_out)
+        self.assertIn('<span class="fcw-supporting-note">Statement</span>', html_out)
+        self.assertIn('<a href="https://www.gov.uk/y" rel="noopener" target="_blank">OFSI</a></li>', html_out)
+        self.assertEqual(html_out.count("<li>"), 2)
+        self.assertLess(html_out.index("Radar implication"), html_out.index("Supporting sources"))
+
+    def test_render_escapes_name_note_and_url(self):
+        item = make_item(supporting_sources=[{
+            "source_name": "<script>alert(1)</script> & Co",
+            "source_url": "https://example.org/a?x=1&y=\"2\"",
+            "note": "<b>bold</b> \"quoted\"",
+        }])
+        html_out = gen.render_item_full(item)
+        self.assertNotIn("<script>", html_out)
+        self.assertNotIn("<b>bold</b>", html_out)
+        self.assertIn("&lt;script&gt;alert(1)&lt;/script&gt; &amp; Co", html_out)
+        self.assertIn("https://example.org/a?x=1&amp;y=&quot;2&quot;", html_out)
+        self.assertIn("&lt;b&gt;bold&lt;/b&gt; &quot;quoted&quot;", html_out)
+
+    def test_archive_page_carries_supporting_styles_and_links(self):
+        issue = make_issue(items=[make_item(supporting_sources=[self.GOOD])])
+        page = gen.render_archive_page([("2026-W37.json", issue)])
+        self.assertIn(".fcw-supporting-list", page)
+        self.assertIn("https://www.bankofengland.co.uk/x", page)
+
+    def test_every_committed_issue_validates(self):
+        loaded = gen.load_all_valid_issues()
+        self.assertGreater(len(loaded), 0)
+
+
 # ---------------- send_weekly_digest.py integration ----------------
 
 class DigestFincrimeWeekTests(unittest.TestCase):

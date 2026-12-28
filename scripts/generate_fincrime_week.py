@@ -14,12 +14,14 @@ Exits non-zero, printing the file, item id, and failing field, on the
 first validation failure.
 """
 
+import ipaddress
 import json
 import re
 import sys
+import unicodedata
 from datetime import date, timedelta
 from pathlib import Path
-from urllib.parse import urlparse
+from urllib.parse import urlsplit
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
@@ -38,6 +40,10 @@ REQUIRED_ITEM_FIELDS = (
     "jurisdiction", "category", "signal", "what_happened", "why_it_matters",
     "radar_implication", "primary_source", "reviewed",
 )
+STRING_ITEM_FIELDS = (
+    "id", "headline", "source_name", "source_url", "jurisdiction",
+    "category", "signal", "what_happened", "why_it_matters", "radar_implication",
+)
 NON_EMPTY_TEXT_FIELDS = ("what_happened", "why_it_matters", "radar_implication")
 
 SIGNAL_VALUES = {"CRITICAL", "REGULATORY", "ENFORCEMENT", "EMERGING", "WATCH"}
@@ -47,6 +53,123 @@ CATEGORY_VALUES = {
 }
 
 WEEK_PATTERN = re.compile(r"^(\d{4})-W(\d{2})$")
+
+SUPPORTING_SOURCE_KEYS = {"source_name", "source_url", "note"}
+
+
+HOST_LABEL = re.compile(r"^(?!-)[A-Za-z0-9-]{1,63}(?<!-)$")
+INVISIBLE_CATEGORIES = {"Cc", "Cf", "Zs", "Zl", "Zp"}
+PORT_TAIL = re.compile(r"^:[1-9][0-9]{0,4}$")
+BRACKETED_HOST = re.compile(r"^\[[^\]]+\](:[0-9]*)?$")
+NUMERIC_LABEL = re.compile(r"^(?:[0-9]+|0[xX][0-9a-fA-F]*)$")
+
+
+def _https_url_ok(url):
+    """True only for an unambiguous absolute https URL. Rejects non-strings,
+    whitespace and control characters, backslashes, embedded credentials,
+    percent-encoding or other ambiguity in the authority, malformed or
+    bracketed-but-invalid hosts, and invalid ports. Never raises: any
+    parsing failure is a False. Query strings and fragments are allowed.
+    Deliberately no domain allowlist."""
+    if not isinstance(url, str) or not url or "\\" in url or re.search(r"[\s\x00-\x1f\x7f]", url):
+        return False
+    if any(unicodedata.category(ch) in INVISIBLE_CATEGORIES for ch in url):  # zero-width, bidi, soft hyphen, odd spaces
+        return False
+    try:
+        parsed = urlsplit(url)
+        host = parsed.hostname
+        port = parsed.port  # raises ValueError for a non-numeric or out-of-range port
+    except ValueError:
+        return False
+    if parsed.scheme != "https" or not host:
+        return False
+    netloc = parsed.netloc
+    tail = netloc[netloc.rfind("]") + 1:] if "[" in netloc else (netloc[netloc.index(":"):] if ":" in netloc else "")
+    if tail and not PORT_TAIL.match(tail):  # no empty, zero or zero-padded port
+        return False
+    if "@" in netloc or "%" in netloc or parsed.username is not None or parsed.password is not None:
+        return False
+    if "[" in netloc or ":" in host:  # IPv6 literal must be bracketed and valid, on any Python version
+        if not BRACKETED_HOST.match(netloc):
+            return False
+        try:
+            ipaddress.IPv6Address(host)
+        except ValueError:
+            return False
+        return True
+    try:
+        host = host[:-1] if host.endswith(".") else host  # at most one trailing dot
+        host = host.encode("idna").decode("ascii")  # accept Unicode hostnames
+        host.encode("ascii").decode("idna")  # rejects malformed punycode such as xn--a
+    except UnicodeError:
+        return False
+    if len(host) > 253:
+        return False
+    labels = host.split(".")
+    if not all(HOST_LABEL.match(label) for label in labels):
+        return False
+    if NUMERIC_LABEL.match(labels[-1]):
+        # Browsers parse a host whose last label is decimal or 0x-hex as an
+        # IPv4 address (0x7f000001, 127.0.0.0x1, foo.127). Accept it only
+        # when it is a plain dotted-decimal IPv4 address.
+        try:
+            ipaddress.IPv4Address(host)
+        except ValueError:
+            return False
+    return True
+
+
+def _url_key(url):
+    """Normalised comparison key for duplicate detection: IDNA host in
+    lowercase without one trailing dot, default HTTPS port 443 made
+    explicit, upper-case percent escapes, no fragment, no trailing slash.
+    urlsplit keeps the whole path, so distinct semicolon path parameters
+    stay distinct. Only called on URLs that passed _https_url_ok."""
+    p = urlsplit(url)
+    host = p.hostname or ""
+    host = host[:-1] if host.endswith(".") else host
+    try:
+        host = host.encode("idna").decode("ascii")
+    except UnicodeError:
+        pass
+    def norm(text):
+        def fix(m):
+            ch = chr(int(m.group(1), 16))
+            return ch if re.match(r"[A-Za-z0-9._~-]", ch) else m.group(0).upper()
+        return re.sub(r"%([0-9a-fA-F]{2})", fix, text)
+    path = p.path[:-1] if p.path.endswith("/") and p.path != "/" else p.path  # at most one trailing slash
+    return (host, p.port or 443, norm(path), norm(p.query))
+
+
+def _validate_supporting_sources(path, item_id, item):
+    """supporting_sources is optional. When present it must be a list of
+    objects with a non-empty source_name, an HTTPS source_url and an
+    optional string note. No other keys, no repeated URL, and no entry may
+    repeat the item's own source_url."""
+    if "supporting_sources" not in item:
+        return
+    entries = item["supporting_sources"]
+    if not isinstance(entries, list):
+        raise ValidationError(path, item_id, "supporting_sources", "must be a list")
+    seen = {_url_key(item["source_url"])}
+    for n, entry in enumerate(entries, start=1):
+        label = f"supporting_sources[{n}]"
+        if not isinstance(entry, dict):
+            raise ValidationError(path, item_id, label, "must be an object")
+        unknown = set(entry) - SUPPORTING_SOURCE_KEYS
+        if unknown:
+            raise ValidationError(path, item_id, label, f"unknown keys: {sorted(unknown)}")
+        name = entry.get("source_name")
+        if not isinstance(name, str) or not name.strip():
+            raise ValidationError(path, item_id, label, "source_name must be a non-empty string")
+        url = entry.get("source_url")
+        if not _https_url_ok(url):
+            raise ValidationError(path, item_id, label, f"source_url must be an HTTPS URL with a hostname: {url!r}")
+        if _url_key(url) in seen:
+            raise ValidationError(path, item_id, label, f"duplicate URL (repeats the primary or another supporting source): {url!r}")
+        seen.add(_url_key(url))
+        if "note" in entry and not isinstance(entry["note"], str):
+            raise ValidationError(path, item_id, label, "note must be a string when present, not null")
 
 
 class ValidationError(Exception):
@@ -83,9 +206,16 @@ def validate_file(path):
     except json.JSONDecodeError as e:
         raise ValueError(f"{path}: malformed JSON: {e}") from e
 
+    if not isinstance(data, dict):
+        raise ValidationError(path, None, "<root>", "top level must be a JSON object")
+
     for field in REQUIRED_TOP_LEVEL_FIELDS:
         if field not in data or data[field] is None:
             raise ValidationError(path, None, field, "missing required top-level field")
+
+    for field in ("week", "period_start", "period_end", "published_at", "author"):
+        if not isinstance(data[field], str):
+            raise ValidationError(path, None, field, f"must be a string: {data[field]!r}")
 
     items = data["items"]
     if not isinstance(items, list):
@@ -93,21 +223,29 @@ def validate_file(path):
 
     seen_ids = set()
     seen_urls = set()
-    for item in items:
+    for position, item in enumerate(items, start=1):
+        if not isinstance(item, dict):
+            raise ValidationError(path, f"items[{position}]", "item", "must be an object")
         item_id = item.get("id")
 
         for field in REQUIRED_ITEM_FIELDS:
             if field not in item or item[field] is None:
-                raise ValidationError(path, item_id, field, "missing required field")
+                raise ValidationError(path, item_id if isinstance(item_id, str) else f"items[{position}]", field, "missing required field")
+
+        for field in STRING_ITEM_FIELDS:  # checked before any set membership: lists and dicts are unhashable
+            if not isinstance(item[field], str):
+                raise ValidationError(path, item_id if isinstance(item_id, str) else f"items[{position}]", field, f"must be a string: {item[field]!r}")
 
         if item_id in seen_ids:
             raise ValidationError(path, item_id, "id", "duplicate id within file")
         seen_ids.add(item_id)
 
         source_url = item["source_url"]
-        if source_url in seen_urls:
+        if not _https_url_ok(source_url):
+            raise ValidationError(path, item_id, "source_url", f"must be HTTPS with a hostname: {source_url!r}")
+        if _url_key(source_url) in seen_urls:
             raise ValidationError(path, item_id, "source_url", "duplicate source_url within file")
-        seen_urls.add(source_url)
+        seen_urls.add(_url_key(source_url))
 
         _iso_date(path, item_id, "published_date", item["published_date"])
 
@@ -120,12 +258,13 @@ def validate_file(path):
             if not str(item[field]).strip():
                 raise ValidationError(path, item_id, field, "must be non-empty")
 
+        if not isinstance(item["primary_source"], bool):
+            raise ValidationError(path, item_id, "primary_source", f"must be true or false: {item['primary_source']!r}")
+
         if item["reviewed"] is not True:
             raise ValidationError(path, item_id, "reviewed", "must be true before publication")
 
-        parsed_url = urlparse(source_url)
-        if parsed_url.scheme != "https" or not parsed_url.hostname:
-            raise ValidationError(path, item_id, "source_url", f"must be HTTPS with a hostname: {source_url!r}")
+        _validate_supporting_sources(path, item_id, item)
 
     week_str = data["week"]
     m = WEEK_PATTERN.match(week_str)
@@ -256,6 +395,29 @@ def inject_homepage_section(html_text, fragment):
 
 # ---------------- Archive page rendering ----------------
 
+def render_supporting_sources(item):
+    """Renders the optional supporting_sources list, or nothing when the
+    field is absent or empty. Names, notes and URLs are all escaped."""
+    entries = item.get("supporting_sources") or []
+    if not entries:
+        return ""
+    rows = []
+    for entry in entries:
+        note = entry.get("note")
+        note_html = f' <span class="fcw-supporting-note">{esc(note)}</span>' if note else ""
+        rows.append(
+            f'<li><a href="{esc(entry["source_url"])}" rel="noopener" target="_blank">'
+            f'{esc(entry["source_name"])}</a>{note_html}</li>'
+        )
+    return (
+        '\n      <div class="fcw-supporting">'
+        '\n        <h4 class="fcw-supporting-title">Supporting sources</h4>'
+        '\n        <ul class="fcw-supporting-list">'
+        + "".join(f"\n          {row}" for row in rows)
+        + "\n        </ul>\n      </div>"
+    )
+
+
 def render_item_full(item):
     primary_badge = (
         '<span class="fcw-primary-badge">Primary source</span>'
@@ -290,7 +452,7 @@ def render_item_full(item):
           <div class="callout-title">Radar implication</div>
           <div class="callout-text">{esc(item["radar_implication"])}</div>
         </div>
-      </div>
+      </div>{render_supporting_sources(item)}
     </article>"""
 
 
@@ -491,6 +653,12 @@ PAGE_STYLE = """
   .fcw-story-meta { font-size:12px; color:var(--muted); margin:0 0 10px; text-transform:uppercase; letter-spacing:0.3px; }
   .fcw-story-meta a { color:var(--accent); text-decoration:none; }
   .fcw-story-meta a:hover { text-decoration:underline; }
+  .fcw-supporting { margin-top:12px; font-size:13px; }
+  .fcw-supporting-title { font-size:12px; margin:0 0 4px; color:var(--muted); text-transform:uppercase; letter-spacing:0.3px; }
+  .fcw-supporting-list { margin:0; padding-left:1.2rem; }
+  .fcw-supporting-list li { margin:2px 0; overflow-wrap:anywhere; }
+  .fcw-supporting-list a { color:var(--accent); }
+  .fcw-supporting-note { color:var(--muted); }
   .fcw-primary-badge { display:inline-block; margin-left:6px; padding:2px 7px; border-radius:4px; background:#dcfce7; color:#166534; font-size:10px; font-weight:700; letter-spacing:0.3px; text-transform:uppercase; }
 
   .callout { border-radius:10px; padding:1.1rem 1.4rem; margin:1rem 0; display:flex; gap:12px; }
