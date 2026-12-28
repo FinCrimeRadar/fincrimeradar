@@ -48,6 +48,50 @@ CATEGORY_VALUES = {
 
 WEEK_PATTERN = re.compile(r"^(\d{4})-W(\d{2})$")
 
+SUPPORTING_SOURCE_KEYS = {"source_name", "source_url", "note"}
+
+
+def _https_url_ok(url):
+    """True only for an absolute https URL with a hostname and no
+    whitespace or control characters. Rejects javascript:, data:, http:
+    and scheme-relative URLs."""
+    if not isinstance(url, str) or not url or re.search(r"[\s\x00-\x1f\x7f]", url):
+        return False
+    parsed = urlparse(url)
+    return parsed.scheme == "https" and bool(parsed.hostname)
+
+
+def _validate_supporting_sources(path, item_id, item):
+    """supporting_sources is optional. When present it must be a list of
+    objects with a non-empty source_name, an HTTPS source_url and an
+    optional string note. No other keys, no repeated URL, and no entry may
+    repeat the item's own source_url."""
+    entries = item.get("supporting_sources")
+    if entries is None:
+        return
+    if not isinstance(entries, list):
+        raise ValidationError(path, item_id, "supporting_sources", "must be a list")
+    seen = {item["source_url"]}
+    for n, entry in enumerate(entries, start=1):
+        label = f"supporting_sources[{n}]"
+        if not isinstance(entry, dict):
+            raise ValidationError(path, item_id, label, "must be an object")
+        unknown = set(entry) - SUPPORTING_SOURCE_KEYS
+        if unknown:
+            raise ValidationError(path, item_id, label, f"unknown keys: {sorted(unknown)}")
+        name = entry.get("source_name")
+        if not isinstance(name, str) or not name.strip():
+            raise ValidationError(path, item_id, label, "source_name must be a non-empty string")
+        url = entry.get("source_url")
+        if not _https_url_ok(url):
+            raise ValidationError(path, item_id, label, f"source_url must be an HTTPS URL with a hostname: {url!r}")
+        if url in seen:
+            raise ValidationError(path, item_id, label, f"duplicate URL (repeats the primary or another supporting source): {url!r}")
+        seen.add(url)
+        note = entry.get("note")
+        if note is not None and not isinstance(note, str):
+            raise ValidationError(path, item_id, label, "note must be a string when present")
+
 
 class ValidationError(Exception):
     """Carries the file, item id (None for a file-level check), and the
@@ -126,6 +170,8 @@ def validate_file(path):
         parsed_url = urlparse(source_url)
         if parsed_url.scheme != "https" or not parsed_url.hostname:
             raise ValidationError(path, item_id, "source_url", f"must be HTTPS with a hostname: {source_url!r}")
+
+        _validate_supporting_sources(path, item_id, item)
 
     week_str = data["week"]
     m = WEEK_PATTERN.match(week_str)
@@ -256,6 +302,29 @@ def inject_homepage_section(html_text, fragment):
 
 # ---------------- Archive page rendering ----------------
 
+def render_supporting_sources(item):
+    """Renders the optional supporting_sources list, or nothing when the
+    field is absent or empty. Names, notes and URLs are all escaped."""
+    entries = item.get("supporting_sources") or []
+    if not entries:
+        return ""
+    rows = []
+    for entry in entries:
+        note = entry.get("note")
+        note_html = f' <span class="fcw-supporting-note">{esc(note)}</span>' if note else ""
+        rows.append(
+            f'<li><a href="{esc(entry["source_url"])}" rel="noopener" target="_blank">'
+            f'{esc(entry["source_name"])}</a>{note_html}</li>'
+        )
+    return (
+        '\n      <div class="fcw-supporting">'
+        '\n        <h4 class="fcw-supporting-title">Supporting sources</h4>'
+        '\n        <ul class="fcw-supporting-list">'
+        + "".join(f"\n          {row}" for row in rows)
+        + "\n        </ul>\n      </div>"
+    )
+
+
 def render_item_full(item):
     primary_badge = (
         '<span class="fcw-primary-badge">Primary source</span>'
@@ -290,7 +359,7 @@ def render_item_full(item):
           <div class="callout-title">Radar implication</div>
           <div class="callout-text">{esc(item["radar_implication"])}</div>
         </div>
-      </div>
+      </div>{render_supporting_sources(item)}
     </article>"""
 
 
@@ -491,6 +560,12 @@ PAGE_STYLE = """
   .fcw-story-meta { font-size:12px; color:var(--muted); margin:0 0 10px; text-transform:uppercase; letter-spacing:0.3px; }
   .fcw-story-meta a { color:var(--accent); text-decoration:none; }
   .fcw-story-meta a:hover { text-decoration:underline; }
+  .fcw-supporting { margin-top:12px; font-size:13px; }
+  .fcw-supporting-title { font-size:12px; margin:0 0 4px; color:var(--muted); text-transform:uppercase; letter-spacing:0.3px; }
+  .fcw-supporting-list { margin:0; padding-left:1.2rem; }
+  .fcw-supporting-list li { margin:2px 0; overflow-wrap:anywhere; }
+  .fcw-supporting-list a { color:var(--accent); }
+  .fcw-supporting-note { color:var(--muted); }
   .fcw-primary-badge { display:inline-block; margin-left:6px; padding:2px 7px; border-radius:4px; background:#dcfce7; color:#166534; font-size:10px; font-weight:700; letter-spacing:0.3px; text-transform:uppercase; }
 
   .callout { border-radius:10px; padding:1.1rem 1.4rem; margin:1rem 0; display:flex; gap:12px; }

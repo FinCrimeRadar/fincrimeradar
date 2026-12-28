@@ -352,6 +352,122 @@ class RenderingTests(unittest.TestCase):
 
 # ---------------- send_weekly_digest.py integration ----------------
 
+class SupportingSourcesTests(unittest.TestCase):
+    def setUp(self):
+        self.tmpdir = tempfile.mkdtemp()
+
+    def tearDown(self):
+        shutil.rmtree(self.tmpdir, ignore_errors=True)
+
+    def validate(self, supporting):
+        item = make_item(supporting_sources=supporting)
+        path = write_issue_file(self.tmpdir, "2026-W37.json", make_issue(items=[item]))
+        return gen.validate_file(path)
+
+    def assert_rejected(self, supporting):
+        with self.assertRaises(gen.ValidationError) as ctx:
+            self.validate(supporting)
+        self.assertTrue(ctx.exception.field.startswith("supporting_sources"))
+        return ctx.exception
+
+    GOOD = {"source_name": "Bank of England", "source_url": "https://www.bankofengland.co.uk/x", "note": "Statement"}
+
+    def test_absent_field_still_valid(self):
+        path = write_issue_file(self.tmpdir, "2026-W37.json", make_issue())
+        self.assertEqual(gen.validate_file(path)["week"], "2026-W37")
+
+    def test_empty_list_valid(self):
+        self.validate([])
+
+    def test_valid_entries_pass_and_note_is_optional(self):
+        self.validate([self.GOOD, {"source_name": "OFSI", "source_url": "https://www.gov.uk/y"}])
+
+    def test_not_a_list_rejected(self):
+        self.assert_rejected({"source_name": "x"})
+
+    def test_entry_not_an_object_rejected(self):
+        self.assert_rejected(["https://www.gov.uk/y"])
+
+    def test_unknown_key_rejected(self):
+        self.assert_rejected([dict(self.GOOD, url="https://www.gov.uk/z")])
+
+    def test_missing_or_blank_name_rejected(self):
+        self.assert_rejected([{"source_url": "https://www.gov.uk/y"}])
+        self.assert_rejected([dict(self.GOOD, source_name="   ")])
+
+    def test_missing_url_rejected(self):
+        self.assert_rejected([{"source_name": "x"}])
+
+    def test_unsafe_or_non_https_urls_rejected(self):
+        for bad in (
+            "javascript:alert(1)",
+            "data:text/html,<script>1</script>",
+            "http://www.gov.uk/y",
+            "//www.gov.uk/y",
+            "https:///path",
+            "https://www.gov.uk/a b",
+            "https://www.gov.uk/a\nb",
+            "",
+            None,
+            42,
+        ):
+            with self.subTest(url=bad):
+                self.assert_rejected([dict(self.GOOD, source_url=bad)])
+
+    def test_duplicate_url_within_list_rejected(self):
+        self.assert_rejected([self.GOOD, dict(self.GOOD, source_name="Again")])
+
+    def test_url_repeating_primary_source_rejected(self):
+        self.assert_rejected([dict(self.GOOD, source_url="https://www.fca.org.uk/news/press-releases/example")])
+
+    def test_non_string_note_rejected(self):
+        self.assert_rejected([dict(self.GOOD, note=5)])
+
+    def test_render_absent_and_empty_produce_no_supporting_markup(self):
+        for supporting in (None, []):
+            item = make_item() if supporting is None else make_item(supporting_sources=supporting)
+            html_out = gen.render_item_full(item)
+            self.assertNotIn("fcw-supporting", html_out)
+            self.assertNotIn("Supporting sources", html_out)
+
+    def test_render_absent_matches_previous_markup(self):
+        html_out = gen.render_item_full(make_item())
+        self.assertTrue(html_out.rstrip().endswith("</div>\n    </article>"))
+
+    def test_render_lists_links_with_notes(self):
+        item = make_item(supporting_sources=[self.GOOD, {"source_name": "OFSI", "source_url": "https://www.gov.uk/y"}])
+        html_out = gen.render_item_full(item)
+        self.assertIn('<h4 class="fcw-supporting-title">Supporting sources</h4>', html_out)
+        self.assertIn('<a href="https://www.bankofengland.co.uk/x" rel="noopener" target="_blank">Bank of England</a>', html_out)
+        self.assertIn('<span class="fcw-supporting-note">Statement</span>', html_out)
+        self.assertIn('<a href="https://www.gov.uk/y" rel="noopener" target="_blank">OFSI</a></li>', html_out)
+        self.assertEqual(html_out.count("<li>"), 2)
+        self.assertLess(html_out.index("Radar implication"), html_out.index("Supporting sources"))
+
+    def test_render_escapes_name_note_and_url(self):
+        item = make_item(supporting_sources=[{
+            "source_name": "<script>alert(1)</script> & Co",
+            "source_url": "https://example.org/a?x=1&y=\"2\"",
+            "note": "<b>bold</b> \"quoted\"",
+        }])
+        html_out = gen.render_item_full(item)
+        self.assertNotIn("<script>", html_out)
+        self.assertNotIn("<b>bold</b>", html_out)
+        self.assertIn("&lt;script&gt;alert(1)&lt;/script&gt; &amp; Co", html_out)
+        self.assertIn("https://example.org/a?x=1&amp;y=&quot;2&quot;", html_out)
+        self.assertIn("&lt;b&gt;bold&lt;/b&gt; &quot;quoted&quot;", html_out)
+
+    def test_archive_page_carries_supporting_styles_and_links(self):
+        issue = make_issue(items=[make_item(supporting_sources=[self.GOOD])])
+        page = gen.render_archive_page([("2026-W37.json", issue)])
+        self.assertIn(".fcw-supporting-list", page)
+        self.assertIn("https://www.bankofengland.co.uk/x", page)
+
+    def test_every_committed_issue_validates(self):
+        loaded = gen.load_all_valid_issues()
+        self.assertGreater(len(loaded), 0)
+
+
 class DigestFincrimeWeekTests(unittest.TestCase):
     def setUp(self):
         self.tmpdir = tempfile.mkdtemp()
