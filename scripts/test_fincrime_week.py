@@ -407,6 +407,20 @@ class SupportingSourcesTests(unittest.TestCase):
             "https:///path",
             "https://www.gov.uk/a b",
             "https://www.gov.uk/a\nb",
+            "https://user:pw@www.gov.uk/y",
+            "https://user@www.gov.uk/y",
+            "https://www.gov.uk\\@evil.example/y",
+            "https://www.gov.uk\\evil.example/y",
+            "https://www.gov.uk%40evil.example/y",
+            "https://www.gov.uk%2f@evil.example/y",
+            "https://[::1/y",
+            "https://[not-an-ip]/y",
+            "https://[]/y",
+            "https://www.gov.uk:abc/y",
+            "https://www.gov.uk:99999/y",
+            "https://-bad-.example/y",
+            "https://exa_mple.com/y",
+            "https://a..b/y",
             "",
             None,
             42,
@@ -422,6 +436,39 @@ class SupportingSourcesTests(unittest.TestCase):
 
     def test_non_string_note_rejected(self):
         self.assert_rejected([dict(self.GOOD, note=5)])
+
+    def test_explicit_null_note_rejected(self):
+        self.assert_rejected([dict(self.GOOD, note=None)])
+
+    def test_explicit_null_supporting_sources_rejected(self):
+        self.assert_rejected(None)
+
+    def test_valid_urls_preserved(self):
+        for good in (
+            "https://www.gov.uk/y?a=1&b=%20c#frag",
+            "https://www.gov.uk:8443/y",
+            "https://home.treasury.gov/system/files/136/TreasuryStateSimilarityFinalRule.pdf",
+            "https://[2001:db8::1]/y",
+            "https://xn--bcher-kva.example/y",
+            "https://www.gov.uk./y",
+        ):
+            with self.subTest(url=good):
+                self.validate([dict(self.GOOD, source_url=good)])
+
+    def test_malformed_input_never_escapes_as_uncaught_exception(self):
+        for bad in ("https://[::1/y", "https://[bad]/y", "https://h:99999/y", "https://u:p@h/y", "https:\\\\h/y"):
+            with self.subTest(url=bad):
+                exc = self.assert_rejected([dict(self.GOOD, source_url=bad)])
+                self.assertIn("supporting_sources[1]", str(exc))
+                self.assertIn("item-1", str(exc))
+
+    def test_primary_source_url_uses_same_hardening(self):
+        for bad in ("https://[::1/y", "https://u:p@www.fca.org.uk/x", "https://www.fca.org.uk\\x", "https://www.fca.org.uk:99999/x"):
+            with self.subTest(url=bad):
+                path = write_issue_file(self.tmpdir, "2026-W37.json", make_issue(items=[make_item(source_url=bad)]))
+                with self.assertRaises(gen.ValidationError) as ctx:
+                    gen.validate_file(path)
+                self.assertEqual(ctx.exception.field, "source_url")
 
     def test_render_absent_and_empty_produce_no_supporting_markup(self):
         for supporting in (None, []):

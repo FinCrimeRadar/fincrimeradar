@@ -14,6 +14,7 @@ Exits non-zero, printing the file, item id, and failing field, on the
 first validation failure.
 """
 
+import ipaddress
 import json
 import re
 import sys
@@ -51,14 +52,37 @@ WEEK_PATTERN = re.compile(r"^(\d{4})-W(\d{2})$")
 SUPPORTING_SOURCE_KEYS = {"source_name", "source_url", "note"}
 
 
+HOST_LABEL = re.compile(r"^(?!-)[A-Za-z0-9-]{1,63}(?<!-)$")
+
+
 def _https_url_ok(url):
-    """True only for an absolute https URL with a hostname and no
-    whitespace or control characters. Rejects javascript:, data:, http:
-    and scheme-relative URLs."""
-    if not isinstance(url, str) or not url or re.search(r"[\s\x00-\x1f\x7f]", url):
+    """True only for an unambiguous absolute https URL. Rejects non-strings,
+    whitespace and control characters, backslashes, embedded credentials,
+    percent-encoding or other ambiguity in the authority, malformed or
+    bracketed-but-invalid hosts, and invalid ports. Never raises: any
+    parsing failure is a False. Query strings and fragments are allowed.
+    Deliberately no domain allowlist."""
+    if not isinstance(url, str) or not url or "\\" in url or re.search(r"[\s\x00-\x1f\x7f]", url):
         return False
-    parsed = urlparse(url)
-    return parsed.scheme == "https" and bool(parsed.hostname)
+    try:
+        parsed = urlparse(url)
+        host = parsed.hostname
+        parsed.port  # raises ValueError for a non-numeric or out-of-range port
+    except ValueError:
+        return False
+    if parsed.scheme != "https" or not host:
+        return False
+    netloc = parsed.netloc
+    if "@" in netloc or "%" in netloc or parsed.username is not None or parsed.password is not None:
+        return False
+    if ":" in host:  # bracketed IPv6 literal
+        try:
+            ipaddress.ip_address(host)
+        except ValueError:
+            return False
+        return True
+    labels = host.rstrip(".").split(".")
+    return all(HOST_LABEL.match(label) for label in labels)
 
 
 def _validate_supporting_sources(path, item_id, item):
@@ -66,9 +90,9 @@ def _validate_supporting_sources(path, item_id, item):
     objects with a non-empty source_name, an HTTPS source_url and an
     optional string note. No other keys, no repeated URL, and no entry may
     repeat the item's own source_url."""
-    entries = item.get("supporting_sources")
-    if entries is None:
+    if "supporting_sources" not in item:
         return
+    entries = item["supporting_sources"]
     if not isinstance(entries, list):
         raise ValidationError(path, item_id, "supporting_sources", "must be a list")
     seen = {item["source_url"]}
@@ -88,9 +112,8 @@ def _validate_supporting_sources(path, item_id, item):
         if url in seen:
             raise ValidationError(path, item_id, label, f"duplicate URL (repeats the primary or another supporting source): {url!r}")
         seen.add(url)
-        note = entry.get("note")
-        if note is not None and not isinstance(note, str):
-            raise ValidationError(path, item_id, label, "note must be a string when present")
+        if "note" in entry and not isinstance(entry["note"], str):
+            raise ValidationError(path, item_id, label, "note must be a string when present, not null")
 
 
 class ValidationError(Exception):
@@ -167,8 +190,7 @@ def validate_file(path):
         if item["reviewed"] is not True:
             raise ValidationError(path, item_id, "reviewed", "must be true before publication")
 
-        parsed_url = urlparse(source_url)
-        if parsed_url.scheme != "https" or not parsed_url.hostname:
+        if not _https_url_ok(source_url):
             raise ValidationError(path, item_id, "source_url", f"must be HTTPS with a hostname: {source_url!r}")
 
         _validate_supporting_sources(path, item_id, item)
