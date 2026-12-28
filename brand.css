@@ -219,7 +219,7 @@ footer[style*="071912"],
    which measures well under WCAG AA's 4.5:1 against this #071912
    background) so the legal line stays readable rather than merely quiet. */
 .site-footer-copyright{margin:0;font-size:12px;color:#94a3b8}
-.site-footer-legal{margin:0;font-size:11px;color:#94a3b8;line-height:1.6}
+.site-footer-legal{margin:0;font-size:12px;color:#94a3b8;line-height:1.6}
 
 /* ---------- 7. Mobile horizontal overflow fix ----------
    Root cause found on inspection: the outer footer grids already had
@@ -385,3 +385,31 @@ nav .nav-links{gap:14px}
 @media (max-width:767px){
   nav .nav-brand img{height:48px!important;max-width:170px!important}
 }
+
+/* ---------- Accessibility repair layer (WCAG 2.2 AA), 28 Dec 2026 ----------
+   Namespaced fixes only. Heading alias classes keep the visual level of a
+   heading whose tag was changed to repair the outline (h4 shown as h3 etc).
+   The :where() resets restore the browser default size and margin of the
+   original level at zero specificity, so every page rule still wins. */
+/* h3 shown as h4: restate what a plain h4 inherited, so site-wide h1-h3 rules
+   (Playfair face, tracking) and page-level h3 rules do not leak in. A page rule
+   written for the h4 variant (e.g. .step-body h3.fcr-as-h4) still wins. */
+html body h3.fcr-as-h4{font-family:inherit !important;letter-spacing:normal;color:inherit;font-weight:700;margin-top:0}
+:where(h3.fcr-as-h4){font-size:1em}
+:where(h2.fcr-as-h3){font-size:1.17em}
+[role="button"][tabindex]:focus-visible{outline:2px solid var(--teal,#12b981);outline-offset:2px}
+/* Primary controls: 44px minimum height (WCAG 2.5.5 target, 2.5.8 floor is 24px). */
+html body .nav-hamburger,
+html body button.quiz-opt,html body button.quiz-option,html body button.sa-opt,html body button.kh-dom,
+html body button.dtree-option,html body button.apv-predict-btn,html body button.a1-button,
+html body #saveCardsImgBtn,html body #saveTableImgBtn,html body #savePatterns,html body .footer-subscribe-btn{min-height:44px}
+html body .nav-hamburger{min-width:44px}
+/* Standalone text links in footer, breadcrumbs and contents lists: at least 24px tall. */
+html body .site-footer-links .footer-link{display:inline-flex;align-items:center;min-height:32px}
+html body [class*="breadcrumb"] a{display:inline-flex;align-items:center;min-height:24px}
+html body main li>a:only-child,html body aside li>a:only-child{display:inline-block;padding-block:4px;min-width:24px}
+html body td>a:only-child,html body ul.fcw-supporting-list a,html body a.ticker-item,html body a.fcw-cta,html body a.fcw-archive-link,html body a.cc-link,html body a.fcw-pager-link{display:inline-block;padding-block:4px}
+html body .footer-link{min-height:32px;box-sizing:border-box}
+html body input[type="range"]{min-height:24px}
+/* Long unbroken URLs inside source lists and article text must wrap, not widen the page (WCAG 1.4.10 reflow). */
+html body .sources-list .src-meta,html body .sources-list li,html body .article-section a,html body main li a{overflow-wrap:anywhere}

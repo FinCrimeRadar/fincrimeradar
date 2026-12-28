@@ -74,13 +74,13 @@
     .article-layout { max-width:1160px; margin:0 auto; padding:2.5rem 2rem 4rem; display:grid; grid-template-columns:220px 1fr; gap:3rem; align-items:start; }
     @media (max-width:920px) { .article-layout { grid-template-columns:1fr; } aside { display:none; } }
     .toc { position:sticky; top:96px; background:#fff; border:1px solid var(--border); border-radius:10px; padding:1.25rem; }
-    .toc-title { font-size:11px; font-weight:700; text-transform:uppercase; letter-spacing:0.6px; color:var(--muted); margin-bottom:0.75rem; }
+    .toc-title { font-size:12px; font-weight:700; text-transform:uppercase; letter-spacing:0.6px; color:var(--muted); margin-bottom:0.75rem; }
     .toc-list { list-style:none; display:flex; flex-direction:column; gap:0.55rem; }
     .toc-list a { font-size:13px; color:#374151; text-decoration:none; }
     .toc-list a:hover { color:var(--accent); }
 
     .article-section { margin-bottom:3rem; }
-    .section-num { display:inline-block; font-size:11px; font-weight:700; letter-spacing:0.6px; text-transform:uppercase; color:var(--accent); background:var(--accent-light); padding:4px 10px; border-radius:6px; margin-bottom:0.75rem; }
+    .section-num { display:inline-block; font-size:12px; font-weight:700; letter-spacing:0.6px; text-transform:uppercase; color:var(--accent); background:var(--accent-light); padding:4px 10px; border-radius:6px; margin-bottom:0.75rem; }
     .article-section h2 { font-family:'DM Serif Display',Georgia,serif; font-size:24px; font-weight:400; margin-bottom:1rem; line-height:1.3; }
     .article-section h3 { font-size:16px; font-weight:600; margin:1.75rem 0 0.65rem; }
     .article-section p { margin-bottom:1rem; color:#374151; }
@@ -95,7 +95,8 @@
 
     .analogy-box { background:#fff; border:1px solid var(--border); border-radius:12px; padding:1.5rem; margin:1.5rem 0; display:flex; gap:1.25rem; align-items:flex-start; }
     .analogy-icon { font-size:28px; flex-shrink:0; }
-    .analogy-box h4 { font-size:15px; margin-bottom:6px; }
+    .analogy-box h4,
+    .analogy-box h3.fcr-as-h4 { font-size:15px; margin-bottom:6px; }
     .analogy-box p { font-size:14px; color:#374151; margin-bottom:0; }
 
     .type-grid { display:grid; grid-template-columns:repeat(2,1fr); gap:1rem; margin:1.5rem 0; }
@@ -111,19 +112,19 @@
     .type-card-toggle { font-size:12px; color:var(--accent); font-weight:600; }
 
     .data-table { width:100%; border-collapse:collapse; margin:1.25rem 0; font-size:13.5px; }
-    .data-table th { background:var(--navy); color:#fff; padding:9px 13px; text-align:left; font-size:11px; font-weight:600; text-transform:uppercase; letter-spacing:0.4px; }
+    .data-table th { background:var(--navy); color:#fff; padding:9px 13px; text-align:left; font-size:12px; font-weight:600; text-transform:uppercase; letter-spacing:0.4px; }
     .data-table td { padding:10px 13px; border-bottom:1px solid var(--border); background:#fff; }
     .data-table tr:hover td { background:#fafbfc; }
-    .badge-green { display:inline-block; padding:2px 9px; border-radius:99px; font-size:11px; font-weight:600; background:#dcfce7; color:#166534; }
-    .badge-yellow { display:inline-block; padding:2px 9px; border-radius:99px; font-size:11px; font-weight:600; background:#fef9c3; color:#854d0e; }
-    .badge-red { display:inline-block; padding:2px 9px; border-radius:99px; font-size:11px; font-weight:600; background:#fee2e2; color:#991b1b; }
+    .badge-green { display:inline-block; padding:2px 9px; border-radius:99px; font-size:12px; font-weight:600; background:#dcfce7; color:#166534; }
+    .badge-yellow { display:inline-block; padding:2px 9px; border-radius:99px; font-size:12px; font-weight:600; background:#fef9c3; color:#854d0e; }
+    .badge-red { display:inline-block; padding:2px 9px; border-radius:99px; font-size:12px; font-weight:600; background:#fee2e2; color:#991b1b; }
 
     .case-grid { display:grid; grid-template-columns:1fr 1fr; gap:1.25rem; margin:1.5rem 0; }
     @media (max-width:760px) { .case-grid { grid-template-columns:1fr; } }
     .case-card { border-radius:12px; padding:1.5rem; border:1px solid var(--border); background:#fff; }
     .case-card.known { border-top:4px solid var(--success); }
     .case-card.obscure { border-top:4px solid var(--danger); }
-    .case-tag { font-size:11px; font-weight:700; text-transform:uppercase; letter-spacing:0.5px; margin-bottom:0.6rem; display:inline-block; }
+    .case-tag { font-size:12px; font-weight:700; text-transform:uppercase; letter-spacing:0.5px; margin-bottom:0.6rem; display:inline-block; }
     .case-card.known .case-tag { color:var(--success); }
     .case-card.obscure .case-tag { color:var(--danger); }
     .case-name { font-family:'DM Serif Display',Georgia,serif; font-size:20px; margin-bottom:0.5rem; }
@@ -139,11 +140,11 @@
     .flash-face { position:absolute; width:100%; height:100%; backface-visibility:hidden; border-radius:10px; display:flex; flex-direction:column; align-items:center; justify-content:center; padding:1rem; }
     .flash-front { background:var(--navy); color:#fff; }
     .flash-front .flash-term { font-weight:700; font-size:14.5px; }
-    .flash-front .flash-hint { font-size:11px; color:#93c5fd; margin-top:6px; }
+    .flash-front .flash-hint { font-size:12px; color:#93c5fd; margin-top:6px; }
     .flash-back { background:var(--accent-light); border:1.5px solid var(--accent); color:var(--text); transform:rotateY(180deg); font-size:12.5px; line-height:1.5; }
 
     .quiz { background:#fff; border:1px solid var(--border); border-radius:12px; padding:1.5rem; margin:1.5rem 0; }
-    .quiz-label { font-size:11px; font-weight:700; text-transform:uppercase; letter-spacing:0.5px; color:var(--purple); margin-bottom:0.6rem; }
+    .quiz-label { font-size:12px; font-weight:700; text-transform:uppercase; letter-spacing:0.5px; color:var(--purple); margin-bottom:0.6rem; }
     .quiz-q { font-size:15px; font-weight:600; margin-bottom:0.875rem; }
     .quiz-opts { display:flex; flex-direction:column; gap:0.5rem; }
     .quiz-opt { text-align:left; padding:0.7rem 0.9rem; border:1px solid var(--border); border-radius:8px; background:#fff; font-size:13.5px; cursor:pointer; transition:all 0.15s; font-family:inherit; }
@@ -153,7 +154,7 @@
     .quiz-feedback { font-size:13px; margin-top:0.75rem; font-weight:500; }
 
     .try-tool { display:flex; align-items:center; justify-content:space-between; gap:1.5rem; background:linear-gradient(135deg,var(--hero-bg-1) 0%,var(--hero-bg-2) 100%); border-radius:12px; padding:1.5rem 1.75rem; margin:2rem 0; flex-wrap:wrap; }
-    .try-tool .tl-eyebrow { font-size:11px; font-weight:700; text-transform:uppercase; letter-spacing:0.8px; color:var(--hero-accent-em); margin-bottom:5px; }
+    .try-tool .tl-eyebrow { font-size:12px; font-weight:700; text-transform:uppercase; letter-spacing:0.8px; color:var(--hero-accent-em); margin-bottom:5px; }
     .try-tool .tl-title { color:#fff; font-weight:600; font-size:15px; margin-bottom:4px; }
     .try-tool .tl-sub { color:#cbd5e1; font-size:13px; max-width:440px; }
     .tl-btn { background:var(--accent); color:#fff; padding:10px 20px; border-radius:8px; font-size:13.5px; font-weight:600; text-decoration:none; white-space:nowrap; flex-shrink:0; }
@@ -242,7 +243,7 @@
       <div class="analogy-box">
         <div class="analogy-icon">🚫</div>
         <div>
-          <h4>Think of it like a banned customer list, but for the entire global economy</h4>
+          <h3 class="fcr-as-h4">Think of it like a banned customer list, but for the entire global economy</h3>
           <p>A shop can refuse service to a difficult customer and that is the end of it. A sanctions list works the same idea at national scale, except the shop is every bank, payment processor and exporter in that country, and refusing to comply is not a customer service choice, it is a criminal offence with real prison sentences attached.</p>
         </div>
       </div>
@@ -563,7 +564,7 @@
         <div style="font-size:14px;font-weight:600;color:#fff;margin-bottom:4px;">Weekly compliance digest</div>
         <div style="font-size:12px;color:#64748b;margin-bottom:1rem;line-height:1.5;">Regulatory updates, new guides, and screening tool improvements. No spam. Unsubscribe anytime.</div>
         <div style="display:flex;gap:8px;">
-          <input type="email" id="footerEmail" placeholder="your@email.com"
+          <input type="email" id="footerEmail" aria-label="Email address" placeholder="your@email.com"
             class="footer-email-input" />
           <button onclick="footerSignup()"
             class="footer-subscribe-btn">Subscribe</button>
@@ -576,7 +577,7 @@
     <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:2rem;padding-bottom:2.5rem;border-bottom:1px solid rgba(255,255,255,.08);margin-bottom:2rem;">
 
       <div>
-        <div style="font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.6px;color:#475569;margin-bottom:.875rem;">Platform</div>
+        <div style="font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.6px;color:#475569;margin-bottom:.875rem;">Platform</div>
         <div style="display:flex;flex-direction:column;gap:.5rem;">
           <a href="/screen.html" class="footer-link">Screening Tool</a>
           <a href="/knowledge.html" class="footer-link">Knowledge Hub</a>
@@ -585,7 +586,7 @@
       </div>
 
       <div>
-        <div style="font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.6px;color:#475569;margin-bottom:.875rem;">Key Guides</div>
+        <div style="font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.6px;color:#475569;margin-bottom:.875rem;">Key Guides</div>
         <div style="display:flex;flex-direction:column;gap:.5rem;">
           <a href="/sanctions-compliance-guide.html" class="footer-link">Sanctions Compliance</a>
           <a href="/aml-guide-part1.html" class="footer-link">UK AML Compliance</a>
@@ -596,7 +597,7 @@
       </div>
 
       <div>
-        <div style="font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.6px;color:#475569;margin-bottom:.875rem;">Data Sources</div>
+        <div style="font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.6px;color:#475569;margin-bottom:.875rem;">Data Sources</div>
         <div style="display:flex;flex-direction:column;gap:.5rem;">
           <span style="font-size:13px;color:#64748b;">OpenSanctions (OFAC, UN, EU)</span>
           <span style="font-size:13px;color:#64748b;">FCDO (UK Sanctions List), OFSI</span>
@@ -607,7 +608,7 @@
       </div>
 
       <div>
-        <div style="font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.6px;color:#475569;margin-bottom:.875rem;">Company</div>
+        <div style="font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.6px;color:#475569;margin-bottom:.875rem;">Company</div>
         <div style="display:flex;flex-direction:column;gap:.5rem;">
           <a href="/about.html" class="footer-link">About</a>
           <a href="/contact.html" class="footer-link">Contact</a>
@@ -636,7 +637,7 @@
 
     <!-- Legal line -->
     <div style="margin-top:1rem;padding-top:1rem;border-top:1px solid rgba(255,255,255,.06);">
-      <span style="font-size:11px;color:#334155;line-height:1.5;">FinCrimeRadar Ltd · Registered in England and Wales · Company number 17324449 · Registered office: 128 City Road, London, EC1V 2NX</span>
+      <span style="font-size:12px;color:#334155;line-height:1.5;">FinCrimeRadar Ltd · Registered in England and Wales · Company number 17324449 · Registered office: 128 City Road, London, EC1V 2NX</span>
     </div>
   </div>
 </footer>

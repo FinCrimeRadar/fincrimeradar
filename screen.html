@@ -141,14 +141,14 @@
     .summary-card.risk-medium { border-color: #fcd34d; background: #fffbeb; }
     .summary-card.risk-low, .summary-card.risk-clear { border-color: #86efac; background: #f0fdf4; }
     .summary-num { font-size: 22px; font-weight: 700; }
-    .summary-label { font-size: 11px; color: var(--muted); margin-top: 2px; text-transform: uppercase; letter-spacing: 0.4px; }
+    .summary-label { font-size:12px; color: var(--muted); margin-top: 2px; text-transform: uppercase; letter-spacing: 0.4px; }
     .risk-high .summary-num { color: var(--danger); }
     .risk-medium .summary-num { color: var(--warning); }
     .risk-low .summary-num, .risk-clear .summary-num { color: var(--success); }
 
     /* SECTION TITLE */
     .section-label {
-      font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.8px;
+      font-size:12px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.8px;
       color: var(--muted); margin: 1.5rem 0 0.75rem;
       display: flex; align-items: center; gap: 8px;
     }
@@ -173,7 +173,7 @@
     .score-low { background: #dcfce7; color: var(--success); }
 
     .tags { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 6px; }
-    .tag { font-size: 11px; padding: 2px 7px; border-radius: 99px; }
+    .tag { font-size:12px; padding: 2px 7px; border-radius: 99px; }
     .tag.sanction { background: #fee2e2; color: #b91c1c; }
     .tag.pep { background: #ede9fe; color: #6d28d9; }
     .tag.adverse { background: #fef3c7; color: #92400e; }
@@ -184,7 +184,7 @@
     .result-detail { display: none; padding: 0 1.25rem 1.25rem; border-top: 1px solid var(--border); }
     .result-detail.open { display: block; }
     .detail-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px,1fr)); gap: 12px; margin-top: 1rem; }
-    .detail-key { font-size: 11px; color: var(--muted); text-transform: uppercase; letter-spacing: 0.4px; margin-bottom: 3px; }
+    .detail-key { font-size:12px; color: var(--muted); text-transform: uppercase; letter-spacing: 0.4px; margin-bottom: 3px; }
     .detail-val { font-size: 13px; color: var(--text); }
 
     /* ADVERSE */
@@ -412,7 +412,7 @@
           </div>
           <div class="option-group">
             <label>Threshold:</label>
-            <input type="range" min="50" max="100" value="80" id="threshold" disabled style="width:70px" oninput="document.getElementById('thresholdVal').textContent=this.value+'%'" />
+            <input type="range" min="50" max="100" value="80" id="threshold" aria-label="Match threshold" disabled style="width:70px" oninput="document.getElementById('thresholdVal').textContent=this.value+'%'" />
             <span class="threshold-val" id="thresholdVal">80%</span>
           </div>
         </div>
@@ -483,7 +483,7 @@
         <div style="font-size:14px;font-weight:600;color:#fff;margin-bottom:4px;">Weekly compliance digest</div>
         <div style="font-size:12px;color:#64748b;margin-bottom:1rem;line-height:1.5;">Regulatory updates, new guides, and screening tool improvements. No spam. Unsubscribe anytime.</div>
         <div style="display:flex;gap:8px;">
-          <input type="email" id="footerEmail" placeholder="your@email.com"
+          <input type="email" id="footerEmail" aria-label="Email address" placeholder="your@email.com"
             class="footer-email-input" />
           <button onclick="footerSignup()"
             class="footer-subscribe-btn">Subscribe</button>
@@ -498,7 +498,7 @@
 
       <!-- Platform -->
       <div>
-        <div style="font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.6px;color:#475569;margin-bottom:.875rem;">Platform</div>
+        <div style="font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.6px;color:#475569;margin-bottom:.875rem;">Platform</div>
         <div style="display:flex;flex-direction:column;gap:.5rem;">
           <a href="/screen.html" class="footer-link">Screening Tool</a>
           <a href="/knowledge.html" class="footer-link">Knowledge Hub</a>
@@ -508,7 +508,7 @@
 
       <!-- Guides -->
       <div>
-        <div style="font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.6px;color:#475569;margin-bottom:.875rem;">Key Guides</div>
+        <div style="font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.6px;color:#475569;margin-bottom:.875rem;">Key Guides</div>
         <div style="display:flex;flex-direction:column;gap:.5rem;">
           <a href="/aml-guide-part1.html" class="footer-link">UK AML Compliance</a>
           <a href="/pep-guide-part1.html" class="footer-link">PEP Screening Handbook</a>
@@ -520,7 +520,7 @@
 
       <!-- Data Sources -->
       <div>
-        <div style="font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.6px;color:#475569;margin-bottom:.875rem;">Data Sources</div>
+        <div style="font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.6px;color:#475569;margin-bottom:.875rem;">Data Sources</div>
         <div style="display:flex;flex-direction:column;gap:.5rem;">
           <span style="font-size:13px;color:#64748b;">OpenSanctions (OFAC, UN, EU)</span>
           <span style="font-size:13px;color:#64748b;">OFSI (UK Sanctions List)</span>
@@ -532,7 +532,7 @@
 
       <!-- Company -->
       <div>
-        <div style="font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.6px;color:#475569;margin-bottom:.875rem;">Company</div>
+        <div style="font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.6px;color:#475569;margin-bottom:.875rem;">Company</div>
         <div style="display:flex;flex-direction:column;gap:.5rem;">
           <a href="/about.html" class="footer-link">About</a>
           <a href="/contact.html" class="footer-link">Contact</a>
@@ -562,7 +562,7 @@
 
     <!-- Legal line -->
     <div style="margin-top:1rem;padding-top:1rem;border-top:1px solid rgba(255,255,255,.06);">
-      <span style="font-size:11px;color:#334155;line-height:1.5;">FinCrimeRadar Ltd · Registered in England and Wales · Company number 17324449 · Registered office: 128 City Road, London, EC1V 2NX</span>
+      <span style="font-size:12px;color:#334155;line-height:1.5;">FinCrimeRadar Ltd · Registered in England and Wales · Company number 17324449 · Registered office: 128 City Road, London, EC1V 2NX</span>
     </div>
   </div>
 </footer>

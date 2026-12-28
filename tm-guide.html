@@ -123,7 +123,7 @@
 
     /* TOC */
     .toc { background:#fff; border:1px solid var(--border); border-radius:12px; padding:1.25rem; }
-    .toc-title { font-size:11px; font-weight:700; text-transform:uppercase; letter-spacing:0.6px; color:var(--muted); margin-bottom:0.75rem; }
+    .toc-title { font-size:12px; font-weight:700; text-transform:uppercase; letter-spacing:0.6px; color:var(--muted); margin-bottom:0.75rem; }
     .toc a { display:block; font-size:13px; color:var(--muted); text-decoration:none; padding:4px 0; border-left:2px solid transparent; padding-left:10px; transition:all 0.15s; line-height:1.4; }
     .toc a:hover { color:var(--tm-color); border-left-color:var(--tm-color); }
     .toc a.active { color:var(--tm-color); border-left-color:var(--tm-color); font-weight:600; }
@@ -136,7 +136,7 @@
     .article-section p { color:#374151; margin-bottom:1rem; font-size:15px; }
     .article-section ul, .article-section ol { padding-left:1.4rem; margin-bottom:1rem; }
     .article-section li { font-size:15px; color:#374151; margin-bottom:0.4rem; }
-    .section-eyebrow { font-size:11px; font-weight:700; text-transform:uppercase; letter-spacing:0.6px; color:var(--tm-color); margin-bottom:0.5rem; }
+    .section-eyebrow { font-size:12px; font-weight:700; text-transform:uppercase; letter-spacing:0.6px; color:var(--tm-color); margin-bottom:0.5rem; }
 
     /* CALLOUT BOXES */
     .callout { border-radius:10px; padding:1.1rem 1.25rem; margin:1.25rem 0; border-left:4px solid; }
@@ -160,7 +160,7 @@
     .rule-anatomy .keyword { color:#c4b5fd; }
     .rule-anatomy .value { color:#86efac; }
     .rule-anatomy .trigger { color:#fbbf24; }
-    .rule-anatomy .label { display:inline-block; background:#1e3a5f; border-radius:4px; padding:1px 6px; font-size:11px; font-family:'Inter',sans-serif; color:#93c5fd; margin-left:8px; vertical-align:middle; }
+    .rule-anatomy .label { display:inline-block; background:#1e3a5f; border-radius:4px; padding:1px 6px; font-size:12px; font-family:'Inter',sans-serif; color:#93c5fd; margin-left:8px; vertical-align:middle; }
 
     /* ALERT LIFECYCLE FLOW */
     .flow-container { margin:1.5rem 0; }
@@ -171,7 +171,7 @@
     .flow-step.escalate::before { background:#dc2626; border-color:#dc2626; }
     .flow-step.sar::before { background:#d97706; border-color:#d97706; }
     .flow-step:last-child { border-left-color:transparent; }
-    .flow-step-num { font-size:11px; font-weight:700; color:var(--tm-color); white-space:nowrap; padding-top:2px; }
+    .flow-step-num { font-size:12px; font-weight:700; color:var(--tm-color); white-space:nowrap; padding-top:2px; }
     .flow-step-body strong { display:block; font-size:14px; color:var(--navy); margin-bottom:2px; }
     .flow-step-body p { font-size:13px; color:var(--muted); margin:0; line-height:1.5; }
 
@@ -185,14 +185,15 @@
     .tab-panel.active { display:block; }
     .typology-card { background:#fff; border:1px solid var(--border); border-radius:12px; overflow:hidden; }
     .tc-header { background:linear-gradient(135deg, #1e0a4e, #3b1a8f); color:#fff; padding:1.25rem 1.5rem; }
-    .tc-header h4 { font-size:16px; font-weight:700; margin-bottom:4px; }
+    .tc-header h4,
+    .tc-header h3.fcr-as-h4 { font-size:16px; font-weight:700; margin-bottom:4px; }
     .tc-header p { font-size:13px; color:#c4b5fd; margin:0; }
     .tc-body { padding:1.25rem 1.5rem; }
     .tc-signals { margin:0.75rem 0; }
     .tc-signals li { font-size:13.5px; color:#374151; padding:6px 0; border-bottom:1px solid #f3f4f6; display:flex; align-items:flex-start; gap:8px; list-style:none; }
     .tc-signals li::before { content:'🚩'; font-size:12px; flex-shrink:0; margin-top:2px; }
     .tc-rule { background:#f8fafc; border:1px solid #e4e7ec; border-radius:8px; padding:0.75rem 1rem; margin-top:0.75rem; font-size:12px; font-family:'Courier New',monospace; color:#374151; }
-    .tc-rule strong { font-family:'Inter',sans-serif; font-size:11px; color:var(--muted); display:block; margin-bottom:4px; text-transform:uppercase; letter-spacing:0.4px; }
+    .tc-rule strong { font-family:'Inter',sans-serif; font-size:12px; color:var(--muted); display:block; margin-bottom:4px; text-transform:uppercase; letter-spacing:0.4px; }
     .tc-verdict { display:inline-flex; align-items:center; gap:6px; margin-top:0.75rem; padding:5px 12px; border-radius:99px; font-size:12px; font-weight:600; }
     .verdict-high { background:#fef2f2; color:#dc2626; }
     .verdict-med { background:#fffbeb; color:#d97706; }
@@ -213,7 +214,7 @@
     .sim-title { font-size:14px; font-weight:700; color:#c4b5fd; margin-bottom:1rem; display:flex; align-items:center; gap:8px; }
     .sim-alert { background:#1a2d4e; border-radius:8px; padding:1rem 1.25rem; margin-bottom:0.75rem; border-left:3px solid #fbbf24; }
     .sim-alert-header { display:flex; justify-content:space-between; align-items:center; margin-bottom:6px; }
-    .sim-alert-id { font-size:11px; font-family:'Courier New',monospace; color:#64748b; }
+    .sim-alert-id { font-size:12px; font-family:'Courier New',monospace; color:#64748b; }
     .sim-alert-score { font-size:12px; font-weight:700; color:#fbbf24; }
     .sim-alert-desc { font-size:13px; color:#cbd5e1; margin-bottom:8px; line-height:1.5; }
     .sim-btns { display:flex; gap:8px; flex-wrap:wrap; }
@@ -237,10 +238,10 @@
     .tl-item::before { content:''; position:absolute; left:19px; top:40px; bottom:0; width:2px; background:#e4e7ec; }
     .tl-item:last-child::before { display:none; }
     .tl-dot { width:40px; height:40px; border-radius:50%; display:flex; align-items:center; justify-content:center; font-size:18px; flex-shrink:0; border:2px solid #e4e7ec; background:#fff; }
-    .tl-era { font-size:11px; font-weight:700; color:var(--muted); text-transform:uppercase; letter-spacing:0.5px; margin-bottom:2px; }
+    .tl-era { font-size:12px; font-weight:700; color:var(--muted); text-transform:uppercase; letter-spacing:0.5px; margin-bottom:2px; }
     .tl-title { font-size:15px; font-weight:700; color:var(--navy); margin-bottom:4px; }
     .tl-body { font-size:14px; color:#374151; line-height:1.6; }
-    .tl-tag { display:inline-block; padding:2px 8px; border-radius:4px; font-size:11px; font-weight:600; margin-top:6px; }
+    .tl-tag { display:inline-block; padding:2px 8px; border-radius:4px; font-size:12px; font-weight:600; margin-top:6px; }
     .tl-tag-old { background:#fee2e2; color:#dc2626; }
     .tl-tag-current { background:#dcfce7; color:#16a34a; }
     .tl-tag-emerging { background:#f5f3ff; color:#7c3aed; }
@@ -251,8 +252,8 @@
     .fp-label { display:flex; justify-content:space-between; font-size:13px; color:var(--muted); margin-bottom:6px; }
     .fp-label strong { color:var(--navy); }
     .fp-bar { height:28px; border-radius:6px; background:#f3f4f6; overflow:hidden; display:flex; }
-    .fp-real { background:var(--tm-color); display:flex; align-items:center; justify-content:center; font-size:11px; font-weight:700; color:#fff; transition:width 1s ease; }
-    .fp-false { background:#e5e7eb; display:flex; align-items:center; justify-content:center; font-size:11px; color:#9ca3af; transition:width 1s ease; }
+    .fp-real { background:var(--tm-color); display:flex; align-items:center; justify-content:center; font-size:12px; font-weight:700; color:#fff; transition:width 1s ease; }
+    .fp-false { background:#e5e7eb; display:flex; align-items:center; justify-content:center; font-size:12px; color:#9ca3af; transition:width 1s ease; }
 
     /* KEY TERM TOOLTIP */
     .term { border-bottom:1px dashed var(--teal); cursor:help; color:#0f2044; font-weight:500; }
@@ -274,7 +275,8 @@
     .sidebar-card a { display:block; font-size:13px; color:var(--navy); text-decoration:none; padding:4px 0; transition:color 0.15s; }
     .sidebar-card a:hover { color:var(--tm-color); }
     .try-tool-sidebar { background:linear-gradient(135deg,#0f2044,#1d5fc4); border-radius:12px; padding:1.25rem; text-align:center; color:#fff; }
-    .try-tool-sidebar h4 { font-size:15px; margin-bottom:6px; }
+    .try-tool-sidebar h4,
+    .try-tool-sidebar h3.fcr-as-h4 { font-size:15px; margin-bottom:6px; }
     .try-tool-sidebar p { font-size:12px; color:#93c5fd; margin-bottom:1rem; }
     .try-tool-sidebar a { display:block; background:var(--teal); color:#fff; padding:9px; border-radius:8px; font-size:13px; font-weight:600; text-decoration:none; }
 
@@ -287,7 +289,8 @@
     /* FOOTER */
     .article-footer { max-width:1100px; margin:0 auto; padding:1.5rem; }
     .next-up { background:#fff; border:1px solid var(--border); border-radius:12px; padding:1.5rem; display:flex; justify-content:space-between; align-items:center; gap:1rem; flex-wrap:wrap; }
-    .next-up h4 { font-size:14px; color:var(--muted); margin-bottom:4px; }
+    .next-up h4,
+    .next-up h3.fcr-as-h4 { font-size:14px; color:var(--muted); margin-bottom:4px; }
     .next-up p { font-size:16px; font-weight:600; color:var(--navy); }
     .next-up a { padding:9px 20px; background:var(--tm-color); color:#fff; border-radius:8px; text-decoration:none; font-size:14px; font-weight:600; white-space:nowrap; }
 
@@ -510,7 +513,7 @@
         <div id="typo-structuring" class="tab-panel active">
           <div class="typology-card">
             <div class="tc-header">
-              <h4>Structuring (Smurfing)</h4>
+              <h3 class="fcr-as-h4">Structuring (Smurfing)</h3>
               <p>Breaking up large sums into multiple deposits, each kept below a firm's own transaction monitoring threshold, to avoid triggering an alert. The UK has no fixed statutory cash reporting threshold the way the US does; the £10,000/£9,500 figures below are illustrative TM rule thresholds a firm might set, not a legal reporting line.</p>
             </div>
             <div class="tc-body">
@@ -650,7 +653,7 @@
             <div class="fp-false" style="width:35%;" id="fpFalse3">350 false positives</div>
           </div>
         </div>
-        <p style="font-size:11px; color:var(--muted); margin-top:0.75rem;">Note: these ranges are illustrative and directional, reflecting commonly cited industry estimates. They are not drawn from a single verified benchmark study.</p>
+        <p style="font-size:12px; color:var(--muted); margin-top:0.75rem;">Note: these ranges are illustrative and directional, reflecting commonly cited industry estimates. They are not drawn from a single verified benchmark study.</p>
       </div>
 
       <h3>The five structural failures</h3>
@@ -1017,7 +1020,7 @@
     </div>
 
     <div class="try-tool-sidebar" style="margin-top:1rem;">
-      <h4>🛡️ Free Screening Tool</h4>
+      <h3 class="fcr-as-h4">🛡️ Free Screening Tool</h3>
       <p>Run live sanctions, PEP & adverse media checks</p>
       <a href="/screen.html">Try it free →</a>
     </div>
@@ -1071,7 +1074,7 @@
         <div style="font-size:14px;font-weight:600;color:#fff;margin-bottom:4px;">Weekly compliance digest</div>
         <div style="font-size:12px;color:#64748b;margin-bottom:1rem;line-height:1.5;">Regulatory updates, new guides, and screening tool improvements. No spam. Unsubscribe anytime.</div>
         <div style="display:flex;gap:8px;">
-          <input type="email" id="footerEmail" placeholder="your@email.com"
+          <input type="email" id="footerEmail" aria-label="Email address" placeholder="your@email.com"
             class="footer-email-input" />
           <button onclick="footerSignup()"
             class="footer-subscribe-btn">Subscribe</button>
@@ -1086,7 +1089,7 @@
 
       <!-- Platform -->
       <div>
-        <div style="font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.6px;color:#475569;margin-bottom:.875rem;">Platform</div>
+        <div style="font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.6px;color:#475569;margin-bottom:.875rem;">Platform</div>
         <div style="display:flex;flex-direction:column;gap:.5rem;">
           <a href="/screen.html" class="footer-link">Screening Tool</a>
           <a href="/knowledge.html" class="footer-link">Knowledge Hub</a>
@@ -1096,7 +1099,7 @@
 
       <!-- Guides -->
       <div>
-        <div style="font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.6px;color:#475569;margin-bottom:.875rem;">Key Guides</div>
+        <div style="font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.6px;color:#475569;margin-bottom:.875rem;">Key Guides</div>
         <div style="display:flex;flex-direction:column;gap:.5rem;">
           <a href="/aml-guide-part1.html" class="footer-link">UK AML Compliance</a>
           <a href="/pep-guide-part1.html" class="footer-link">PEP Screening Handbook</a>
@@ -1108,7 +1111,7 @@
 
       <!-- Data Sources -->
       <div>
-        <div style="font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.6px;color:#475569;margin-bottom:.875rem;">Data Sources</div>
+        <div style="font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.6px;color:#475569;margin-bottom:.875rem;">Data Sources</div>
         <div style="display:flex;flex-direction:column;gap:.5rem;">
           <span style="font-size:13px;color:#64748b;">OpenSanctions (OFAC, UN, EU)</span>
           <span style="font-size:13px;color:#64748b;">OFSI (UK Sanctions List)</span>
@@ -1120,7 +1123,7 @@
 
       <!-- Company -->
       <div>
-        <div style="font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.6px;color:#475569;margin-bottom:.875rem;">Company</div>
+        <div style="font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.6px;color:#475569;margin-bottom:.875rem;">Company</div>
         <div style="display:flex;flex-direction:column;gap:.5rem;">
           <a href="/about.html" class="footer-link">About</a>
           <a href="/contact.html" class="footer-link">Contact</a>
@@ -1150,7 +1153,7 @@
 
     <!-- Legal line -->
     <div style="margin-top:1rem;padding-top:1rem;border-top:1px solid rgba(255,255,255,.06);">
-      <span style="font-size:11px;color:#334155;line-height:1.5;">FinCrimeRadar Ltd · Registered in England and Wales · Company number 17324449 · Registered office: 128 City Road, London, EC1V 2NX</span>
+      <span style="font-size:12px;color:#334155;line-height:1.5;">FinCrimeRadar Ltd · Registered in England and Wales · Company number 17324449 · Registered office: 128 City Road, London, EC1V 2NX</span>
     </div>
   </div>
 </footer>
