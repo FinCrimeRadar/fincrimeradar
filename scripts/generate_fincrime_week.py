@@ -67,22 +67,44 @@ def _https_url_ok(url):
     try:
         parsed = urlparse(url)
         host = parsed.hostname
-        parsed.port  # raises ValueError for a non-numeric or out-of-range port
+        port = parsed.port  # raises ValueError for a non-numeric or out-of-range port
     except ValueError:
         return False
     if parsed.scheme != "https" or not host:
         return False
+    if port is not None and port < 1:
+        return False
     netloc = parsed.netloc
     if "@" in netloc or "%" in netloc or parsed.username is not None or parsed.password is not None:
         return False
-    if ":" in host:  # bracketed IPv6 literal
+    if "[" in netloc or ":" in host:  # IPv6 literal must be bracketed and valid, on any Python version
+        if not (netloc.split("@")[-1].startswith("[") and "]" in netloc):
+            return False
         try:
             ipaddress.ip_address(host)
         except ValueError:
             return False
         return True
-    labels = host.rstrip(".").split(".")
-    return all(HOST_LABEL.match(label) for label in labels)
+    try:
+        host = host.rstrip(".").encode("idna").decode("ascii")  # accept Unicode hostnames
+    except UnicodeError:
+        return False
+    labels = host.split(".")
+    if not all(HOST_LABEL.match(label) for label in labels):
+        return False
+    if all(label.isdigit() for label in labels):  # all-numeric host must be a real IPv4 address
+        try:
+            ipaddress.IPv4Address(host)
+        except ValueError:
+            return False
+    return True
+
+
+def _url_key(url):
+    """Normalised comparison key for duplicate detection: lowercase host,
+    no fragment, no trailing slash on the path."""
+    p = urlparse(url)
+    return (p.hostname or "", p.port, p.path.rstrip("/"), p.query)
 
 
 def _validate_supporting_sources(path, item_id, item):
@@ -95,7 +117,7 @@ def _validate_supporting_sources(path, item_id, item):
     entries = item["supporting_sources"]
     if not isinstance(entries, list):
         raise ValidationError(path, item_id, "supporting_sources", "must be a list")
-    seen = {item["source_url"]}
+    seen = {_url_key(item["source_url"])}
     for n, entry in enumerate(entries, start=1):
         label = f"supporting_sources[{n}]"
         if not isinstance(entry, dict):
@@ -109,9 +131,9 @@ def _validate_supporting_sources(path, item_id, item):
         url = entry.get("source_url")
         if not _https_url_ok(url):
             raise ValidationError(path, item_id, label, f"source_url must be an HTTPS URL with a hostname: {url!r}")
-        if url in seen:
+        if _url_key(url) in seen:
             raise ValidationError(path, item_id, label, f"duplicate URL (repeats the primary or another supporting source): {url!r}")
-        seen.add(url)
+        seen.add(_url_key(url))
         if "note" in entry and not isinstance(entry["note"], str):
             raise ValidationError(path, item_id, label, "note must be a string when present, not null")
 

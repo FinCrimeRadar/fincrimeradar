@@ -350,7 +350,7 @@ class RenderingTests(unittest.TestCase):
         self.assertNotRegex(article, r"(?m)^[ \t]+$")
 
 
-# ---------------- send_weekly_digest.py integration ----------------
+# ---------------- generate_fincrime_week.py: supporting_sources ----------------
 
 class SupportingSourcesTests(unittest.TestCase):
     def setUp(self):
@@ -421,6 +421,10 @@ class SupportingSourcesTests(unittest.TestCase):
             "https://-bad-.example/y",
             "https://exa_mple.com/y",
             "https://a..b/y",
+            "https://[abc]/y",
+            "https://[abc/y",
+            "https://999.1.1.1/y",
+            "https://www.gov.uk:0/y",
             "",
             None,
             42,
@@ -430,6 +434,14 @@ class SupportingSourcesTests(unittest.TestCase):
 
     def test_duplicate_url_within_list_rejected(self):
         self.assert_rejected([self.GOOD, dict(self.GOOD, source_name="Again")])
+
+    def test_duplicate_detection_normalises_trivial_variants(self):
+        primary = "https://www.fca.org.uk/news/press-releases/example"
+        for variant in (primary + "/", primary + "#top", "https://WWW.FCA.ORG.UK/news/press-releases/example"):
+            with self.subTest(url=variant):
+                self.assert_rejected([dict(self.GOOD, source_url=variant)])
+        self.assert_rejected([self.GOOD, dict(self.GOOD, source_url=self.GOOD["source_url"] + "/")])
+        self.validate([dict(self.GOOD, source_url=primary + "?page=2")])
 
     def test_url_repeating_primary_source_rejected(self):
         self.assert_rejected([dict(self.GOOD, source_url="https://www.fca.org.uk/news/press-releases/example")])
@@ -451,6 +463,8 @@ class SupportingSourcesTests(unittest.TestCase):
             "https://[2001:db8::1]/y",
             "https://xn--bcher-kva.example/y",
             "https://www.gov.uk./y",
+            "https://b\u00fccher.example/y",
+            "https://1.2.3.4/y",
         ):
             with self.subTest(url=good):
                 self.validate([dict(self.GOOD, source_url=good)])
@@ -514,6 +528,8 @@ class SupportingSourcesTests(unittest.TestCase):
         loaded = gen.load_all_valid_issues()
         self.assertGreater(len(loaded), 0)
 
+
+# ---------------- send_weekly_digest.py integration ----------------
 
 class DigestFincrimeWeekTests(unittest.TestCase):
     def setUp(self):
