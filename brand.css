@@ -169,8 +169,6 @@ footer[style*="071912"],
 .footer-subscribe-btn:hover{background:var(--teal-h);}
 .footer-email-input{flex:1;padding:9px 12px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);border-radius:6px;font-size:13px;color:#fff;outline:none;font-family:'Inter',sans-serif;min-width:0;}
 .footer-email-input:focus{border-color:var(--teal);}
-.cookie-accept-btn{padding:8px 18px;background:var(--teal);border:none;color:#fff;border-radius:6px;font-size:12px;font-weight:600;cursor:pointer;font-family:'Inter',sans-serif;transition:all 0.15s;}
-.cookie-accept-btn:hover{background:var(--teal-h);}
 
 /* ---------- 6d. Shared site-footer partial component ----------
    partials/footer.html (loaded into every page's #site-footer mount by

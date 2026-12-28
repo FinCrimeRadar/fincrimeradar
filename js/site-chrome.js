@@ -19,13 +19,6 @@
 
   var NAV_PARTIAL_URL = '/partials/nav.html';
   var FOOTER_PARTIAL_URL = '/partials/footer.html';
-  var COOKIE_CONSENT_KEY = 'fcr_cookie_consent_v2';
-  var FUNDING_CHOICES_POLL_MS = 500;
-
-  // Only one Funding Choices watcher may run at a time. Holds the active
-  // watcher's cleanup function, or null when no watcher is running.
-  var activeFundingChoicesCleanup = null;
-
   // Minimal inline fallbacks used only if a partial fails to load,
   // so a network blip never leaves a page with no way home and no legal footer.
   var FALLBACK_NAV =
@@ -37,7 +30,7 @@
     '<a href="/" class="site-footer-brand">FinCrimeRadar</a>' +
     '<nav class="site-footer-links" aria-label="Footer">' +
     '<a href="/" class="footer-link">Home</a> <a href="/privacy.html" class="footer-link">Privacy</a> ' +
-    '<a href="/terms.html" class="footer-link">Terms</a></nav>' +
+    '<a href="/terms.html" class="footer-link">Terms</a> <button type="button" class="footer-link" data-fcr-consent-open hidden>Analytics preferences</button></nav>' +
     '<div class="site-footer-bottom"><p class="site-footer-copyright">© 2026 FinCrimeRadar</p>' +
     '<p class="site-footer-legal">FinCrimeRadar Ltd · Registered in England and Wales · Company number 17324449 · ' +
     'Registered office: 128 City Road, London, EC1V 2NX</p></div>' +
@@ -87,194 +80,367 @@
     }
   }
 
-  // This banner is analytics-only. Google Funding Choices (loaded separately)
-  // is the sole authority for advertising and TCF consent; it must never be
-  // granted, denied, or otherwise touched from here. See CLAUDE.md's consent
-  // architecture note for the rationale.
-  function acceptCookies() {
-    localStorage.setItem('fcr_cookie_consent_v2', 'accepted');
-    if (typeof gtag === 'function') {
-      gtag('consent', 'update', {
-        'analytics_storage': 'granted'
-      });
-    }
-    document.getElementById('cookieBanner').style.display = 'none';
+  // ---------------------------------------------------------------------------
+  // Analytics consent interface.
+  //
+  // The decision itself lives in /js/consent.js (window.fcrConsent). This file only
+  // draws the banner, decides when to show it, and wires the footer control.
+  // Analytics only: Google Funding Choices owns advertising and TCF consent. It is
+  // read (ping) so the two interfaces do not stack, and is never written to,
+  // forced visible, or imitated. See CLAUDE.md's consent architecture note.
+  // ---------------------------------------------------------------------------
+
+  // Bounds on waiting for Google's CMP. None of these waits can last forever: a
+  // missing, blocked or silent CMP must not suppress the analytics choice.
+  var CMP_LOAD_WAIT_MS = 2500;   // longest wait for __tcfapi to exist and report as loaded
+  var CMP_PING_TIMEOUT_MS = 1500; // longest wait for any single ping callback
+  var CMP_WATCH_FAST_MS = 30000;  // for this long after our banner shows, poll fast; after it, poll slowly (never stop while the prompt is pending)
+  var CMP_WATCH_POLL_MS = 250;
+  var CMP_WATCH_SLOW_POLL_MS = 1000;
+  var CMP_POLL_MS = 500;          // re-check interval while the CMP shows its own interface
+
+  var BANNER_CSS =
+    '#cookieBanner{position:fixed;left:0;right:0;bottom:0;z-index:9999;box-sizing:border-box;background:#0f2044;color:#e2e8f0;' +
+    'border-top:1px solid #1d3a6e;box-shadow:0 -4px 20px rgba(0,0,0,.3);padding:1rem 1.5rem calc(1rem + env(safe-area-inset-bottom));' +
+    'display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:1rem;max-height:90vh;overflow-y:auto;' +
+    'font-family:Inter,system-ui,sans-serif}' +
+    '#cookieBanner[hidden]{display:none}' +
+    '#cookieBanner .fcr-consent-copy{flex:1 1 280px;min-width:0}' +
+    '#cookieBanner .fcr-consent-title{font-size:14px;font-weight:600;color:#fff;margin:0 0 4px}' +
+    '#cookieBanner .fcr-consent-text{font-size:13px;line-height:1.5;color:#cbd5e1;margin:0}' +
+    '#cookieBanner .fcr-consent-text a{color:#93c5fd;text-decoration:underline}' +
+    '#cookieBanner .fcr-consent-state{font-size:13px;color:#fff;margin:6px 0 0}' +
+    '#cookieBanner .fcr-consent-actions{display:flex;gap:8px;flex:0 0 auto}' +
+    '#cookieBanner .fcr-consent-btn{box-sizing:border-box;min-height:44px;min-width:152px;padding:10px 18px;margin:0;border-radius:6px;' +
+    'border:2px solid #fff;background:#fff;color:#0f2044;font:600 14px/1.2 Inter,system-ui,sans-serif;cursor:pointer;text-transform:none;letter-spacing:0}' +
+    '#cookieBanner .fcr-consent-btn:hover{background:#e2e8f0;border-color:#e2e8f0}' +
+    '#cookieBanner button,#cookieBanner button:hover,#cookieBanner button:active,[data-fcr-consent-open],[data-fcr-consent-open]:hover,[data-fcr-consent-open]:active{transform:none;box-shadow:none}' +
+    '#cookieBanner .fcr-consent-btn:focus-visible,#cookieBanner .fcr-consent-close:focus-visible{outline:3px solid #93c5fd;outline-offset:2px}' +
+    '#cookieBanner .fcr-consent-close{background:none;border:0;color:#cbd5e1;font-size:13px;text-decoration:underline;cursor:pointer;' +
+    'min-height:44px;padding:0 8px;font-family:inherit}' +
+    '.fcr-consent-live{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}' +
+    '[data-fcr-consent-open]{background:none;border:0;padding:0;margin:0;font:inherit;color:inherit;cursor:pointer;text-decoration:inherit}' +
+    '[data-fcr-consent-open][hidden]{display:none}' +
+    '@media (max-width:600px){#cookieBanner{padding:1rem 1rem calc(1rem + env(safe-area-inset-bottom))}' +
+    '#cookieBanner .fcr-consent-actions{flex:1 1 100%;flex-direction:column}#cookieBanner .fcr-consent-btn{width:100%}}';
+
+  var banner = null;
+  var liveRegion = null;
+  var openerFocus = null;
+  var stopCmpWait = null;
+  var stopCmpWatch = null;
+  var started = false;
+
+  function consent() {
+    return window.fcrConsent || null;
   }
 
-  function rejectCookies() {
-    localStorage.setItem('fcr_cookie_consent_v2', 'rejected');
-    if (typeof gtag === 'function') {
-      gtag('consent', 'update', {
-        'analytics_storage': 'denied'
-      });
-    }
-    document.getElementById('cookieBanner').style.display = 'none';
+  // Also needed by the footer control on pages where no banner is ever built, so it is
+  // added at init, not with the banner. brand.css restyles bare <button>, so the control
+  // resets every property it would otherwise inherit.
+  function ensureStyle() {
+    if (document.getElementById('fcr-consent-style')) return;
+    var style = document.createElement('style');
+    style.id = 'fcr-consent-style';
+    style.textContent = BANNER_CSS;
+    document.head.appendChild(style);
   }
 
-  /**
-   * True only on pages that actually load the GA4 gtag.js loader tag. This is
-   * a static DOM check, not a runtime one: the <script> element is present
-   * the instant the HTML parser reaches it in <head>, well before this
-   * deferred script runs, so unlike `typeof gtag === 'function'` it carries
-   * no load-timing race. Pages such as privacy.html and fincrime-week.html
-   * deliberately carry no GA, so there is no analytics choice to make there
-   * and the banner must not appear.
-   */
-  function pageHasAnalytics() {
-    return !!document.querySelector('script[src*="googletagmanager.com/gtag/js"]');
+  function buildBanner() {
+    if (banner) return banner;
+    // Anything already carrying this id (an older inline banner) must not coexist with ours.
+    var stale = document.querySelectorAll('#cookieBanner');
+    for (var i = 0; i < stale.length; i++) stale[i].parentNode.removeChild(stale[i]);
+
+    banner = document.createElement('div');
+    banner.id = 'cookieBanner';
+    banner.hidden = true;
+    banner.setAttribute('role', 'dialog');
+    banner.setAttribute('aria-modal', 'false');
+    banner.setAttribute('aria-labelledby', 'fcrConsentTitle');
+    banner.setAttribute('tabindex', '-1');
+    banner.innerHTML =
+      '<div class="fcr-consent-copy">' +
+        '<p class="fcr-consent-title" id="fcrConsentTitle">Analytics cookies</p>' +
+        '<p class="fcr-consent-text">We use Google Analytics to understand how visitors use FinCrimeRadar. ' +
+        'Nothing is sent to Google Analytics unless you allow it. This choice covers analytics only. Where Google shows its own consent ' +
+        'message for advertising, that is separate, and you can reopen it with \u201CPrivacy and cookie settings\u201D in the footer. ' +
+        'See our <a href="/privacy.html">Privacy Policy</a>.</p>' +
+        '<p class="fcr-consent-state" id="fcrConsentState" hidden></p>' +
+      '</div>' +
+      '<div class="fcr-consent-actions">' +
+        '<button type="button" class="fcr-consent-btn" data-fcr-consent="reject">Reject analytics</button>' +
+        '<button type="button" class="fcr-consent-btn" data-fcr-consent="accept">Allow analytics</button>' +
+        '<button type="button" class="fcr-consent-close" data-fcr-consent="close" hidden>Close</button>' +
+      '</div>';
+    document.body.appendChild(banner);
+
+    liveRegion = document.createElement('div');
+    liveRegion.className = 'fcr-consent-live';
+    liveRegion.setAttribute('role', 'status');
+    document.body.appendChild(liveRegion);
+    return banner;
   }
 
-  /**
-   * Watches Funding Choices' displayStatus until it is no longer 'visible',
-   * then reveals the analytics banner. Combines two mechanisms because
-   * neither is safe alone:
-   *
-   * - addEventListener reacts fast, but this CMP (and potentially others)
-   *   does not put displayStatus on the tcData object it delivers, so a
-   *   listener firing tells us nothing by itself, only that it's worth
-   *   re-checking via ping right now.
-   * - A recurring ping poll is the only mechanism actually guaranteed to
-   *   notice the visible-to-hidden transition: nothing requires Funding
-   *   Choices to emit another TCF event when its UI clears, so a
-   *   listener-only design can wait forever for an event that never comes.
-   *
-   * Recursive setTimeout, not setInterval, so a slow ping can never cause
-   * overlapping polls. Only one watcher may be active per page at a time.
-   * Cleans up its timer and listener exactly once, on resolution or on
-   * pagehide, whichever comes first. Never forces Funding Choices visible,
-   * never touches its iframe, never uses getTCData, never writes or
-   * manufactures TCF consent state, only reads ping's own displayStatus.
-   */
-  function watchFundingChoicesUntilClear(banner) {
-    if (activeFundingChoicesCleanup) return;
-
-    var resolved = false;
-    var timerId = null;
-    var listenerId = null;
-
-    function cleanup() {
-      if (resolved) return;
-      resolved = true;
-      if (timerId) {
-        clearTimeout(timerId);
-        timerId = null;
-      }
-      if (listenerId) {
-        try {
-          window.__tcfapi('removeEventListener', 2, function () {}, listenerId);
-        } catch (error) {
-          console.error('Could not remove TCF listener:', error);
-        }
-        listenerId = null;
-      }
-      document.removeEventListener('pagehide', cleanup);
-      activeFundingChoicesCleanup = null;
-    }
-
-    function reveal() {
-      if (resolved) return;
-      banner.style.display = 'flex';
-      cleanup();
-    }
-
-    function checkNow() {
-      if (resolved) return;
-      if (timerId) {
-        clearTimeout(timerId);
-        timerId = null;
-      }
-      try {
-        window.__tcfapi('ping', 2, function (pingReturn) {
-          if (resolved) return;
-          if (!pingReturn || pingReturn.displayStatus !== 'visible') {
-            reveal();
-          } else {
-            timerId = setTimeout(checkNow, FUNDING_CHOICES_POLL_MS);
-          }
-        });
-      } catch (error) {
-        console.error('TCF polling check failed:', error);
-        reveal();
-      }
-    }
-
-    activeFundingChoicesCleanup = cleanup;
-    document.addEventListener('pagehide', cleanup);
-
-    try {
-      window.__tcfapi('addEventListener', 2, function (tcData, success) {
-        if (resolved || !success) return;
-        listenerId = tcData && tcData.listenerId;
-        checkNow();
-      });
-    } catch (error) {
-      console.error('TCF listener registration failed:', error);
-    }
-
-    // Bootstraps the first poll. Guarded rather than unconditional: if the
-    // addEventListener callback above already fired synchronously and its
-    // own checkNow() already resolved or scheduled a timer, this must not
-    // overwrite timerId and orphan that pending timer.
-    if (!resolved && !timerId) {
-      timerId = setTimeout(checkNow, FUNDING_CHOICES_POLL_MS);
-    }
+  function reserveSpace() {
+    // Keeps the last lines of the page reachable while the banner is fixed over them.
+    document.body.style.paddingBottom = banner && !banner.hidden ? banner.offsetHeight + 'px' : '';
   }
 
-  /**
-   * Shows the analytics banner, unless Funding Choices is actively displaying
-   * its own TCF UI right now, in which case it waits for that to clear first
-   * so the two consent interfaces never stack. Uses only the supported TCF
-   * API surface (ping, addEventListener, removeEventListener); getTCData is
-   * deprecated and deliberately not used. Never touches Funding Choices'
-   * own visibility or state, only reads it.
-   *
-   * The banner defaults to hidden and is only ever flipped visible from the
-   * one branch that decides to show it, synchronously where possible, so it
-   * never flashes visible for a frame before being hidden again.
-   */
-  function initCookieBanner() {
-    var banner = document.getElementById('cookieBanner');
+  function showBanner(preferences) {
+    buildBanner();
+    var api = consent();
+    var state = banner.querySelector('#fcrConsentState');
+    var close = banner.querySelector('.fcr-consent-close');
+    if (preferences) {
+      var current = api && api.decision();
+      state.textContent = current === 'accepted' ? 'Analytics is currently on.'
+        : current === 'rejected' ? 'Analytics is currently off.' : 'You have not made an analytics choice yet.';
+      state.hidden = false;
+      close.hidden = false;
+    } else {
+      state.hidden = true;
+      close.hidden = true;
+    }
+    banner.hidden = false;
+    reserveSpace();
+    if (preferences) banner.focus();
+  }
+
+  function hideBanner() {
     if (!banner) return;
+    banner.hidden = true;
+    reserveSpace();
+  }
 
-    if (!pageHasAnalytics()) {
-      banner.style.display = 'none';
-      return;
+  function onChoice(kind) {
+    var api = consent();
+    if (!api) return;
+    if (kind === 'accept') api.accept();
+    else if (kind === 'reject') api.reject();
+    hideBanner();
+    if (liveRegion) {
+      liveRegion.textContent = (kind === 'accept' ? 'Analytics allowed.' : 'Analytics rejected.') +
+        (api.persisted() ? '' : ' Your browser is blocking storage, so this choice applies to this page view only.');
     }
+    if (openerFocus && document.contains(openerFocus)) openerFocus.focus();
+    openerFocus = null;
+  }
 
-    var consent = null;
+  function openPreferences(opener) {
+    if (!consent()) return;
+    if (stopCmpWait) stopCmpWait(); // a pending first-visit prompt would otherwise duplicate this one
+    if (stopCmpWatch) stopCmpWatch();
+    openerFocus = opener || null;
+    showBanner(true);
+  }
+
+  // The only code that calls the CMP. At most one ping is ever outstanding on the page: while one is
+  // unanswered, further requests are answered 'busy' without calling __tcfapi again. done(ping, how)
+  // runs once per request, how being 'answer', 'timeout', 'error', 'absent' or 'busy'. A callback
+  // that arrives after its timeout goes to onLate(ping) only; it never starts anything.
+  var pingOutstanding = false;
+  function pingCmp(timeoutMs, done, onLate) {
+    if (typeof window.__tcfapi !== 'function') return done(null, 'absent');
+    if (pingOutstanding) return done(null, 'busy');
+    pingOutstanding = true;
+    var settled = false;
+    var guard = setTimeout(function () {
+      if (settled) return;
+      settled = true;
+      done(null, 'timeout');
+    }, timeoutMs);
     try {
-      consent = localStorage.getItem(COOKIE_CONSENT_KEY);
+      window.__tcfapi('ping', 2, function (ping) {
+        pingOutstanding = false;
+        if (settled) {
+          if (onLate) onLate(ping);
+          return;
+        }
+        settled = true;
+        clearTimeout(guard);
+        done(ping, 'answer');
+      });
     } catch (error) {
-      console.error('Could not read cookie consent:', error);
+      pingOutstanding = false;
+      if (settled) return;
+      settled = true;
+      clearTimeout(guard);
+      done(null, 'error');
+    }
+  }
+
+  /**
+   * Calls show() once Google's CMP is not displaying its own interface, or once the
+   * CMP has proved it is absent, blocked or unresponsive. Bounded in every branch:
+   *  - __tcfapi never appears, or only ever reports a stub: show after CMP_LOAD_WAIT_MS.
+   *  - a ping callback never fires: show after CMP_PING_TIMEOUT_MS.
+   *  - the CMP reports displayStatus 'visible': keep polling while it keeps answering.
+   * Only ping is called. getTCData is deprecated and nothing here writes TCF state.
+   * One timer is ever pending: each step schedules the next one itself, and only from its own callback.
+   */
+  function whenCmpIsClear(show) {
+    var done = false;
+    var timer = null;
+    var started = Date.now();
+
+    function finish() {
+      if (done) return;
+      done = true;
+      clearTimeout(timer);
+      document.removeEventListener('pagehide', finish);
+      stopCmpWait = null;
+      if (finish.show) show();
+    }
+    finish.show = true;
+
+    function again(ms) {
+      if (done) return;
+      clearTimeout(timer);
+      timer = setTimeout(tick, ms);
     }
 
-    if (consent) {
-      banner.style.display = 'none';
-      return;
+    function tick() {
+      timer = null;
+      if (done) return;
+      var loadTimedOut = Date.now() - started >= CMP_LOAD_WAIT_MS;
+      pingCmp(CMP_PING_TIMEOUT_MS, function (ping, how) {
+        if (done) return;
+        if (how === 'absent' || how === 'busy') return loadTimedOut ? finish() : again(100);
+        if (how !== 'answer') return finish(); // timed out or threw: do not wait on it
+        var visible = ping && ping.displayStatus === 'visible';
+        var stub = !ping || ping.cmpLoaded === false || ping.cmpStatus === 'stub';
+        if (visible) again(CMP_POLL_MS);
+        else if (stub && !loadTimedOut) again(100);
+        else finish();
+      });
     }
 
-    banner.style.display = 'none';
+    stopCmpWait = function () { finish.show = false; finish(); };
+    document.addEventListener('pagehide', stopCmpWait);
+    tick();
+  }
 
-    var coordinated = false;
-    try {
-      if (typeof window.__tcfapi === 'function') {
-        coordinated = true;
-        window.__tcfapi('ping', 2, function (pingReturn) {
-          if (pingReturn && pingReturn.displayStatus === 'visible') {
-            watchFundingChoicesUntilClear(banner);
-          } else {
-            banner.style.display = 'flex';
-          }
-        });
+  /**
+   * Keeps watching after our first-visit prompt is up. A CMP that was slow, or whose ping
+   * answered late, may open its own interface afterwards: while it is visible our prompt steps
+   * aside (nothing is stored, it is not a choice), and it returns once the CMP is clear and there
+   * is still no decision. Ends only on a decision, pagehide or the preferences view opening,
+   * never on a clock: a CMP opened minutes later (for example from the footer link) is still given
+   * the screen, and the prompt returns when it closes.
+   *
+   * Exactly one scheduled poll and at most one outstanding ping: poll() is only ever run by the one
+   * timer, the timer is re-armed only from the callback of the request that poll made, and a late
+   * answer updates state but schedules nothing.
+   */
+  function watchCmpAfterShow(api) {
+    if (stopCmpWatch) stopCmpWatch();
+    var timer = null;
+    var ended = false;
+    var suppressed = false;
+    var begun = Date.now();
+
+    function end() {
+      if (ended) return;
+      ended = true;
+      clearTimeout(timer);
+      timer = null;
+      document.removeEventListener('pagehide', end);
+      document.removeEventListener('fcr-consent-change', end);
+      stopCmpWatch = null; // still suppressed here: the CMP interface stays on screen alone, and the footer control remains
+    }
+    function setVisible(visible) {
+      if (ended) return;
+      if (visible && !suppressed && banner && !banner.hidden && banner.querySelector('.fcr-consent-close').hidden) {
+        suppressed = true;
+        hideBanner();
+      } else if (!visible && suppressed) {
+        suppressed = false;
+        if (!api.decision()) showBanner(false);
       }
-    } catch (error) {
-      console.error('TCF coordination check failed:', error);
-      coordinated = false;
+    }
+    function schedule() {
+      if (ended) return;
+      clearTimeout(timer);
+      timer = setTimeout(poll, Date.now() - begun < CMP_WATCH_FAST_MS ? CMP_WATCH_POLL_MS : CMP_WATCH_SLOW_POLL_MS);
+    }
+    function poll() {
+      timer = null;
+      if (ended) return;
+      pingCmp(800, function (ping, how) {
+        if (ended) return;
+        if (how === 'answer') setVisible(!!ping && ping.displayStatus === 'visible');
+        else if (how !== 'busy') setVisible(false); // timed out, threw or gone: nothing is displaying
+        schedule(); // the one place the next poll is scheduled
+      }, function (ping) {
+        setVisible(!!ping && ping.displayStatus === 'visible'); // a late answer: state only
+      });
     }
 
-    if (!coordinated) {
-      banner.style.display = 'flex';
-    }
+    stopCmpWatch = end;
+    document.addEventListener('pagehide', end);
+    document.addEventListener('fcr-consent-change', end);
+    schedule();
+  }
+
+  function revealControls() {
+    var buttons = document.querySelectorAll('[data-fcr-consent-open]');
+    for (var i = 0; i < buttons.length; i++) buttons[i].hidden = false;
+  }
+
+  // Runs at DOMContentLoaded and never waits for the nav or footer fetches: a slow or failed
+  // partial must not delay or suppress the first-visit prompt. The footer control is
+  // revealed again when its partial arrives.
+  function initConsent() {
+    var api = consent();
+    if (!api || started) return; // a page without consent.js has no analytics choice to make
+    started = true;
+    ensureStyle();
+    revealControls();
+
+    document.addEventListener('click', function (event) {
+      var target = event.target && event.target.closest ? event.target.closest('[data-fcr-consent],[data-fcr-consent-open]') : null;
+      if (!target) return;
+      if (target.hasAttribute('data-fcr-consent-open')) {
+        event.preventDefault();
+        openPreferences(target);
+        return;
+      }
+      var kind = target.getAttribute('data-fcr-consent');
+      if (kind === 'close') {
+        hideBanner();
+        if (openerFocus && document.contains(openerFocus)) openerFocus.focus();
+        openerFocus = null;
+      } else {
+        onChoice(kind);
+      }
+    });
+    document.addEventListener('keydown', function (event) {
+      if (event.key === 'Escape' && banner && !banner.hidden && !banner.querySelector('.fcr-consent-close').hidden) {
+        hideBanner();
+        if (openerFocus && document.contains(openerFocus)) openerFocus.focus();
+        openerFocus = null;
+      }
+    });
+    // A choice made in another tab closes this tab's prompt.
+    document.addEventListener('fcr-consent-change', function (event) {
+      if (stopCmpWait) stopCmpWait();
+      hideBanner();
+      // A valid choice was lost (storage cleared or corrupted elsewhere): ask again.
+      if (event.detail && event.detail.decision === null) promptFirstVisit(api);
+    });
+
+    promptFirstVisit(api);
+  }
+
+  // Only an explicit stored choice dismisses the first-visit prompt. Nothing else does.
+  function promptFirstVisit(api) {
+    if (!api.collects || api.decision()) return;
+    whenCmpIsClear(function () {
+      if (api.decision()) return;
+      showBanner(false);
+      watchCmpAfterShow(api);
+    });
   }
 
   /**
@@ -354,21 +520,21 @@
     footer.appendChild(span);
   }
 
-  // Expose the handlers the injected markup calls via inline onclick attributes.
-  // These must be global because the HTML they're wired to is injected at runtime.
+  // Exposed because the injected nav markup calls it via an inline onclick attribute.
   window.toggleMobileNav = toggleMobileNav;
-  window.acceptCookies = acceptCookies;
-  window.rejectCookies = rejectCookies;
 
-  document.addEventListener('DOMContentLoaded', function () {
-    Promise.all([
-      loadPartial(NAV_PARTIAL_URL, 'site-nav', FALLBACK_NAV),
-      loadPartial(FOOTER_PARTIAL_URL, 'site-footer', FALLBACK_FOOTER)
-    ]).then(function () {
-      initCookieBanner();
+  function start() {
+    initConsent();
+    // The footer control appears as soon as the footer does, whatever the nav request is doing.
+    var navReady = loadPartial(NAV_PARTIAL_URL, 'site-nav', FALLBACK_NAV);
+    var footerReady = loadPartial(FOOTER_PARTIAL_URL, 'site-footer', FALLBACK_FOOTER).then(revealControls);
+    Promise.all([navReady, footerReady]).then(function () {
       applyActiveNavState();
       applyPageDisclaimer();
       document.addEventListener('click', closeMobileNavOnOutsideClick);
     });
-  });
+  }
+
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start);
+  else start();
 })();
