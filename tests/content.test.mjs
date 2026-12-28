@@ -483,13 +483,19 @@ test('28. the Guide 1 series contradiction is resolved and stays resolved', () =
   assert.equal(guide1.status, 'published');
   assert.equal(guide1.indexable, true);
   const affected = ['/a7a5-sanctions-evasion-guide.html', '/freezing-a-stablecoin-guide.html', '/stablecoin-financial-crime-guide.html', '/systemic-stablecoins-guide.html', '/why-stablecoins-compliance-priority-guide.html'];
-  const contradiction = /Only the FCA authorisation guide remains forthcoming|referenced here by name only|where one hasn't shipped yet|Guide 1[^<.]{0,120}(forthcoming|coming soon)|(forthcoming|coming soon)[^<.]{0,120}Guide 1/i;
+  const GUIDE1 = /Guide 1|FCA[- ]authorisation|FCA[- ]perimeter|authorisation guide|perimeter guide|series guide/i;
+  const PENDING = /forthcoming|coming soon|not yet published|hasn't shipped|by name only/i;
+  const contradicts = (html) => {
+    if (/status-pill status-forthcoming/.test(html)) return 'forthcoming status pill';
+    const text = html.replace(/<(script|style)[\s\S]*?<\/\1>/gi, ' ').replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ');
+    return text.split(/(?<=[.!?])\s+/).find((x) => PENDING.test(x) && GUIDE1.test(x)) || '';
+  };
   for (const u of affected) {
     const r = m.pages.find((x) => x.url === u);
     assert.ok(r, u);
     const html = readFileSync(join(root, r.source_file), 'utf8');
     assert.ok(html.includes('href="/stablecoin-series-guide-1.html"'), `${u} links to Guide 1`);
-    assert.ok(!contradiction.test(html), `${u} has no contradictory publication reference`);
+    assert.equal(contradicts(html), '', `${u} has no contradictory publication reference`);
     assert.ok(!r.regulatory_blockers.some((b) => /Guide 1/.test(b) && /forthcoming|coming soon/.test(b)), `${u} carries no obsolete Guide 1 blocker`);
     assert.equal(r.adsense_eligible, false, `${u} stays ineligible for advertising`);
   }
