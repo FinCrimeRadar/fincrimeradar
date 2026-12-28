@@ -20,7 +20,7 @@ import re
 import sys
 from datetime import date, timedelta
 from pathlib import Path
-from urllib.parse import urlparse
+from urllib.parse import urlsplit
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
@@ -53,6 +53,7 @@ SUPPORTING_SOURCE_KEYS = {"source_name", "source_url", "note"}
 
 
 HOST_LABEL = re.compile(r"^(?!-)[A-Za-z0-9-]{1,63}(?<!-)$")
+NUMERIC_LABEL = re.compile(r"^(?:[0-9]+|0[xX][0-9a-fA-F]*)$")
 
 
 def _https_url_ok(url):
@@ -65,7 +66,7 @@ def _https_url_ok(url):
     if not isinstance(url, str) or not url or "\\" in url or re.search(r"[\s\x00-\x1f\x7f]", url):
         return False
     try:
-        parsed = urlparse(url)
+        parsed = urlsplit(url)
         host = parsed.hostname
         port = parsed.port  # raises ValueError for a non-numeric or out-of-range port
     except ValueError:
@@ -92,7 +93,10 @@ def _https_url_ok(url):
     labels = host.split(".")
     if not all(HOST_LABEL.match(label) for label in labels):
         return False
-    if all(label.isdigit() for label in labels):  # all-numeric host must be a real IPv4 address
+    if NUMERIC_LABEL.match(labels[-1]):
+        # Browsers parse a host whose last label is decimal or 0x-hex as an
+        # IPv4 address (0x7f000001, 127.0.0.0x1, foo.127). Accept it only
+        # when it is a plain dotted-decimal IPv4 address.
         try:
             ipaddress.IPv4Address(host)
         except ValueError:
@@ -101,10 +105,12 @@ def _https_url_ok(url):
 
 
 def _url_key(url):
-    """Normalised comparison key for duplicate detection: lowercase host,
-    no fragment, no trailing slash on the path."""
-    p = urlparse(url)
-    return (p.hostname or "", p.port, p.path.rstrip("/"), p.query)
+    """Normalised comparison key for duplicate detection: lowercase host
+    without a trailing dot, default HTTPS port 443 made explicit, no
+    fragment, no trailing slash. urlsplit keeps the whole path, so distinct
+    semicolon path parameters stay distinct."""
+    p = urlsplit(url)
+    return ((p.hostname or "").rstrip("."), p.port or 443, p.path.rstrip("/"), p.query)
 
 
 def _validate_supporting_sources(path, item_id, item):
@@ -182,12 +188,18 @@ def validate_file(path):
 
     seen_ids = set()
     seen_urls = set()
-    for item in items:
+    for position, item in enumerate(items, start=1):
+        if not isinstance(item, dict):
+            raise ValidationError(path, f"items[{position}]", "item", "must be an object")
         item_id = item.get("id")
 
         for field in REQUIRED_ITEM_FIELDS:
             if field not in item or item[field] is None:
-                raise ValidationError(path, item_id, field, "missing required field")
+                raise ValidationError(path, item_id if isinstance(item_id, str) else f"items[{position}]", field, "missing required field")
+
+        for field in ("id", "source_url"):  # checked before any set membership: lists and dicts are unhashable
+            if not isinstance(item[field], str):
+                raise ValidationError(path, item_id if isinstance(item_id, str) else f"items[{position}]", field, f"must be a string: {item[field]!r}")
 
         if item_id in seen_ids:
             raise ValidationError(path, item_id, "id", "duplicate id within file")

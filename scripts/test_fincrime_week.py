@@ -425,6 +425,13 @@ class SupportingSourcesTests(unittest.TestCase):
             "https://[abc/y",
             "https://999.1.1.1/y",
             "https://www.gov.uk:0/y",
+            "https://0x7f000001/a",
+            "https://127.0.0.0x1/a",
+            "https://foo.127/a",
+            "https://2130706433/a",
+            "https://127.1/a",
+            "https://0177.0.0.1/a",
+            "https://foo.0x7f/a",
             "",
             None,
             42,
@@ -442,6 +449,18 @@ class SupportingSourcesTests(unittest.TestCase):
                 self.assert_rejected([dict(self.GOOD, source_url=variant)])
         self.assert_rejected([self.GOOD, dict(self.GOOD, source_url=self.GOOD["source_url"] + "/")])
         self.validate([dict(self.GOOD, source_url=primary + "?page=2")])
+
+    def test_semicolon_path_parameters_stay_distinct(self):
+        a = "https://www.gov.uk/doc;v=1"
+        b = "https://www.gov.uk/doc;v=2"
+        self.validate([dict(self.GOOD, source_url=a), dict(self.GOOD, source_url=b)])
+        self.assert_rejected([dict(self.GOOD, source_url=a), dict(self.GOOD, source_url=a + "/")])
+
+    def test_default_https_port_is_normalised_for_duplicates(self):
+        primary = "https://www.fca.org.uk/news/press-releases/example"
+        self.assert_rejected([dict(self.GOOD, source_url="https://www.fca.org.uk:443/news/press-releases/example")])
+        self.assert_rejected([self.GOOD, dict(self.GOOD, source_url="https://www.bankofengland.co.uk:443/x")])
+        self.validate([dict(self.GOOD, source_url="https://www.fca.org.uk:8443/news/press-releases/example")])
 
     def test_url_repeating_primary_source_rejected(self):
         self.assert_rejected([dict(self.GOOD, source_url="https://www.fca.org.uk/news/press-releases/example")])
@@ -465,6 +484,9 @@ class SupportingSourcesTests(unittest.TestCase):
             "https://www.gov.uk./y",
             "https://b\u00fccher.example/y",
             "https://1.2.3.4/y",
+            "https://127.0.0.1/y",
+            "https://foo.example1/y",
+            "https://123.example/y",
         ):
             with self.subTest(url=good):
                 self.validate([dict(self.GOOD, source_url=good)])
@@ -476,8 +498,32 @@ class SupportingSourcesTests(unittest.TestCase):
                 self.assertIn("supporting_sources[1]", str(exc))
                 self.assertIn("item-1", str(exc))
 
+    def test_malformed_primary_types_raise_contextual_validation_error(self):
+        for field, bad in (
+            ("source_url", ["https://www.fca.org.uk/x"]),
+            ("source_url", {"u": "https://www.fca.org.uk/x"}),
+            ("source_url", 42),
+            ("id", ["a"]),
+            ("id", {"a": 1}),
+            ("id", 7),
+        ):
+            with self.subTest(field=field, value=bad):
+                path = write_issue_file(self.tmpdir, "2026-W37.json", make_issue(items=[make_item(**{field: bad})]))
+                with self.assertRaises(gen.ValidationError) as ctx:
+                    gen.validate_file(path)
+                self.assertEqual(ctx.exception.field, field)
+                self.assertIn(field, str(ctx.exception))
+
+    def test_non_object_item_raises_validation_error(self):
+        for bad in ("text", ["x"], 5):
+            with self.subTest(item=bad):
+                path = write_issue_file(self.tmpdir, "2026-W37.json", make_issue(items=[bad]))
+                with self.assertRaises(gen.ValidationError) as ctx:
+                    gen.validate_file(path)
+                self.assertEqual(ctx.exception.field, "item")
+
     def test_primary_source_url_uses_same_hardening(self):
-        for bad in ("https://[::1/y", "https://u:p@www.fca.org.uk/x", "https://www.fca.org.uk\\x", "https://www.fca.org.uk:99999/x"):
+        for bad in ("https://[::1/y", "https://u:p@www.fca.org.uk/x", "https://www.fca.org.uk\\x", "https://www.fca.org.uk:99999/x", "https://0x7f000001/a", "https://foo.127/a"):
             with self.subTest(url=bad):
                 path = write_issue_file(self.tmpdir, "2026-W37.json", make_issue(items=[make_item(source_url=bad)]))
                 with self.assertRaises(gen.ValidationError) as ctx:
