@@ -419,6 +419,15 @@ class SupportingSourcesTests(unittest.TestCase):
             "https://www.gov.uk:abc/y",
             "https://www.gov.uk:99999/y",
             "https://www.gov.uk:-1/y",
+            "https://www.gov.uk:/y",
+            "https://www.gov.uk:0443/y",
+            "https://[::1]:/y",
+            "https://[1.2.3.4]/y",
+            "https://www.gov\u200b.uk/y",
+            "https://www.gov\u00ad.uk/y",
+            "https://www.gov.uk/\u202ey",
+            "https://www.gov.uk/a\u00a0b",
+            "https://" + ".".join(["a" * 60] * 5) + "/y",
             "https://-bad-.example/y",
             "https://exa_mple.com/y",
             "https://a..b/y",
@@ -487,6 +496,18 @@ class SupportingSourcesTests(unittest.TestCase):
                 with self.assertRaises(gen.ValidationError) as ctx:
                     gen.validate_file(p2)
                 self.assertEqual(ctx.exception.field, field)
+
+    def test_key_strips_one_slash_and_decodes_unreserved_escapes(self):
+        self.validate([dict(self.GOOD, source_url="https://x.gov/a/"), dict(self.GOOD, source_url="https://x.gov/a//")])
+        self.assert_rejected([dict(self.GOOD, source_url="https://x.gov/%7Ea"), dict(self.GOOD, source_url="https://x.gov/~a")])
+
+    def test_primary_source_must_be_boolean(self):
+        for bad in ("false", "no", 0, 1, [True]):
+            with self.subTest(value=bad):
+                path = write_issue_file(self.tmpdir, "2026-W37.json", make_issue(items=[make_item(primary_source=bad)]))
+                with self.assertRaises(gen.ValidationError) as ctx:
+                    gen.validate_file(path)
+                self.assertEqual(ctx.exception.field, "primary_source")
 
     def test_semicolon_path_parameters_stay_distinct(self):
         a = "https://www.gov.uk/doc;v=1"

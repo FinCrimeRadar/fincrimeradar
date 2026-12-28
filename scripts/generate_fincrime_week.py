@@ -18,6 +18,7 @@ import ipaddress
 import json
 import re
 import sys
+import unicodedata
 from datetime import date, timedelta
 from pathlib import Path
 from urllib.parse import urlsplit
@@ -57,6 +58,8 @@ SUPPORTING_SOURCE_KEYS = {"source_name", "source_url", "note"}
 
 
 HOST_LABEL = re.compile(r"^(?!-)[A-Za-z0-9-]{1,63}(?<!-)$")
+INVISIBLE_CATEGORIES = {"Cc", "Cf", "Zs", "Zl", "Zp"}
+PORT_TAIL = re.compile(r"^:[1-9][0-9]{0,4}$")
 BRACKETED_HOST = re.compile(r"^\[[^\]]+\](:[0-9]*)?$")
 NUMERIC_LABEL = re.compile(r"^(?:[0-9]+|0[xX][0-9a-fA-F]*)$")
 
@@ -70,6 +73,8 @@ def _https_url_ok(url):
     Deliberately no domain allowlist."""
     if not isinstance(url, str) or not url or "\\" in url or re.search(r"[\s\x00-\x1f\x7f]", url):
         return False
+    if any(unicodedata.category(ch) in INVISIBLE_CATEGORIES for ch in url):  # zero-width, bidi, soft hyphen, odd spaces
+        return False
     try:
         parsed = urlsplit(url)
         host = parsed.hostname
@@ -78,16 +83,17 @@ def _https_url_ok(url):
         return False
     if parsed.scheme != "https" or not host:
         return False
-    if port is not None and port < 1:
-        return False
     netloc = parsed.netloc
+    tail = netloc[netloc.rfind("]") + 1:] if "[" in netloc else (netloc[netloc.index(":"):] if ":" in netloc else "")
+    if tail and not PORT_TAIL.match(tail):  # no empty, zero or zero-padded port
+        return False
     if "@" in netloc or "%" in netloc or parsed.username is not None or parsed.password is not None:
         return False
     if "[" in netloc or ":" in host:  # IPv6 literal must be bracketed and valid, on any Python version
         if not BRACKETED_HOST.match(netloc):
             return False
         try:
-            ipaddress.ip_address(host)
+            ipaddress.IPv6Address(host)
         except ValueError:
             return False
         return True
@@ -96,6 +102,8 @@ def _https_url_ok(url):
         host = host.encode("idna").decode("ascii")  # accept Unicode hostnames
         host.encode("ascii").decode("idna")  # rejects malformed punycode such as xn--a
     except UnicodeError:
+        return False
+    if len(host) > 253:
         return False
     labels = host.split(".")
     if not all(HOST_LABEL.match(label) for label in labels):
@@ -124,8 +132,13 @@ def _url_key(url):
         host = host.encode("idna").decode("ascii")
     except UnicodeError:
         pass
-    up = lambda text: re.sub(r"%[0-9a-fA-F]{2}", lambda m: m.group(0).upper(), text)
-    return (host, p.port or 443, up(p.path.rstrip("/")), up(p.query))
+    def norm(text):
+        def fix(m):
+            ch = chr(int(m.group(1), 16))
+            return ch if re.match(r"[A-Za-z0-9._~-]", ch) else m.group(0).upper()
+        return re.sub(r"%([0-9a-fA-F]{2})", fix, text)
+    path = p.path[:-1] if p.path.endswith("/") and p.path != "/" else p.path  # at most one trailing slash
+    return (host, p.port or 443, norm(path), norm(p.query))
 
 
 def _validate_supporting_sources(path, item_id, item):
@@ -244,6 +257,9 @@ def validate_file(path):
         for field in NON_EMPTY_TEXT_FIELDS:
             if not str(item[field]).strip():
                 raise ValidationError(path, item_id, field, "must be non-empty")
+
+        if not isinstance(item["primary_source"], bool):
+            raise ValidationError(path, item_id, "primary_source", f"must be true or false: {item['primary_source']!r}")
 
         if item["reviewed"] is not True:
             raise ValidationError(path, item_id, "reviewed", "must be true before publication")
