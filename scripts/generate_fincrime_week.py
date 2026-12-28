@@ -39,6 +39,10 @@ REQUIRED_ITEM_FIELDS = (
     "jurisdiction", "category", "signal", "what_happened", "why_it_matters",
     "radar_implication", "primary_source", "reviewed",
 )
+STRING_ITEM_FIELDS = (
+    "id", "headline", "source_name", "source_url", "jurisdiction",
+    "category", "signal", "what_happened", "why_it_matters", "radar_implication",
+)
 NON_EMPTY_TEXT_FIELDS = ("what_happened", "why_it_matters", "radar_implication")
 
 SIGNAL_VALUES = {"CRITICAL", "REGULATORY", "ENFORCEMENT", "EMERGING", "WATCH"}
@@ -53,6 +57,7 @@ SUPPORTING_SOURCE_KEYS = {"source_name", "source_url", "note"}
 
 
 HOST_LABEL = re.compile(r"^(?!-)[A-Za-z0-9-]{1,63}(?<!-)$")
+BRACKETED_HOST = re.compile(r"^\[[^\]]+\](:[0-9]*)?$")
 NUMERIC_LABEL = re.compile(r"^(?:[0-9]+|0[xX][0-9a-fA-F]*)$")
 
 
@@ -79,7 +84,7 @@ def _https_url_ok(url):
     if "@" in netloc or "%" in netloc or parsed.username is not None or parsed.password is not None:
         return False
     if "[" in netloc or ":" in host:  # IPv6 literal must be bracketed and valid, on any Python version
-        if not (netloc.split("@")[-1].startswith("[") and "]" in netloc):
+        if not BRACKETED_HOST.match(netloc):
             return False
         try:
             ipaddress.ip_address(host)
@@ -87,7 +92,9 @@ def _https_url_ok(url):
             return False
         return True
     try:
-        host = host.rstrip(".").encode("idna").decode("ascii")  # accept Unicode hostnames
+        host = host[:-1] if host.endswith(".") else host  # at most one trailing dot
+        host = host.encode("idna").decode("ascii")  # accept Unicode hostnames
+        host.encode("ascii").decode("idna")  # rejects malformed punycode such as xn--a
     except UnicodeError:
         return False
     labels = host.split(".")
@@ -105,12 +112,20 @@ def _https_url_ok(url):
 
 
 def _url_key(url):
-    """Normalised comparison key for duplicate detection: lowercase host
-    without a trailing dot, default HTTPS port 443 made explicit, no
-    fragment, no trailing slash. urlsplit keeps the whole path, so distinct
-    semicolon path parameters stay distinct."""
+    """Normalised comparison key for duplicate detection: IDNA host in
+    lowercase without one trailing dot, default HTTPS port 443 made
+    explicit, upper-case percent escapes, no fragment, no trailing slash.
+    urlsplit keeps the whole path, so distinct semicolon path parameters
+    stay distinct. Only called on URLs that passed _https_url_ok."""
     p = urlsplit(url)
-    return ((p.hostname or "").rstrip("."), p.port or 443, p.path.rstrip("/"), p.query)
+    host = p.hostname or ""
+    host = host[:-1] if host.endswith(".") else host
+    try:
+        host = host.encode("idna").decode("ascii")
+    except UnicodeError:
+        pass
+    up = lambda text: re.sub(r"%[0-9a-fA-F]{2}", lambda m: m.group(0).upper(), text)
+    return (host, p.port or 443, up(p.path.rstrip("/")), up(p.query))
 
 
 def _validate_supporting_sources(path, item_id, item):
@@ -178,9 +193,16 @@ def validate_file(path):
     except json.JSONDecodeError as e:
         raise ValueError(f"{path}: malformed JSON: {e}") from e
 
+    if not isinstance(data, dict):
+        raise ValidationError(path, None, "<root>", "top level must be a JSON object")
+
     for field in REQUIRED_TOP_LEVEL_FIELDS:
         if field not in data or data[field] is None:
             raise ValidationError(path, None, field, "missing required top-level field")
+
+    for field in ("week", "period_start", "period_end", "published_at", "author"):
+        if not isinstance(data[field], str):
+            raise ValidationError(path, None, field, f"must be a string: {data[field]!r}")
 
     items = data["items"]
     if not isinstance(items, list):
@@ -197,7 +219,7 @@ def validate_file(path):
             if field not in item or item[field] is None:
                 raise ValidationError(path, item_id if isinstance(item_id, str) else f"items[{position}]", field, "missing required field")
 
-        for field in ("id", "source_url"):  # checked before any set membership: lists and dicts are unhashable
+        for field in STRING_ITEM_FIELDS:  # checked before any set membership: lists and dicts are unhashable
             if not isinstance(item[field], str):
                 raise ValidationError(path, item_id if isinstance(item_id, str) else f"items[{position}]", field, f"must be a string: {item[field]!r}")
 
@@ -206,9 +228,11 @@ def validate_file(path):
         seen_ids.add(item_id)
 
         source_url = item["source_url"]
-        if source_url in seen_urls:
+        if not _https_url_ok(source_url):
+            raise ValidationError(path, item_id, "source_url", f"must be HTTPS with a hostname: {source_url!r}")
+        if _url_key(source_url) in seen_urls:
             raise ValidationError(path, item_id, "source_url", "duplicate source_url within file")
-        seen_urls.add(source_url)
+        seen_urls.add(_url_key(source_url))
 
         _iso_date(path, item_id, "published_date", item["published_date"])
 
@@ -223,9 +247,6 @@ def validate_file(path):
 
         if item["reviewed"] is not True:
             raise ValidationError(path, item_id, "reviewed", "must be true before publication")
-
-        if not _https_url_ok(source_url):
-            raise ValidationError(path, item_id, "source_url", f"must be HTTPS with a hostname: {source_url!r}")
 
         _validate_supporting_sources(path, item_id, item)
 

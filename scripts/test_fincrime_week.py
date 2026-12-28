@@ -418,6 +418,7 @@ class SupportingSourcesTests(unittest.TestCase):
             "https://[]/y",
             "https://www.gov.uk:abc/y",
             "https://www.gov.uk:99999/y",
+            "https://www.gov.uk:-1/y",
             "https://-bad-.example/y",
             "https://exa_mple.com/y",
             "https://a..b/y",
@@ -432,6 +433,10 @@ class SupportingSourcesTests(unittest.TestCase):
             "https://127.1/a",
             "https://0177.0.0.1/a",
             "https://foo.0x7f/a",
+            "https://a.com../y",
+            "https://xn--a/y",
+            "https://[::1]x/y",
+            "https://[::1]:abc/y",
             "",
             None,
             42,
@@ -450,6 +455,39 @@ class SupportingSourcesTests(unittest.TestCase):
         self.assert_rejected([self.GOOD, dict(self.GOOD, source_url=self.GOOD["source_url"] + "/")])
         self.validate([dict(self.GOOD, source_url=primary + "?page=2")])
 
+    def test_idn_percent_case_and_trailing_dot_normalised_for_duplicates(self):
+        self.assert_rejected([dict(self.GOOD, source_url="https://b\u00fccher.example/x%2f"), dict(self.GOOD, source_url="https://xn--bcher-kva.example/x%2F")])
+        self.assert_rejected([self.GOOD, dict(self.GOOD, source_url="https://www.bankofengland.co.uk./x")])
+
+    def test_primary_duplicates_use_normalised_key(self):
+        items = [make_item(id="a", source_url="https://x.gov/a"), make_item(id="b", source_url="https://X.gov:443/a/")]
+        path = write_issue_file(self.tmpdir, "2026-W37.json", make_issue(items=items))
+        with self.assertRaises(gen.ValidationError) as ctx:
+            gen.validate_file(path)
+        self.assertEqual(ctx.exception.field, "source_url")
+
+    def test_unhashable_or_non_string_enum_and_text_fields_raise_validation_error(self):
+        for field in ("category", "signal", "headline", "source_name", "jurisdiction", "what_happened"):
+            for bad in (["x"], {"x": 1}, 5):
+                with self.subTest(field=field, value=bad):
+                    path = write_issue_file(self.tmpdir, "2026-W37.json", make_issue(items=[make_item(**{field: bad})]))
+                    with self.assertRaises(gen.ValidationError) as ctx:
+                        gen.validate_file(path)
+                    self.assertEqual(ctx.exception.field, field)
+
+    def test_malformed_top_level_shapes_raise_validation_error(self):
+        path = os.path.join(self.tmpdir, "2026-W37.json")
+        with open(path, "w", encoding="utf-8") as f:
+            json.dump([], f)
+        with self.assertRaises(gen.ValidationError):
+            gen.validate_file(path)
+        for field, bad in (("week", 2026), ("author", ["x"]), ("published_at", 5), ("period_start", {})):
+            with self.subTest(field=field):
+                p2 = write_issue_file(self.tmpdir, "2026-W37.json", make_issue(**{field: bad}))
+                with self.assertRaises(gen.ValidationError) as ctx:
+                    gen.validate_file(p2)
+                self.assertEqual(ctx.exception.field, field)
+
     def test_semicolon_path_parameters_stay_distinct(self):
         a = "https://www.gov.uk/doc;v=1"
         b = "https://www.gov.uk/doc;v=2"
@@ -457,7 +495,6 @@ class SupportingSourcesTests(unittest.TestCase):
         self.assert_rejected([dict(self.GOOD, source_url=a), dict(self.GOOD, source_url=a + "/")])
 
     def test_default_https_port_is_normalised_for_duplicates(self):
-        primary = "https://www.fca.org.uk/news/press-releases/example"
         self.assert_rejected([dict(self.GOOD, source_url="https://www.fca.org.uk:443/news/press-releases/example")])
         self.assert_rejected([self.GOOD, dict(self.GOOD, source_url="https://www.bankofengland.co.uk:443/x")])
         self.validate([dict(self.GOOD, source_url="https://www.fca.org.uk:8443/news/press-releases/example")])
