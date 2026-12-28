@@ -14348,5 +14348,857 @@
       "publisher": "HMRC",
       "date": "2026-12-03"
     }
+  },
+  {
+    "claimId": "fincrime-week-2026-w52.fw.001",
+    "guide": "data/fincrime-week/2026-W52.json",
+    "claimText": "On 21 December 2026 the US Treasury announced that FinCEN had issued a final rule to operationalise payouts for whistleblower tips related to fraud, sanctions violations and other illicit finance, and the final rule was published in the Federal Register on 23 December 2026 as 91 FR 85902 (FR Doc 2026-26205), revising 31 CFR 1010.930.",
+    "claimType": "regulatory",
+    "verifiedOn": "2026-12-28",
+    "reviewDue": "2027-06-28",
+    "status": "verified",
+    "location": "item fincen-whistleblower-final-rule-awards",
+    "note": "Announcement date (Treasury) and Federal Register publication date are different dates, both inside the coverage week. External review: independent reviewer (ChatGPT/Codex, outside Claude Code) gave a conditional editorial PASS on revision 3, the specified wording corrections were applied exactly and accepted, and no other substantive content changed. Source read directly by Claude Code on 28 December 2026 (GMT) unless the note says otherwise.",
+    "source": {
+      "title": "Whistleblower Incentives and Protections, final rule, 91 FR 85902",
+      "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26205/whistleblower-incentives-and-protections",
+      "publisher": "Federal Register (FinCEN)",
+      "date": "2026-12-23"
+    },
+    "additionalSources": [
+      {
+        "title": "Treasury Takes Final Step to Begin Whistleblower Awards",
+        "url": "https://home.treasury.gov/news/press-releases/sb0719",
+        "publisher": "US Department of the Treasury",
+        "date": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "claimId": "fincrime-week-2026-w52.fw.002",
+    "guide": "data/fincrime-week/2026-W52.json",
+    "claimText": "The final rule is effective on 22 January 2027, and Treasury says FinCEN expects to begin issuing payouts in June 2027.",
+    "claimType": "regulatory",
+    "verifiedOn": "2026-12-28",
+    "reviewDue": "2027-06-28",
+    "status": "verified",
+    "location": "item fincen-whistleblower-final-rule-awards",
+    "note": "Federal Register DATES: effective January 22, 2027. The payout expectation is Treasury's, not part of the rule text. External review: independent reviewer (ChatGPT/Codex, outside Claude Code) gave a conditional editorial PASS on revision 3, the specified wording corrections were applied exactly and accepted, and no other substantive content changed. Source read directly by Claude Code on 28 December 2026 (GMT) unless the note says otherwise.",
+    "source": {
+      "title": "Whistleblower Incentives and Protections, final rule, 91 FR 85902",
+      "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26205/whistleblower-incentives-and-protections",
+      "publisher": "Federal Register (FinCEN)",
+      "date": "2026-12-23"
+    },
+    "additionalSources": [
+      {
+        "title": "Treasury Takes Final Step to Begin Whistleblower Awards",
+        "url": "https://home.treasury.gov/news/press-releases/sb0719",
+        "publisher": "US Department of the Treasury",
+        "date": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "claimId": "fincrime-week-2026-w52.fw.003",
+    "guide": "data/fincrime-week/2026-W52.json",
+    "claimText": "Under 31 CFR 1010.930(a)(4) a covered statute is subchapter II of chapter 53 of title 31 of the US Code, chapter 35 or section 4305 or 4312 of title 50, or the Foreign Narcotics Kingpin Designation Act, and the rule summary names the Bank Secrecy Act, the International Emergency Economic Powers Act, the Trading With the Enemy Act of 1917 and the Foreign Narcotics Kingpin Designation Act.",
+    "claimType": "regulatory",
+    "verifiedOn": "2026-12-28",
+    "reviewDue": "2027-06-28",
+    "status": "verified",
+    "location": "item fincen-whistleblower-final-rule-awards",
+    "note": "External review: independent reviewer (ChatGPT/Codex, outside Claude Code) gave a conditional editorial PASS on revision 3, the specified wording corrections were applied exactly and accepted, and no other substantive content changed. Source read directly by Claude Code on 28 December 2026 (GMT) unless the note says otherwise.",
+    "source": {
+      "title": "Whistleblower Incentives and Protections, final rule, 91 FR 85902",
+      "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26205/whistleblower-incentives-and-protections",
+      "publisher": "Federal Register (FinCEN)",
+      "date": "2026-12-23"
+    }
+  },
+  {
+    "claimId": "fincrime-week-2026-w52.fw.004",
+    "guide": "data/fincrime-week/2026-W52.json",
+    "claimText": "Under 31 CFR 1010.930(a)(3) a covered action is any single judicial or administrative action brought by Treasury or the Department of Justice under a covered statute, or for a conspiracy to violate one, that has been successfully enforced and results in monetary sanctions exceeding USD 1,000,000; in applying that threshold FinCEN does not include monetary sanctions the whistleblower agreed to or is ordered to pay ((a)(3)(i)), actions brought by the Internal Revenue Service or under authority delegated to it in 31 CFR 1010.810(c) and (g) are not covered actions ((a)(3)(ii)), and FinCEN may treat two or more actions as a single covered action where they arise out of substantially the same facts, are successfully enforced at substantially the same time and each may result in sanctions below USD 1,000,000 but together exceed it ((a)(3)(iii)).",
+    "claimType": "regulatory",
+    "verifiedOn": "2026-12-28",
+    "reviewDue": "2027-06-28",
+    "status": "verified",
+    "location": "item fincen-whistleblower-final-rule-awards",
+    "note": "External review: independent reviewer (ChatGPT/Codex, outside Claude Code) gave a conditional editorial PASS on revision 3, the specified wording corrections were applied exactly and accepted, and no other substantive content changed. Source read directly by Claude Code on 28 December 2026 (GMT) unless the note says otherwise.",
+    "source": {
+      "title": "Whistleblower Incentives and Protections, final rule, 91 FR 85902",
+      "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26205/whistleblower-incentives-and-protections",
+      "publisher": "Federal Register (FinCEN)",
+      "date": "2026-12-23"
+    }
+  },
+  {
+    "claimId": "fincrime-week-2026-w52.fw.005",
+    "guide": "data/fincrime-week/2026-W52.json",
+    "claimText": "Under 31 CFR 1010.930(a)(7) monetary sanctions are monies agreed or ordered to be paid in a covered or related action, including penalties, fines, settlement payments, disgorgement and interest, and do not include forfeiture, restitution or victim compensation payments.",
+    "claimType": "regulatory",
+    "verifiedOn": "2026-12-28",
+    "reviewDue": "2027-06-28",
+    "status": "verified",
+    "location": "item fincen-whistleblower-final-rule-awards",
+    "note": "External review: independent reviewer (ChatGPT/Codex, outside Claude Code) gave a conditional editorial PASS on revision 3, the specified wording corrections were applied exactly and accepted, and no other substantive content changed. Source read directly by Claude Code on 28 December 2026 (GMT) unless the note says otherwise.",
+    "source": {
+      "title": "Whistleblower Incentives and Protections, final rule, 91 FR 85902",
+      "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26205/whistleblower-incentives-and-protections",
+      "publisher": "Federal Register (FinCEN)",
+      "date": "2026-12-23"
+    }
+  },
+  {
+    "claimId": "fincrime-week-2026-w52.fw.006",
+    "guide": "data/fincrime-week/2026-W52.json",
+    "claimText": "Under 31 CFR 1010.930(e)(3)(i) the aggregate award to an eligible whistleblower is not less than 10 percent and not more than 30 percent of the collected monetary sanctions imposed in the covered action or related actions, collected sanctions exclude amounts paid by the whistleblower or by an entity whose liability is determined by Treasury or the Department of Justice to be based substantially on conduct the whistleblower directed, planned, initiated or controlled, and under (e)(3)(v)(E) FinCEN may award less than 10 percent of the collected sanctions in a related action where another Federal or State whistleblower programme has paid or will pay the whistleblower and the total paid by FinCEN and the other programme will not be less than 10 percent.",
+    "claimType": "regulatory",
+    "verifiedOn": "2026-12-28",
+    "reviewDue": "2027-06-28",
+    "status": "verified",
+    "location": "item fincen-whistleblower-final-rule-awards",
+    "note": "General range with a stated exception. 31 U.S.C. 5323(b)(2)(B) allows awards below the statutory amount for related actions where another whistleblower programme may pay. External review: independent reviewer (ChatGPT/Codex, outside Claude Code) gave a conditional editorial PASS on revision 3, the specified wording corrections were applied exactly and accepted, and no other substantive content changed. Source read directly by Claude Code on 28 December 2026 (GMT) unless the note says otherwise.",
+    "source": {
+      "title": "Whistleblower Incentives and Protections, final rule, 91 FR 85902",
+      "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26205/whistleblower-incentives-and-protections",
+      "publisher": "Federal Register (FinCEN)",
+      "date": "2026-12-23"
+    },
+    "additionalSources": [
+      {
+        "title": "31 U.S.C. 5323, Whistleblower incentives and protections",
+        "url": "https://uscode.house.gov/us/usc/119-120/t31/s5323/",
+        "publisher": "US House Office of the Law Revision Counsel",
+        "date": "2026-12-28"
+      }
+    ]
+  },
+  {
+    "claimId": "fincrime-week-2026-w52.fw.007",
+    "guide": "data/fincrime-week/2026-W52.json",
+    "claimText": "Under 31 CFR 1010.930(e)(3)(iv), where 30 percent of the monetary sanctions collected in any covered action or related action in aggregate is USD 15 million or less, the award is the maximum allowed unless paying it would undermine the integrity or objectives of the whistleblower program.",
+    "claimType": "regulatory",
+    "verifiedOn": "2026-12-28",
+    "reviewDue": "2027-06-28",
+    "status": "verified",
+    "location": "item fincen-whistleblower-final-rule-awards",
+    "note": "External review: independent reviewer (ChatGPT/Codex, outside Claude Code) gave a conditional editorial PASS on revision 3, the specified wording corrections were applied exactly and accepted, and no other substantive content changed. Source read directly by Claude Code on 28 December 2026 (GMT) unless the note says otherwise.",
+    "source": {
+      "title": "Whistleblower Incentives and Protections, final rule, 91 FR 85902",
+      "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26205/whistleblower-incentives-and-protections",
+      "publisher": "Federal Register (FinCEN)",
+      "date": "2026-12-23"
+    }
+  },
+  {
+    "claimId": "fincrime-week-2026-w52.fw.008",
+    "guide": "data/fincrime-week/2026-W52.json",
+    "claimText": "Under 31 CFR 1010.930(c)(5)(iii) a whistleblower must wait at least 120 calendar days after obtaining information before providing it to FinCEN in order to be eligible for an award if they obtained it as an officer, director, trustee or partner of an entity, or through the entity's processes for identifying, reporting and addressing possible violations, or as an employee whose principal duties involve audit or compliance or as a person associated with a firm retained for audit or compliance functions.",
+    "claimType": "regulatory",
+    "verifiedOn": "2026-12-28",
+    "reviewDue": "2027-06-28",
+    "status": "verified",
+    "location": "item fincen-whistleblower-final-rule-awards",
+    "note": "This is an eligibility condition for an award. It is not drafted as a bar on reporting. External review: independent reviewer (ChatGPT/Codex, outside Claude Code) gave a conditional editorial PASS on revision 3, the specified wording corrections were applied exactly and accepted, and no other substantive content changed. Source read directly by Claude Code on 28 December 2026 (GMT) unless the note says otherwise.",
+    "source": {
+      "title": "Whistleblower Incentives and Protections, final rule, 91 FR 85902",
+      "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26205/whistleblower-incentives-and-protections",
+      "publisher": "Federal Register (FinCEN)",
+      "date": "2026-12-23"
+    }
+  },
+  {
+    "claimId": "fincrime-week-2026-w52.fw.009",
+    "guide": "data/fincrime-week/2026-W52.json",
+    "claimText": "Under 31 CFR 1010.930(a)(2) monetary sanctions are collected when monies have been deposited and credited in satisfaction of an order, agreement or settlement and the relevant confirmation has been received, with FinCEN discretion to treat sanctions as collected when reasonably expected under an advance or amortizing payment agreement.",
+    "claimType": "regulatory",
+    "verifiedOn": "2026-12-28",
+    "reviewDue": "2027-06-28",
+    "status": "verified",
+    "location": "item fincen-whistleblower-final-rule-awards",
+    "note": "External review: independent reviewer (ChatGPT/Codex, outside Claude Code) gave a conditional editorial PASS on revision 3, the specified wording corrections were applied exactly and accepted, and no other substantive content changed. Source read directly by Claude Code on 28 December 2026 (GMT) unless the note says otherwise.",
+    "source": {
+      "title": "Whistleblower Incentives and Protections, final rule, 91 FR 85902",
+      "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26205/whistleblower-incentives-and-protections",
+      "publisher": "Federal Register (FinCEN)",
+      "date": "2026-12-23"
+    }
+  },
+  {
+    "claimId": "fincrime-week-2026-w52.fw.010",
+    "guide": "data/fincrime-week/2026-W52.json",
+    "claimText": "FinCEN proposed the whistleblower rule on 1 April 2026 at 91 FR 16328, and the final rule adopts the proposal with some modifications and clarifications.",
+    "claimType": "regulatory",
+    "verifiedOn": "2026-12-28",
+    "reviewDue": "2027-06-28",
+    "status": "verified",
+    "location": "item fincen-whistleblower-final-rule-awards",
+    "note": "External review: independent reviewer (ChatGPT/Codex, outside Claude Code) gave a conditional editorial PASS on revision 3, the specified wording corrections were applied exactly and accepted, and no other substantive content changed. Source read directly by Claude Code on 28 December 2026 (GMT) unless the note says otherwise.",
+    "source": {
+      "title": "Whistleblower Incentives and Protections, final rule, 91 FR 85902",
+      "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26205/whistleblower-incentives-and-protections",
+      "publisher": "Federal Register (FinCEN)",
+      "date": "2026-12-23"
+    }
+  },
+  {
+    "claimId": "fincrime-week-2026-w52.fw.011",
+    "guide": "data/fincrime-week/2026-W52.json",
+    "claimText": "Under 31 CFR 1010.930(c)(1) a whistleblower is eligible for an award if the whistleblower voluntarily provided original information, was the original source of it, the information led to the successful enforcement of a covered action or related action, and the whistleblower provides additional information and assistance to Treasury and the Department of Justice on request.",
+    "claimType": "regulatory",
+    "verifiedOn": "2026-12-28",
+    "reviewDue": "2027-06-28",
+    "status": "verified",
+    "location": "item fincen-whistleblower-final-rule-awards",
+    "note": "External review: independent reviewer (ChatGPT/Codex, outside Claude Code) gave a conditional editorial PASS on revision 3, the specified wording corrections were applied exactly and accepted, and no other substantive content changed. Source read directly by Claude Code on 28 December 2026 (GMT) unless the note says otherwise.",
+    "source": {
+      "title": "Whistleblower Incentives and Protections, final rule, 91 FR 85902",
+      "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26205/whistleblower-incentives-and-protections",
+      "publisher": "Federal Register (FinCEN)",
+      "date": "2026-12-23"
+    }
+  },
+  {
+    "claimId": "fincrime-week-2026-w52.fw.012",
+    "guide": "data/fincrime-week/2026-W52.json",
+    "claimText": "Under 31 CFR 1010.930(e)(5) payment of an award is subject to amounts available in FinCEN's Financial Integrity Fund as described in 31 U.S.C. 5323(b), and under 31 U.S.C. 5323(b)(3)(B) the Fund is available to the Secretary without further appropriation or fiscal year limitations only for the payment of awards to whistleblowers.",
+    "claimType": "regulatory",
+    "verifiedOn": "2026-12-28",
+    "reviewDue": "2027-06-28",
+    "status": "verified",
+    "location": "item fincen-whistleblower-final-rule-awards",
+    "note": "Replaces an earlier draft statement that awards depend on appropriations, which the statute does not support. External review: independent reviewer (ChatGPT/Codex, outside Claude Code) gave a conditional editorial PASS on revision 3, the specified wording corrections were applied exactly and accepted, and no other substantive content changed. Source read directly by Claude Code on 28 December 2026 (GMT) unless the note says otherwise.",
+    "source": {
+      "title": "Whistleblower Incentives and Protections, final rule, 91 FR 85902",
+      "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26205/whistleblower-incentives-and-protections",
+      "publisher": "Federal Register (FinCEN)",
+      "date": "2026-12-23"
+    },
+    "additionalSources": [
+      {
+        "title": "31 U.S.C. 5323, Whistleblower incentives and protections",
+        "url": "https://uscode.house.gov/us/usc/119-120/t31/s5323/",
+        "publisher": "US House Office of the Law Revision Counsel",
+        "date": "2026-12-28"
+      }
+    ]
+  },
+  {
+    "claimId": "fincrime-week-2026-w52.pib.001",
+    "guide": "data/fincrime-week/2026-W52.json",
+    "claimText": "On 22 December 2026 the FCA stated that Persia International Bank plc had notified the Bank of England and the Prudential Regulation Authority of its intention to make an application to the court for an order to enter administration.",
+    "claimType": "enforcement",
+    "verifiedOn": "2026-12-28",
+    "reviewDue": "2027-06-28",
+    "status": "verified",
+    "location": "item persia-international-bank-administration-ofsi-licence",
+    "note": "External review: independent reviewer (ChatGPT/Codex, outside Claude Code) gave a conditional editorial PASS on revision 3, the specified wording corrections were applied exactly and accepted, and no other substantive content changed. Source read directly by Claude Code on 28 December 2026 (GMT) unless the note says otherwise.",
+    "source": {
+      "title": "Persia International Bank Plc intention to enter administration",
+      "url": "https://www.fca.org.uk/news/statements/persia-international-bank-plc-intention-enter-administration",
+      "publisher": "FCA",
+      "date": "2026-12-22"
+    }
+  },
+  {
+    "claimId": "fincrime-week-2026-w52.pib.002",
+    "guide": "data/fincrime-week/2026-W52.json",
+    "claimText": "The FCA stated on 22 December 2026 that Persia International Bank plc is a UK subsidiary jointly owned by Bank Mellat and Bank Tejarat, has been subject to UK sanctions since 29 September 2025 including restrictions on its assets, and remains an authorised firm subject to FCA and PRA rules.",
+    "claimType": "enforcement",
+    "verifiedOn": "2026-12-28",
+    "reviewDue": "2027-06-28",
+    "status": "verified",
+    "location": "item persia-international-bank-administration-ofsi-licence",
+    "note": "External review: independent reviewer (ChatGPT/Codex, outside Claude Code) gave a conditional editorial PASS on revision 3, the specified wording corrections were applied exactly and accepted, and no other substantive content changed. Source read directly by Claude Code on 28 December 2026 (GMT) unless the note says otherwise.",
+    "source": {
+      "title": "Persia International Bank Plc intention to enter administration",
+      "url": "https://www.fca.org.uk/news/statements/persia-international-bank-plc-intention-enter-administration",
+      "publisher": "FCA",
+      "date": "2026-12-22"
+    }
+  },
+  {
+    "claimId": "fincrime-week-2026-w52.pib.003",
+    "guide": "data/fincrime-week/2026-W52.json",
+    "claimText": "On 22 December 2026 the Bank of England stated that the board of Persia International Bank plc had notified it, including the PRA, that it had made a petition to the court for an order to enter administration, that it would seek a non-objection, and that the Bank and the PRA were minded not to object.",
+    "claimType": "enforcement",
+    "verifiedOn": "2026-12-28",
+    "reviewDue": "2027-06-28",
+    "status": "verified",
+    "location": "item persia-international-bank-administration-ofsi-licence",
+    "note": "External review: independent reviewer (ChatGPT/Codex, outside Claude Code) gave a conditional editorial PASS on revision 3, the specified wording corrections were applied exactly and accepted, and no other substantive content changed. Source read directly by Claude Code on 28 December 2026 (GMT) unless the note says otherwise.",
+    "source": {
+      "title": "Bank of England statement: Persia International Bank Plc",
+      "url": "https://www.bankofengland.co.uk/news/2026/december/bank-of-england-statement-persia-international-bank-plc",
+      "publisher": "Bank of England",
+      "date": "2026-12-22"
+    }
+  },
+  {
+    "claimId": "fincrime-week-2026-w52.pib.004",
+    "guide": "data/fincrime-week/2026-W52.json",
+    "claimText": "The Bank of England stated that UK sanctions were reintroduced on Persia International Bank plc on 29 September 2025 under the Iran (Sanctions) (Nuclear) (EU Exit) Regulations 2019 and that on the same date the PRA imposed business restrictions that included restricting its ability to accept deposits.",
+    "claimType": "enforcement",
+    "verifiedOn": "2026-12-28",
+    "reviewDue": "2027-06-28",
+    "status": "verified",
+    "location": "item persia-international-bank-administration-ofsi-licence",
+    "note": "External review: independent reviewer (ChatGPT/Codex, outside Claude Code) gave a conditional editorial PASS on revision 3, the specified wording corrections were applied exactly and accepted, and no other substantive content changed. Source read directly by Claude Code on 28 December 2026 (GMT) unless the note says otherwise.",
+    "source": {
+      "title": "Bank of England statement: Persia International Bank Plc",
+      "url": "https://www.bankofengland.co.uk/news/2026/december/bank-of-england-statement-persia-international-bank-plc",
+      "publisher": "Bank of England",
+      "date": "2026-12-22"
+    }
+  },
+  {
+    "claimId": "fincrime-week-2026-w52.pib.005",
+    "guide": "data/fincrime-week/2026-W52.json",
+    "claimText": "The Bank of England stated that, subject to the decision of the court, eligible deposits of Persia International Bank plc would be paid out by the FSCS up to GBP 120,000, or up to GBP 240,000 for joint accounts where permitted, in line with applicable sanctions.",
+    "claimType": "regulatory",
+    "verifiedOn": "2026-12-28",
+    "reviewDue": "2027-06-28",
+    "status": "verified",
+    "location": "item persia-international-bank-administration-ofsi-licence",
+    "note": "External review: independent reviewer (ChatGPT/Codex, outside Claude Code) gave a conditional editorial PASS on revision 3, the specified wording corrections were applied exactly and accepted, and no other substantive content changed. Source read directly by Claude Code on 28 December 2026 (GMT) unless the note says otherwise.",
+    "source": {
+      "title": "Bank of England statement: Persia International Bank Plc",
+      "url": "https://www.bankofengland.co.uk/news/2026/december/bank-of-england-statement-persia-international-bank-plc",
+      "publisher": "Bank of England",
+      "date": "2026-12-22"
+    }
+  },
+  {
+    "claimId": "fincrime-week-2026-w52.pib.006",
+    "guide": "data/fincrime-week/2026-W52.json",
+    "claimText": "The FSCS records that Persia International Bank plc (FRN 208020) entered into administration on 23 December 2026, that it is in default for the purposes of the scheme's rules, and that FSCS is working with the administrators in accordance with the applicable sanctions regulations and the scheme rules.",
+    "claimType": "enforcement",
+    "verifiedOn": "2026-12-28",
+    "reviewDue": "2027-06-28",
+    "status": "verified",
+    "location": "item persia-international-bank-administration-ofsi-licence",
+    "note": "External review: independent reviewer (ChatGPT/Codex, outside Claude Code) gave a conditional editorial PASS on revision 3, the specified wording corrections were applied exactly and accepted, and no other substantive content changed. Source read directly by Claude Code on 28 December 2026 (GMT) unless the note says otherwise.",
+    "source": {
+      "title": "Persia International Bank Plc (failed firm)",
+      "url": "https://www.fscs.org.uk/making-a-claim/failed-firms/persia-international-bank-plc/",
+      "publisher": "FSCS",
+      "date": "2026-12-23"
+    }
+  },
+  {
+    "claimId": "fincrime-week-2026-w52.pib.007",
+    "guide": "data/fincrime-week/2026-W52.json",
+    "claimText": "OFSI issued General Licence INT/2026/11801274 on 23 December 2026 under regulation 40 of the Iran (Sanctions) (Nuclear) (EU Exit) Regulations 2019, which takes effect from 23 December 2026, expires at 23:59 on 22 December 2031, and may be varied, revoked or suspended by HM Treasury at any time.",
+    "claimType": "regulatory",
+    "verifiedOn": "2026-12-28",
+    "reviewDue": "2027-06-28",
+    "status": "verified",
+    "location": "item persia-international-bank-administration-ofsi-licence",
+    "note": "Licence paragraphs 1, 12 and 13. External review: independent reviewer (ChatGPT/Codex, outside Claude Code) gave a conditional editorial PASS on revision 3, the specified wording corrections were applied exactly and accepted, and no other substantive content changed. Source read directly by Claude Code on 28 December 2026 (GMT) unless the note says otherwise.",
+    "source": {
+      "title": "OFSI General Licence INT/2026/11801274, Insolvency related payments and activities: Persia International Bank Plc",
+      "url": "https://www.gov.uk/government/publications/ofsi-general-licence-int202611801274",
+      "publisher": "OFSI, HM Treasury",
+      "date": "2026-12-23"
+    }
+  },
+  {
+    "claimId": "fincrime-week-2026-w52.pib.008",
+    "guide": "data/fincrime-week/2026-W52.json",
+    "claimText": "Paragraph 4 of the licence permits a person, including an insolvency practitioner and a UK subsidiary of Persia International Bank plc, to make, receive or process any payments or take any other action in connection with the insolvency proceedings, before or after they begin, and permits a relevant institution to process payments made in accordance with the licence.",
+    "claimType": "regulatory",
+    "verifiedOn": "2026-12-28",
+    "reviewDue": "2027-06-28",
+    "status": "verified",
+    "location": "item persia-international-bank-administration-ofsi-licence",
+    "note": "Licence paragraphs 4.1 and 4.2. External review: independent reviewer (ChatGPT/Codex, outside Claude Code) gave a conditional editorial PASS on revision 3, the specified wording corrections were applied exactly and accepted, and no other substantive content changed. Source read directly by Claude Code on 28 December 2026 (GMT) unless the note says otherwise.",
+    "source": {
+      "title": "OFSI General Licence INT/2026/11801274, Insolvency related payments and activities: Persia International Bank Plc",
+      "url": "https://www.gov.uk/government/publications/ofsi-general-licence-int202611801274",
+      "publisher": "OFSI, HM Treasury",
+      "date": "2026-12-23"
+    }
+  },
+  {
+    "claimId": "fincrime-week-2026-w52.pib.009",
+    "guide": "data/fincrime-week/2026-W52.json",
+    "claimText": "Paragraph 5 of the licence provides that no funds or economic resources may be made available to or for the benefit of a designated person unless any such funds are transferred into a frozen account and any such economic resources are frozen in the UK, where a designated person is a person designated for the purposes of an asset freeze under regulation 5 of the Iran Regulations or an entity owned or controlled directly or indirectly by such a person, and a frozen account is a UK account with a relevant institution held or controlled by a designated person; paragraph 6 provides that none may be made available to or for the benefit of a person located in, ordinarily resident in, incorporated or constituted under the law of, or domiciled in, Iran; and paragraph 7 provides that no payment may be made in cash.",
+    "claimType": "regulatory",
+    "verifiedOn": "2026-12-28",
+    "reviewDue": "2027-06-28",
+    "status": "verified",
+    "location": "item persia-international-bank-administration-ofsi-licence",
+    "note": "Licence paragraphs 3, 5, 6 and 7. Funds and economic resources are treated differently in paragraph 5. External review: independent reviewer (ChatGPT/Codex, outside Claude Code) gave a conditional editorial PASS on revision 3, the specified wording corrections were applied exactly and accepted, and no other substantive content changed. Source read directly by Claude Code on 28 December 2026 (GMT) unless the note says otherwise.",
+    "source": {
+      "title": "OFSI General Licence INT/2026/11801274, Insolvency related payments and activities: Persia International Bank Plc",
+      "url": "https://www.gov.uk/government/publications/ofsi-general-licence-int202611801274",
+      "publisher": "OFSI, HM Treasury",
+      "date": "2026-12-23"
+    }
+  },
+  {
+    "claimId": "fincrime-week-2026-w52.pib.010",
+    "guide": "data/fincrime-week/2026-W52.json",
+    "claimText": "Paragraph 8 of the licence requires any person making payments in accordance with it to provide written notice, which may be by email, to HM Treasury that it is conducting permitted activity when making payments and to supply HM Treasury with its current, valid contact details within 14 days of making the first payment, and paragraph 8.1 provides that the notification does not constitute verification by HM Treasury that activity purporting to be permitted under the licence is permitted.",
+    "claimType": "regulatory",
+    "verifiedOn": "2026-12-28",
+    "reviewDue": "2027-06-28",
+    "status": "verified",
+    "location": "item persia-international-bank-administration-ofsi-licence",
+    "note": "Licence paragraphs 8 and 8.1. Applies to persons making payments. External review: independent reviewer (ChatGPT/Codex, outside Claude Code) gave a conditional editorial PASS on revision 3, the specified wording corrections were applied exactly and accepted, and no other substantive content changed. Source read directly by Claude Code on 28 December 2026 (GMT) unless the note says otherwise.",
+    "source": {
+      "title": "OFSI General Licence INT/2026/11801274, Insolvency related payments and activities: Persia International Bank Plc",
+      "url": "https://www.gov.uk/government/publications/ofsi-general-licence-int202611801274",
+      "publisher": "OFSI, HM Treasury",
+      "date": "2026-12-23"
+    }
+  },
+  {
+    "claimId": "fincrime-week-2026-w52.pib.011",
+    "guide": "data/fincrime-week/2026-W52.json",
+    "claimText": "Paragraph 9 of the licence requires any person who undertakes activities in accordance with it, including making payments or physically moving cash assets for safekeeping, to keep accurate, complete and readable records of any activity purporting to have been permitted under it for a minimum of 6 years.",
+    "claimType": "regulatory",
+    "verifiedOn": "2026-12-28",
+    "reviewDue": "2027-06-28",
+    "status": "verified",
+    "location": "item persia-international-bank-administration-ofsi-licence",
+    "note": "Licence paragraph 9. Wider than the paragraph 8 notification duty, which applies to persons making payments. External review: independent reviewer (ChatGPT/Codex, outside Claude Code) gave a conditional editorial PASS on revision 3, the specified wording corrections were applied exactly and accepted, and no other substantive content changed. Source read directly by Claude Code on 28 December 2026 (GMT) unless the note says otherwise.",
+    "source": {
+      "title": "OFSI General Licence INT/2026/11801274, Insolvency related payments and activities: Persia International Bank Plc",
+      "url": "https://www.gov.uk/government/publications/ofsi-general-licence-int202611801274",
+      "publisher": "OFSI, HM Treasury",
+      "date": "2026-12-23"
+    }
+  },
+  {
+    "claimId": "fincrime-week-2026-w52.pib.012",
+    "guide": "data/fincrime-week/2026-W52.json",
+    "claimText": "Paragraph 10 of the licence provides that its permissions do not authorise any act which the person carrying it out knows, or has reasonable grounds for suspecting, will result in funds or economic resources being dealt with or made available in breach of the Iran Regulations, save as permitted under that licence or other licences granted under the Iran Regulations.",
+    "claimType": "regulatory",
+    "verifiedOn": "2026-12-28",
+    "reviewDue": "2027-06-28",
+    "status": "verified",
+    "location": "item persia-international-bank-administration-ofsi-licence",
+    "note": "Licence paragraph 10, including its qualification. External review: independent reviewer (ChatGPT/Codex, outside Claude Code) gave a conditional editorial PASS on revision 3, the specified wording corrections were applied exactly and accepted, and no other substantive content changed. Source read directly by Claude Code on 28 December 2026 (GMT) unless the note says otherwise.",
+    "source": {
+      "title": "OFSI General Licence INT/2026/11801274, Insolvency related payments and activities: Persia International Bank Plc",
+      "url": "https://www.gov.uk/government/publications/ofsi-general-licence-int202611801274",
+      "publisher": "OFSI, HM Treasury",
+      "date": "2026-12-23"
+    }
+  },
+  {
+    "claimId": "fincrime-week-2026-w52.th.001",
+    "guide": "data/fincrime-week/2026-W52.json",
+    "claimText": "On 22 December 2026 the SFO stated on its Thales Group case page that, following a detailed review and discussions with counterparts at the French Parquet National Financier, it had closed its investigation because there is no realistic prospect of conviction.",
+    "claimType": "enforcement",
+    "verifiedOn": "2026-12-28",
+    "reviewDue": "2027-06-28",
+    "status": "verified",
+    "location": "item sfo-closes-thales-investigation",
+    "note": "External review: independent reviewer (ChatGPT/Codex, outside Claude Code) gave a conditional editorial PASS on revision 3, the specified wording corrections were applied exactly and accepted, and no other substantive content changed. Source read directly by Claude Code on 28 December 2026 (GMT) unless the note says otherwise.",
+    "source": {
+      "title": "Thales Group (SFO case page)",
+      "url": "https://www.gov.uk/sfo-cases/thales-group",
+      "publisher": "Serious Fraud Office",
+      "date": "2026-12-22"
+    }
+  },
+  {
+    "claimId": "fincrime-week-2026-w52.th.002",
+    "guide": "data/fincrime-week/2026-W52.json",
+    "claimText": "The SFO stated that it applies the Code for Crown Prosecutors, which requires both a realistic prospect of conviction and that a prosecution is in the public interest, and that Thales fully co-operated with the investigation.",
+    "claimType": "enforcement",
+    "verifiedOn": "2026-12-28",
+    "reviewDue": "2027-06-28",
+    "status": "verified",
+    "location": "item sfo-closes-thales-investigation",
+    "note": "External review: independent reviewer (ChatGPT/Codex, outside Claude Code) gave a conditional editorial PASS on revision 3, the specified wording corrections were applied exactly and accepted, and no other substantive content changed. Source read directly by Claude Code on 28 December 2026 (GMT) unless the note says otherwise.",
+    "source": {
+      "title": "Thales Group (SFO case page)",
+      "url": "https://www.gov.uk/sfo-cases/thales-group",
+      "publisher": "Serious Fraud Office",
+      "date": "2026-12-22"
+    }
+  },
+  {
+    "claimId": "fincrime-week-2026-w52.th.003",
+    "guide": "data/fincrime-week/2026-W52.json",
+    "claimText": "The SFO announced an investigation into suspected bribery and corruption at Thales, conducted jointly with the Parquet National Financier in their respective jurisdictions, in an announcement published on GOV.UK on 21 November 2024.",
+    "claimType": "enforcement",
+    "verifiedOn": "2026-12-28",
+    "reviewDue": "2027-06-28",
+    "status": "verified",
+    "location": "item sfo-closes-thales-investigation",
+    "note": "External review: independent reviewer (ChatGPT/Codex, outside Claude Code) gave a conditional editorial PASS on revision 3, the specified wording corrections were applied exactly and accepted, and no other substantive content changed. Source read directly by Claude Code on 28 December 2026 (GMT) unless the note says otherwise.",
+    "source": {
+      "title": "SFO announces bribery investigation into defence firm",
+      "url": "https://www.gov.uk/government/news/sfo-announces-bribery-investigation-into-defence-firm",
+      "publisher": "Serious Fraud Office",
+      "date": "2024-11-21"
+    }
+  },
+  {
+    "claimId": "fincrime-week-2026-w52.th.004",
+    "guide": "data/fincrime-week/2026-W52.json",
+    "claimText": "The SFO case page timeline gives 19 November 2024 as the date the Thales case was announced, while the GOV.UK announcement is dated 21 November 2024 and the case metadata gives 2024-11-21; published copy uses November 2024.",
+    "claimType": "process-record",
+    "verifiedOn": "2026-12-28",
+    "reviewDue": "2027-06-28",
+    "status": "verified",
+    "location": "item sfo-closes-thales-investigation",
+    "note": "Source discrepancy recorded, not resolved by the SFO. External review: independent reviewer (ChatGPT/Codex, outside Claude Code) gave a conditional editorial PASS on revision 3, the specified wording corrections were applied exactly and accepted, and no other substantive content changed. Source read directly by Claude Code on 28 December 2026 (GMT) unless the note says otherwise.",
+    "source": {
+      "title": "Thales Group (SFO case page)",
+      "url": "https://www.gov.uk/sfo-cases/thales-group",
+      "publisher": "Serious Fraud Office",
+      "date": "2026-12-22"
+    },
+    "additionalSources": [
+      {
+        "title": "SFO announces bribery investigation into defence firm",
+        "url": "https://www.gov.uk/government/news/sfo-announces-bribery-investigation-into-defence-firm",
+        "publisher": "Serious Fraud Office",
+        "date": "2024-11-21"
+      }
+    ]
+  },
+  {
+    "claimId": "fincrime-week-2026-w52.th.005",
+    "guide": "data/fincrime-week/2026-W52.json",
+    "claimText": "The SFO case page does not state the status or outcome of the French Parquet National Financier investigation.",
+    "claimType": "process-record",
+    "verifiedOn": "2026-12-28",
+    "reviewDue": "2027-06-28",
+    "status": "verified",
+    "location": "item sfo-closes-thales-investigation",
+    "note": "Statement about the content of the page as read on 28 December 2026. External review: independent reviewer (ChatGPT/Codex, outside Claude Code) gave a conditional editorial PASS on revision 3, the specified wording corrections were applied exactly and accepted, and no other substantive content changed. Source read directly by Claude Code on 28 December 2026 (GMT) unless the note says otherwise.",
+    "source": {
+      "title": "Thales Group (SFO case page)",
+      "url": "https://www.gov.uk/sfo-cases/thales-group",
+      "publisher": "Serious Fraud Office",
+      "date": "2026-12-22"
+    }
+  },
+  {
+    "claimId": "fincrime-week-2026-w52.sc.001",
+    "guide": "data/fincrime-week/2026-W52.json",
+    "claimText": "On 22 December 2026 the US Attorney's Office for the District of Columbia announced through the Scam Center Strike Force that Su Yuanmiao, 37, of Fujian, China, had arrived in the United States late the previous day following extradition from Japan.",
+    "claimType": "enforcement",
+    "verifiedOn": "2026-12-28",
+    "reviewDue": "2027-06-28",
+    "status": "verified",
+    "location": "item doj-scam-center-strike-force-su-yuanmiao-extradition",
+    "note": "External review: independent reviewer (ChatGPT/Codex, outside Claude Code) gave a conditional editorial PASS on revision 3, the specified wording corrections were applied exactly and accepted, and no other substantive content changed. Source read directly by Claude Code on 28 December 2026 (GMT) unless the note says otherwise.",
+    "source": {
+      "title": "Scam Center Strike Force Announces Extradition of Chinese Scam Boss",
+      "url": "https://www.justice.gov/usao-dc/pr/scam-center-strike-force-announces-extradition-chinese-scam-boss-who-ran-notorious-scam",
+      "publisher": "US Attorney's Office, District of Columbia",
+      "date": "2026-12-22"
+    }
+  },
+  {
+    "claimId": "fincrime-week-2026-w52.sc.002",
+    "guide": "data/fincrime-week/2026-W52.json",
+    "claimText": "The release states that a superseding indictment was unsealed charging Su Yuanmiao and other Chinese nationals with conspiracy to commit wire fraud, wire fraud, conspiracy to commit money laundering and aiding and abetting, and the release describes these as charges and allegations.",
+    "claimType": "enforcement",
+    "verifiedOn": "2026-12-28",
+    "reviewDue": "2027-06-28",
+    "status": "verified",
+    "location": "item doj-scam-center-strike-force-su-yuanmiao-extradition",
+    "note": "External review: independent reviewer (ChatGPT/Codex, outside Claude Code) gave a conditional editorial PASS on revision 3, the specified wording corrections were applied exactly and accepted, and no other substantive content changed. Source read directly by Claude Code on 28 December 2026 (GMT) unless the note says otherwise.",
+    "source": {
+      "title": "Scam Center Strike Force Announces Extradition of Chinese Scam Boss",
+      "url": "https://www.justice.gov/usao-dc/pr/scam-center-strike-force-announces-extradition-chinese-scam-boss-who-ran-notorious-scam",
+      "publisher": "US Attorney's Office, District of Columbia",
+      "date": "2026-12-22"
+    }
+  },
+  {
+    "claimId": "fincrime-week-2026-w52.sc.003",
+    "guide": "data/fincrime-week/2026-W52.json",
+    "claimText": "The release states that co-defendants Huang Xingshan and Jiang Wen Jie were previously charged by complaint in January 2026 and are under arrest in Thailand, and that other defendants' names remain under seal.",
+    "claimType": "enforcement",
+    "verifiedOn": "2026-12-28",
+    "reviewDue": "2027-06-28",
+    "status": "verified",
+    "location": "item doj-scam-center-strike-force-su-yuanmiao-extradition",
+    "note": "External review: independent reviewer (ChatGPT/Codex, outside Claude Code) gave a conditional editorial PASS on revision 3, the specified wording corrections were applied exactly and accepted, and no other substantive content changed. Source read directly by Claude Code on 28 December 2026 (GMT) unless the note says otherwise.",
+    "source": {
+      "title": "Scam Center Strike Force Announces Extradition of Chinese Scam Boss",
+      "url": "https://www.justice.gov/usao-dc/pr/scam-center-strike-force-announces-extradition-chinese-scam-boss-who-ran-notorious-scam",
+      "publisher": "US Attorney's Office, District of Columbia",
+      "date": "2026-12-22"
+    }
+  },
+  {
+    "claimId": "fincrime-week-2026-w52.sc.004",
+    "guide": "data/fincrime-week/2026-W52.json",
+    "claimText": "According to the superseding indictment as described in the release, the defendants managed cyber-enabled cryptocurrency investment fraud scams from compounds in Burma and elsewhere, operating within KK Park in about 2023 and 2024, then Baoli Park, then Shunda Park, which operated until about November 2025 when it was seized by the Karen National Liberation Army.",
+    "claimType": "enforcement",
+    "verifiedOn": "2026-12-28",
+    "reviewDue": "2027-06-28",
+    "status": "verified",
+    "location": "item doj-scam-center-strike-force-su-yuanmiao-extradition",
+    "note": "Allegation attributed to the indictment as described by prosecutors. External review: independent reviewer (ChatGPT/Codex, outside Claude Code) gave a conditional editorial PASS on revision 3, the specified wording corrections were applied exactly and accepted, and no other substantive content changed. Source read directly by Claude Code on 28 December 2026 (GMT) unless the note says otherwise.",
+    "source": {
+      "title": "Scam Center Strike Force Announces Extradition of Chinese Scam Boss",
+      "url": "https://www.justice.gov/usao-dc/pr/scam-center-strike-force-announces-extradition-chinese-scam-boss-who-ran-notorious-scam",
+      "publisher": "US Attorney's Office, District of Columbia",
+      "date": "2026-12-22"
+    }
+  },
+  {
+    "claimId": "fincrime-week-2026-w52.sc.005",
+    "guide": "data/fincrime-week/2026-W52.json",
+    "claimText": "The release states that the Scam Center Strike Force was launched by the US Attorney for the District of Columbia in November 2025.",
+    "claimType": "enforcement",
+    "verifiedOn": "2026-12-28",
+    "reviewDue": "2027-06-28",
+    "status": "verified",
+    "location": "item doj-scam-center-strike-force-su-yuanmiao-extradition",
+    "note": "External review: independent reviewer (ChatGPT/Codex, outside Claude Code) gave a conditional editorial PASS on revision 3, the specified wording corrections were applied exactly and accepted, and no other substantive content changed. Source read directly by Claude Code on 28 December 2026 (GMT) unless the note says otherwise.",
+    "source": {
+      "title": "Scam Center Strike Force Announces Extradition of Chinese Scam Boss",
+      "url": "https://www.justice.gov/usao-dc/pr/scam-center-strike-force-announces-extradition-chinese-scam-boss-who-ran-notorious-scam",
+      "publisher": "US Attorney's Office, District of Columbia",
+      "date": "2026-12-22"
+    }
+  },
+  {
+    "claimId": "fincrime-week-2026-w52.gn.001",
+    "guide": "data/fincrime-week/2026-W52.json",
+    "claimText": "On 23 December 2026 the US Treasury announced that it had published a final rule implementing section 4(c) of the GENIUS Act, establishing principles for determining whether a State-level regulatory regime is substantially similar to the federal framework and allowing existing State-licensed issuers to continue operations without disruption for up to twelve months while the State substantial similarity certification process moves forward.",
+    "claimType": "regulatory",
+    "verifiedOn": "2026-12-28",
+    "reviewDue": "2027-06-28",
+    "status": "verified",
+    "location": "item treasury-genius-act-state-similarity-final-rule",
+    "note": "External review: independent reviewer (ChatGPT/Codex, outside Claude Code) gave a conditional editorial PASS on revision 3, the specified wording corrections were applied exactly and accepted, and no other substantive content changed. Source read directly by Claude Code on 28 December 2026 (GMT) unless the note says otherwise.",
+    "source": {
+      "title": "Treasury Issues GENIUS Act Final Rule Providing Clarity for State-level Regulatory Regimes and Establishing a Transitional Safe Harbor",
+      "url": "https://home.treasury.gov/news/press-releases/sb0721",
+      "publisher": "US Department of the Treasury",
+      "date": "2026-12-23"
+    },
+    "additionalSources": [
+      {
+        "title": "GENIUS Act Broad-Based Principles for Determining Whether a State-level Regulatory Regime Is Substantially Similar to the Federal Regulatory Framework; Limited Transitional Safe Harbor (final rule as released)",
+        "url": "https://home.treasury.gov/system/files/136/TreasuryStateSimilarityFinalRule.pdf",
+        "publisher": "US Department of the Treasury",
+        "date": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "claimId": "fincrime-week-2026-w52.gn.002",
+    "guide": "data/fincrime-week/2026-W52.json",
+    "claimText": "Treasury stated that under the GENIUS Act payment stablecoin issuers with consolidated total outstanding issuance of up to USD 10 billion may opt for regulation under a State-level regulatory regime if it is substantially similar to the federal framework, that a State submits a certification to the Stablecoin Certification Review Committee, and that Treasury will announce when the Committee will begin accepting certifications.",
+    "claimType": "regulatory",
+    "verifiedOn": "2026-12-28",
+    "reviewDue": "2027-06-28",
+    "status": "verified",
+    "location": "item treasury-genius-act-state-similarity-final-rule",
+    "note": "External review: independent reviewer (ChatGPT/Codex, outside Claude Code) gave a conditional editorial PASS on revision 3, the specified wording corrections were applied exactly and accepted, and no other substantive content changed. Source read directly by Claude Code on 28 December 2026 (GMT) unless the note says otherwise.",
+    "source": {
+      "title": "Treasury Issues GENIUS Act Final Rule Providing Clarity for State-level Regulatory Regimes and Establishing a Transitional Safe Harbor",
+      "url": "https://home.treasury.gov/news/press-releases/sb0721",
+      "publisher": "US Department of the Treasury",
+      "date": "2026-12-23"
+    }
+  },
+  {
+    "claimId": "fincrime-week-2026-w52.gn.003",
+    "guide": "data/fincrime-week/2026-W52.json",
+    "claimText": "Under 12 CFR 1521.2(b) as set out in the final rule text, a State-level regime is substantially similar only if it meets or exceeds the section 4(a) standards, with uniform requirements implemented consistently with or above the federal framework in all substantive respects and State-calibrated requirements leading to outcomes at least as stringent and protective, and includes transition, application, supervision, enforcement, custody and insolvency frameworks consistent with the Act; under 1521.2(c) a State regime may also deviate on non-substantive matters of form or procedure, which does not negate the limited substantive differences that 1521.2(b) and 1521.3 permit where they provide greater protection or reduce risk and preserve substantial similarity.",
+    "claimType": "regulatory",
+    "verifiedOn": "2026-12-28",
+    "reviewDue": "2027-06-28",
+    "status": "verified",
+    "location": "item treasury-genius-act-state-similarity-final-rule",
+    "note": "External review: independent reviewer (ChatGPT/Codex, outside Claude Code) gave a conditional editorial PASS on revision 3, the specified wording corrections were applied exactly and accepted, and no other substantive content changed. Source read directly by Claude Code on 28 December 2026 (GMT) unless the note says otherwise.",
+    "source": {
+      "title": "GENIUS Act Broad-Based Principles for Determining Whether a State-level Regulatory Regime Is Substantially Similar to the Federal Regulatory Framework; Limited Transitional Safe Harbor (final rule as released)",
+      "url": "https://home.treasury.gov/system/files/136/TreasuryStateSimilarityFinalRule.pdf",
+      "publisher": "US Department of the Treasury",
+      "date": "2026-12-23"
+    }
+  },
+  {
+    "claimId": "fincrime-week-2026-w52.gn.004",
+    "guide": "data/fincrime-week/2026-W52.json",
+    "claimText": "Under 12 CFR 1521.3 as set out in the final rule text, each uniform requirement must be fully enforceable by the State payment stablecoin regulator against State qualified issuers, with no material deviations in definitions or interpretations, the overall structure and methodology of the federal framework, material differences only where designed to provide greater protection or reduce risk, and no difference that means the regime can no longer reasonably be viewed as substantially similar.",
+    "claimType": "regulatory",
+    "verifiedOn": "2026-12-28",
+    "reviewDue": "2027-06-28",
+    "status": "verified",
+    "location": "item treasury-genius-act-state-similarity-final-rule",
+    "note": "External review: independent reviewer (ChatGPT/Codex, outside Claude Code) gave a conditional editorial PASS on revision 3, the specified wording corrections were applied exactly and accepted, and no other substantive content changed. Source read directly by Claude Code on 28 December 2026 (GMT) unless the note says otherwise.",
+    "source": {
+      "title": "GENIUS Act Broad-Based Principles for Determining Whether a State-level Regulatory Regime Is Substantially Similar to the Federal Regulatory Framework; Limited Transitional Safe Harbor (final rule as released)",
+      "url": "https://home.treasury.gov/system/files/136/TreasuryStateSimilarityFinalRule.pdf",
+      "publisher": "US Department of the Treasury",
+      "date": "2026-12-23"
+    }
+  },
+  {
+    "claimId": "fincrime-week-2026-w52.gn.005",
+    "guide": "data/fincrime-week/2026-W52.json",
+    "claimText": "Appendix A to part 1521 in the final rule text classifies the GENIUS Act section 4(a)(5) AML/CFT/sanctions compliance program requirements, and the section 4(a)(6)(B) technological capability and obligation to comply with lawful orders, as uniform requirements mapped to 12 CFR 1521.3.",
+    "claimType": "regulatory",
+    "verifiedOn": "2026-12-28",
+    "reviewDue": "2027-06-28",
+    "status": "verified",
+    "location": "item treasury-genius-act-state-similarity-final-rule",
+    "note": "External review: independent reviewer (ChatGPT/Codex, outside Claude Code) gave a conditional editorial PASS on revision 3, the specified wording corrections were applied exactly and accepted, and no other substantive content changed. Source read directly by Claude Code on 28 December 2026 (GMT) unless the note says otherwise.",
+    "source": {
+      "title": "GENIUS Act Broad-Based Principles for Determining Whether a State-level Regulatory Regime Is Substantially Similar to the Federal Regulatory Framework; Limited Transitional Safe Harbor (final rule as released)",
+      "url": "https://home.treasury.gov/system/files/136/TreasuryStateSimilarityFinalRule.pdf",
+      "publisher": "US Department of the Treasury",
+      "date": "2026-12-23"
+    },
+    "additionalSources": [
+      {
+        "title": "12 U.S.C. 5903, GENIUS Act section 4 (confirmed by the independent reviewer)",
+        "url": "https://uscode.house.gov/us/usc/119-136/t12/s5903/",
+        "publisher": "US House Office of the Law Revision Counsel",
+        "date": "2026-12-28"
+      }
+    ]
+  },
+  {
+    "claimId": "fincrime-week-2026-w52.gn.006",
+    "guide": "data/fincrime-week/2026-W52.json",
+    "claimText": "The final rule text defines the federal regulatory framework, for sections 4(a)(5) and 4(a)(6) of the GENIUS Act, to include interpretations, regulations and orders issued by the Department of the Treasury.",
+    "claimType": "regulatory",
+    "verifiedOn": "2026-12-28",
+    "reviewDue": "2027-06-28",
+    "status": "verified",
+    "location": "item treasury-genius-act-state-similarity-final-rule",
+    "note": "External review: independent reviewer (ChatGPT/Codex, outside Claude Code) gave a conditional editorial PASS on revision 3, the specified wording corrections were applied exactly and accepted, and no other substantive content changed. Source read directly by Claude Code on 28 December 2026 (GMT) unless the note says otherwise.",
+    "source": {
+      "title": "GENIUS Act Broad-Based Principles for Determining Whether a State-level Regulatory Regime Is Substantially Similar to the Federal Regulatory Framework; Limited Transitional Safe Harbor (final rule as released)",
+      "url": "https://home.treasury.gov/system/files/136/TreasuryStateSimilarityFinalRule.pdf",
+      "publisher": "US Department of the Treasury",
+      "date": "2026-12-23"
+    }
+  },
+  {
+    "claimId": "fincrime-week-2026-w52.gn.007",
+    "guide": "data/fincrime-week/2026-W52.json",
+    "claimText": "The preamble to the final rule states that matters such as providing specific requirements or safe harbors regarding transaction tracing fall outside the scope of the rulemaking, and refers to a separate FinCEN and OFAC notice of proposed rulemaking published at 91 FR 18582 on 10 April 2026.",
+    "claimType": "regulatory",
+    "verifiedOn": "2026-12-28",
+    "reviewDue": "2027-06-28",
+    "status": "verified",
+    "location": "item treasury-genius-act-state-similarity-final-rule",
+    "note": "Preamble text and footnote 25 read by Claude Code. The separate proposed rule at 91 FR 18582 and the GENIUS Act statutory provisions were confirmed by the independent reviewer, not read by Claude Code. External review: independent reviewer (ChatGPT/Codex, outside Claude Code) gave a conditional editorial PASS on revision 3, the specified wording corrections were applied exactly and accepted, and no other substantive content changed. Source read directly by Claude Code on 28 December 2026 (GMT) unless the note says otherwise.",
+    "source": {
+      "title": "GENIUS Act Broad-Based Principles for Determining Whether a State-level Regulatory Regime Is Substantially Similar to the Federal Regulatory Framework; Limited Transitional Safe Harbor (final rule as released)",
+      "url": "https://home.treasury.gov/system/files/136/TreasuryStateSimilarityFinalRule.pdf",
+      "publisher": "US Department of the Treasury",
+      "date": "2026-12-23"
+    },
+    "additionalSources": [
+      {
+        "title": "FinCEN and OFAC proposed rule, 91 FR 18582 (confirmed by the independent reviewer)",
+        "url": "https://www.govinfo.gov/app/details/FR-2026-04-10/2026-06963",
+        "publisher": "GovInfo, Federal Register",
+        "date": "2026-04-10"
+      },
+      {
+        "title": "12 U.S.C. 5903, GENIUS Act section 4 (confirmed by the independent reviewer)",
+        "url": "https://uscode.house.gov/us/usc/119-136/t12/s5903/",
+        "publisher": "US House Office of the Law Revision Counsel",
+        "date": "2026-12-28"
+      }
+    ]
+  },
+  {
+    "claimId": "fincrime-week-2026-w52.gn.008",
+    "guide": "data/fincrime-week/2026-W52.json",
+    "claimText": "Under 12 CFR 1521.6 as set out in the final rule text, a State-level regime may impose additional requirements on payment stablecoins or issuers only if they do not conflict with the GENIUS Act, part 1521 or other applicable federal law and do not modify the regime so that it can no longer reasonably be viewed as substantially similar.",
+    "claimType": "regulatory",
+    "verifiedOn": "2026-12-28",
+    "reviewDue": "2027-06-28",
+    "status": "verified",
+    "location": "item treasury-genius-act-state-similarity-final-rule",
+    "note": "External review: independent reviewer (ChatGPT/Codex, outside Claude Code) gave a conditional editorial PASS on revision 3, the specified wording corrections were applied exactly and accepted, and no other substantive content changed. Source read directly by Claude Code on 28 December 2026 (GMT) unless the note says otherwise.",
+    "source": {
+      "title": "GENIUS Act Broad-Based Principles for Determining Whether a State-level Regulatory Regime Is Substantially Similar to the Federal Regulatory Framework; Limited Transitional Safe Harbor (final rule as released)",
+      "url": "https://home.treasury.gov/system/files/136/TreasuryStateSimilarityFinalRule.pdf",
+      "publisher": "US Department of the Treasury",
+      "date": "2026-12-23"
+    }
+  },
+  {
+    "claimId": "fincrime-week-2026-w52.gn.009",
+    "guide": "data/fincrime-week/2026-W52.json",
+    "claimText": "Under 12 CFR 1523.4(d) as set out in the final rule text, section 3(a) of the GENIUS Act does not apply during the transition period to issuance by an eligible State-approved issuer that complies with the de minimis and transition conditions, where an eligible issuer is legally established under State law, is not an uninsured national bank, Federal branch, insured depository institution or subsidiary of one, was approved by a State payment stablecoin regulator before 1 December 2026 and issued payment stablecoins under that approval, and is supervised by that regulator; the provision disapplies section 3(a) only and does not refer to AML or sanctions obligations.",
+    "claimType": "regulatory",
+    "verifiedOn": "2026-12-28",
+    "reviewDue": "2027-06-28",
+    "status": "verified",
+    "location": "item treasury-genius-act-state-similarity-final-rule",
+    "note": "External review: independent reviewer (ChatGPT/Codex, outside Claude Code) gave a conditional editorial PASS on revision 3, the specified wording corrections were applied exactly and accepted, and no other substantive content changed. Source read directly by Claude Code on 28 December 2026 (GMT) unless the note says otherwise.",
+    "source": {
+      "title": "GENIUS Act Broad-Based Principles for Determining Whether a State-level Regulatory Regime Is Substantially Similar to the Federal Regulatory Framework; Limited Transitional Safe Harbor (final rule as released)",
+      "url": "https://home.treasury.gov/system/files/136/TreasuryStateSimilarityFinalRule.pdf",
+      "publisher": "US Department of the Treasury",
+      "date": "2026-12-23"
+    }
+  },
+  {
+    "claimId": "fincrime-week-2026-w52.gn.010",
+    "guide": "data/fincrime-week/2026-W52.json",
+    "claimText": "Under 12 CFR 1523.4(d)(3) as set out in the final rule text, issuance under the safe harbor must be de minimis, which is the case where, based on the facts and circumstances including the listed factors, it is consistent with the issuer's ordinary course of business as of 1 December 2026 and does not exceed 200 percent of the new payment stablecoins issued between 1 December 2025 and 30 November 2026, so the 200 percent ceiling alone does not establish eligibility.",
+    "claimType": "regulatory",
+    "verifiedOn": "2026-12-28",
+    "reviewDue": "2027-06-28",
+    "status": "verified",
+    "location": "item treasury-genius-act-state-similarity-final-rule",
+    "note": "External review: independent reviewer (ChatGPT/Codex, outside Claude Code) gave a conditional editorial PASS on revision 3, the specified wording corrections were applied exactly and accepted, and no other substantive content changed. Source read directly by Claude Code on 28 December 2026 (GMT) unless the note says otherwise.",
+    "source": {
+      "title": "GENIUS Act Broad-Based Principles for Determining Whether a State-level Regulatory Regime Is Substantially Similar to the Federal Regulatory Framework; Limited Transitional Safe Harbor (final rule as released)",
+      "url": "https://home.treasury.gov/system/files/136/TreasuryStateSimilarityFinalRule.pdf",
+      "publisher": "US Department of the Treasury",
+      "date": "2026-12-23"
+    }
+  },
+  {
+    "claimId": "fincrime-week-2026-w52.gn.011",
+    "guide": "data/fincrime-week/2026-W52.json",
+    "claimText": "Under 12 CFR 1523.4(d)(4) as set out in the final rule text, the safe harbor transition period begins on the effective date of section 3(a) of the GENIUS Act and ends on the earliest of the first anniversary of that date, the Stablecoin Certification Review Committee's approval of the State's certification or a final denial of it, the issuer ceasing to be approved by a State regulator, or the issuer ceasing to comply with the de minimis condition.",
+    "claimType": "regulatory",
+    "verifiedOn": "2026-12-28",
+    "reviewDue": "2027-06-28",
+    "status": "verified",
+    "location": "item treasury-genius-act-state-similarity-final-rule",
+    "note": "External review: independent reviewer (ChatGPT/Codex, outside Claude Code) gave a conditional editorial PASS on revision 3, the specified wording corrections were applied exactly and accepted, and no other substantive content changed. Source read directly by Claude Code on 28 December 2026 (GMT) unless the note says otherwise.",
+    "source": {
+      "title": "GENIUS Act Broad-Based Principles for Determining Whether a State-level Regulatory Regime Is Substantially Similar to the Federal Regulatory Framework; Limited Transitional Safe Harbor (final rule as released)",
+      "url": "https://home.treasury.gov/system/files/136/TreasuryStateSimilarityFinalRule.pdf",
+      "publisher": "US Department of the Treasury",
+      "date": "2026-12-23"
+    }
+  },
+  {
+    "claimId": "fincrime-week-2026-w52.gn.012",
+    "guide": "data/fincrime-week/2026-W52.json",
+    "claimText": "The final rule text as released states that the rule is effective on the date of publication in the Federal Register, except the safe harbor at 12 CFR 1523.4, which is effective on 18 January 2027, and states that the document is being submitted to the Office of the Federal Register and is pending publication; a search of the Federal Register API on 28 December 2026 did not return the final rule.",
+    "claimType": "process-record",
+    "verifiedOn": "2026-12-28",
+    "reviewDue": "2027-06-28",
+    "status": "verified",
+    "location": "item treasury-genius-act-state-similarity-final-rule",
+    "note": "Effective date is a placeholder until Federal Register publication. Not described as in force on 23 December 2026. External review: independent reviewer (ChatGPT/Codex, outside Claude Code) gave a conditional editorial PASS on revision 3, the specified wording corrections were applied exactly and accepted, and no other substantive content changed. Source read directly by Claude Code on 28 December 2026 (GMT) unless the note says otherwise.",
+    "source": {
+      "title": "GENIUS Act Broad-Based Principles for Determining Whether a State-level Regulatory Regime Is Substantially Similar to the Federal Regulatory Framework; Limited Transitional Safe Harbor (final rule as released)",
+      "url": "https://home.treasury.gov/system/files/136/TreasuryStateSimilarityFinalRule.pdf",
+      "publisher": "US Department of the Treasury",
+      "date": "2026-12-23"
+    }
   }
 ]
