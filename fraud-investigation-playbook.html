@@ -49,7 +49,7 @@
           "url": "https://fincrimeradar.org"
       },
       "url": "https://fincrimeradar.org/fraud-investigation-playbook.html",
-      "datePublished": "2026-07-25",
+      "datePublished": "2026-07-25","dateModified":"2026-12-06",
       "image": "https://fincrimeradar.org/og-image.png",
       "mainEntityOfPage": {
           "@type": "WebPage",
@@ -396,12 +396,12 @@
       <div class="hero-stat-tile">
         <div class="hero-stat-num"><span class="stat-num-anim" data-target="2">0</span> years</div>
         <div class="hero-stat-label">Maximum on indictment</div>
-        <div class="hero-stat-source">The maximum term of imprisonment on conviction on indictment for a section 333A offence</div>
+        <div class="hero-stat-source">The maximum term of imprisonment on conviction on indictment for a section 333A offence <a href="#src-1">[1]</a></div>
       </div>
       <div class="hero-stat-tile">
-        <div class="hero-stat-num">Strict</div>
-        <div class="hero-stat-label">Liability standard</div>
-        <div class="hero-stat-source">No criminal intent is required, the offence can be committed without any intention to obstruct</div>
+        <div class="hero-stat-num">Prejudice</div>
+        <div class="hero-stat-label">Not strict liability</div>
+        <div class="hero-stat-source">Intent to obstruct is not required, but the disclosure must be likely to prejudice an investigation, and there is no offence if the person did not know or suspect that <a href="#src-2">[2]</a></div>
       </div>
     </div>
   </div>
@@ -450,9 +450,9 @@
           <div class="pattern-icon">🤐</div>
           <div class="pattern-name" style="color:var(--c-disclosure);">The Careless Disclosure</div>
         </div>
-        <div class="pattern-line">The offence is revealing the report, not asking the question.</div>
-        <p style="margin-bottom:1rem;">Under section 333A of the Proceeds of Crime Act 2002, it is a criminal offence in the regulated sector to disclose that a suspicious activity report has been made, or that a money laundering investigation is being contemplated or carried out, where that disclosure is likely to prejudice an investigation. It is strict liability, no criminal intent is required, and on conviction on indictment it carries up to two years' imprisonment.</p>
-        <p style="margin-bottom:1rem;">What it is not is a blanket prohibition on speaking to customers. Nothing in POCA prevents making normal enquiries about a transaction or a relationship. The line is disclosure of the report or the investigation, not the enquiry itself. Analysts routinely get this wrong in both directions, some volunteer far too much in the name of transparency, others refuse any contact at all and lose information they were entitled to seek.</p>
+        <div class="pattern-line">Customer contact is not inherently tipping off. The disclosure must satisfy the statutory offence conditions.</div>
+        <p style="margin-bottom:1rem;">Under section 333A of the Proceeds of Crime Act 2002, it is an offence to disclose that a suspicious activity report has been made, or that a money laundering investigation is being contemplated or carried out, where the disclosure is likely to prejudice an investigation and the information on which it is based came to the person in the course of a business in the regulated sector <a href="#src-1">[1]</a>. All three conditions have to be met. Intent to prejudice is not an element of the offence, but it is not a strict liability offence either: the disclosure must be likely to prejudice an investigation, and section 333D(3) and (4) provide that a person does not commit the offence if they do not know or suspect that the disclosure is likely to have that effect <a href="#src-2">[2]</a>. The offence is also subject to the permitted disclosures in sections 333B to 333D, including disclosures within an undertaking or group and between certain institutions <a href="#src-3">[3]</a>. On conviction on indictment the offence carries up to two years' imprisonment <a href="#src-1">[1]</a>.</p>
+        <p style="margin-bottom:1rem;">What it is not is a blanket prohibition on speaking to customers. Nothing in POCA prevents making normal enquiries about a transaction or a relationship. Whether contact crosses the line depends on what is disclosed and whether the statutory conditions and exclusions are met, not on the fact of the enquiry. Analysts routinely get this wrong in both directions, some volunteer far too much in the name of transparency, others refuse any contact at all and lose information they were entitled to seek.</p>
         <div class="pattern-ttd">
           <div class="ttd-item pattern-ttd-item"><div class="ttd-label" style="color:var(--c-disclosure);">Risk</div><div class="ttd-text">Either extreme feels safe, saying everything, or saying nothing.</div></div>
           <div class="ttd-item pattern-ttd-item"><div class="ttd-label" style="color:var(--c-disclosure);">Signal</div><div class="ttd-text">The question is whether a specific disclosure reveals the report or the investigation, not whether contact happened at all.</div></div>
@@ -575,15 +575,15 @@
             <div class="flow-outcomes">
               <div class="flow-outcome flow-outcome-granted">
                 <div class="flow-outcome-title" style="color:var(--success);">Granted</div>
-                <div class="flow-outcome-text">The NCA grants the request within the seven working day notice period. A defence is available.</div>
+                <div class="flow-outcome-text">The NCA grants the request within the seven working day notice period. A defence is available for the act disclosed <a href="#src-4">[4]</a>.</div>
               </div>
               <div class="flow-outcome flow-outcome-deemed">
                 <div class="flow-outcome-title" style="color:var(--c-theory);">Deemed consent</div>
-                <div class="flow-outcome-text">The notice period expires with no response at all. A defence is available under <strong>section 335(2)</strong>.</div>
+                <div class="flow-outcome-text">A valid request is not met with a notice of refusal before the notice period ends. The firm is treated as having appropriate consent under <strong>section 335(2)</strong> <a href="#src-4">[4]</a>. A request the UKFIU closes is not consent, and if a defence is still required it has to be resubmitted <a href="#src-5">[5]</a>.</div>
               </div>
               <div class="flow-outcome flow-outcome-refused">
                 <div class="flow-outcome-title" style="color:var(--c-disclosure);">Refused</div>
-                <div class="flow-outcome-text">A moratorium of 31 calendar days begins on the day of refusal. The prohibited act must not be carried out, though other work on the file can continue. Extendable by court under <strong>section 336A</strong> up to 186 days.</div>
+                <div class="flow-outcome-text">A moratorium of 31 calendar days begins on the day the notice of refusal is received. The prohibited act must not be carried out, though other work on the file can continue. Extendable by court under <strong>section 336A</strong> by up to 186 days in total beyond the initial 31, and automatically under <strong>section 336C</strong> for a limited further period only (up to 31 days while an extension application or appeal is undetermined, plus a conditional five working days if the court refuses the application), always within the 186-day overall limit <a href="#src-4">[4]</a>.</div>
               </div>
             </div>
           </div>
@@ -615,10 +615,10 @@
       </ul>
       <p>Once a DAML is submitted:</p>
       <ul>
-        <li>A notice period of seven working days begins, starting the first working day after the disclosure is made.</li>
-        <li>If the NCA grants the request, or the notice period expires with no response at all, a defence is available. The no-response route is deemed consent under section 335(2).</li>
-        <li>If the request is refused, a moratorium period of 31 calendar days begins on the day of refusal. The prohibited act must not be carried out, though other work on the file can continue.</li>
-        <li>A senior law enforcement officer can apply to court under section 336A to extend the moratorium in further increments, up to a maximum of 186 days.</li>
+        <li>A notice period of seven working days begins, starting the first working day after the disclosure is made <a href="#src-4">[4]</a>.</li>
+        <li>If the NCA grants the request, or a valid request is not refused before the notice period ends, a defence is available for the act disclosed. The no-response route is deemed consent under section 335(2). A request the UKFIU closes, for example for missing information, is not consent: if a defence is still needed, resubmit with the missing information, and the statutory timeframe restarts <a href="#src-5">[5]</a>. That is UKFIU procedural guidance, not statute.</li>
+        <li>If the request is refused, a moratorium period of 31 calendar days begins on the day the notice of refusal is received. The prohibited act must not be carried out, though other work on the file can continue. Consent covers the act specified in the disclosure and does not override other legal restrictions (our practical point).</li>
+        <li>A senior law enforcement officer can apply to court under section 336A to extend the moratorium in further increments, up to a maximum of 186 days in total beyond the initial 31 days, and section 336C extends the period automatically for a limited further period only (up to 31 days while an extension application or appeal is undetermined, plus a conditional five working days if the court refuses the application), always within the 186-day overall limit.</li>
       </ul>
       <p>Throughout stages 3 and 4 the tipping off constraints under section 333A apply with full force, and the NCA cannot grant a defence for tipping off or for prejudicing an investigation. Those offences sit outside the DAML regime entirely, no consent route exists for them.</p>
       <p>Where the underlying matter is fraud rather than pure money laundering, two further threads run alongside this chain: the account and relationship decision, and victim remediation where a reimbursement obligation applies.</p>
@@ -788,7 +788,7 @@
         <div class="quiz-q-text">2. Does the tipping off offence require intent to prejudice an investigation?</div>
         <div class="quiz-opts">
           <button class="quiz-opt" onclick="answerQuiz('qq2','A')">A - Yes, it must be proven the person intended to obstruct</button>
-          <button class="quiz-opt" onclick="answerQuiz('qq2','B')">B - No, it is a strict liability offence, no criminal intent is required</button>
+          <button class="quiz-opt" onclick="answerQuiz('qq2','B')">B - No intent to prejudice is required, but it is not strict liability: the disclosure must be likely to prejudice an investigation, and there is no offence if the person did not know or suspect that</button>
           <button class="quiz-opt" onclick="answerQuiz('qq2','C')">C - Only if the person is a nominated officer</button>
           <button class="quiz-opt" onclick="answerQuiz('qq2','D')">D - Only where a report has already been filed with the NCA</button>
         </div>
@@ -841,7 +841,7 @@
 
       <div class="faq-item">
         <div class="faq-q" onclick="toggleFaq(this)">Does making an enquiry of a customer ever become tipping off on its own? <span class="faq-icon">+</span></div>
-        <div class="faq-a">The enquiry itself is not the offence. The offence under section 333A is disclosing that a report has been made, or that a money laundering investigation is contemplated or underway, where that disclosure is likely to prejudice an investigation. An enquiry becomes a problem when its framing reveals one of those things, which is why phrasing matters more than the fact of contact.</div>
+        <div class="faq-a">The enquiry itself is not the offence, and customer contact is not inherently tipping off. The offence under section 333A needs a disclosure that a report has been made, or that a money laundering investigation is contemplated or underway, that is likely to prejudice an investigation, and where the information came to the person through regulated sector business. The permitted disclosures and exclusions in sections 333B to 333D can also apply. An enquiry becomes a problem when its framing reveals one of those things, which is why phrasing matters more than the fact of contact.</div>
       </div>
       <div class="faq-item">
         <div class="faq-q" onclick="toggleFaq(this)">What if a customer directly asks whether a report has been made about them? <span class="faq-icon">+</span></div>
@@ -886,7 +886,7 @@
             <div class="pattern-icon">🤐</div>
             <div class="pattern-name" style="color:var(--c-disclosure);">The Careless Disclosure</div>
           </div>
-          <div class="pattern-line">The offence is revealing the report, not asking the question.</div>
+          <div class="pattern-line">Customer contact is not inherently tipping off. The disclosure must satisfy the statutory offence conditions.</div>
           <div class="pattern-ttd">
             <div class="ttd-item pattern-ttd-item"><div class="ttd-label" style="color:var(--c-disclosure);">Risk</div><div class="ttd-text">Either extreme feels safe, saying everything, or saying nothing.</div></div>
             <div class="ttd-item pattern-ttd-item"><div class="ttd-label" style="color:var(--c-disclosure);">Signal</div><div class="ttd-text">The question is whether a disclosure reveals the report, not whether contact happened.</div></div>
@@ -930,7 +930,7 @@
       <figure>
         <img
           src="/fraud-investigation-playbook-summary-snapshot.png"
-          alt="Fraud Investigation Playbook summary infographic showing the POCA 2002 section 333A tipping off offence, its 2 year maximum sentence and strict liability standard, the four stage investigation process from detection through the decision points on suspicion and principal offence risk into the DAML consent path, and four failure patterns including the theory-first file and the unwritten reasoning."
+          alt="Fraud Investigation Playbook summary infographic showing the POCA 2002 section 333A tipping off offence, its 2 year maximum sentence on indictment and the likely-to-prejudice test, which is not strict liability, the four stage investigation process from detection through the decision points on suspicion and principal offence risk into the DAML consent path, and four failure patterns including the theory-first file and the unwritten reasoning. The careless disclosure card says customer contact is not inherently tipping off and that the disclosure must satisfy the statutory offence conditions."
           width="864"
           height="1821"
           loading="lazy"
@@ -956,6 +956,20 @@
     </div>
 
     <!-- RELATED TOPICS -->
+    <div class="article-section" id="sources">
+      <div class="section-eyebrow">Verification</div>
+      <h2>Sources</h2>
+      <p style="font-size:14px;color:var(--muted);">Each numbered reference above is checked against the source listed here, read on 28 December 2026 (references 1 to 5). Statements without a number are not cited to a source on this page.</p>
+      <ol style="font-size:14px; line-height:1.7; padding-left:1.25rem; overflow-wrap:anywhere;">
+        <li id="src-1">Proceeds of Crime Act 2002, section 333A (tipping off: regulated sector), subsections 1 to 5. <a href="https://www.legislation.gov.uk/ukpga/2002/29/section/333A" target="_blank" rel="noopener">legislation.gov.uk/ukpga/2002/29/section/333A</a></li>
+        <li id="src-2">Proceeds of Crime Act 2002, section 333D (other permitted disclosures etc), subsections 3 and 4. <a href="https://www.legislation.gov.uk/ukpga/2002/29/section/333D" target="_blank" rel="noopener">legislation.gov.uk/ukpga/2002/29/section/333D</a></li>
+        <li id="src-3">Proceeds of Crime Act 2002, sections 333B (disclosures within an undertaking or group etc) and 333C (other permitted disclosures between institutions etc), and section 333E with Schedule 9 (what is a business in the regulated sector). <a href="https://www.legislation.gov.uk/ukpga/2002/29/section/333B" target="_blank" rel="noopener">legislation.gov.uk/ukpga/2002/29/section/333B</a></li>
+        <li id="src-4">Proceeds of Crime Act 2002, section 335 (appropriate consent: notice period and moratorium period), subsections 2 to 6A; section 336A (court extension of the moratorium period), subsections 4 and 7; and section 336C (limited automatic extension pending determination of proceedings), subsections 1 to 9. <a href="https://www.legislation.gov.uk/ukpga/2002/29/section/335" target="_blank" rel="noopener">legislation.gov.uk/ukpga/2002/29/section/335</a></li>
+        <li id="src-5">National Crime Agency, <em>UKFIU SARs Best Practice Guidance, Chapter 3: Understanding DAMLs and DATFs</em> (December 2025, version 1.1), section on closure of a defence request. UKFIU procedural guidance, not statute. <a href="https://www.nationalcrimeagency.gov.uk/who-we-are/publications/776-ukfiu-chapter-3-understanding-damls-and-datfs" target="_blank" rel="noopener">nationalcrimeagency.gov.uk/.../776-ukfiu-chapter-3-understanding-damls-and-datfs</a></li>
+      </ol>
+      <p style="font-size:14px;color:var(--muted);">Not cited to a source on this page: the guide's description of the investigation stages, the DAML regime points in stages 3 and 4, and the practical fraud typologies. They are the guide's analysis or were not rechecked in this edit.</p>
+    </div>
+
     <div class="article-section" id="related-topics">
       <div class="section-eyebrow" style="color:var(--c-theory)">Continue Reading</div>
       <h2>Related topics</h2>
@@ -982,6 +996,7 @@
       <a href="#glance">At a Glance</a>
       <a href="#summary-snapshot">Summary Snapshot</a>
       <a href="#conclusion">Conclusion</a>
+      <a href="#sources">Sources</a>
       <a href="#related-topics">Related Topics</a>
     </div>
 
@@ -1092,7 +1107,7 @@ const verdicts = {
     title: 'Correct answer: C, Make a normal enquiry about the transfer\'s purpose without disclosing suspicion',
     body: [
       'This is "The Careless Disclosure," and the colleague\'s advice is a common misreading. POCA does not prohibit making normal enquiries of a customer, the section 333A offence is disclosing that a report has been made, or that a money laundering investigation is contemplated or underway. Asking about a transaction\'s purpose, without revealing any of that, is ordinary due diligence and is exactly the kind of enquiry the regime expects firms to make.',
-      'Option A gives up genuinely available information for no legal reason, and a file that reaches a disposition without asking an obvious question is weaker for it. Option B is the actual offence, disclosing that the transfer is under investigation is precisely what section 333A prohibits. Option D inverts the risk entirely, contacting the customer becomes more legally fraught after a SAR is filed, not less, that is the point at which the disclosure offence is most clearly engaged.'
+      'Option A gives up genuinely available information for no legal reason, and a file that reaches a disposition without asking an obvious question is weaker for it. Option B is the conduct the section 333A offence targets: telling the customer the transfer is under investigation is a disclosure of that kind, and whether it is an offence turns on the statutory conditions (likely to prejudice an investigation, information from regulated sector business, no exclusion applying). Option D inverts the risk entirely, contacting the customer becomes more legally fraught after a SAR is filed, not less, that is the point at which the disclosure offence is most clearly engaged.'
     ]
   },
   scenario3: {
@@ -1144,8 +1159,8 @@ function toggleFaq(el) {
 
 // QUIZ LOGIC
 const quizFeedback = {
-  qq1: { correct: 'B', fb: 'Section 333A prohibits disclosing that a report has been made, or that a money laundering investigation is contemplated or underway, where that disclosure is likely to prejudice an investigation. It is not a prohibition on customer contact itself.' },
-  qq2: { correct: 'B', fb: 'It is a strict liability offence. No criminal intent is required, which is exactly why the phrasing of an enquiry matters so much more than most analysts assume.' },
+  qq1: { correct: 'B', fb: 'Section 333A makes it an offence to disclose that a report has been made, or that a money laundering investigation is contemplated or underway, where that disclosure is likely to prejudice an investigation and the information came to the person in the course of regulated sector business, subject to the exclusions and permitted disclosures in sections 333B to 333D. It is not a prohibition on customer contact itself.' },
+  qq2: { correct: 'B', fb: 'Intent to prejudice is not an element, but this is not a strict liability offence. Under section 333A(1) and (3) the disclosure must be likely to prejudice an investigation and the information must have come to the person in the course of regulated sector business, and under section 333D(3) and (4) a person does not commit the offence if they do not know or suspect that the disclosure is likely to have that effect. That is why the phrasing of an enquiry matters so much more than most analysts assume.' },
   qq3: { correct: 'B', fb: 'A file showing that a theory was tested and reassessed on specific evidence is stronger under review than one that only presents the conclusion reached, because it demonstrates the conclusion was tested rather than assumed.' },
   qq4: { correct: 'B', fb: 'The test is whether someone unfamiliar with the case, reading it cold with no ability to ask questions, can follow how the evidence produced the disposition. Not whether the analyst remembers it.' },
   qq5: { correct: 'B', fb: 'The output is a decision and a defensible file. That requires testing theories rather than confirming them, knowing where the disclosure boundary actually sits, sequencing evidence into a chronology, and writing reasoning for a stranger.' }

@@ -166,7 +166,7 @@
     .faq-a { max-height:0; overflow:hidden; transition:max-height 0.25s ease; font-size:13.5px; color:#374151; padding:0 1.1rem; }
     .faq-a.open { max-height:300px; padding:0 1.1rem 1rem; }
   </style>
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Sanctions Compliance: OFAC, OFSI and Beyond","description":"Sanctions explained simply. What OFAC, OFSI and the UN lists actually do, why analysts wrongly clear real matches as false positives, and the flashcards to remember it all.","author":{"@type":"Person","name":"Pratik Zanke","url":"https://fincrimeradar.org/about.html"},"publisher":{"@type":"Organization","name":"FinCrimeRadar","url":"https://fincrimeradar.org"},"url":"https://fincrimeradar.org/sanctions-compliance-guide.html","datePublished":"2026-07-04","dateModified":"2026-09-06","image":"https://fincrimeradar.org/og-image.png","mainEntityOfPage":{"@type":"WebPage","@id":"https://fincrimeradar.org/sanctions-compliance-guide.html"}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Sanctions Compliance: OFAC, OFSI and Beyond","description":"Sanctions explained simply. What OFAC, OFSI and the UN lists actually do, why analysts wrongly clear real matches as false positives, and the flashcards to remember it all.","author":{"@type":"Person","name":"Pratik Zanke","url":"https://fincrimeradar.org/about.html"},"publisher":{"@type":"Organization","name":"FinCrimeRadar","url":"https://fincrimeradar.org"},"url":"https://fincrimeradar.org/sanctions-compliance-guide.html","datePublished":"2026-07-04","dateModified":"2026-12-06","image":"https://fincrimeradar.org/og-image.png","mainEntityOfPage":{"@type":"WebPage","@id":"https://fincrimeradar.org/sanctions-compliance-guide.html"}}</script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Knowledge Hub","item":"https://fincrimeradar.org/knowledge.html"},{"@type":"ListItem","position":2,"name":"Sanctions & PEP","item":"https://fincrimeradar.org/knowledge.html?domain=screening-pep"},{"@type":"ListItem","position":3,"name":"Sanctions Compliance: OFAC, OFSI and Beyond","item":"https://fincrimeradar.org/sanctions-compliance-guide.html"}]}</script>
 </head>
 <body>
@@ -227,6 +227,7 @@
         <li><a href="#flashcards">Cheat cards</a></li>
         <li><a href="#quiz">Quick quiz</a></li>
         <li><a href="#faq">FAQ</a></li>
+        <li><a href="#sources">Sources</a></li>
       </ul>
     </div>
   </aside>
@@ -246,7 +247,7 @@
         </div>
       </div>
 
-      <p>There is no single global sanctions authority. The United Nations, the United States through OFAC, the United Kingdom (financial sanctions implemented and enforced by OFSI, designations published on the FCDO's UK Sanctions List), the European Union, and dozens of other governments each run their own list, their own legal basis, and their own penalties. A name can sit on one list and not another, which is exactly why screening against only one source is a false sense of security, not compliance.</p>
+      <p>There is no single global sanctions authority. The United Nations, the United States through OFAC, the United Kingdom (financial sanctions implemented and enforced by OFSI, designations published on the FCDO's UK Sanctions List <a href="#src-1">[1]</a>), the European Union, and dozens of other governments each run their own list, their own legal basis, and their own penalties. A name can sit on one list and not another, which is exactly why screening against only one source is a false sense of security, not compliance.</p>
     </section>
 
     <section class="article-section" id="types">
@@ -280,6 +281,18 @@
           <div class="type-detail">The most misunderstood category. A secondary sanction does not target the original sanctioned party at all, it targets any third country business that continues trading with them. A bank in a completely unsanctioned country can still be cut off from the US financial system for facilitating a sanctioned Russian bank's payments, even without breaking its own country's law.</div>
         </div>
       </div>
+    </section>
+
+    <section class="article-section" id="sources">
+      <div class="section-num">Sources</div>
+      <h2>Sources</h2>
+      <p style="font-size:14px;color:var(--muted);">Each numbered reference above is checked against the source listed here, read on 6 December 2026. Statements without a number are not cited to a source on this page.</p>
+      <ol style="font-size:14px; line-height:1.7; padding-left:1.25rem; overflow-wrap:anywhere;">
+        <li id="src-1">Foreign, Commonwealth and Development Office, The UK Sanctions List (last updated 2 December 2026; states that the list is now the only source for all UK sanctions designations and that the OFSI Consolidated List closed on 28 January 2026). <a href="https://www.gov.uk/government/publications/the-uk-sanctions-list" target="_blank" rel="noopener">gov.uk/government/publications/the-uk-sanctions-list</a></li>
+        <li id="src-2">Office of Financial Sanctions Implementation, UK financial sanctions FAQs, Russia question 4 (aggregation of designated persons' shareholdings). <a href="https://www.gov.uk/government/publications/uk-financial-sanctions-faqs/uk-financial-sanctions-faqs" target="_blank" rel="noopener">gov.uk/government/publications/uk-financial-sanctions-faqs</a></li>
+        <li id="src-3">Office of Foreign Assets Control, Frequently Asked Question 124 (weak aliases), released 18 January 2011. <a href="https://ofac.treasury.gov/faqs/124" target="_blank" rel="noopener">ofac.treasury.gov/faqs/124</a></li>
+      </ol>
+      <p style="font-size:14px;color:var(--muted);">Not cited to a source on this page: OFAC's 50 Percent Rule and the OFAC blocking scope (the OFAC guidance pages were not read in this edit), the UK general guidance on the legal test for a prohibition, and the statements about the other lists in the table. They remain in FinCrimeRadar's verification ledger and need a fresh check against the live documents.</p>
     </section>
 
     <div class="try-tool">
@@ -371,7 +384,7 @@
     <section class="article-section" id="whyfail">
       <div class="section-num">The real danger</div>
       <h2>Why analysts start ignoring names like Jorge Rodriguez</h2>
-      <p>OFAC itself has a name for this problem. OFAC's own regulations don't prescribe a specific screening regime, firms design their own risk-based approach to how they screen. Some aliases on its lists are formally tagged as a weak AKA; per OFAC's own FAQ 124, OFAC does not expect firms to proactively screen for these specifically, but expects a weak AKA may help confirm whether a match arising from other identifying information is accurate. That distinction exists precisely because names like Jorge Rodriguez are common enough to swamp a screening programme through sheer noise if treated as a primary screening field, not through any fault in the technology.</p>
+      <p>OFAC itself has a name for this problem. OFAC's own regulations don't prescribe a specific screening regime, firms design their own risk-based approach to how they screen. Some aliases on its lists are formally tagged as a weak AKA; per OFAC's own FAQ 124 <a href="#src-3">[3]</a>, OFAC does not expect firms to proactively screen for these specifically, but expects a weak AKA may help confirm whether a match arising from other identifying information is accurate. That distinction exists precisely because names like Jorge Rodriguez are common enough to swamp a screening programme through sheer noise if treated as a primary screening field, not through any fault in the technology.</p>
 
       <div class="callout warning">
         <div class="callout-icon">⚠️</div>
@@ -438,7 +451,7 @@
         <div class="flash-card" onclick="this.classList.toggle('flipped')">
           <div class="flash-inner">
             <div class="flash-face flash-front"><div class="flash-term">OFAC's 50 Percent Rule</div><div class="flash-hint">tap to flip</div></div>
-            <div class="flash-face flash-back">The US-specific rule: a company is treated as blocked if designated persons own fifty percent or more of it combined, even if no single owner individually holds that much. The UK's OFSI test is different, it looks at each designated person's holding individually against the 50% threshold (plus a separate control test) and generally does not aggregate separate designated persons' stakes unless there's a joint arrangement or one controls the other.</div>
+            <div class="flash-face flash-back">The US-specific rule: a company is treated as blocked if designated persons own fifty percent or more of it combined, even if no single owner individually holds that much. The UK's OFSI test is different, it looks at each designated person's holding individually against the 50% threshold (plus a separate control test) and generally does not aggregate separate designated persons' stakes unless there's a joint arrangement or one controls the other <a href="#src-2">[2]</a>.</div>
           </div>
         </div>
         <div class="flash-card" onclick="this.classList.toggle('flipped')">

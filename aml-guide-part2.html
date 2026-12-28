@@ -318,6 +318,7 @@
       .try-tool, .try-tool-cta { flex-direction: column !important; }
       .penalty-scale { grid-template-columns: 1fr !important; }
       .risk-matrix { grid-template-columns: 1fr !important; }
+      .cdd-tiers { grid-template-columns: 1fr !important; }
 
       /* KNOWLEDGE HUB */
       .hub-hero { padding: 2.5rem 1.25rem 2rem !important; }
@@ -354,7 +355,7 @@
     }
   </style>
 
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"UK AML Compliance Part 2: Core Obligations","url":"https://fincrimeradar.org/aml-guide-part2.html","author":{"@type":"Person","name":"Pratik Zanke","url":"https://fincrimeradar.org/about.html"},"publisher":{"@type":"Organization","name":"FinCrimeRadar","url":"https://fincrimeradar.org"},"datePublished":"2026-05-01","image":"https://fincrimeradar.org/og-image.png","mainEntityOfPage":{"@type":"WebPage","@id":"https://fincrimeradar.org/aml-guide-part2.html"}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"UK AML Compliance Part 2: Core Obligations","url":"https://fincrimeradar.org/aml-guide-part2.html","author":{"@type":"Person","name":"Pratik Zanke","url":"https://fincrimeradar.org/about.html"},"publisher":{"@type":"Organization","name":"FinCrimeRadar","url":"https://fincrimeradar.org"},"datePublished":"2026-05-01","dateModified":"2026-12-06","image":"https://fincrimeradar.org/og-image.png","mainEntityOfPage":{"@type":"WebPage","@id":"https://fincrimeradar.org/aml-guide-part2.html"}}</script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Knowledge Hub","item":"https://fincrimeradar.org/knowledge.html"},{"@type":"ListItem","position":2,"name":"AML Programme","item":"https://fincrimeradar.org/knowledge.html?domain=aml-programme"},{"@type":"ListItem","position":3,"name":"UK AML Compliance Part 2: Risk Assessments, CDD, SARs & Record Keeping","item":"https://fincrimeradar.org/aml-guide-part2.html"}]}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -426,6 +427,7 @@
         <li><a href="#sars">SARs</a></li>
         <li><a href="#record-keeping">Record Keeping</a></li>
         <li><a href="#faq">FAQ</a></li>
+        <li><a href="#sources">Sources</a></li>
       </ul>
       <div class="toc-progress">
         <div class="toc-progress-label"><span>Progress</span><span id="pct">0%</span></div>
@@ -461,7 +463,7 @@
     <section class="article-section" id="risk-assessment">
       <div class="section-num">Obligation 01</div>
       <h2>Firm-wide risk assessment</h2>
-      <p>The firm-wide risk assessment (FWRA) is the foundation of your entire AML programme. Under Regulation 18(1) MLR 2017, every relevant person must take appropriate steps to identify and assess the risks of money laundering and terrorist financing to which their business is subject, considering the factors listed in Regulation 18(2). Regulation 18(4) requires the firm to keep an up-to-date written record of those steps, unless its supervisory authority has notified it in writing that a written record isn't required, a firm-specific exemption, not a default option. Separately, Regulation 18A requires an equivalent risk assessment for proliferation financing, considering the same categories of risk factor, it is not covered by the ML/TF assessment under Regulation 18.</p>
+      <p>The firm-wide risk assessment (FWRA) is the foundation of your entire AML programme. Under Regulation 18(1) MLR 2017, every relevant person must take appropriate steps to identify and assess the risks of money laundering and terrorist financing to which their business is subject, considering the factors listed in Regulation 18(2) <a href="#src-1">[1]</a>. Regulation 18(4) requires the firm to keep an up-to-date written record of those steps, unless its supervisory authority has notified it in writing that a written record isn't required, a firm-specific exemption, not a default option. Separately, Regulation 18A requires an equivalent risk assessment for proliferation financing, considering the same categories of risk factor, it is not covered by the ML/TF assessment under Regulation 18.</p>
 
       <h3>What the FWRA must cover</h3>
       <p>The MLR 2017 specifies that the FWRA must take into account at least the following risk factors:</p>
@@ -556,7 +558,7 @@
           <p>The default level. Identify the customer, verify identity, understand the relationship, and conduct ongoing monitoring.</p>
           <ul>
             <li>Verify name, address, DOB (individuals)</li>
-            <li>Identify UBO (Reg 5: over 25% shares/voting rights, or a separate management/control test, either limb qualifies)</li>
+            <li>Identify UBO (Reg 5(1): over 25% shares/voting rights, ultimate control over management, or an individual who controls the body corporate; any limb can identify a beneficial owner) <a href="#src-2">[2]</a></li>
             <li>Understand purpose of relationship</li>
             <li>Ongoing monitoring of transactions</li>
           </ul>
@@ -587,7 +589,7 @@
         <li>Name, legal form, registered address</li>
         <li>Constitutional documents (articles of association, trust deed)</li>
         <li>Names of senior persons responsible for operations</li>
-        <li>Identification of ultimate beneficial owners (UBOs): Reg 5 sets two separate limbs, an individual owning or controlling more than 25% of shares or voting rights, or an individual exercising ultimate control over management, meeting either limb is enough</li>
+        <li>Identification of ultimate beneficial owners (UBOs): Reg 5(1) sets three separate limbs, an individual owning or controlling more than 25% of shares or voting rights, an individual exercising ultimate control over management, or an individual who controls the body corporate (as reg 5(2) defines control), and meeting any one limb makes the individual a beneficial owner <a href="#src-2">[2]</a></li>
         <li>Verification of UBO identity</li>
       </ul>
 
@@ -608,16 +610,16 @@
         <div class="callout-icon">💡</div>
         <div class="callout-body">
           <div class="callout-title">Beneficial ownership: ownership OR control, not one blended test</div>
-          <div class="callout-text">Under MLR 2017 Regulation 5, you must identify any individual who owns or controls more than 25% of shares or voting rights in a legal entity, or, on a separate limb, any individual who exercises ultimate control over its management, either limb qualifies on its own. This threshold is a minimum, not a ceiling: where risks are higher, you should look through lower ownership levels. Only once you have exhausted all possible means of identifying a beneficial owner under Regulation 28(6)-(7), and recorded in writing the actions taken and the difficulties encountered, may you treat the senior managing official as the beneficial owner instead (Reg 28(8)), both conditions have to be met, this is a documented last resort, not a shortcut for whenever no one obviously clears 25%.</div>
+          <div class="callout-text">For a body corporate that is not a company listed on a regulated market, Regulation 5(1) of MLR 2017 treats as a beneficial owner any individual who exercises ultimate control over its management, any individual who ultimately owns or controls, directly or indirectly, more than 25% of the shares or voting rights, and any individual who controls the body corporate, and any one limb is enough <a href="#src-2">[2]</a>. The third limb is not free of thresholds: under Regulation 5(2), for a company or limited liability partnership it is met by satisfying one or more of the Companies Act 2006 people with significant control conditions in Part 1 of Schedule 1A, or by a relationship that would make the body a subsidiary undertaking of the individual, so ownership and voting percentages can still decide whether someone is caught. Regulation 5(3) defines beneficial owner separately for partnerships other than limited liability partnerships, and trusts have their own definition, so this guide does not cover them. Treat more than 25% as the statutory trigger on the ownership limb, not a ceiling on your enquiries: in higher-risk cases, our practical recommendation is to look through lower holdings. If you have exhausted all possible means of identifying the beneficial owner and either have not succeeded or are not satisfied that the person you identified is the beneficial owner, Regulation 28(6) and (7) allow you to treat the senior person responsible for managing the body corporate as its beneficial owner. Where that fallback applies, Regulation 28(8) requires you to keep written records of every action taken to identify the beneficial owner, take reasonable measures to verify the identity of that senior person, and record those actions and any difficulties encountered. It is a documented last resort, not a shortcut for whenever no one obviously clears 25% <a href="#src-2">[2]</a>.</div>
         </div>
       </div>
 
       <div class="quiz" id="q1">
         <div class="quiz-label">🧠 Knowledge check</div>
-        <div class="quiz-q">Under MLR 2017 Regulation 5, what is the ownership/voting-rights threshold on the ownership limb of the beneficial-owner test (the separate control limb has no percentage threshold)?</div>
+        <div class="quiz-q">Under MLR 2017 Regulation 5(1), what is the ownership/voting-rights threshold on the ownership limb of the beneficial-owner test for a body corporate that is not a listed company?</div>
         <div class="quiz-opts">
           <button class="quiz-opt" onclick="doQuiz('q1',this,false)">A) 10%</button>
-          <button class="quiz-opt" onclick="doQuiz('q1',this,true)">B) 25%</button>
+          <button class="quiz-opt" onclick="doQuiz('q1',this,true)">B) More than 25%</button>
           <button class="quiz-opt" onclick="doQuiz('q1',this,false)">C) 50%</button>
           <button class="quiz-opt" onclick="doQuiz('q1',this,false)">D) Any ownership</button>
         </div>
@@ -650,7 +652,7 @@
       </ul>
 
       <h3>What does EDD actually require?</h3>
-      <p>For customers connected to a FATF "Call for Action" country, Regulation 33(3A) sets a fixed six-part package: additional information on the customer and beneficial owner, on the intended nature of the relationship, on source of funds and source of wealth, on the reasons for the transactions, senior management approval, and enhanced ongoing monitoring. For other high-risk cases, Regulation 33(5) instead lists measures a firm "may" apply, proportionate to the risk actually identified, not a fixed checklist, seeking additional independent sources to verify information, and better understanding the customer's background, ownership, and financial situation, among others. In practice, the measures below are commonly applied across both routes, but they are a fixed legal requirement only in the Regulation 33(3A) case:</p>
+      <p>For customers connected to a FATF "Call for Action" country, Regulation 33(3A) sets a fixed six-part package: additional information on the customer and beneficial owner, on the intended nature of the relationship, on source of funds and source of wealth, on the reasons for the transactions, senior management approval, and enhanced ongoing monitoring <a href="#src-3">[3]</a>. For other high-risk cases, Regulation 33(5) instead lists measures a firm "may" apply, proportionate to the risk actually identified, not a fixed checklist, seeking additional independent sources to verify information, and better understanding the customer's background, ownership, and financial situation, among others. In practice, the measures below are commonly applied across both routes, but they are a fixed legal requirement only in the Regulation 33(3A) case:</p>
       <ul>
         <li><strong>Source of funds (SoF)</strong>: documentary evidence of where the specific funds being used originate (e.g. sale proceeds, salary, inheritance)</li>
         <li><strong>Source of wealth (SoW)</strong>: broader evidence of how the customer accumulated their overall wealth (e.g. business ownership, investment history, inheritance)</li>
@@ -739,7 +741,7 @@
         <div class="sf-arrow">↓</div>
         <div class="sf-step">
           <div class="sf-dot green">✅</div>
-          <div class="sf-body"><h4>Step 5: Await consent / proceed</h4><p>For DAML SARs: the NCA has 7 working days (the statutory notice period) to respond. Consent granted, or no response within that period (deemed consent), means you may proceed. Consent refused starts a 31-day statutory moratorium period during which you must not proceed; this can be extended by court order in further 31-day increments up to 186 days total (Criminal Finances Act 2017 s.10, inserting POCA s.336A), after which, absent a restraint or forfeiture order, the transaction may proceed. The MLRO must document all decisions including reasons for NOT filing a SAR.</p></div>
+          <div class="sf-body"><h4>Step 5: Await consent / proceed</h4><p>For DAML SARs: the statutory notice period is seven working days starting with the first working day after the disclosure. Consent granted, or no notice of refusal received before the period ends (deemed consent), means you may proceed with the act you disclosed <a href="#src-9">[9]</a>. Consent refused starts a 31-day statutory moratorium period, beginning on the day the refusal notice is received, during which you must not proceed. On a senior officer's application the court can extend it, in periods of up to 31 days each, by up to 186 days in total on top of that initial 31 days (POCA s.336A, inserted by Criminal Finances Act 2017 s.10), and section 336C extends the period automatically for a limited further period only (up to 31 days while an extension application or appeal is undetermined, plus a conditional five working days if the court refuses the application), always within the 186-day overall limit <a href="#src-9">[9]</a>. Once the period, including any extension, has ended, the transaction may proceed. Deemed consent applies to a valid request that is not refused within the notice period. If the UKFIU closes a request instead, for example because required information is missing, treat it as not granted and, if a defence is still needed, resubmit with the missing information: the statutory timeframe restarts <a href="#src-10">[10]</a>. That closure rule is UKFIU procedural guidance, not statute. Consent covers the act specified in the disclosure and does not override other legal restrictions (our practical point). The MLRO must document all decisions including reasons for NOT filing a SAR.</p></div>
         </div>
       </div>
 
@@ -792,7 +794,7 @@
     <section class="article-section" id="record-keeping">
       <div class="section-num">Obligation 04</div>
       <h2>Record keeping</h2>
-      <p>Record keeping is the audit trail that proves compliance. Under Regulation 40(3) MLR 2017, firms must retain specific records for a five-year statutory period (up to 10 years in some cases for transaction records, Regulation 40(4)), and, critically, must <em>delete</em> personal data after the retention period under UK GDPR, subject to Regulation 40(5)'s own statutory exceptions.</p>
+      <p>Record keeping is the audit trail that proves compliance. Under Regulation 40(3) MLR 2017, firms must retain specific records for a five-year statutory period (up to 10 years in some cases for transaction records, Regulation 40(4)), and, critically, must <em>delete</em> personal data after the retention period under UK GDPR, subject to Regulation 40(5)'s own statutory exceptions <a href="#src-4">[4]</a>.</p>
 
       <h3>What records must be kept?</h3>
       <table class="data-table">
@@ -801,7 +803,7 @@
           <tr><td><strong>CDD documents</strong></td><td>Identity documents, verification data, beneficial ownership records</td><td><span class="badge-5yr">5 years</span> from end of relationship</td></tr>
           <tr><td><strong>Transaction records</strong></td><td>Records sufficient to reconstruct each transaction: amounts, dates, counterparties, accounts</td><td><span class="badge-5yr">5 years</span> from end of relationship</td></tr>
           <tr><td><strong>SAR records</strong></td><td>Internal reports, investigation notes, external SAR submissions, reasons for not filing</td><td><span class="badge-5yr">5 years</span></td></tr>
-          <tr><td><strong>Training records</strong></td><td>Training plans, attendance records, assessment results, content delivered</td><td>No fixed period under Regulation 24, a written record is required but its retention duration isn't specified; many firms align it to 5 years as a matter of policy, not a Reg 40 requirement</td></tr>
+          <tr><td><strong>Training records</strong></td><td>Training plans, attendance records, assessment results, content delivered</td><td>No fixed period under Regulation 24 <a href="#src-5">[5]</a>, a written record is required but its retention duration isn't specified; many firms align it to 5 years as a matter of policy, not a Reg 40 requirement</td></tr>
           <tr><td><strong>Firm-wide risk assessment</strong></td><td>Current and all prior versions with approval records</td><td><span class="badge-5yr">5 years</span></td></tr>
           <tr><td><strong>Policies and procedures</strong></td><td>Current and all prior versions</td><td><span class="badge-5yr">5 years</span></td></tr>
           <tr><td><strong>Transaction monitoring</strong></td><td>Alerts generated, investigations conducted, outcomes and rationale</td><td><span class="badge-10yr">10 years</span> in some cases to enable reconstruction</td></tr>
@@ -849,12 +851,12 @@
 
       <div class="faq-item">
         <div class="faq-q" onclick="toggleFaq(this)">Can we rely on a third party to conduct CDD on our behalf? <span class="faq-icon">+</span></div>
-        <div class="faq-a">Yes. Regulation 39 MLR 2017 allows firms to rely on third parties to conduct CDD, provided: (1) the third party is itself a relevant person under MLR 2017 or is subject to equivalent requirements; (2) under Regulation 39(2), you immediately obtain the required CDD information from the third party, and have arrangements enabling you to obtain copies of identification and verification data immediately on request, not within a set number of working days; (3) the third party retains records in accordance with MLR 2017. Critically: you cannot delegate liability. If the third party's CDD is inadequate, the relying firm remains responsible. The FCA has been clear that "we relied on our outsource partner" is not an adequate defence.</div>
+        <div class="faq-a">Yes. Regulation 39 MLR 2017 allows firms to rely on third parties to conduct CDD <a href="#src-6">[6]</a>, provided: (1) the third party is itself a relevant person under MLR 2017 or is subject to equivalent requirements; (2) under Regulation 39(2), you immediately obtain the required CDD information from the third party, and have arrangements enabling you to obtain copies of identification and verification data immediately on request, not within a set number of working days; (3) the third party retains records in accordance with MLR 2017. Critically: you cannot delegate liability. If the third party's CDD is inadequate, the relying firm remains responsible. The FCA has been clear that "we relied on our outsource partner" is not an adequate defence.</div>
       </div>
 
       <div class="faq-item">
         <div class="faq-q" onclick="toggleFaq(this)">What is the "reasonable grounds" test for filing a SAR? <span class="faq-icon">+</span></div>
-        <div class="faq-a">Section 330 POCA covers money laundering specifically, the parallel obligation for terrorist financing sits in section 21A of the Terrorism Act 2000, they're separate offences under separate Acts, not one combined "ML/TF" section. Section 330 requires all four conditions together: you know, suspect, or have reasonable grounds to know or suspect that another person is engaged in money laundering; the information came to you in the course of business in the regulated sector; you can identify the other person or the laundered property, or believe (or it's reasonable to expect you'd believe) the information will help identify them; and you fail to disclose to a nominated officer or the NCA as soon as practicable. "Reasonable grounds" is an objective test: would a reasonable person with the same information and training have suspected money laundering? This is lower than the civil standard of balance of probabilities. You do not need to be certain, or even more likely than not, that money laundering is occurring. If a reasonable compliance professional would have suspected it, the obligation to disclose is triggered, regardless of whether you personally believed it was suspicious, provided the other three conditions are also met.</div>
+        <div class="faq-a">Section 330 POCA <a href="#src-7">[7]</a> covers money laundering specifically, the parallel obligation for terrorist financing sits in section 21A of the Terrorism Act 2000 <a href="#src-8">[8]</a>, they're separate offences under separate Acts, not one combined "ML/TF" section. Section 330 requires all four conditions together: you know, suspect, or have reasonable grounds to know or suspect that another person is engaged in money laundering; the information came to you in the course of business in the regulated sector; you can identify the other person or the laundered property, or believe (or it's reasonable to expect you'd believe) the information will help identify them; and you fail to disclose to a nominated officer or the NCA as soon as practicable. "Reasonable grounds" is an objective test: would a reasonable person with the same information and training have suspected money laundering? This is lower than the civil standard of balance of probabilities. You do not need to be certain, or even more likely than not, that money laundering is occurring. If a reasonable compliance professional would have suspected it, the obligation to disclose is triggered, regardless of whether you personally believed it was suspicious, provided the other three conditions are also met.</div>
       </div>
 
       <div class="faq-item">
@@ -878,6 +880,24 @@
           <a href="/aml-guide-part3.html" class="pf-link">Part 3: Controls & Enforcement →</a>
         </div>
       </div>
+    </section>
+
+    <section class="article-section" id="sources">
+      <div class="section-num">Sources</div>
+      <h2>Sources</h2>
+      <p style="font-size:14px;color:var(--muted);">Each numbered reference above is checked against the source listed here, read on 6 December 2026. Statements without a number are not cited to a source on this page.</p>
+      <ol style="font-size:14px; line-height:1.7; padding-left:1.25rem; overflow-wrap:anywhere;">
+        <li id="src-1">Money Laundering, Terrorist Financing and Transfer of Funds (Information on the Payer) Regulations 2017, regulation 18 (risk assessment by relevant persons). <a href="https://www.legislation.gov.uk/uksi/2017/692/regulation/18" target="_blank" rel="noopener">legislation.gov.uk/uksi/2017/692/regulation/18</a></li>
+        <li id="src-2">The same Regulations, regulation 5(1) and (2) (meaning of beneficial owner: bodies corporate, including the Schedule 1A Companies Act 2006 conditions in 5(2)(a)) and regulation 28(6) to (8) (senior person treated as beneficial owner only if all possible means are exhausted and the person has not succeeded or is not satisfied, with written records of all actions taken to identify the beneficial owner, reasonable measures to verify the senior person's identity, and written records of those measures and any difficulties encountered). Read on 28 December 2026. <a href="https://www.legislation.gov.uk/uksi/2017/692/regulation/5" target="_blank" rel="noopener">legislation.gov.uk/uksi/2017/692/regulation/5</a> and <a href="https://www.legislation.gov.uk/uksi/2017/692/regulation/28" target="_blank" rel="noopener">legislation.gov.uk/uksi/2017/692/regulation/28</a></li>
+        <li id="src-3">The same Regulations, regulation 33(3A) (enhanced due diligence measures for a high-risk third country). <a href="https://www.legislation.gov.uk/uksi/2017/692/regulation/33" target="_blank" rel="noopener">legislation.gov.uk/uksi/2017/692/regulation/33</a></li>
+        <li id="src-4">The same Regulations, regulation 40 (record-keeping), paragraphs 3 to 5. <a href="https://www.legislation.gov.uk/uksi/2017/692/regulation/40" target="_blank" rel="noopener">legislation.gov.uk/uksi/2017/692/regulation/40</a></li>
+        <li id="src-5">The same Regulations, regulation 24 (training). <a href="https://www.legislation.gov.uk/uksi/2017/692/regulation/24" target="_blank" rel="noopener">legislation.gov.uk/uksi/2017/692/regulation/24</a></li>
+        <li id="src-6">The same Regulations, regulation 39 (reliance). <a href="https://www.legislation.gov.uk/uksi/2017/692/regulation/39" target="_blank" rel="noopener">legislation.gov.uk/uksi/2017/692/regulation/39</a></li>
+        <li id="src-7">Proceeds of Crime Act 2002, section 330 (failure to disclose: regulated sector). <a href="https://www.legislation.gov.uk/ukpga/2002/29/section/330" target="_blank" rel="noopener">legislation.gov.uk/ukpga/2002/29/section/330</a></li>
+        <li id="src-8">Terrorism Act 2000, section 21A (failure to disclose: regulated sector). <a href="https://www.legislation.gov.uk/ukpga/2000/11/section/21A" target="_blank" rel="noopener">legislation.gov.uk/ukpga/2000/11/section/21A</a></li>
+        <li id="src-9">Proceeds of Crime Act 2002, section 335 (appropriate consent: notice period and moratorium period), subsections 2 to 6A; section 336A (power of court to extend the moratorium period), subsections 4 and 7; and section 336C (extension pending determination of proceedings). Read 28 December 2026. <a href="https://www.legislation.gov.uk/ukpga/2002/29/section/335" target="_blank" rel="noopener">legislation.gov.uk/ukpga/2002/29/section/335</a></li>
+        <li id="src-10">National Crime Agency, <em>UKFIU SARs Best Practice Guidance, Chapter 3: Understanding DAMLs and DATFs</em> (December 2025, version 1.1), section on closure of a defence request, read 28 December 2026. UKFIU procedural guidance, not statute. <a href="https://www.nationalcrimeagency.gov.uk/who-we-are/publications/776-ukfiu-chapter-3-understanding-damls-and-datfs" target="_blank" rel="noopener">nationalcrimeagency.gov.uk/.../776-ukfiu-chapter-3-understanding-damls-and-datfs</a></li>
+      </ol>
     </section>
 
   </main>
@@ -910,8 +930,8 @@
     document.querySelectorAll(`#${id} .quiz-opt`).forEach(b => b.disabled = true);
     btn.classList.add(correct ? 'correct' : 'wrong');
     fb.classList.add('show', correct ? 'correct' : 'wrong');
-    if (id === 'q1') fb.textContent = correct ? '✅ Correct! 25% is the ownership/voting-rights limb of the Reg 5 UBO test. The separate control limb, exercising ultimate control over management, has no percentage threshold of its own, either limb qualifies someone as a beneficial owner.' : '❌ Not quite. The ownership limb\'s threshold is 25% under MLR 2017 Reg 5. Note: this is a minimum, firms should look through lower ownership levels in higher-risk situations, and the separate control limb can catch someone below 25% entirely.';
-    if (id === 'q2') fb.textContent = correct ? '✅ Correct! Under the DAML regime, the NCA has 7 working days, the statutory notice period, to respond to a consent request. If no response is received within 7 working days, consent is deemed to have been granted and you may proceed. If consent is refused instead, a separate 31-day moratorium period begins, extendable up to 186 days.' : '❌ Not quite. The correct answer is 7 working days. This is the statutory notice period defined in POCA, distinct from the 31-day moratorium period that only begins if consent is refused.';
+    if (id === 'q1') fb.textContent = correct ? '✅ Correct! The ownership limb in Reg 5(1) is more than 25% of the shares or voting rights. The other limbs (ultimate control over management, or controlling the body corporate as Reg 5(2) defines) are separate routes, and Reg 5(2) itself draws on the Companies Act 2006 significant control conditions, so percentages can matter there too. Any one limb is enough to make someone a beneficial owner.' : '❌ Not quite. The ownership limb\'s threshold in MLR 2017 Reg 5(1) is more than 25%. Our recommendation is that firms look through lower holdings in higher-risk situations, and the separate control limbs can catch someone who holds 25% or less.';
+    if (id === 'q2') fb.textContent = correct ? '✅ Correct! Under the DAML regime the statutory notice period is seven working days, starting with the first working day after the disclosure. If no notice of refusal is received before it ends, you are treated as having consent for the act disclosed. If consent is refused instead, a separate 31-day moratorium period begins on the day the notice is received, which the court can extend by up to a further 186 days in total and which section 336C extends automatically for a limited further period only (up to 31 days while an extension application or appeal is undetermined, plus a conditional five working days if the court refuses the application), always within the 186-day overall limit. A request the UKFIU closes, rather than refuses, does not produce deemed consent, and if a defence is still required it has to be resubmitted.' : '❌ Not quite. The correct answer is 7 working days. This is the statutory notice period defined in POCA, distinct from the 31-day moratorium period that only begins if consent is refused.';
   }
   function toggleFaq(el) {
     el.nextElementSibling.classList.toggle('open');

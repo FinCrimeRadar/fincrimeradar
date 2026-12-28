@@ -297,7 +297,7 @@
     }
   </style>
 
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Cryptoasset Compliance for AML Practitioners Part 1: Foundations","url":"https://fincrimeradar.org/crypto-guide-part1.html","author":{"@type":"Person","name":"Pratik Zanke","url":"https://fincrimeradar.org/about.html"},"publisher":{"@type":"Organization","name":"FinCrimeRadar","url":"https://fincrimeradar.org"},"datePublished":"2026-07-08","image":"https://fincrimeradar.org/og-image.png","mainEntityOfPage":{"@type":"WebPage","@id":"https://fincrimeradar.org/crypto-guide-part1.html"}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Cryptoasset Compliance for AML Practitioners Part 1: Foundations","url":"https://fincrimeradar.org/crypto-guide-part1.html","author":{"@type":"Person","name":"Pratik Zanke","url":"https://fincrimeradar.org/about.html"},"publisher":{"@type":"Organization","name":"FinCrimeRadar","url":"https://fincrimeradar.org"},"datePublished":"2026-07-08","dateModified":"2026-12-06","image":"https://fincrimeradar.org/og-image.png","mainEntityOfPage":{"@type":"WebPage","@id":"https://fincrimeradar.org/crypto-guide-part1.html"}}</script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Knowledge Hub","item":"https://fincrimeradar.org/knowledge.html"},{"@type":"ListItem","position":2,"name":"Crypto","item":"https://fincrimeradar.org/knowledge.html?domain=crypto"},{"@type":"ListItem","position":3,"name":"Cryptoasset Compliance for AML Practitioners: What Changes for You This Week","item":"https://fincrimeradar.org/crypto-guide-part1.html"}]}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -383,6 +383,7 @@
         <li><a href="#kyc-angle">The crypto KYC angle</a></li>
         <li><a href="#quiz">Knowledge check</a></li>
         <li><a href="#faq">FAQ</a></li>
+        <li><a href="#sources">Sources</a></li>
         <li><a href="#related-topics">Related topics</a></li>
       </ul>
       <div class="toc-progress">
@@ -441,13 +442,13 @@
     <section class="article-section" id="aml-sanctions-layer">
       <div class="section-num">Section 04</div>
       <h2>The AML and sanctions obligations that sit underneath both regimes</h2>
-      <p>A registered cryptoasset business carries the core MLR duties any MLR-regulated firm carries, though exactly how those duties apply varies by the specific regulated activity the firm performs: a business wide risk assessment, customer due diligence and enhanced due diligence where warranted, ongoing transaction monitoring, staff training, and suspicious activity reporting. Sanctions and PEP screening sit under a separate regime, UK financial sanctions law, not the MLRs, and that obligation applies regardless of MLR registration status. Either way, the firm needs an MLRO who genuinely understands cryptoassets, not a traditional finance background stretched thin to cover it.</p>
+      <p>A registered cryptoasset business carries the core MLR duties any MLR-regulated firm carries, though exactly how those duties apply varies by the specific regulated activity the firm performs: a business wide risk assessment, customer due diligence and enhanced due diligence where warranted, ongoing transaction monitoring, staff training, and suspicious activity reporting. The sanctions obligations sit under a separate regime, UK financial sanctions law, not the MLRs. UK financial sanctions prohibitions and asset freeze obligations apply to persons within their jurisdiction independently of MLR registration. Reporting obligations apply where the applicable sanctions regime imposes them on the firm, including the relevant firm reporting requirements <a href="#src-5">[5]</a>. Sanctions screening is a control used to support compliance with those obligations, and this guide does not treat the MLRs as prescribing a particular sanctions screening procedure. PEP identification and enhanced due diligence, by contrast, are MLR duties under regulation 35 <a href="#src-4">[4]</a>. Either way, the firm needs an MLRO who genuinely understands cryptoassets, not a traditional finance background stretched thin to cover it.</p>
 
       <h3>The Travel Rule, the one obligation that is genuinely crypto specific</h3>
       <div class="flow-steps">
         <div class="flow-step">
           <div class="fs-dot" style="background:#dbeafe; color:#1e40af;">1</div>
-          <div class="fs-body"><h4>Part 7A only applies to a defined "cryptoasset transfer"</h4><p>Regulation 64B defines this narrowly: either a transfer between cryptoasset businesses, or an unhosted wallet transfer as defined there. Not every movement of a cryptoasset on a blockchain is a "cryptoasset transfer" for Part 7A purposes.</p></div>
+          <div class="fs-body"><h4>Part 7A only applies to a defined "cryptoasset transfer"</h4><p>Regulation 64B defines this narrowly: either a transfer between cryptoasset businesses, or an unhosted wallet transfer as defined there <a href="#src-2">[2]</a>. Not every movement of a cryptoasset on a blockchain is a "cryptoasset transfer" for Part 7A purposes.</p></div>
         </div>
         <div class="flow-arrow">↓</div>
         <div class="flow-step">
@@ -457,12 +458,12 @@
         <div class="flow-arrow">↓</div>
         <div class="flow-step">
           <div class="fs-dot" style="background:#dbeafe; color:#1e40af;">3</div>
-          <div class="fs-body"><h4>Base originator and beneficiary information travels with every covered transfer, no threshold</h4><p>Regulation 64C(1) and (5) require the originator's business to attach both parties' names, the registered or trading name of any party that is a firm, and account numbers or a unique transaction identifier for both originator and beneficiary. No monetary threshold applies, and the transfer must not proceed without it. A narrow batch-file exception under Regulation 64C(7) lets qualifying transfers to a beneficiary business operating wholly outside the UK carry this information at the batch level instead of on every constituent transfer.</p></div>
+          <div class="fs-body"><h4>Base originator and beneficiary information travels with every covered transfer, no threshold</h4><p>Regulation 64C(1) and (5) <a href="#src-3">[3]</a> require the originator's business to attach both parties' names, the registered or trading name of any party that is a firm, and account numbers or a unique transaction identifier for both originator and beneficiary. No monetary threshold applies, and the transfer must not proceed without it. A narrow batch-file exception under Regulation 64C(7) lets qualifying transfers to a beneficiary business operating wholly outside the UK carry this information at the batch level instead of on every constituent transfer.</p></div>
         </div>
         <div class="flow-arrow">↓</div>
         <div class="flow-step">
           <div class="fs-dot" style="background:#dbeafe; color:#1e40af;">4</div>
-          <div class="fs-body"><h4>Extra verification-grade information runs on two separate routes, not one threshold</h4><p>If every cryptoasset business executing the transfer operates in the UK, the beneficiary's business can request the further Regulation 64C(6) information and must receive it within three working days, no threshold on this route (Reg 64C(2)). If not every executing business is UK-based, that further information must automatically accompany the transfer once it, aggregated with linked transfers, reaches £800 (Reg 64C(4), amended from EUR 1,000 by SI 2026/621 reg 32, effective 30 June 2026). For an individual originator, paragraph (6) asks for one of: a customer identification number, an address, an identity document number, or date and place of birth (alternatives, not a checklist to satisfy in full).</p></div>
+          <div class="fs-body"><h4>Extra verification-grade information runs on two separate routes, not one threshold</h4><p>If every cryptoasset business executing the transfer operates in the UK, the beneficiary's business can request the further Regulation 64C(6) information and must receive it within three working days, no threshold on this route (Reg 64C(2)) <a href="#src-3">[3]</a>. If not every executing business is UK-based, that further information must automatically accompany the transfer once it, aggregated with linked transfers, reaches £800 (Reg 64C(4), amended from EUR 1,000 by SI 2026/621 reg 32, effective 30 June 2026) <a href="#src-3">[3]</a>. For an individual originator, paragraph (6) asks for one of: a customer identification number, an address, an identity document number, or date and place of birth (alternatives, not a checklist to satisfy in full).</p></div>
         </div>
         <div class="flow-arrow">↓</div>
         <div class="flow-step">
@@ -483,7 +484,7 @@
           <div class="callout-text">Standard due diligence confirms who opened the account. It tells you nothing about where the coins already sitting in that wallet came from before your customer took control of them. Source of funds, for a crypto customer, increasingly means tracing on chain activity backward, not just reading a bank statement.</div>
         </div>
       </div>
-      <p>From 1 February 2027, Regulation 34A introduces a specific enhanced due diligence requirement for cryptoasset exchange providers and custodian wallet providers that have, or propose to have, a correspondent relationship with a similar provider based in a third country, mirroring the correspondent banking EDD model: understanding the respondent's business, assessing its reputation and supervision quality from credible public sources, and assessing its AML/CTF controls. It does not create a general rule about unhosted wallets or lower transparency jurisdictions across the board, those remain matters for the firm's own risk-based judgement outside this specific correspondent relationship gateway.</p>
+      <p>From 1 February 2027 <a href="#src-1">[1]</a>, Regulation 34A introduces a specific enhanced due diligence requirement for cryptoasset exchange providers and custodian wallet providers that have, or propose to have, a correspondent relationship with a similar provider based in a third country, mirroring the correspondent banking EDD model: understanding the respondent's business, assessing its reputation and supervision quality from credible public sources, and assessing its AML/CTF controls <a href="#src-1">[1]</a>. It does not create a general rule about unhosted wallets or lower transparency jurisdictions across the board, those remain matters for the firm's own risk-based judgement outside this specific correspondent relationship gateway.</p>
     </section>
 
     <section class="article-section" id="quiz">
@@ -549,6 +550,20 @@
           <a href="/crypto-guide-part2.html" class="pf-link">Part 2: What to Actually Do Before October 2027 →</a>
         </div>
       </div>
+    </section>
+
+    <section class="article-section" id="sources">
+      <div class="section-num">Sources</div>
+      <h2>Sources</h2>
+      <p style="font-size:14px;color:var(--muted);">Each numbered reference above is checked against the source listed here, read on 6 December 2026. Statements without a number are not cited to a source on this page.</p>
+      <ol style="font-size:14px; line-height:1.7; padding-left:1.25rem; overflow-wrap:anywhere;">
+        <li id="src-1">The Money Laundering and Terrorist Financing (Amendment) Regulations 2026 (S.I. 2026/621), regulation 1(4) (commencement of regulation 20 on 1 February 2027) and regulation 20 (new regulation 34A of the Money Laundering Regulations 2017). <a href="https://www.legislation.gov.uk/uksi/2026/621/made" target="_blank" rel="noopener">legislation.gov.uk/uksi/2026/621/made</a></li>
+        <li id="src-2">Money Laundering, Terrorist Financing and Transfer of Funds (Information on the Payer) Regulations 2017, regulations 64A and 64B (Part 7A: application and interpretation). <a href="https://www.legislation.gov.uk/uksi/2017/692/regulation/64B" target="_blank" rel="noopener">legislation.gov.uk/uksi/2017/692/regulation/64B</a></li>
+        <li id="src-3">The same Regulations, regulation 64C (information accompanying inter-cryptoasset business transfers), as amended by S.I. 2026/621 regulation 32 from 30 June 2026. <a href="https://www.legislation.gov.uk/uksi/2017/692/regulation/64C" target="_blank" rel="noopener">legislation.gov.uk/uksi/2017/692/regulation/64C</a></li>
+        <li id="src-4">The same Regulations, regulation 35 (enhanced customer due diligence: politically exposed persons), paragraph 1. <a href="https://www.legislation.gov.uk/uksi/2017/692/regulation/35" target="_blank" rel="noopener">legislation.gov.uk/uksi/2017/692/regulation/35</a></li>
+        <li id="src-5">Office of Financial Sanctions Implementation (OFSI), <em>UK financial sanctions general guidance</em>, section 1.4 (who needs to comply with financial sanctions), and OFSI, <em>Reporting information to OFSI: what to do</em> (relevant firms, including cryptoasset exchange providers and custodian wallet providers, and the reporting duty under the regime regulations), read 28 December 2026. <a href="https://www.gov.uk/government/publications/financial-sanctions-general-guidance/uk-financial-sanctions-general-guidance" target="_blank" rel="noopener">gov.uk/.../uk-financial-sanctions-general-guidance</a> and <a href="https://www.gov.uk/guidance/suspected-breach-of-financial-sanctions-what-to-do" target="_blank" rel="noopener">gov.uk/guidance/suspected-breach-of-financial-sanctions-what-to-do</a></li>
+      </ol>
+      <p style="font-size:14px;color:var(--muted);">Not cited to a source on this page: the FCA consultation on cryptoasset perimeter guidance and the FSMA cryptoasset authorisation regime timetable, and the statement that this guide does not treat the MLRs as prescribing a sanctions screening procedure. The FCA pages were not re-read in this edit. They remain in FinCrimeRadar's verification ledger and need a fresh check against the live documents.</p>
     </section>
 
     <section class="article-section" id="related-topics">
