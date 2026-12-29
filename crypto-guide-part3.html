@@ -333,7 +333,7 @@
         <div class="callout-icon">💡</div>
         <div class="callout-body">
           <div class="callout-title">Why this guide doesn't name specific mixers, bridges, or DEXs as "currently sanctioned"</div>
-          <div class="callout-text">One deliberate choice in this guide: where a technique is commonly executed through a specific type of tool, mixers, bridges, DEXs, this guide describes the pattern and what to look for, not a named product's current sanctions status. Designations on specific mixing services have proven genuinely volatile, contested in court, reversed, reapplied, which means a guide that names a tool as "currently sanctioned" risks being wrong within months. The underlying red flag pattern doesn't change even when a specific tool's legal status does, so that's what this guide teaches.</div>
+          <div class="callout-text">One deliberate choice in this guide: where a technique is commonly executed through a specific type of tool, mixers, bridges, DEXs, this guide describes the pattern and what to look for, not a named product's current sanctions status. Designations on specific mixing services have proven genuinely volatile: Treasury removed the economic sanctions on Tornado Cash on 21 March 2025, citing its review of the legal and policy issues raised, in a filing in a court challenge <a href="#src-2">[2]</a>. That is one example, not a full history, and it means a guide that names a tool as "currently sanctioned" risks being wrong within months. The underlying red flag pattern doesn't change even when a specific tool's legal status does, so that's what this guide teaches.</div>
         </div>
       </div>
     </section>
@@ -435,7 +435,7 @@
     <section class="article-section" id="nft-wash-trading">
       <div class="section-num">Section 03</div>
       <h2>NFT wash trading as a laundering vector</h2>
-      <p>Less discussed than mixers, but a real, documented pattern: an individual or coordinated group buys and sells the same NFT between wallets they control, artificially inflating its apparent trading volume and price history. Once a fabricated price history exists, a genuine third-party sale at that inflated price becomes a plausible-looking vehicle for moving value, the "profit" is really just laundered funds dressed as a legitimate art or collectibles transaction. The giveaway is usually in the wallet graph: a small, tightly connected cluster of addresses trading exclusively with each other before a single external sale.</p>
+      <p>Less discussed than mixers. Treasury's 2024 NFT risk assessment found that illicit actors can use NFTs to launder the proceeds of predicate crimes, often combined with other methods <a href="#src-3">[3]</a>. The wash-trading mechanics below are our description of how that can work, not Treasury's: an individual or coordinated group buys and sells the same NFT between wallets they control, artificially inflating its apparent trading volume and price history. Once a fabricated price history exists, a genuine third-party sale at that inflated price becomes a plausible-looking vehicle for moving value, the "profit" is really just laundered funds dressed as a legitimate art or collectibles transaction. The giveaway is usually in the wallet graph: a small, tightly connected cluster of addresses trading exclusively with each other before a single external sale.</p>
     </section>
 
     <section class="article-section" id="practical">
@@ -452,6 +452,15 @@
         <li><strong>For any token-related onboarding or business relationship, check ownership concentration and liquidity lock status directly on-chain</strong> before relying on the project's own claims.</li>
         <li><strong>Watch for tightly clustered wallet graphs on NFT-related activity specifically.</strong> That's the wash trading tell.</li>
       </ol>
+
+      <h3>Worked decision: a deposit that sits two hops from a mixer</h3>
+      <p>Illustrative, not a documented case. A customer at a UK-facing exchange deposits 8,000 USDT. Chain analytics show it arrived from a wallet that received funds from a mixing service two hops earlier, with no other negative indicators. The customer's profile (salaried, modest trading history) neither explains nor contradicts the source.</p>
+      <ul>
+        <li><strong>Credit and monitor.</strong> Reasonable where the mixer exposure is small in proportion, the customer's explanation is plausible and you can see nothing else. It is the weakest response if the exposure is a large share of the deposit.</li>
+        <li><strong>Credit, restrict withdrawals and ask.</strong> Our usual preference when the exposure is material and unexplained. Ask where the funds came from and why a privacy tool was involved. Many answers are mundane, and some are not, and you learn which only by asking.</li>
+        <li><strong>Refuse the deposit.</strong> Rarely proportionate on exposure alone, and it can hand the customer a reason to move to a venue that asks fewer questions. Keep it for cases where the explanation fails or other indicators line up.</li>
+      </ul>
+      <p>What moves the decision is proportion and corroboration, not the existence of a mixer in the history: how much of the deposit traces to it, whether the customer's story fits the chain, and whether anything else (new account, rapid onward movement, structuring) lines up. Whatever you choose, record the exposure share, the question asked, the answer and why it was or was not accepted. That is a practitioner judgement, not a regulatory requirement.</p>
 
       <div class="callout amber">
         <div class="callout-icon">📘</div>
@@ -548,9 +557,11 @@
     <section class="article-section" id="sources">
       <div class="section-num">Sources</div>
       <h2>Sources and methodology</h2>
-      <p style="font-size:14px;color:var(--muted);">With one exception, this guide does not cite an external source for specific statements. It is practitioner analysis and illustration, and nothing without a numbered marker should be read as a sourced fact or as the position of a regulator. The dollar figures in the peel-chain walkthrough are invented for illustration.</p>
+      <p style="font-size:14px;color:var(--muted);">Three statements carry a numbered source: the OFSI hop-scan recommendation, the Tornado Cash delisting and the Treasury NFT finding. The rest of this guide does not cite an external source. It is practitioner analysis and illustration, and nothing without a numbered marker should be read as a sourced fact or as the position of a regulator. The dollar figures in the peel-chain walkthrough are invented for illustration.</p>
       <ol style="font-size:14px; line-height:1.7; padding-left:1.25rem; overflow-wrap:anywhere;">
         <li id="src-1">Office of Financial Sanctions Implementation, <a href="https://www.gov.uk/government/publications/sanctions-compliance-in-the-cryptoassets-sector-threat-assessment" target="_blank" rel="noopener">Cryptoassets Threat Assessment</a> (July 2025), downloaded as a PDF and the relevant passages read on 29 December 2026. The 3 to 5 hop recommendation appears in its discussion of chain-hopping.</li>
+        <li id="src-2">U.S. Department of the Treasury, <a href="https://home.treasury.gov/news/press-releases/sb0057" target="_blank" rel="noopener">Tornado Cash Delisting</a> (press release, 21 March 2025), read on 29 December 2026. It says Treasury exercised its discretion to remove the economic sanctions against Tornado Cash, as reflected in its filing in Van Loon v. Department of the Treasury, after a review of the legal and policy issues raised.</li>
+        <li id="src-3">U.S. Department of the Treasury, <a href="https://home.treasury.gov/news/press-releases/jy2382" target="_blank" rel="noopener">Treasury Releases First Ever Non-fungible Token Illicit Finance Risk Assessment</a> (press release, 29 May 2024), read on 29 December 2026. The assessment document itself could not be downloaded on that date, so wash trading is not cited to it.</li>
       </ol>
       <p style="font-size:14px;color:var(--muted);">Two framing points are practitioner judgement, not sourced fact: how far a mixing or tumbling service breaks the on-chain link depends on the protocol and its weaknesses, and the peel-chain and liquidity-lock descriptions are investigative heuristics, not formal technical classifications.</p>
     </section>

@@ -361,6 +361,16 @@
         <li><strong>Declared source-of-funds test.</strong> Does the customer's stated explanation for the funds match the actual on-chain funding pattern, not just the total amount received?</li>
       </ul>
       <p>None of these five checks require specialist forensics tooling to start with, they're a way of looking at a block explorer with the right questions in mind, which is exactly the practical skill standard AML training tends to leave out.</p>
+
+      <h3>From finding to decision: the withdrawal request</h3>
+      <p>A finding is not a decision, and the file needs both. For the 40,000 USDT withdrawal the realistic options are to process it, to hold it and ask, to decline and consider exit, or to report. They are not mutually exclusive, and each carries a cost.</p>
+      <ul>
+        <li><strong>Process it.</strong> Defensible only if the mismatch has a credible explanation you have already tested. A single OTC counterparty against four independent funders does not reconcile on the current file, so processing would mean writing down why the discrepancy does not matter. Our view is that it is hard to write that sentence honestly.</li>
+        <li><strong>Hold and ask.</strong> The proportionate first step. Ask the customer for the funding history behind the destination wallet, set a short deadline, and record the question and the answer. For a UK regulated-sector firm, contact of this kind is not by itself tipping off, because the offence in section 333A needs a disclosure that is likely to prejudice an investigation <a href="#src-3">[3]</a>. The wording still matters: ask for information, and do not tell the customer that a report has been or may be made.</li>
+        <li><strong>Decline and consider exit.</strong> Appropriate if the customer cannot or will not explain, or the explanation contradicts the chain. Record why the relationship no longer fits the firm's risk appetite, because the reason will be read later.</li>
+        <li><strong>Report.</strong> If, after the answer, the firm knows or suspects the funds are criminal property, the withdrawal is an act it will want a defence for. A UK firm does that by making an authorised disclosure that asks for one. Section 335 then provides a notice period of seven working days starting with the first working day after the disclosure and, if a refusal notice arrives within it, a moratorium period of 31 days from receipt <a href="#src-2">[2]</a>. UKFIU guidance says the activity the defence is sought for should not be carried out during the notice period <a href="#src-4">[4]</a>, so the customer handling plan has to survive that wait.</li>
+      </ul>
+      <p><strong>Source:</strong> sections 333A and 335 set the offence conditions and the periods <a href="#src-3">[3]</a> <a href="#src-2">[2]</a>. <strong>Application:</strong> they bite only on a firm in the regulated sector and only once suspicion has formed; whether a particular VASP is in that position is a question of fact this illustration does not decide. <strong>Recommendation (ours):</strong> hold and ask first, record the reasoning at every step, and take it to the MLRO the moment the explanation fails, not after a third request for the same information.</p>
     </section>
 
     <section class="article-section" id="closing">
@@ -465,9 +475,12 @@
     <section class="article-section" id="sources">
       <div class="section-num">Sources</div>
       <h2>Sources and methodology</h2>
-      <p style="font-size:14px;color:var(--muted);">With one exception, this guide does not cite an external source for specific statements. It is practitioner analysis and illustration, and nothing without a numbered marker should be read as a sourced fact or as the position of a regulator.</p>
+      <p style="font-size:14px;color:var(--muted);">Four statements carry a numbered source: the OFSI threat assessment finding and the three legal points in the worked decision. The rest of this guide does not cite an external source. It is practitioner analysis and illustration, and nothing without a numbered marker should be read as a sourced fact or as the position of a regulator.</p>
       <ol style="font-size:14px; line-height:1.7; padding-left:1.25rem; overflow-wrap:anywhere;">
         <li id="src-1">Office of Financial Sanctions Implementation, <a href="https://www.gov.uk/government/publications/sanctions-compliance-in-the-cryptoassets-sector-threat-assessment" target="_blank" rel="noopener">Cryptoassets Threat Assessment</a> (July 2025), downloaded as a PDF and the relevant passages read on 29 December 2026.</li>
+        <li id="src-2">Proceeds of Crime Act 2002, <a href="https://www.legislation.gov.uk/ukpga/2002/29/section/335" target="_blank" rel="noopener">section 335 (appropriate consent)</a>, subsections (2) to (6), read on legislation.gov.uk on 29 December 2026.</li>
+        <li id="src-3">Proceeds of Crime Act 2002, <a href="https://www.legislation.gov.uk/ukpga/2002/29/section/333A" target="_blank" rel="noopener">section 333A (tipping off: regulated sector)</a>, read on legislation.gov.uk on 29 December 2026.</li>
+        <li id="src-4">National Crime Agency, UKFIU SARs Best Practice Guidance, <a href="https://www.nationalcrimeagency.gov.uk/who-we-are/publications/776-ukfiu-chapter-3-understanding-damls-and-datfs" target="_blank" rel="noopener">Chapter 3: Understanding DAMLs and DATFs</a> (December 2025, version 1.1), the section on the process once a defence request is submitted, read on 29 December 2026.</li>
       </ol>
       <p style="font-size:14px;color:var(--muted);">The operational comparisons between bank and on-chain handling, including how typical transaction holds are and how settlement finality varies by chain, are practitioner characterisations framed as typical rather than universal. They are not sourced facts.</p>
     </section>

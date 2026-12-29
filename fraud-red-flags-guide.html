@@ -791,6 +791,24 @@
     </div>
 
     <!-- CONCLUSION -->
+    <div class="article-section" id="decision-notes">
+      <div class="section-eyebrow" style="color:var(--c-structuring)">Working the Calls</div>
+      <h2>Two decisions the scenarios gloss over</h2>
+      <p>The scenarios give you four clean choices. Real queues give you two awkward ones that deserve more than a one-line verdict. Everything in this section is our practitioner view of how to handle them, not regulatory guidance.</p>
+
+      <h3>The £45,000 transfer: the call you make matters as much as the hold</h3>
+      <p>Scenario 02 offers "contact the customer to confirm" as one option and "reject and freeze" as another, and treats them as alternatives. In practice the contact is the control, and the way it is run decides whether it works. A customer who has been coached will often pass a generic "are you sure?" call, because the scammer has told them the bank will ask and what to say. Three things tend to make the call more useful:</p>
+      <ul>
+        <li><strong>Ask open questions the script does not cover.</strong> "What is the payment for, and how did you find the opportunity?" gets a different answer from "Is this payment genuine?". Where the customer cannot say who they are paying, or says they were told to give a different reason if asked, that is the finding.</li>
+        <li><strong>Call on a number you hold, not one they supply or one that rings through from the interaction.</strong> If the customer is on a live call with the fraudster, say so and ask them to end it before you continue.</li>
+        <li><strong>Decide in advance what a failed call does.</strong> If the customer insists, cannot explain the recipient, and the recipient account is 41 hours old, the usual outcome is that the payment stays held and the case goes to the fraud team, not that the call is simply logged as completed.</li>
+      </ul>
+      <p>On reimbursement, the legal position for UK Faster Payments is that the Financial Services and Markets Act 2023 required the Payment Systems Regulator to impose a reimbursement requirement for payments made over the Faster Payments Scheme after fraud or dishonesty <a href="#src-4">[4]</a>, and the PSR's June 2024 policy statement fixed the level and start date set out in the sources below. How that requirement bears on a particular customer's claim depends on its eligibility conditions, which this guide does not set out. The practical point for the decision is narrower: a firm that releases a payment its own indicators flagged is making that choice with the reimbursement exposure in view.</p>
+
+      <h3>The candle shop: suspend, restrict or investigate first</h3>
+      <p>Scenario 03 resolves to rejecting and suspending, and that is the right call on those facts. The harder version is the same merchant with the same signals at half the volume and a 25% failure rate. Our recommendation is to separate two questions. Card testing (a high failure rate on international cards, with round-figure attempts) is a live harm to cardholders and to your own chargeback position, so contain it first by restricting or throttling processing while you look. Transaction laundering, where the merchant's account is used to process payments for a different business, needs evidence of what is actually being sold. Request recent invoices and a description of the goods behind the large tickets, and compare the descriptors on the transactions to the registered business. If the merchant explains the pattern with a plausible new line of business and can document it, you have a monitoring task. If the explanation does not fit the descriptors, the account goes to investigation and the reporting decision follows from what you find, with the usual care not to alert the merchant if a report is being considered.</p>
+    </div>
+
     <div class="article-section" id="conclusion">
       <div class="section-eyebrow" style="color:var(--c-structuring)">Read the Pattern, Not the Fact</div>
       <h2>Reading about it is the starting point.</h2>
@@ -809,11 +827,12 @@
     <div class="article-section" id="sources">
       <div class="section-eyebrow">Sources</div>
       <h2>Sources and methodology</h2>
-      <p style="font-size:14px;color:var(--muted);">This guide does not use numbered inline citations. The list below sets out the sources recorded against specific statements in the guide, with the date each was checked against the statement it supports. A statement that does not appear under a source below has not been recorded against a source in this guide's claim register, so it should not be read as a sourced fact.</p>
+      <p style="font-size:14px;color:var(--muted);">Only one statement in the body carries a numbered inline citation, marked [4]. The list below sets out the sources recorded against specific statements in the guide, with the date each was checked against the statement it supports. A statement that does not appear under a source below has not been recorded against a source in this guide's claim register, so it should not be read as a sourced fact.</p>
       <ol style="font-size:14px; line-height:1.7; padding-left:1.25rem; overflow-wrap:anywhere;">
         <li id="src-1">Payment Systems Regulator (PSR), PS24/7 Faster Payments APP scams reimbursement requirement: Confirming the maximum level of reimbursement (11 June 2024). <a href="https://www.psr.org.uk/publications/policy-statements/ps247-faster-payments-app-scams-reimbursement-requirement-confirming-the-maximum-level-of-reimbursement/" target="_blank" rel="noopener">www.psr.org.uk/publications/policy-statements/ps247-faster-payments…</a>. Checked 21 August 2026. Supports: The PSR's mandatory APP scams reimbursement requirement for Faster Payments took effect 7 October 2024, with a maximum reimbursement level of £85,000 per claim, covering 99.8% of scams by volume and 90% by value.</li>
         <li id="src-2">Frontier Economics, Payment scam policies reduce fraud and improve consumer protection (1 July 2026). <a href="https://www.frontier-economics.com/uk/en/news-and-insights/news/news-article-i22383-app-payment-scam-policies-reducing-fraud/" target="_blank" rel="noopener">www.frontier-economics.com/uk/en/news-and-insights/news/news-articl…</a>. Checked 21 August 2026. Supports: An independent Frontier Economics evaluation (published 1 July 2026) found APP fraud losses sent over Faster Payments fell by approximately 21% following the reimbursement requirement's implementation, equivalent to a reduction of £73 million per year in APP scam losses.</li>
         <li id="src-3">Frontier Economics, published via the Payment Systems Regulator, APP scams evaluation, final technical report (26 June 2026) (1 July 2026). <a href="https://www.frontier-economics.com/media/bcxpzalg/app-scams-evaluation-final-technical-report-26-06-26.pdf" target="_blank" rel="noopener">www.frontier-economics.com/media/bcxpzalg/app-scams-evaluation-fina…</a>. Checked 21 August 2026.</li>
+        <li id="src-4">Financial Services and Markets Act 2023, <a href="https://www.legislation.gov.uk/ukpga/2023/29/section/72" target="_blank" rel="noopener">section 72 (liability of payment service providers for fraudulent transactions)</a>, subsections (1), (2) and (5), read as enacted on legislation.gov.uk on 29 December 2026. The PSR must impose a relevant requirement for reimbursement in qualifying cases, being payment orders executed over the Faster Payments Scheme subsequent to fraud or dishonesty.</li>
       </ol>
     </div>
 

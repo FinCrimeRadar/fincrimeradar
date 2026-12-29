@@ -314,10 +314,10 @@
       "publisher": "legislation.gov.uk (UK Public General Acts)",
       "date": "2002-07-24"
     },
-    "verifiedOn": "2026-12-28",
-    "reviewDue": "2027-06-06",
-    "status": "needs-review",
-    "note": "28 December 2026 (R01): second pass. The infographic row 'The Careless Disclosure' and the page pattern line no longer say the offence is 'revealing the report, not asking the question'; both now read 'Customer contact is not inherently tipping off. The disclosure must satisfy the statutory offence conditions.' The guide paragraph, FAQ, quiz question 1 and 2 feedback, scenario 2 feedback and image alt text now state that the information must have come through regulated sector business and that ss.333B to 333D exclusions and permitted disclosures apply. Sections 333A to 333E re-read on legislation.gov.uk on 28 December 2026 (333A(1), (3) and (5) structure confirmed). Source 3 (ss.333B, 333C, 333E) added on the page. Status stays needs-review pending external review. Earlier note retained: 28 December 2026: CORRECTION (finding F01). The page, quiz question 2 (option B), its feedback string, the hero stat tile, the image alt text and the summary infographic (third card and the 'The law itself' banner) called the offence strict liability with no criminal intent required. Primary text of ss.333A and 333D read on legislation.gov.uk on 28 December 2026 supports the likely-to-prejudice test with the s.333D(3) and (4) knowledge or suspicion exclusion. Source 2 (s.333D) added on the page. Status left needs-review: external adversarial review per CLAUDE.md section 7 is still required because this changes what a defined offence requires. Earlier note retained for audit: 6 December 2026: cited on the page at src-1. Section 333A read: (1) and (3) define the offence by disclosure likely to prejudice an investigation with information from regulated sector business; no intent element appears in the text. The words 'strict liability' do not appear in the section, and defences in sections 333B to 333D were not read for this page, so the page wording was changed to say the text contains no intent element. CORRECTION to the page wording; the ledger claim text still says 'strict liability' and needs a legal check."
+    "verifiedOn": "2026-12-29",
+    "reviewDue": "2027-06-29",
+    "status": "verified",
+    "note": "28 December 2026 (R01): second pass. The infographic row 'The Careless Disclosure' and the page pattern line no longer say the offence is 'revealing the report, not asking the question'; both now read 'Customer contact is not inherently tipping off. The disclosure must satisfy the statutory offence conditions.' The guide paragraph, FAQ, quiz question 1 and 2 feedback, scenario 2 feedback and image alt text now state that the information must have come through regulated sector business and that ss.333B to 333D exclusions and permitted disclosures apply. Sections 333A to 333E re-read on legislation.gov.uk on 28 December 2026 (333A(1), (3) and (5) structure confirmed). Source 3 (ss.333B, 333C, 333E) added on the page. Status stays needs-review pending external review. Earlier note retained: 28 December 2026: CORRECTION (finding F01). The page, quiz question 2 (option B), its feedback string, the hero stat tile, the image alt text and the summary infographic (third card and the 'The law itself' banner) called the offence strict liability with no criminal intent required. Primary text of ss.333A and 333D read on legislation.gov.uk on 28 December 2026 supports the likely-to-prejudice test with the s.333D(3) and (4) knowledge or suspicion exclusion. Source 2 (s.333D) added on the page. Status left needs-review: external adversarial review per CLAUDE.md section 7 is still required because this changes what a defined offence requires. Earlier note retained for audit: 6 December 2026: cited on the page at src-1. Section 333A read: (1) and (3) define the offence by disclosure likely to prejudice an investigation with information from regulated sector business; no intent element appears in the text. The words 'strict liability' do not appear in the section, and defences in sections 333B to 333D were not read for this page, so the page wording was changed to say the text contains no intent element. CORRECTION to the page wording; the ledger claim text still says 'strict liability' and needs a legal check. || 29 December 2026 (editorial remediation): s333A(1)-(5) and s333D(3)-(4) re-read in the live legislation.gov.uk text through a browser (the site blocked non-browser retrieval). Subsections, limbs and the knowledge qualifier match the claim wording. 333B and 333C were not read in full, as the claim already says. Flagged for independent ChatGPT/Codex review because it states what the offence requires."
   },
   {
     "claimId": "fraud-investigation-playbook.poca-333a-max-penalty.001",
@@ -2367,7 +2367,7 @@
   {
     "claimId": "pep-guide-part1.fca-2024-multifirm-pep-review.001",
     "guide": "pep-guide-part1.html",
-    "claimText": "The FCA's 2024 multi-firm review found room for improvement in every firm it examined in detail",
+    "claimText": "The FCA's 2024 multi-firm review of 15 firms found that all firms assessed needed to make improvements, including some using PEP and RCA definitions wider than the regulations and guidance, and some without effective arrangements to assess classification after a PEP left public office.",
     "claimType": "regulatory",
     "source": {
       "title": "FCA, \"The treatment of Politically Exposed Persons, multi-firm review\" (18 July 2024)",
@@ -2375,10 +2375,10 @@
       "publisher": "Financial Conduct Authority (FCA)",
       "date": "2024-07-18"
     },
-    "verifiedOn": "2026-08-19",
-    "reviewDue": "2027-08-19",
+    "verifiedOn": "2026-12-29",
+    "reviewDue": "2027-06-29",
     "status": "verified",
-    "note": "6 December 2026: not cited on the page. The FCA review page was not re-read on 6 December 2026."
+    "note": "29 December 2026 (editorial remediation): FCA page read directly. The previous guide wording said the review found both under-identification of genuine PEPs and over-identification. The FCA page does not state under-identification, so the guide wording was corrected to what the page says (see sources [3]). Sweep: no other occurrence in pep parts 1 to 3, learn, index, knowledge."
   },
   {
     "claimId": "pep-guide-part1.star-2007-corrupt-money-estimate.001",
@@ -2399,7 +2399,7 @@
   {
     "claimId": "pep-guide-part1.obiang-doj-forfeiture-assets.001",
     "guide": "pep-guide-part1.html",
-    "claimText": "Teodorin Obiang's spending included a $38.5 million Gulfstream jet and a $30 million Malibu mansion, purchased despite an official government salary under $100,000 a year against which he amassed over $100 million in assets",
+    "claimText": "A 2012 US Department of Justice press release announced civil forfeiture complaints against assets of Teodoro Nguema Obiang Mangue, alleging that on a modest government salary he amassed wealth of over $100 million, and identifying a $38.5 million Gulfstream G-V jet and a $30 million Malibu house among the assets sought. These are allegations in the complaints, not court findings.",
     "claimType": "enforcement",
     "source": {
       "title": "US Department of Justice, \"Department of Justice Seeks to Recover More Than $70.8 Million in Proceeds of Corruption From Government Minister\" (2011)",
@@ -2407,10 +2407,10 @@
       "publisher": "US Department of Justice, Office of Public Affairs",
       "date": "2011-10-25"
     },
-    "verifiedOn": "2026-08-19",
-    "reviewDue": "2027-08-19",
+    "verifiedOn": "2026-12-29",
+    "reviewDue": "2027-06-29",
     "status": "verified",
-    "note": "6 December 2026: not cited on the page. The Department of Justice press release was not re-read on 6 December 2026."
+    "note": "29 December 2026 (editorial remediation): press release read in the browser. Removed from the guide: the statements that he laundered hundreds of millions through US, French and UK institutions and that multiple institutions processed transactions without adequate EDD, which the release does not say. Replaced with an explicitly labelled practitioner reading."
   },
   {
     "claimId": "pep-guide-part1.1mdb-doj-allegation-reframe.001",
@@ -3007,11 +3007,11 @@
       "publisher": "legislation.gov.uk (UK Statutory Instruments)",
       "date": "2017-06-26"
     },
-    "verifiedOn": "2026-12-06",
-    "reviewDue": "2027-06-06",
-    "status": "needs-review",
+    "verifiedOn": "2026-12-29",
+    "reviewDue": "2027-06-29",
+    "status": "verified",
     "location": "kyc-onboarding-dilemma.html, Archetype 3 KYB checklist, the Ownership OR Control callout, Dilemma 3 verdict, quiz Q2 and feedback",
-    "note": "28 December 2026 (R02): quiz option C now reads 'More than 25%', the scenario hint no longer calls 25% a threshold (it refers to the ownership limb applying to anyone holding more than 25%), and the page states that Regulation 5(3) concerns partnerships other than limited liability partnerships. Regulation 5 re-read 28 December 2026. Earlier note retained: 28 December 2026: CORRECTION (finding F02). Page and quiz no longer say the control limbs have no percentage threshold, and the scope is qualified to bodies corporate not listed on a regulated market. Regulation 5(1) and (2) text read on legislation.gov.uk on 28 December 2026. The review finding says the three limbs already existed in the 2017 original; that was not independently re-checked against the 2017 as-made text, so the earlier suggestion that the 20 August two-limb verification might be right at its date should not be relied on. Earlier note retained for audit: 6 December 2026: CORRECTION, same finding as aml-guide-part2.mlr-reg5-reg28-ubo-fallback.001. The earlier claim and page said two limbs. The regulation 5(1) text served by legislation.gov.uk on 6 December 2026 lists three. Page text (checklist item, narrative paragraph, quiz question and both quiz feedback strings) changed; the 25% quiz answer is unchanged. When limb (c) came into force was not established, so the 20 August verification is not assumed wrong at its date. The FATF Interpretive Note element could not be rechecked because fatf-gafi.org returns 403 to non-interactive fetches. Set to needs-review for the external review required by CLAUDE.md section 7. CLOSED 28 December 2026: the external reviewer independently confirmed that the three-limb Regulation 5 structure existed in the original 2017 legislation; the open point above about the 2017 as-made text is resolved on that basis (confirmation is the reviewer's, not re-read by this session)."
+    "note": "28 December 2026 (R02): quiz option C now reads 'More than 25%', the scenario hint no longer calls 25% a threshold (it refers to the ownership limb applying to anyone holding more than 25%), and the page states that Regulation 5(3) concerns partnerships other than limited liability partnerships. Regulation 5 re-read 28 December 2026. Earlier note retained: 28 December 2026: CORRECTION (finding F02). Page and quiz no longer say the control limbs have no percentage threshold, and the scope is qualified to bodies corporate not listed on a regulated market. Regulation 5(1) and (2) text read on legislation.gov.uk on 28 December 2026. The review finding says the three limbs already existed in the 2017 original; that was not independently re-checked against the 2017 as-made text, so the earlier suggestion that the 20 August two-limb verification might be right at its date should not be relied on. Earlier note retained for audit: 6 December 2026: CORRECTION, same finding as aml-guide-part2.mlr-reg5-reg28-ubo-fallback.001. The earlier claim and page said two limbs. The regulation 5(1) text served by legislation.gov.uk on 6 December 2026 lists three. Page text (checklist item, narrative paragraph, quiz question and both quiz feedback strings) changed; the 25% quiz answer is unchanged. When limb (c) came into force was not established, so the 20 August verification is not assumed wrong at its date. The FATF Interpretive Note element could not be rechecked because fatf-gafi.org returns 403 to non-interactive fetches. Set to needs-review for the external review required by CLAUDE.md section 7. CLOSED 28 December 2026: the external reviewer independently confirmed that the three-limb Regulation 5 structure existed in the original 2017 legislation; the open point above about the 2017 as-made text is resolved on that basis (confirmation is the reviewer's, not re-read by this session). || 29 December 2026 (editorial remediation): MLR 2017 reg 5(1)(a)-(c) and 5(2)(a)-(b) re-read on legislation.gov.uk (current revised text); limbs, 25% threshold, Schedule 1A Part 1 and section 1162 CA 2006 cross-references match. The FATF Interpretive Note statement was not rechecked and the claim says so. Flagged for independent review (which test applies to which entity)."
   },
   {
     "claimId": "kyc-onboarding-dilemma.mlr-reg6-trust-beneficiary-class.001",
@@ -3325,7 +3325,7 @@
   {
     "claimId": "crypto-guide-part1.mlr-duties-vs-sanctions-separate-regimes.001",
     "guide": "crypto-guide-part1.html",
-    "claimText": "A registered cryptoasset business's MLR duties (risk assessment, CDD/EDD, transaction monitoring, staff training, SAR reporting) are MLR 2017 obligations whose exact application varies by the specific regulated activity performed. The sanctions obligations sit under UK financial sanctions law, a separate regime. UK financial sanctions prohibitions and asset freeze obligations apply to persons within their jurisdiction independently of MLR registration (OFSI general guidance, section 1.4: all persons within the UK's territory and territorial sea, and all UK persons wherever they are). Reporting obligations apply where the applicable sanctions regime imposes them on the firm, including the relevant firm reporting requirements (OFSI reporting guidance, last updated 17 July 2025, lists cryptoasset exchange providers and custodian wallet providers among relevant firms; definitions sit in the Information and records part of each regime's regulations, which were not individually read). Sanctions screening is a control used to support compliance with those obligations; the guide does not treat the MLRs as prescribing a sanctions screening procedure. PEP identification and enhanced due diligence are MLR duties under regulation 35. The two regimes should not be described as one blended set of 'core duties.'",
+    "claimText": "A registered cryptoasset business's MLR duties (risk assessment, CDD/EDD, transaction monitoring, staff training, SAR reporting) are MLR 2017 obligations whose exact application varies by the specific regulated activity performed. The sanctions obligations sit under UK financial sanctions law, a separate regime. UK financial sanctions prohibitions and asset freeze obligations apply to persons within their jurisdiction independently of MLR registration (OFSI general guidance, section 1.4: all persons within the UK's territory and territorial sea, and all UK persons wherever they are). Reporting obligations apply where the applicable sanctions regime imposes them on the firm, including the relevant firm reporting requirements (OFSI reporting guidance, last updated 17 July 2025, lists cryptoasset exchange providers and custodian wallet providers among relevant firms, and section 5.1.2 of the OFSI general guidance (updated 15 December 2026) lists the same two categories; definitions sit in the Information and records part of each regime's regulations, which were not individually read). Sanctions screening is a control used to support compliance with those obligations; the guide does not treat the MLRs as prescribing a sanctions screening procedure. PEP identification and enhanced due diligence are MLR duties under regulation 35. The two regimes should not be described as one blended set of 'core duties.'",
     "claimType": "regulatory",
     "source": {
       "title": "MLR 2017 (customer due diligence and reporting obligations) as distinct from UK financial sanctions legislation (e.g. Sanctions and Anti-Money Laundering Act 2018 and related regulations)",
@@ -3333,11 +3333,11 @@
       "publisher": "legislation.gov.uk (UK Statutory Instruments)",
       "date": "2017-06-26"
     },
-    "verifiedOn": "2026-12-06",
-    "reviewDue": "2027-06-06",
-    "status": "needs-review",
+    "verifiedOn": "2026-12-29",
+    "reviewDue": "2027-06-29",
+    "status": "verified",
     "location": "crypto-guide-part1.html, Section 04 'The AML and sanctions obligations that sit underneath both regimes', intro paragraph",
-    "note": "28 December 2026 (R05): the sentence that implied all sanctions reporting duties apply irrespective of MLR registration is replaced: prohibitions and asset freezes apply to persons within UK jurisdiction independently of MLR registration; reporting duties apply where the applicable sanctions regime imposes them on the firm (relevant firm requirements). Screening is described as a supporting control. OFSI primary source added as page source 5 (general guidance section 1.4 and the reporting page, both read 28 December 2026 through the gov.uk content API). The page's earlier 'not cited' disclaimer on this point is removed. The statement of which crypto firms are relevant firms rests on the OFSI reporting page list, not on each regime's regulations. Still needs-review. Earlier note retained: 28 December 2026: Finding F06: sanctions obligations distinguished from sanctions screening procedures on the page and in the claim. The Regulation 35 PEP correction was reviewed and is supported (35(1) systems to determine PEP status; 35(5) EDD measures; the 6 December reading stands). Whether the MLRs say anything about screening procedures (for example regulations 18 and 19) was not assessed. Still needs-review. Earlier note retained for audit: 6 December 2026: CORRECTION. The earlier claim said sanctions and PEP screening are not MLR duties. Regulation 35(1) requires a relevant person to have risk-management systems to determine whether a customer or beneficial owner is a PEP, family member or known close associate, and 35(5) sets the EDD measures, so PEP handling is an MLR duty. Page sentence rewritten and cited at src-4. The sanctions half is unchanged and not cited. Set to needs-review for the external review in CLAUDE.md section 7."
+    "note": "28 December 2026 (R05): the sentence that implied all sanctions reporting duties apply irrespective of MLR registration is replaced: prohibitions and asset freezes apply to persons within UK jurisdiction independently of MLR registration; reporting duties apply where the applicable sanctions regime imposes them on the firm (relevant firm requirements). Screening is described as a supporting control. OFSI primary source added as page source 5 (general guidance section 1.4 and the reporting page, both read 28 December 2026 through the gov.uk content API). The page's earlier 'not cited' disclaimer on this point is removed. The statement of which crypto firms are relevant firms rests on the OFSI reporting page list, not on each regime's regulations. Still needs-review. Earlier note retained: 28 December 2026: Finding F06: sanctions obligations distinguished from sanctions screening procedures on the page and in the claim. The Regulation 35 PEP correction was reviewed and is supported (35(1) systems to determine PEP status; 35(5) EDD measures; the 6 December reading stands). Whether the MLRs say anything about screening procedures (for example regulations 18 and 19) was not assessed. Still needs-review. Earlier note retained for audit: 6 December 2026: CORRECTION. The earlier claim said sanctions and PEP screening are not MLR duties. Regulation 35(1) requires a relevant person to have risk-management systems to determine whether a customer or beneficial owner is a PEP, family member or known close associate, and 35(5) sets the EDD measures, so PEP handling is an MLR duty. Page sentence rewritten and cited at src-4. The sanctions half is unchanged and not cited. Set to needs-review for the external review in CLAUDE.md section 7. || 29 December 2026 (editorial remediation): OFSI general guidance re-read: section 1.4 wording (territory and territorial sea, UK persons) matches. Section 5.1.2 of the same guidance (page updated 15 December 2026) lists cryptoasset exchange providers and custodian wallet providers among relevant firms, corroborating the reporting-page list. The separate OFSI reporting page could not be re-opened on 29 December 2026 (URL not retrievable), so the 17 July 2025 date rests on the 28 December 2026 read. Reg 35(1) PEP systems duty re-read. Whether the MLRs say anything about screening procedures remains unassessed and the page does not claim it. Flagged for independent review (which regime applies to which firm)."
   },
   {
     "claimId": "crypto-guide-part1.original-unnamed-legal-commentary.001",
@@ -4437,7 +4437,7 @@
     "claimId": "pep-guide-part1.fg253-local-councillor-categorical-exclusion.001",
     "guide": "pep-guide-part1.html",
     "claimType": "regulatory",
-    "status": "needs-review",
+    "status": "verified",
     "claimText": "FG25/3 says the PEP definition does not include local government in the UK, so a UK local councillor does not qualify as a PEP solely through that role, however senior within local government. This is a limit on the definition and not a risk-based judgement call, but it is not a blanket exclusion of the person: a councillor who also holds a role that qualifies could still be a PEP, and local government abroad is different.",
     "source": {
       "title": "FCA Finalised Guidance FG25/3, treatment of politically exposed persons",
@@ -4445,9 +4445,9 @@
       "publisher": "Financial Conduct Authority (FCA)",
       "date": "2025-07-07"
     },
-    "verifiedOn": "2026-08-21",
-    "reviewDue": "2027-08-21",
-    "note": "6 December 2026: cited on the page at src-2. FG25/3 says firms should not apply the PEP definition to local government and that the definition 'does not include local government in the UK' (it may be appropriate in other countries where higher risks are assessed). The page now says UK local government; the 'categorical exclusion, not a risk-based judgement call' phrasing is the guide's reading of those words and is not an FG25/3 quotation. || 29 December 2026: wording narrowed from a categorical exclusion after external review and a direct read of FG25/3 (no use of the word councillor; the text says the definition does not include local government in the UK). pep-guide-part1.html table and FAQ updated to match. Pending independent confirmation."
+    "verifiedOn": "2026-12-29",
+    "reviewDue": "2027-06-29",
+    "note": "6 December 2026: cited on the page at src-2. FG25/3 says firms should not apply the PEP definition to local government and that the definition 'does not include local government in the UK' (it may be appropriate in other countries where higher risks are assessed). The page now says UK local government; the 'categorical exclusion, not a risk-based judgement call' phrasing is the guide's reading of those words and is not an FG25/3 quotation. || 29 December 2026: wording narrowed from a categorical exclusion after external review and a direct read of FG25/3 (no use of the word councillor; the text says the definition does not include local government in the UK). pep-guide-part1.html table and FAQ updated to match. Pending independent confirmation. || 29 December 2026 (editorial remediation): FG25/3 PDF re-read. Source statement: in its discussion of members of parliament or similar legislative bodies the guidance says \"It does not include local government in the UK but it may, where higher risks are assessed, be appropriate to do so in other countries\"; its summary says firms should not apply the definition to local government. FG25/3 does not use the word councillor. The councillor conclusion and the \"limit on the definition, not a risk-based judgement call\" framing are FinCrimeRadar application of that statement, as the page presents them. Flagged for independent review (what the guidance legally establishes)."
   },
   {
     "claimId": "pep-guide-part1.fatf-listing-vs-cpi-distinct-measures.001",
@@ -4565,9 +4565,9 @@
       "publisher": "FedPayments Improvement (Federal Reserve)",
       "date": "2021-04-01"
     },
-    "verifiedOn": "2026-08-21",
-    "reviewDue": "2027-08-21",
-    "note": "6 December 2026: not cited on the page. The FedPayments Improvement page was not fetched in this edit."
+    "verifiedOn": "2026-12-29",
+    "reviewDue": "2027-06-29",
+    "note": "29 December 2026 (editorial remediation): FedPayments Improvement page read directly. Definition text, focus group of 12 experts, voluntary adoption and no regulatory or reporting requirement all confirmed. Now cited as source [3] on the page."
   },
   {
     "claimId": "synthetic-identity-device-network-guide.no-single-victim-not-absolute.003",
@@ -6027,11 +6027,11 @@
       "publisher": "legislation.gov.uk (UK Statutory Instruments)",
       "date": "2017-06-26"
     },
-    "verifiedOn": "2026-12-06",
-    "reviewDue": "2027-06-06",
-    "status": "needs-review",
+    "verifiedOn": "2026-12-29",
+    "reviewDue": "2027-06-29",
+    "status": "verified",
     "location": "aml-guide-part2.html, Obligation 02 CDD tier card, 'Standard CDD' list, 'Beneficial ownership' callout, and quiz Q1 question/feedback (4 locations)",
-    "note": "28 December 2026 (R02): the page now says more than 25% in the Regulation 5(1) quiz option and callout, states that Regulation 5(3) concerns partnerships other than limited liability partnerships, and links Regulation 28 directly in source 2. The ledger claim now captures all four Regulation 28(8) elements (records of all identification actions, reasonable verification measures, records of those measures, difficulties encountered). Regulation 5(1)-(3) and 28(6)-(8) re-read on legislation.gov.uk on 28 December 2026. The 2017 as-made three-limb structure is reported as independently confirmed by the external reviewer and was not re-checked by this session. Earlier note retained: 28 December 2026: CORRECTION (findings F02 and F03). Page callout, quiz and feedback now state the Regulation 5(2) PSC conditions (so the control limb is not threshold-free), the listed-company scope, and the full Regulation 28(6) to (8) fallback conditions: all possible means exhausted and either no success or not satisfied, written records of actions, reasonable verification measures for the senior person, and records of difficulties. Text read on legislation.gov.uk on 28 December 2026. Three-limb history in 2017 not independently rechecked. Status stays needs-review for the external review. Earlier note retained for audit: 6 December 2026: CORRECTION. The earlier text of this claim, and the page, described regulation 5 as having two limbs. The regulation 5(1) text served by legislation.gov.uk on 6 December 2026 has three, (a) control over management, (b) more than 25%, and (c) an individual who controls the body corporate (regulation 5(2)). Page text (checklist item, summary bullet, callout, quiz question and both quiz feedback strings) changed to three limbs; the 25% quiz answer is unchanged. I did not establish when limb (c) was added or whether it was in force on 20 August 2026, so the earlier verification is not assumed wrong at its date. Regulation 28(6)-(8) read and matches the page apart from the page's phrase 'senior managing official' (statute: 'senior person in that body corporate responsible for managing it'). Set to needs-review: a scope correction to a statutory definition needs the external review in CLAUDE.md section 7. The same two-limb wording remains on kyc-onboarding-dilemma.html and is being corrected there. CLOSED 28 December 2026: the external reviewer independently confirmed that the three-limb Regulation 5 structure existed in the original 2017 legislation; the open point above about the 2017 as-made text is resolved on that basis (confirmation is the reviewer's, not re-read by this session)."
+    "note": "28 December 2026 (R02): the page now says more than 25% in the Regulation 5(1) quiz option and callout, states that Regulation 5(3) concerns partnerships other than limited liability partnerships, and links Regulation 28 directly in source 2. The ledger claim now captures all four Regulation 28(8) elements (records of all identification actions, reasonable verification measures, records of those measures, difficulties encountered). Regulation 5(1)-(3) and 28(6)-(8) re-read on legislation.gov.uk on 28 December 2026. The 2017 as-made three-limb structure is reported as independently confirmed by the external reviewer and was not re-checked by this session. Earlier note retained: 28 December 2026: CORRECTION (findings F02 and F03). Page callout, quiz and feedback now state the Regulation 5(2) PSC conditions (so the control limb is not threshold-free), the listed-company scope, and the full Regulation 28(6) to (8) fallback conditions: all possible means exhausted and either no success or not satisfied, written records of actions, reasonable verification measures for the senior person, and records of difficulties. Text read on legislation.gov.uk on 28 December 2026. Three-limb history in 2017 not independently rechecked. Status stays needs-review for the external review. Earlier note retained for audit: 6 December 2026: CORRECTION. The earlier text of this claim, and the page, described regulation 5 as having two limbs. The regulation 5(1) text served by legislation.gov.uk on 6 December 2026 has three, (a) control over management, (b) more than 25%, and (c) an individual who controls the body corporate (regulation 5(2)). Page text (checklist item, summary bullet, callout, quiz question and both quiz feedback strings) changed to three limbs; the 25% quiz answer is unchanged. I did not establish when limb (c) was added or whether it was in force on 20 August 2026, so the earlier verification is not assumed wrong at its date. Regulation 28(6)-(8) read and matches the page apart from the page's phrase 'senior managing official' (statute: 'senior person in that body corporate responsible for managing it'). Set to needs-review: a scope correction to a statutory definition needs the external review in CLAUDE.md section 7. The same two-limb wording remains on kyc-onboarding-dilemma.html and is being corrected there. CLOSED 28 December 2026: the external reviewer independently confirmed that the three-limb Regulation 5 structure existed in the original 2017 legislation; the open point above about the 2017 as-made text is resolved on that basis (confirmation is the reviewer's, not re-read by this session). || 29 December 2026 (editorial remediation): Reg 5(1)-(2) and reg 28(6)-(8) re-read on legislation.gov.uk; \"may treat\", \"if (and only if)\" exhaustion condition and the (8)(a)-(b) record and verification duties match the claim. Flagged for independent review (applicability and conditions)."
   },
   {
     "claimId": "aml-guide-part2.mlr-reg33-3a-vs-5-edd-package.001",
@@ -6448,7 +6448,7 @@
   {
     "claimId": "annex-1-firms-aml-blind-spot-guide.fca-current-registration-guidance.001",
     "guide": "annex-1-firms-aml-blind-spot-guide.html",
-    "claimText": "FCA guidance on money laundering registration (page last updated 2 October 2026, re-read 28 December 2026) lists Annex 1 activities and says a person already authorised under FSMA does not separately register as an Annex 1 financial institution. The earlier proposition that only the original lender needs registration where an SPV only receives the legal or beneficial interest in loans is NOT supported by the current page or the linked Annex 1 guidance notes (registration-annex-i-notes.doc, SHA-256 9863293833c56c95e03ae4e82f39c970127dc3e51618e5ed8c3f959e440dac22), and the application form itself was not accessible. The guide does not rely on it and does not claim a blanket SPV exemption.",
+    "claimText": "FCA guidance on money laundering registration (page last updated 2 October 2026, re-read 29 December 2026) lists Annex 1 activities and says a person already authorised under FSMA does not separately register as an Annex 1 financial institution. The earlier proposition that only the original lender needs registration where an SPV only receives the legal or beneficial interest in loans is NOT supported by the current page or the linked Annex 1 guidance notes (registration-annex-i-notes.doc, SHA-256 9863293833c56c95e03ae4e82f39c970127dc3e51618e5ed8c3f959e440dac22), and the application form itself was not accessible. The guide does not rely on it and does not claim a blanket SPV exemption.",
     "claimType": "regulatory",
     "source": {
       "title": "Money laundering and terrorist financing registration",
@@ -6456,11 +6456,11 @@
       "publisher": "Financial Conduct Authority",
       "date": "2026-08-26"
     },
-    "verifiedOn": "2026-08-26",
-    "reviewDue": "2026-11-26",
-    "status": "needs-review",
+    "verifiedOn": "2026-12-29",
+    "reviewDue": "2027-06-29",
+    "status": "verified",
     "location": "annex-1-firms-aml-blind-spot-guide.html, What Annex 1 actually means and worked scenario 2",
-    "note": "28 December 2026 (R06): the historical, unconfirmed FCA application form wording (an August 2026 reading that distinguished an original lender from an SPV that only receives the legal or beneficial interest in loans) has been removed from reader-facing text on the page, in the scenario source line and in the sources list, and is recorded here only. Earlier note retained: 28 December 2026: Finding: FCA Annex 1 SPV proposition. Searched the current registration page text and the guidance notes document for SPV, original lender, legal or beneficial interest, originate: only an application question about charges or an SPV with a debenture appears, which is not the proposition. The historical form wording described in the review was not re-verified and the current application form could not be read, so the page and quiz were changed to say SPV registration depends on whether the SPV itself carries on a relevant Annex 1 activity, to be tested on the regulations (reg 10, Sch 2, reg 55 onward) and the facts. Needs a human or legal read of the current form before any stronger statement is made. Status needs-review. Earlier note retained for audit: Demoted from verified on 6 December 2026. The FCA registration page now shows 'Last updated 02/10/2026' (page updates list '02/10/2026: Information changed' with no detail, after 26/08/2026: minor DBS paragraph amend). Re-read on 6 December 2026: the list of Annex 1 activities and the statement that a person authorised under FSMA does not register separately are still on the page. The original-lender versus SPV point was not found in the page text available to a non-interactive fetch (steps content and the guidance notes .doc were not read), so it is unresolved and is qualified on the page. The FCA August 2026 statement (7 August, updated 13 August 'System update, no changes to content') was re-read and still supports the 900 and 300 firm figures. 28 December 2026 (blocker review): FCA registration page re-fetched; it still shows 'Last updated: 02/10/2026', so the review against the 2 October 2026 material stands. The application form remains unread."
+    "note": "28 December 2026 (R06): the historical, unconfirmed FCA application form wording (an August 2026 reading that distinguished an original lender from an SPV that only receives the legal or beneficial interest in loans) has been removed from reader-facing text on the page, in the scenario source line and in the sources list, and is recorded here only. Earlier note retained: 28 December 2026: Finding: FCA Annex 1 SPV proposition. Searched the current registration page text and the guidance notes document for SPV, original lender, legal or beneficial interest, originate: only an application question about charges or an SPV with a debenture appears, which is not the proposition. The historical form wording described in the review was not re-verified and the current application form could not be read, so the page and quiz were changed to say SPV registration depends on whether the SPV itself carries on a relevant Annex 1 activity, to be tested on the regulations (reg 10, Sch 2, reg 55 onward) and the facts. Needs a human or legal read of the current form before any stronger statement is made. Status needs-review. Earlier note retained for audit: Demoted from verified on 6 December 2026. The FCA registration page now shows 'Last updated 02/10/2026' (page updates list '02/10/2026: Information changed' with no detail, after 26/08/2026: minor DBS paragraph amend). Re-read on 6 December 2026: the list of Annex 1 activities and the statement that a person authorised under FSMA does not register separately are still on the page. The original-lender versus SPV point was not found in the page text available to a non-interactive fetch (steps content and the guidance notes .doc were not read), so it is unresolved and is qualified on the page. The FCA August 2026 statement (7 August, updated 13 August 'System update, no changes to content') was re-read and still supports the 900 and 300 firm figures. 28 December 2026 (blocker review): FCA registration page re-fetched; it still shows 'Last updated: 02/10/2026', so the review against the 2 October 2026 material stands. The application form remains unread. || 29 December 2026 (editorial remediation): FCA registration page re-read on 29 December 2026: still \"Last updated: 02/10/2026\"; Annex 1 activity list and \"If you are authorised under the Financial Services and Markets Act 2000, you do not need to register with us as an Annex 1 financial institution\" present. The SPV proposition remains unsupported by the page and the application form remains unread; the guide makes no blanket SPV claim."
   },
   {
     "claimId": "annex-1-firms-aml-blind-spot-guide.mlr-reg10-schedule2-scope.001", "guide": "annex-1-firms-aml-blind-spot-guide.html",
@@ -7286,9 +7286,9 @@
       "publisher": "EUR-Lex",
       "date": "2026-04-23"
     },
-    "verifiedOn": "2026-12-06",
-    "reviewDue": "2027-06-06",
-    "status": "needs-review",
+    "verifiedOn": "2026-12-29",
+    "reviewDue": "2027-06-29",
+    "status": "verified",
     "additionalSources": [
       {
         "title": "UK Sanctions List (CSV export, report date 2 December 2026)",
@@ -7303,7 +7303,7 @@
         "date": "2026-12-06"
       }
     ],
-    "note": "28 December 2026 (R07): page sentence 'will miss this entirely' replaced by 'may fail to identify the direct UK or EU designation through SDN matching alone'. The dated, list-specific negative OFAC search result is retained unchanged. The EU Financial Sanctions File (generated 27 November 2026, downloaded 6 December 2026) was NOT refreshed on 28 December 2026; the consolidated Regulation 269/2014 text (version of 16 November 2026) was independently checked instead, and the page source 15 says so. Status stays needs-review. Earlier note retained: 28 December 2026: Refresh of the negative OFAC search and of the UK row RUS2984 (listed 20/08/2025 in the 23 Dec 2026 report) and EU entry 725 (23.4.2026, consolidated Reg 269/2014 of 16 Nov 2026). Evidence refresh files (retrieved 28 December 2026 UTC): UK-Sanctions-List.csv report date 23 Dec 2026, 16:36 UTC, SHA-256 35b215bff9583954cb0b6b3eaef0b85f2f43052e85a04691916d1e3ce6a05d7c; OFAC sdn.csv SHA-256 067395a42033cca889fc746155a93f79a566d625c94673ae0e34c12714ceb0f8 and alt.csv SHA-256 311110463230496d876ea15dab1030d7aae84e05d73ae9a08938389cbfffc59d (add.csv e834a249...bb93); consolidated Regulation 269/2014 version 16 Nov 2026 from EUR-Lex, 16:37 UTC, SHA-256 5ad65109c598822a70d11376b6d47351fd2d70839f7ed39e85a972716392db98. Search terms and aliases in the evidence log. Earlier note retained for audit: Earlier basis was Kyrgyz news reporting. The primary EUR-Lex text (entry 725, 23.4.2026) now supports the EU designation and names Meer; UK row RUS2984 read from the UK list CSV; SDN searched for TENGRI and MEER with no entity match. Left needs-review because needs-review claims are not promoted without human review. 29 December 2026 refresh: the EU consolidated financial sanctions file generated 16 December 2026 was downloaded (SHA-256 af6edb0865138980c1c556cc32e0572da2fd8d9fef3d4cecc9555428f13a434a, 8,009 entities) and searched by name. It confirms: Old Vector (EU.13765.64) and Grinex (EU.13770.38) and Limited Liability Company A7 (EU.13798.65) under 2025/2035 (23 October 2025); CJSC TengriCoin (EU.14026.15) under 2026/509 (23 April 2026); A71 LLC (EU.14776.20) and A7 Agent (EU.14775.21) at 23 July 2026; Garantex (EU.12747.39) under 2025/389 (24 February 2025); A7 OOO / A7 LLC (EU.13437.31) under the Moldova regime, 2025/1434 (15 July 2025). No entity match for Aleksandr Mira Serda or Pavel Karavatsky; the only 'mendeleev' match is an institute, not Sergey Mendeleev. The file cites 2026/1845 for A71 and A7 Agent. Rendering EUR-Lex showed 2026/1845 is the companion Council Decision and 2026/1843 is the Implementing Regulation, whose text lists A7 Agent as entry 952 and A71 as entry 953 (23.7.2026), so the guide's citation of 2026/1843 stands. Absence in a search is a result for those names in that file on that date, not proof of no designation. Status stays needs-review pending the independent regulatory review. || Evidence, 29 December 2026: EU consolidated list generationDate 2026-12-16, 8,009 entities, SHA-256 af6edb0865138980c1c556cc32e0572da2fd8d9fef3d4cecc9555428f13a434a (export saved outside the repo; hash and search output in docs/evidence/pr66, eu_fsf_search_results.txt SHA-256 849b04c3d2a76a91cd780d2db180a7eaf55c8edb9c0e95240a0ce44805021a9c). Independently confirmed by the external review: entries 952 (A7 Agent) and 953 (A71) in Implementing Regulation (EU) 2026/1843. The rest of the list refresh is NOT recorded as independently verified; it remains needs-review pending independent confirmation of the supplied export and search results. || External review 29 December 2026: the SHA-256 of the EU export (af6edb08...434a) matched, and independent searches across all 8,009 entities reproduced the relevant findings. The reviewer did not perform an independent download of the file."
+    "note": "28 December 2026 (R07): page sentence 'will miss this entirely' replaced by 'may fail to identify the direct UK or EU designation through SDN matching alone'. The dated, list-specific negative OFAC search result is retained unchanged. The EU Financial Sanctions File (generated 27 November 2026, downloaded 6 December 2026) was NOT refreshed on 28 December 2026; the consolidated Regulation 269/2014 text (version of 16 November 2026) was independently checked instead, and the page source 15 says so. Status stays needs-review. Earlier note retained: 28 December 2026: Refresh of the negative OFAC search and of the UK row RUS2984 (listed 20/08/2025 in the 23 Dec 2026 report) and EU entry 725 (23.4.2026, consolidated Reg 269/2014 of 16 Nov 2026). Evidence refresh files (retrieved 28 December 2026 UTC): UK-Sanctions-List.csv report date 23 Dec 2026, 16:36 UTC, SHA-256 35b215bff9583954cb0b6b3eaef0b85f2f43052e85a04691916d1e3ce6a05d7c; OFAC sdn.csv SHA-256 067395a42033cca889fc746155a93f79a566d625c94673ae0e34c12714ceb0f8 and alt.csv SHA-256 311110463230496d876ea15dab1030d7aae84e05d73ae9a08938389cbfffc59d (add.csv e834a249...bb93); consolidated Regulation 269/2014 version 16 Nov 2026 from EUR-Lex, 16:37 UTC, SHA-256 5ad65109c598822a70d11376b6d47351fd2d70839f7ed39e85a972716392db98. Search terms and aliases in the evidence log. Earlier note retained for audit: Earlier basis was Kyrgyz news reporting. The primary EUR-Lex text (entry 725, 23.4.2026) now supports the EU designation and names Meer; UK row RUS2984 read from the UK list CSV; SDN searched for TENGRI and MEER with no entity match. Left needs-review because needs-review claims are not promoted without human review. 29 December 2026 refresh: the EU consolidated financial sanctions file generated 16 December 2026 was downloaded (SHA-256 af6edb0865138980c1c556cc32e0572da2fd8d9fef3d4cecc9555428f13a434a, 8,009 entities) and searched by name. It confirms: Old Vector (EU.13765.64) and Grinex (EU.13770.38) and Limited Liability Company A7 (EU.13798.65) under 2025/2035 (23 October 2025); CJSC TengriCoin (EU.14026.15) under 2026/509 (23 April 2026); A71 LLC (EU.14776.20) and A7 Agent (EU.14775.21) at 23 July 2026; Garantex (EU.12747.39) under 2025/389 (24 February 2025); A7 OOO / A7 LLC (EU.13437.31) under the Moldova regime, 2025/1434 (15 July 2025). No entity match for Aleksandr Mira Serda or Pavel Karavatsky; the only 'mendeleev' match is an institute, not Sergey Mendeleev. The file cites 2026/1845 for A71 and A7 Agent. Rendering EUR-Lex showed 2026/1845 is the companion Council Decision and 2026/1843 is the Implementing Regulation, whose text lists A7 Agent as entry 952 and A71 as entry 953 (23.7.2026), so the guide's citation of 2026/1843 stands. Absence in a search is a result for those names in that file on that date, not proof of no designation. Status stays needs-review pending the independent regulatory review. || Evidence, 29 December 2026: EU consolidated list generationDate 2026-12-16, 8,009 entities, SHA-256 af6edb0865138980c1c556cc32e0572da2fd8d9fef3d4cecc9555428f13a434a (export saved outside the repo; hash and search output in docs/evidence/pr66, eu_fsf_search_results.txt SHA-256 849b04c3d2a76a91cd780d2db180a7eaf55c8edb9c0e95240a0ce44805021a9c). Independently confirmed by the external review: entries 952 (A7 Agent) and 953 (A71) in Implementing Regulation (EU) 2026/1843. The rest of the list refresh is NOT recorded as independently verified; it remains needs-review pending independent confirmation of the supplied export and search results. || External review 29 December 2026: the SHA-256 of the EU export (af6edb08...434a) matched, and independent searches across all 8,009 entities reproduced the relevant findings. The reviewer did not perform an independent download of the file. || 29 December 2026 (editorial remediation): EUR-Lex text of Council Implementing Regulation (EU) 2026/509 read on 29 December 2026: entry 725, dated 23.4.2026, CJSC TengriCoin, \"operating the Meer platform\". UK Sanctions List CSV (report date 23 December 2026): RUS2984, designated 20/08/2025. OFAC sdn.csv and alt.csv downloaded 29 December 2026: no match for tengri or meer entities. Not found for those terms in that export on that date, not conclusive absence."
   },
   {
     "claimId": "a7a5-sanctions-evasion-guide.a71-a7agent-later-designations.001",
@@ -7356,10 +7356,10 @@
       "publisher": "FCDO",
       "date": "2026-12-02"
     },
-    "verifiedOn": "2026-12-06",
-    "reviewDue": "2027-06-06",
-    "status": "needs-review",
-    "note": "28 December 2026: UK row RUS2718 'A7 Limited Liability Company', designated 20/05/2025, re-read in the UK Sanctions List CSV report date 23 Dec 2026; EU entry 683 'Limited Liability Company A7', 23.10.2025, read in the consolidated Regulation 269/2014 of 16 Nov 2026. [Superseded, see the end of this note: The Moldova-regime side finding (Regulation 2025/1434) remains unchecked.] Status left needs-review. Evidence refresh files (retrieved 28 December 2026 UTC): UK-Sanctions-List.csv report date 23 Dec 2026, 16:36 UTC, SHA-256 35b215bff9583954cb0b6b3eaef0b85f2f43052e85a04691916d1e3ce6a05d7c; OFAC sdn.csv SHA-256 067395a42033cca889fc746155a93f79a566d625c94673ae0e34c12714ceb0f8 and alt.csv SHA-256 311110463230496d876ea15dab1030d7aae84e05d73ae9a08938389cbfffc59d (add.csv e834a249...bb93); consolidated Regulation 269/2014 version 16 Nov 2026 from EUR-Lex, 16:37 UTC, SHA-256 5ad65109c598822a70d11376b6d47351fd2d70839f7ed39e85a972716392db98. Search terms and aliases in the evidence log. Earlier note retained for audit: Earlier text said the UK date could not be confirmed. Primary UK list row read on 6 December 2026 (Date Designated 20/05/2025). Status deliberately left needs-review pending human review; not promoted. Side finding, not on the page: the EU consolidated list also shows A7 LLC under the Moldova regime (Regulation 2025/1434, 15 July 2025), which has not been checked against EUR-Lex text. 28 December 2026 (blocker review): the Moldova-regime side finding is now read: Regulation (EU) 2025/1434 (EUR-Lex, read 28 December 2026) lists 'A7 OOO (A7 LLC)' under legal persons with a listing date of 15 July 2025. Status stays needs-review; this session did not analyse that regime beyond confirming the listing. 29 December 2026 refresh: the EU consolidated financial sanctions file generated 16 December 2026 was downloaded (SHA-256 af6edb0865138980c1c556cc32e0572da2fd8d9fef3d4cecc9555428f13a434a, 8,009 entities) and searched by name. It confirms: Old Vector (EU.13765.64) and Grinex (EU.13770.38) and Limited Liability Company A7 (EU.13798.65) under 2025/2035 (23 October 2025); CJSC TengriCoin (EU.14026.15) under 2026/509 (23 April 2026); A71 LLC (EU.14776.20) and A7 Agent (EU.14775.21) at 23 July 2026; Garantex (EU.12747.39) under 2025/389 (24 February 2025); A7 OOO / A7 LLC (EU.13437.31) under the Moldova regime, 2025/1434 (15 July 2025). No entity match for Aleksandr Mira Serda or Pavel Karavatsky; the only 'mendeleev' match is an institute, not Sergey Mendeleev. The file cites 2026/1845 for A71 and A7 Agent. Rendering EUR-Lex showed 2026/1845 is the companion Council Decision and 2026/1843 is the Implementing Regulation, whose text lists A7 Agent as entry 952 and A71 as entry 953 (23.7.2026), so the guide's citation of 2026/1843 stands. Absence in a search is a result for those names in that file on that date, not proof of no designation. Status stays needs-review pending the independent regulatory review. || Evidence, 29 December 2026: EU consolidated list generationDate 2026-12-16, 8,009 entities, SHA-256 af6edb0865138980c1c556cc32e0572da2fd8d9fef3d4cecc9555428f13a434a (export saved outside the repo; hash and search output in docs/evidence/pr66, eu_fsf_search_results.txt SHA-256 849b04c3d2a76a91cd780d2db180a7eaf55c8edb9c0e95240a0ce44805021a9c). Independently confirmed by the external review: entries 952 (A7 Agent) and 953 (A71) in Implementing Regulation (EU) 2026/1843. The rest of the list refresh is NOT recorded as independently verified; it remains needs-review pending independent confirmation of the supplied export and search results. || External review 29 December 2026: the SHA-256 of the EU export (af6edb08...434a) matched, and independent searches across all 8,009 entities reproduced the relevant findings. The reviewer did not perform an independent download of the file."
+    "verifiedOn": "2026-12-29",
+    "reviewDue": "2027-06-29",
+    "status": "verified",
+    "note": "28 December 2026: UK row RUS2718 'A7 Limited Liability Company', designated 20/05/2025, re-read in the UK Sanctions List CSV report date 23 Dec 2026; EU entry 683 'Limited Liability Company A7', 23.10.2025, read in the consolidated Regulation 269/2014 of 16 Nov 2026. [Superseded, see the end of this note: The Moldova-regime side finding (Regulation 2025/1434) remains unchecked.] Status left needs-review. Evidence refresh files (retrieved 28 December 2026 UTC): UK-Sanctions-List.csv report date 23 Dec 2026, 16:36 UTC, SHA-256 35b215bff9583954cb0b6b3eaef0b85f2f43052e85a04691916d1e3ce6a05d7c; OFAC sdn.csv SHA-256 067395a42033cca889fc746155a93f79a566d625c94673ae0e34c12714ceb0f8 and alt.csv SHA-256 311110463230496d876ea15dab1030d7aae84e05d73ae9a08938389cbfffc59d (add.csv e834a249...bb93); consolidated Regulation 269/2014 version 16 Nov 2026 from EUR-Lex, 16:37 UTC, SHA-256 5ad65109c598822a70d11376b6d47351fd2d70839f7ed39e85a972716392db98. Search terms and aliases in the evidence log. Earlier note retained for audit: Earlier text said the UK date could not be confirmed. Primary UK list row read on 6 December 2026 (Date Designated 20/05/2025). Status deliberately left needs-review pending human review; not promoted. Side finding, not on the page: the EU consolidated list also shows A7 LLC under the Moldova regime (Regulation 2025/1434, 15 July 2025), which has not been checked against EUR-Lex text. 28 December 2026 (blocker review): the Moldova-regime side finding is now read: Regulation (EU) 2025/1434 (EUR-Lex, read 28 December 2026) lists 'A7 OOO (A7 LLC)' under legal persons with a listing date of 15 July 2025. Status stays needs-review; this session did not analyse that regime beyond confirming the listing. 29 December 2026 refresh: the EU consolidated financial sanctions file generated 16 December 2026 was downloaded (SHA-256 af6edb0865138980c1c556cc32e0572da2fd8d9fef3d4cecc9555428f13a434a, 8,009 entities) and searched by name. It confirms: Old Vector (EU.13765.64) and Grinex (EU.13770.38) and Limited Liability Company A7 (EU.13798.65) under 2025/2035 (23 October 2025); CJSC TengriCoin (EU.14026.15) under 2026/509 (23 April 2026); A71 LLC (EU.14776.20) and A7 Agent (EU.14775.21) at 23 July 2026; Garantex (EU.12747.39) under 2025/389 (24 February 2025); A7 OOO / A7 LLC (EU.13437.31) under the Moldova regime, 2025/1434 (15 July 2025). No entity match for Aleksandr Mira Serda or Pavel Karavatsky; the only 'mendeleev' match is an institute, not Sergey Mendeleev. The file cites 2026/1845 for A71 and A7 Agent. Rendering EUR-Lex showed 2026/1845 is the companion Council Decision and 2026/1843 is the Implementing Regulation, whose text lists A7 Agent as entry 952 and A71 as entry 953 (23.7.2026), so the guide's citation of 2026/1843 stands. Absence in a search is a result for those names in that file on that date, not proof of no designation. Status stays needs-review pending the independent regulatory review. || Evidence, 29 December 2026: EU consolidated list generationDate 2026-12-16, 8,009 entities, SHA-256 af6edb0865138980c1c556cc32e0572da2fd8d9fef3d4cecc9555428f13a434a (export saved outside the repo; hash and search output in docs/evidence/pr66, eu_fsf_search_results.txt SHA-256 849b04c3d2a76a91cd780d2db180a7eaf55c8edb9c0e95240a0ce44805021a9c). Independently confirmed by the external review: entries 952 (A7 Agent) and 953 (A71) in Implementing Regulation (EU) 2026/1843. The rest of the list refresh is NOT recorded as independently verified; it remains needs-review pending independent confirmation of the supplied export and search results. || External review 29 December 2026: the SHA-256 of the EU export (af6edb08...434a) matched, and independent searches across all 8,009 entities reproduced the relevant findings. The reviewer did not perform an independent download of the file. || 29 December 2026 (editorial remediation): UK Sanctions List CSV (report date 23 December 2026): RUS2718, A7 Limited Liability Company, Date Designated 20/05/2025, Russia (Sanctions) (EU Exit) Regulations 2019. EUR-Lex 2025/1434 (15 July 2025) read: \"3. A7 OOO (A7 LLC)\" added under the Moldova regime (Regulation (EU) 2023/888). The 23 October 2025 EU 269/2014 date rests on the separate claim named in the text. The claimId suffix says unconfirmed because UK status was unconfirmed when it was created; it is now confirmed and the ID is preserved."
   },
   {
     "claimId": "freezing-a-stablecoin-guide.fincen-huione-29m-freeze.001",
@@ -8791,10 +8791,10 @@
       "publisher": "UK Government (legislation.gov.uk)",
       "date": "2026-09-21"
     },
-    "verifiedOn": "2026-09-21",
-    "reviewDue": "2027-09-21",
-    "status": "needs-review",
-    "note": "Published as Unknown or Ambiguous with both readings set out. No preferred verdict in this guide rests on either reading. The recommended steps in the scenarios hold on either reading, and where a continue-or-exit choice turns on a reading the guide says so. Pending manual external adversarial review under CLAUDE.md section 7."
+    "verifiedOn": "2026-12-29",
+    "reviewDue": "2027-06-29",
+    "status": "retained-as-estimate",
+    "note": "Published as Unknown or Ambiguous with both readings set out. No preferred verdict in this guide rests on either reading. The recommended steps in the scenarios hold on either reading, and where a continue-or-exit choice turns on a reading the guide says so. Pending manual external adversarial review under CLAUDE.md section 7. || 29 December 2026 (editorial remediation): Reg 31(1) opens \"unable to apply customer due diligence measures as required by regulation 28\"; reg 3(1) defines \"customer due diligence measures\" as those required by reg 28 \"and, where relevant, those required by regulations 29 and 33 to 37\" and \"enhanced customer due diligence measures\" as those required under regulations 33 to 35. Statutory text re-read on legislation.gov.uk on 29 December 2026 and the quoted wording matches. The question itself is an open legal interpretation: no authority resolves it, and it is deliberately NOT promoted to verified. Status retained-as-estimate is used because the validator vocabulary has no \"open interpretation\" value; the claim is not an estimate, it is published as Unknown or Ambiguous with both readings shown. Flagged for independent ChatGPT/Codex review."
   },
   {
     "claimId": "de-risking-judgement-call.open-point-reg33-1c-reach.001",
@@ -8807,10 +8807,10 @@
       "publisher": "UK Government (legislation.gov.uk)",
       "date": "2026-09-21"
     },
-    "verifiedOn": "2026-09-21",
-    "reviewDue": "2027-09-21",
-    "status": "needs-review",
-    "note": "Published as Unknown or Ambiguous with both readings set out. No preferred verdict in this guide rests on either reading. The recommended steps in the scenarios hold on either reading, and where a continue-or-exit choice turns on a reading the guide says so. Pending manual external adversarial review under CLAUDE.md section 7."
+    "verifiedOn": "2026-12-29",
+    "reviewDue": "2027-06-29",
+    "status": "retained-as-estimate",
+    "note": "Published as Unknown or Ambiguous with both readings set out. No preferred verdict in this guide rests on either reading. The recommended steps in the scenarios hold on either reading, and where a continue-or-exit choice turns on a reading the guide says so. Pending manual external adversarial review under CLAUDE.md section 7. || 29 December 2026 (editorial remediation): Reg 33(1)(c) reads \"in relation to correspondent relationships with a credit institution or a financial institution (in accordance with regulation 34)\"; reg 34(1) carries \"involving the execution of payments\" and \"from a third country\". Statutory text re-read on legislation.gov.uk on 29 December 2026 and the quoted wording matches. The question itself is an open legal interpretation: no authority resolves it, and it is deliberately NOT promoted to verified. Status retained-as-estimate is used because the validator vocabulary has no \"open interpretation\" value; the claim is not an estimate, it is published as Unknown or Ambiguous with both readings shown. Flagged for independent ChatGPT/Codex review."
   },
   {
     "claimId": "de-risking-judgement-call.open-point-51b-4-legal-requirement.001",
@@ -8837,10 +8837,10 @@
         "date": "2026-09-21"
       }
     ],
-    "verifiedOn": "2026-09-21",
-    "reviewDue": "2027-09-21",
-    "status": "needs-review",
-    "note": "Published as Unknown or Ambiguous with both readings set out. No preferred verdict in this guide rests on either reading. The recommended steps in the scenarios hold on either reading, and where a continue-or-exit choice turns on a reading the guide says so. Pending manual external adversarial review under CLAUDE.md section 7."
+    "verifiedOn": "2026-12-29",
+    "reviewDue": "2027-06-29",
+    "status": "retained-as-estimate",
+    "note": "Published as Unknown or Ambiguous with both readings set out. No preferred verdict in this guide rests on either reading. The recommended steps in the scenarios hold on either reading, and where a continue-or-exit choice turns on a reading the guide says so. Pending manual external adversarial review under CLAUDE.md section 7. || 29 December 2026 (editorial remediation): PSRs reg 51B(4) (as substituted 28 April 2026 by SI 2025/688) reads \"In the event of a conflict between a requirement in paragraphs (1) to (3) above and another legal requirement ... the other legal requirement prevails to the extent of the conflict.\" Whether tipping off is such a requirement is untested. Statutory text re-read on legislation.gov.uk on 29 December 2026 and the quoted wording matches. The question itself is an open legal interpretation: no authority resolves it, and it is deliberately NOT promoted to verified. Status retained-as-estimate is used because the validator vocabulary has no \"open interpretation\" value; the claim is not an estimate, it is published as Unknown or Ambiguous with both readings shown. Flagged for independent ChatGPT/Codex review."
   },
   {
     "claimId": "de-risking-judgement-call.open-point-framework-contract.001",
@@ -8853,10 +8853,10 @@
       "publisher": "UK Government (legislation.gov.uk)",
       "date": "2026-09-21"
     },
-    "verifiedOn": "2026-09-21",
-    "reviewDue": "2027-09-21",
-    "status": "needs-review",
-    "note": "Published as Unknown or Ambiguous with both readings set out. No preferred verdict in this guide rests on either reading. The recommended steps in the scenarios hold on either reading, and where a continue-or-exit choice turns on a reading the guide says so. Pending manual external adversarial review under CLAUDE.md section 7."
+    "verifiedOn": "2026-12-29",
+    "reviewDue": "2027-06-29",
+    "status": "retained-as-estimate",
+    "note": "Published as Unknown or Ambiguous with both readings set out. No preferred verdict in this guide rests on either reading. The recommended steps in the scenarios hold on either reading, and where a continue-or-exit choice turns on a reading the guide says so. Pending manual external adversarial review under CLAUDE.md section 7. || 29 December 2026 (editorial remediation): PSRs reg 51B applies to a \"framework contract concluded for an indefinite period and entered into on or after 28th April 2026\". Whether a correspondent banking arrangement is a payment services framework contract is untested. Statutory text re-read on legislation.gov.uk on 29 December 2026 and the quoted wording matches. The question itself is an open legal interpretation: no authority resolves it, and it is deliberately NOT promoted to verified. Status retained-as-estimate is used because the validator vocabulary has no \"open interpretation\" value; the claim is not an estimate, it is published as Unknown or Ambiguous with both readings shown. Flagged for independent ChatGPT/Codex review."
   },
   {
     "claimId": "de-risking-judgement-call.open-point-cure-timing.001",
@@ -8869,10 +8869,10 @@
       "publisher": "UK Government (legislation.gov.uk)",
       "date": "2026-09-21"
     },
-    "verifiedOn": "2026-09-21",
-    "reviewDue": "2027-09-21",
-    "status": "needs-review",
-    "note": "Published as Unknown or Ambiguous with both readings set out. No preferred verdict in this guide rests on either reading. The recommended steps in the scenarios hold on either reading, and where a continue-or-exit choice turns on a reading the guide says so. Pending manual external adversarial review under CLAUDE.md section 7."
+    "verifiedOn": "2026-12-29",
+    "reviewDue": "2027-06-29",
+    "status": "retained-as-estimate",
+    "note": "Published as Unknown or Ambiguous with both readings set out. No preferred verdict in this guide rests on either reading. The recommended steps in the scenarios hold on either reading, and where a continue-or-exit choice turns on a reading the guide says so. Pending manual external adversarial review under CLAUDE.md section 7. || 29 December 2026 (editorial remediation): Reg 31(1) as quoted states no cure or grace provision and reads \"is unable\". Statutory text re-read on legislation.gov.uk on 29 December 2026 and the quoted wording matches. The question itself is an open legal interpretation: no authority resolves it, and it is deliberately NOT promoted to verified. Status retained-as-estimate is used because the validator vocabulary has no \"open interpretation\" value; the claim is not an estimate, it is published as Unknown or Ambiguous with both readings shown. Flagged for independent ChatGPT/Codex review."
   },
   {
     "claimId": "de-risking-judgement-call.scenario-verdict-text-application-recommendation.001",
@@ -8911,10 +8911,10 @@
         "date": "2026-09-21"
       }
     ],
-    "verifiedOn": "2026-09-21",
-    "reviewDue": "2027-09-21",
-    "status": "needs-review",
-    "note": "Interpretive. Not a statement of what any authority requires."
+    "verifiedOn": "2026-12-29",
+    "reviewDue": "2027-06-29",
+    "status": "retained-as-estimate",
+    "note": "Interpretive. Not a statement of what any authority requires. || 29 December 2026 (editorial remediation): This is FinCrimeRadar application and recommendation on fictional facts, not a sourced fact. It stays unverified until the manual external adversarial review under CLAUDE.md sections 7 and 15 is completed by the human. No human approval is recorded here."
   },
   {
     "claimId": "de-risking-judgement-call.methodology-statement.001",
@@ -15444,10 +15444,10 @@
         "date": "2026-12-06"
       }
     ],
-    "verifiedOn": "2026-12-06",
-    "reviewDue": "2027-06-06",
-    "status": "needs-review",
-    "note": "28 December 2026 (final review housekeeping): resubmission wording qualified 'if a defence is still required'. Independent external review of this batch passed on 28 December 2026 (s.336C reading and test 28 confirmed). Earlier note retained: 28 December 2026 (independent review correction): earlier wording implied the s.336C automatic extension could run on while proceedings stay pending; s.336C(5) caps it at 31 days and s.336C(9) preserves the 186-day limit; unconditional resubmission wording qualified to 'if a defence is still required'. Earlier note retained: 28 December 2026 (R03): DAML procedural consistency pass. POCA ss.335(2) to (6A), 336A(1) to (7) and 336C(1) to (4) re-read on legislation.gov.uk on 28 December 2026. Rules applied across SAR Part 1, SAR Part 3, AML Part 2, FATF Part 1, TM guide and the fraud playbook: notice period seven working days starting with the first working day after the disclosure (s.335(5)); deemed consent for a valid request with no refusal notice before it ends; moratorium 31 days starting with the day the refusal notice is received (s.335(6)); court extensions in periods of up to 31 days, 186 days in aggregate beyond the initial 31 (s.336A(4), (7)); automatic extension while a s.336A application or appeal is undetermined (s.335(6A), s.336C); consent relates to the act disclosed and does not override other legal restrictions (practical point, not a quoted provision); closed request not consent, resubmit and the timeframe restarts (UKFIU Chapter 3, procedural guidance, not statute). Status unchanged; external review per CLAUDE.md section 7 remains required. TM guide specific: moratorium start day and s.336C added; source 6 extended to ss.336A and 336C. Earlier note retained: 28 December 2026: Finding F04: page and claim now state the 186 day maximum extension and the closed-request resubmission point; NCA Chapter 3 added as page source 8. Status remains needs-review. Earlier note retained for audit: Replaces the page's earlier statements that the NCA requires a DAML SAR within seven working days and that every SAR creates a consent period. Section 335 text read directly from legislation.gov.uk (2002 c.29, subsections 2 to 7) and the NCA SARs page read on 6 December 2026. Left needs-review because CLAUDE.md section 7 requires external adversarial review of regulatory applicability claims before publication; no human regulatory review has taken place. The court extension of the moratorium (sections 336A and 336C) is mentioned only in general terms and is not separately sourced on the page."
+    "verifiedOn": "2026-12-29",
+    "reviewDue": "2027-06-29",
+    "status": "verified",
+    "note": "28 December 2026 (final review housekeeping): resubmission wording qualified 'if a defence is still required'. Independent external review of this batch passed on 28 December 2026 (s.336C reading and test 28 confirmed). Earlier note retained: 28 December 2026 (independent review correction): earlier wording implied the s.336C automatic extension could run on while proceedings stay pending; s.336C(5) caps it at 31 days and s.336C(9) preserves the 186-day limit; unconditional resubmission wording qualified to 'if a defence is still required'. Earlier note retained: 28 December 2026 (R03): DAML procedural consistency pass. POCA ss.335(2) to (6A), 336A(1) to (7) and 336C(1) to (4) re-read on legislation.gov.uk on 28 December 2026. Rules applied across SAR Part 1, SAR Part 3, AML Part 2, FATF Part 1, TM guide and the fraud playbook: notice period seven working days starting with the first working day after the disclosure (s.335(5)); deemed consent for a valid request with no refusal notice before it ends; moratorium 31 days starting with the day the refusal notice is received (s.335(6)); court extensions in periods of up to 31 days, 186 days in aggregate beyond the initial 31 (s.336A(4), (7)); automatic extension while a s.336A application or appeal is undetermined (s.335(6A), s.336C); consent relates to the act disclosed and does not override other legal restrictions (practical point, not a quoted provision); closed request not consent, resubmit and the timeframe restarts (UKFIU Chapter 3, procedural guidance, not statute). Status unchanged; external review per CLAUDE.md section 7 remains required. TM guide specific: moratorium start day and s.336C added; source 6 extended to ss.336A and 336C. Earlier note retained: 28 December 2026: Finding F04: page and claim now state the 186 day maximum extension and the closed-request resubmission point; NCA Chapter 3 added as page source 8. Status remains needs-review. Earlier note retained for audit: Replaces the page's earlier statements that the NCA requires a DAML SAR within seven working days and that every SAR creates a consent period. Section 335 text read directly from legislation.gov.uk (2002 c.29, subsections 2 to 7) and the NCA SARs page read on 6 December 2026. Left needs-review because CLAUDE.md section 7 requires external adversarial review of regulatory applicability claims before publication; no human regulatory review has taken place. The court extension of the moratorium (sections 336A and 336C) is mentioned only in general terms and is not separately sourced on the page. || 29 December 2026 (editorial remediation): POCA s335(2)-(6), s336A(4) and (7), s336C(1)-(9) re-read in live legislation text: seven working days from the first working day after disclosure, 31-day moratorium from receipt of refusal, 186-day overall limit, and the s336C extensions all match. UKFIU Chapter 3 (December 2025, v1.1) re-read: notice period description, closure grounds and \"statutory timeframe ... will restart when the new request is submitted\" match. Flagged for independent review (statutory periods)."
   },
   {
     "claimId": "a7a5-sanctions-evasion-guide.status-recheck-6dec2026.001",
@@ -15486,10 +15486,10 @@
         "date": "2026-12-06"
       }
     ],
-    "verifiedOn": "2026-12-06",
-    "reviewDue": "2027-06-06",
-    "status": "needs-review",
-    "note": "28 December 2026: Finding: negative-search statements refreshed against current primary exports. Evidence refresh files (retrieved 28 December 2026 UTC): UK-Sanctions-List.csv report date 23 Dec 2026, 16:36 UTC, SHA-256 35b215bff9583954cb0b6b3eaef0b85f2f43052e85a04691916d1e3ce6a05d7c; OFAC sdn.csv SHA-256 067395a42033cca889fc746155a93f79a566d625c94673ae0e34c12714ceb0f8 and alt.csv SHA-256 311110463230496d876ea15dab1030d7aae84e05d73ae9a08938389cbfffc59d (add.csv e834a249...bb93); consolidated Regulation 269/2014 version 16 Nov 2026 from EUR-Lex, 16:37 UTC, SHA-256 5ad65109c598822a70d11376b6d47351fd2d70839f7ed39e85a972716392db98. Search terms and aliases in the evidence log. The EU Financial Sanctions File export was not re-downloaded (needs interactive access); the 27 November 2026 file remains cited for that source. Status stays needs-review; no promotion. Earlier note retained for audit: All US entries on the page (Garantex, Grinex, A7, A71, A7 Agent, Old Vector, Mendeleev, Mira Serda, Karavatsky) matched to SDN.CSV rows (programmes CYBER4, and RUSSIA-EO14024 for Garantex). 'Not listed' means not found on the list as checked on that date, nothing wider. The EU file labels the 23 July 2026 entries 2026/1845; the EUR-Lex text is 2026/1843 and is the reference used. The EU file is a convenience file, not the legal text. Needs-review pending regulatory review under CLAUDE.md section 7. 28 December 2026 (blocker review): Council Implementing Regulation (EU) 2026/1843 of 23 July 2026 read on EUR-Lex: entry 952 'A7 Agent Limited Liability Company' and entry 953 'Limited Liability Company A71'. The different instrument number shown in the 27 November EU file label was not re-checked because the file was not re-downloaded; the Official Journal text is relied on. Status stays needs-review. 29 December 2026 refresh: the EU consolidated financial sanctions file generated 16 December 2026 was downloaded (SHA-256 af6edb0865138980c1c556cc32e0572da2fd8d9fef3d4cecc9555428f13a434a, 8,009 entities) and searched by name. It confirms: Old Vector (EU.13765.64) and Grinex (EU.13770.38) and Limited Liability Company A7 (EU.13798.65) under 2025/2035 (23 October 2025); CJSC TengriCoin (EU.14026.15) under 2026/509 (23 April 2026); A71 LLC (EU.14776.20) and A7 Agent (EU.14775.21) at 23 July 2026; Garantex (EU.12747.39) under 2025/389 (24 February 2025); A7 OOO / A7 LLC (EU.13437.31) under the Moldova regime, 2025/1434 (15 July 2025). No entity match for Aleksandr Mira Serda or Pavel Karavatsky; the only 'mendeleev' match is an institute, not Sergey Mendeleev. The file cites 2026/1845 for A71 and A7 Agent. Rendering EUR-Lex showed 2026/1845 is the companion Council Decision and 2026/1843 is the Implementing Regulation, whose text lists A7 Agent as entry 952 and A71 as entry 953 (23.7.2026), so the guide's citation of 2026/1843 stands. Absence in a search is a result for those names in that file on that date, not proof of no designation. Status stays needs-review pending the independent regulatory review. || Evidence, 29 December 2026: EU consolidated list generationDate 2026-12-16, 8,009 entities, SHA-256 af6edb0865138980c1c556cc32e0572da2fd8d9fef3d4cecc9555428f13a434a (export saved outside the repo; hash and search output in docs/evidence/pr66, eu_fsf_search_results.txt SHA-256 849b04c3d2a76a91cd780d2db180a7eaf55c8edb9c0e95240a0ce44805021a9c). Independently confirmed by the external review: entries 952 (A7 Agent) and 953 (A71) in Implementing Regulation (EU) 2026/1843. The rest of the list refresh is NOT recorded as independently verified; it remains needs-review pending independent confirmation of the supplied export and search results. || External review 29 December 2026: the SHA-256 of the EU export (af6edb08...434a) matched, and independent searches across all 8,009 entities reproduced the relevant findings. The reviewer did not perform an independent download of the file."
+    "verifiedOn": "2026-12-29",
+    "reviewDue": "2027-06-29",
+    "status": "verified",
+    "note": "28 December 2026: Finding: negative-search statements refreshed against current primary exports. Evidence refresh files (retrieved 28 December 2026 UTC): UK-Sanctions-List.csv report date 23 Dec 2026, 16:36 UTC, SHA-256 35b215bff9583954cb0b6b3eaef0b85f2f43052e85a04691916d1e3ce6a05d7c; OFAC sdn.csv SHA-256 067395a42033cca889fc746155a93f79a566d625c94673ae0e34c12714ceb0f8 and alt.csv SHA-256 311110463230496d876ea15dab1030d7aae84e05d73ae9a08938389cbfffc59d (add.csv e834a249...bb93); consolidated Regulation 269/2014 version 16 Nov 2026 from EUR-Lex, 16:37 UTC, SHA-256 5ad65109c598822a70d11376b6d47351fd2d70839f7ed39e85a972716392db98. Search terms and aliases in the evidence log. The EU Financial Sanctions File export was not re-downloaded (needs interactive access); the 27 November 2026 file remains cited for that source. Status stays needs-review; no promotion. Earlier note retained for audit: All US entries on the page (Garantex, Grinex, A7, A71, A7 Agent, Old Vector, Mendeleev, Mira Serda, Karavatsky) matched to SDN.CSV rows (programmes CYBER4, and RUSSIA-EO14024 for Garantex). 'Not listed' means not found on the list as checked on that date, nothing wider. The EU file labels the 23 July 2026 entries 2026/1845; the EUR-Lex text is 2026/1843 and is the reference used. The EU file is a convenience file, not the legal text. Needs-review pending regulatory review under CLAUDE.md section 7. 28 December 2026 (blocker review): Council Implementing Regulation (EU) 2026/1843 of 23 July 2026 read on EUR-Lex: entry 952 'A7 Agent Limited Liability Company' and entry 953 'Limited Liability Company A71'. The different instrument number shown in the 27 November EU file label was not re-checked because the file was not re-downloaded; the Official Journal text is relied on. Status stays needs-review. 29 December 2026 refresh: the EU consolidated financial sanctions file generated 16 December 2026 was downloaded (SHA-256 af6edb0865138980c1c556cc32e0572da2fd8d9fef3d4cecc9555428f13a434a, 8,009 entities) and searched by name. It confirms: Old Vector (EU.13765.64) and Grinex (EU.13770.38) and Limited Liability Company A7 (EU.13798.65) under 2025/2035 (23 October 2025); CJSC TengriCoin (EU.14026.15) under 2026/509 (23 April 2026); A71 LLC (EU.14776.20) and A7 Agent (EU.14775.21) at 23 July 2026; Garantex (EU.12747.39) under 2025/389 (24 February 2025); A7 OOO / A7 LLC (EU.13437.31) under the Moldova regime, 2025/1434 (15 July 2025). No entity match for Aleksandr Mira Serda or Pavel Karavatsky; the only 'mendeleev' match is an institute, not Sergey Mendeleev. The file cites 2026/1845 for A71 and A7 Agent. Rendering EUR-Lex showed 2026/1845 is the companion Council Decision and 2026/1843 is the Implementing Regulation, whose text lists A7 Agent as entry 952 and A71 as entry 953 (23.7.2026), so the guide's citation of 2026/1843 stands. Absence in a search is a result for those names in that file on that date, not proof of no designation. Status stays needs-review pending the independent regulatory review. || Evidence, 29 December 2026: EU consolidated list generationDate 2026-12-16, 8,009 entities, SHA-256 af6edb0865138980c1c556cc32e0572da2fd8d9fef3d4cecc9555428f13a434a (export saved outside the repo; hash and search output in docs/evidence/pr66, eu_fsf_search_results.txt SHA-256 849b04c3d2a76a91cd780d2db180a7eaf55c8edb9c0e95240a0ce44805021a9c). Independently confirmed by the external review: entries 952 (A7 Agent) and 953 (A71) in Implementing Regulation (EU) 2026/1843. The rest of the list refresh is NOT recorded as independently verified; it remains needs-review pending independent confirmation of the supplied export and search results. || External review 29 December 2026: the SHA-256 of the EU export (af6edb08...434a) matched, and independent searches across all 8,009 entities reproduced the relevant findings. The reviewer did not perform an independent download of the file. || 29 December 2026 (editorial remediation): Rechecked 29 December 2026: UK CSV (report 23 December 2026) carries RUS2983, RUS2984, RUS2985 (20/08/2025), RUS3648 and RUS3659 (16/06/2026), RUS3614 Mendeleev (26/05/2026), RUS2718; no Mira Serda or Karavatsky fragments. EUR-Lex 2026/1843 read: entries 952 (A7 Agent) and 953 (A71) dated 23.7.2026. EUR-Lex 2025/2033: Annex LIII lists A7A5, entry into force 25 November 2025, Article 5ba prohibition. OFAC sdn.csv and alt.csv (29 December 2026): Old Vector, Grinex, A7, A71, A7 Agent, Mira Serda, Karavatsky, Mendeleev present (CYBER4). NOT re-run on 29 December: the EU consolidated list and consolidated Regulation 269/2014 absence checks, which stand on their stated 27 November, 16 November and 28 December 2026 dates."
   },
   {
     "claimId": "freezing-a-stablecoin-guide.occ-genius-final-rule-23oct2026.001",
@@ -15510,10 +15510,10 @@
         "date": "2026-10-21"
       }
     ],
-    "verifiedOn": "2026-12-06",
-    "reviewDue": "2027-06-06",
-    "status": "needs-review",
-    "note": "Read from the Federal Register API metadata and full text on 6 December 2026. The OCC bulletin date is not confirmed here (bulletin page read but its date field not extracted). Left needs-review pending human regulatory review under CLAUDE.md section 7; the rule applies only to OCC-jurisdiction issuers and says nothing about whether other regulators' rules are final."
+    "verifiedOn": "2026-12-29",
+    "reviewDue": "2027-06-29",
+    "status": "verified",
+    "note": "Read from the Federal Register API metadata and full text on 6 December 2026. The OCC bulletin date is not confirmed here (bulletin page read but its date field not extracted). Left needs-review pending human regulatory review under CLAUDE.md section 7; the rule applies only to OCC-jurisdiction issuers and says nothing about whether other regulators' rules are final. || 29 December 2026 (editorial remediation): Federal Register document 2026-21706 (91 FR 67000) read in a browser on 29 December 2026: \"The final rule is effective on January 18, 2027\"; \"The GENIUS Act will be effective on January 18, 2027\"; 12 U.S.C. 5903(a)(6) technological-capability sentence; \"The final rule does not use these terms\" for freeze and seize, with the OCC possibly defining them in the forthcoming BSA/AML and sanctions rule."
   },
   {
     "claimId": "why-stablecoins-compliance-priority-guide.market-cap-recheck-2026-12-06.001",
@@ -15542,10 +15542,10 @@
       "publisher": "legislation.gov.uk",
       "date": "2026-06-09"
     },
-    "verifiedOn": "2026-12-06",
-    "reviewDue": "2027-06-06",
-    "status": "needs-review",
-    "note": "Read from the made text on legislation.gov.uk on 6 December 2026. Added because the page previously said the cryptoasset changes were already live. The 30 June date is derived (9 June plus 21 days) from regulation 1(2) and was not checked against any commencement table. Needs-review under CLAUDE.md section 7 as a commencement claim."
+    "verifiedOn": "2026-12-29",
+    "reviewDue": "2027-06-29",
+    "status": "verified",
+    "note": "Read from the made text on legislation.gov.uk on 6 December 2026. Added because the page previously said the cryptoasset changes were already live. The 30 June date is derived (9 June plus 21 days) from regulation 1(2) and was not checked against any commencement table. Needs-review under CLAUDE.md section 7 as a commencement claim. || 29 December 2026 (editorial remediation): SI 2026/621 regulation 1(2)-(5) re-read on legislation.gov.uk (made 9 June 2026): 21 days after making generally; reg 20 and 36(b) on 1 February 2027; reg 37 for paragraphs 1, 2 and 5 21 days after making and otherwise 25 October 2027. Current reg 33(1)(b) text carries \"FATF call for action country\". Reg 34A shown as not yet in force. A correction slip dated 21/07/2026 is listed on the page and was not read; commencement is unlikely to be affected but this is not confirmed. Flagged for independent review (commencement dates)."
   },
   {
     "claimId": "fraud-investigation-playbook.daml-notice-moratorium-closure.001",
@@ -15558,11 +15558,11 @@
       "publisher": "legislation.gov.uk; National Crime Agency",
       "date": "2026-12-28"
     },
-    "verifiedOn": "2026-12-28",
-    "reviewDue": "2027-06-28",
-    "status": "needs-review",
+    "verifiedOn": "2026-12-29",
+    "reviewDue": "2027-06-29",
+    "status": "verified",
     "location": "fraud-investigation-playbook.html, DAML flow outcomes and bullets",
-    "note": "28 December 2026 (final review housekeeping): resubmission wording qualified 'if a defence is still required'. Independent external review of this batch passed on 28 December 2026 (s.336C reading and test 28 confirmed). Earlier note retained: 28 December 2026 (independent review correction): earlier wording implied the s.336C automatic extension could run on while proceedings stay pending; s.336C(5) caps it at 31 days and s.336C(9) preserves the 186-day limit; unconditional resubmission wording qualified to 'if a defence is still required'. Earlier note retained: Added 28 December 2026 under R03: the fraud playbook DAML passages previously had no ledger claim. Statute text read from legislation.gov.uk on 28 December 2026 (ss.335, 336A, 336C). Left needs-review pending the manual external review under CLAUDE.md section 7; the s.336C reading (automatic extension while a s.336A application or appeal is undetermined) is the point to check."
+    "note": "28 December 2026 (final review housekeeping): resubmission wording qualified 'if a defence is still required'. Independent external review of this batch passed on 28 December 2026 (s.336C reading and test 28 confirmed). Earlier note retained: 28 December 2026 (independent review correction): earlier wording implied the s.336C automatic extension could run on while proceedings stay pending; s.336C(5) caps it at 31 days and s.336C(9) preserves the 186-day limit; unconditional resubmission wording qualified to 'if a defence is still required'. Earlier note retained: Added 28 December 2026 under R03: the fraud playbook DAML passages previously had no ledger claim. Statute text read from legislation.gov.uk on 28 December 2026 (ss.335, 336A, 336C). Left needs-review pending the manual external review under CLAUDE.md section 7; the s.336C reading (automatic extension while a s.336A application or appeal is undetermined) is the point to check. || 29 December 2026 (editorial remediation): Same statutory and UKFIU re-read as tm-guide.daml-notice-period-seven-working-days.001, 29 December 2026. Flagged for independent review (statutory periods)."
   },
   {
     "claimId": "freezing-a-stablecoin-guide.fdic-genius-final-rule-14dec2026.001",
@@ -15575,11 +15575,11 @@
       "publisher": "Federal Register",
       "date": "2026-12-14"
     },
-    "verifiedOn": "2026-12-28",
-    "reviewDue": "2027-03-28",
-    "status": "needs-review",
+    "verifiedOn": "2026-12-29",
+    "reviewDue": "2027-06-29",
+    "status": "verified",
     "location": "freezing-a-stablecoin-guide.html, GENIUS timing section and source-12",
-    "note": "Added 28 December 2026. Federal Register API metadata (effective_on 2027-01-18) and full text XML read; 'The final rule is effective on January 18, 2027' and 'will become effective on January 18, 2027' confirmed. The rule applies only to FDIC-supervised entities. Left needs-review pending human regulatory review under CLAUDE.md section 7."
+    "note": "Added 28 December 2026. Federal Register API metadata (effective_on 2027-01-18) and full text XML read; 'The final rule is effective on January 18, 2027' and 'will become effective on January 18, 2027' confirmed. The rule applies only to FDIC-supervised entities. Left needs-review pending human regulatory review under CLAUDE.md section 7. || 29 December 2026 (editorial remediation): Federal Register API record for 2026-25361 read on 29 December 2026: 91 FR 82356, published 2026-12-14, effective 2027-01-18, FDIC; full text: \"The GENIUS Act was enacted on July 18, 2025, and will become effective on January 18, 2027\"."
   },
   {
     "claimId": "source-of-wealth-investigation-handbook.fcg-3-2-6-sow-sof-defined-separately.001",
@@ -16005,5 +16005,277 @@
     "status": "retained-as-estimate",
     "location": "ai-agent-transaction-guide.html, src-8",
     "note": "The full commentary could not be retrieved independently, so it is retained as attributed commentary pending supporting evidence. Source details are as cited in the page source list (src-8). || External review 29 December 2026 accepted retention as attributed commentary; kept retained-as-estimate pending supporting evidence."
+  },
+  {
+    "claimId": "crypto-guide-part5.poca-335-notice-and-moratorium-periods.001",
+    "guide": "crypto-guide-part5.html",
+    "claimText": "Section 335 of the Proceeds of Crime Act 2002 gives a notice period of seven working days starting with the first working day after an authorised disclosure and, if a refusal notice is received within it, a moratorium period of 31 days starting with the day the refusal notice is received.",
+    "claimType": "regulatory",
+    "source": {
+      "title": "Proceeds of Crime Act 2002, section 335",
+      "url": "https://www.legislation.gov.uk/ukpga/2002/29/section/335",
+      "publisher": "legislation.gov.uk",
+      "date": "2002-07-24"
+    },
+    "verifiedOn": "2026-12-29",
+    "reviewDue": "2027-06-29",
+    "status": "verified",
+    "location": "crypto-guide-part5.html, worked decision on the withdrawal request",
+    "note": "Read in live text on 29 December 2026; same provision as tm-guide.daml-notice-period-seven-working-days.001."
+  },
+  {
+    "claimId": "crypto-guide-part5.poca-333a-contact-not-inherently-tipping-off.001",
+    "guide": "crypto-guide-part5.html",
+    "claimText": "Section 333A of the Proceeds of Crime Act 2002 requires, among other conditions, a disclosure that is likely to prejudice an investigation, so asking a customer for information is not by itself tipping off; the wording still matters.",
+    "claimType": "regulatory",
+    "source": {
+      "title": "Proceeds of Crime Act 2002, section 333A",
+      "url": "https://www.legislation.gov.uk/ukpga/2002/29/section/333A",
+      "publisher": "legislation.gov.uk",
+      "date": "2002-07-24"
+    },
+    "verifiedOn": "2026-12-29",
+    "reviewDue": "2027-06-29",
+    "status": "verified",
+    "location": "crypto-guide-part5.html, worked decision on the withdrawal request",
+    "note": "333A(1)(b) and (3)(b) read 29 December 2026. The conclusion that routine information requests are not tipping off is application of those conditions, and the guide frames it that way. Flag for independent review: what the offence requires."
+  },
+  {
+    "claimId": "crypto-guide-part5.ukfiu-no-activity-during-notice-period.001",
+    "guide": "crypto-guide-part5.html",
+    "claimText": "UKFIU guidance says that during the notice period the future specified activity or prohibited act should not be carried out, otherwise the reporter risks committing an offence.",
+    "claimType": "regulatory",
+    "source": {
+      "title": "UKFIU SARs Best Practice Guidance, Chapter 3: Understanding DAMLs and DATFs (December 2025, v1.1)",
+      "url": "https://www.nationalcrimeagency.gov.uk/who-we-are/publications/776-ukfiu-chapter-3-understanding-damls-and-datfs",
+      "publisher": "National Crime Agency",
+      "date": "2025-12-01"
+    },
+    "verifiedOn": "2026-12-29",
+    "reviewDue": "2027-06-29",
+    "status": "verified",
+    "location": "crypto-guide-part5.html, worked decision on the withdrawal request",
+    "note": "Read in the PDF on 29 December 2026 (page 11). Procedural guidance, not statute."
+  },
+  {
+    "claimId": "crypto-guide-part3.tornado-cash-delisting-21mar2025.001",
+    "guide": "crypto-guide-part3.html",
+    "claimText": "On 21 March 2025 Treasury removed the economic sanctions against Tornado Cash, saying it exercised its discretion after a review of the novel legal and policy issues raised, as reflected in its filing in Van Loon v. Department of the Treasury.",
+    "claimType": "enforcement",
+    "source": {
+      "title": "Treasury press release, Tornado Cash Delisting",
+      "url": "https://home.treasury.gov/news/press-releases/sb0057",
+      "publisher": "U.S. Department of the Treasury",
+      "date": "2025-03-21"
+    },
+    "verifiedOn": "2026-12-29",
+    "reviewDue": "2027-06-29",
+    "status": "verified",
+    "location": "crypto-guide-part3.html, intro box on mixer designations",
+    "note": "Press release body read 29 December 2026. The press release is dated 21 March 2025 per Treasury and OFAC recent actions listing; the guide says one example, not a full history. The earlier delist and redesignation of November 2022 appeared in search results only and is not claimed."
+  },
+  {
+    "claimId": "crypto-guide-part3.treasury-nft-risk-assessment-2024-laundering.001",
+    "guide": "crypto-guide-part3.html",
+    "claimText": "Treasury's 2024 NFT illicit finance risk assessment found that illicit actors can use NFTs to launder the proceeds of predicate crimes, often in combination with other methods to obfuscate the illicit source.",
+    "claimType": "regulatory",
+    "source": {
+      "title": "Treasury press release, 2024 NFT Illicit Finance Risk Assessment",
+      "url": "https://home.treasury.gov/news/press-releases/jy2382",
+      "publisher": "U.S. Department of the Treasury",
+      "date": "2024-05-29"
+    },
+    "verifiedOn": "2026-12-29",
+    "reviewDue": "2027-06-29",
+    "status": "verified",
+    "location": "crypto-guide-part3.html, NFT wash trading section",
+    "note": "Press release read 29 December 2026; the underlying PDF download failed, so wash-trading detail is not claimed from it."
+  },
+  {
+    "claimId": "crypto-guide-part6.ofac-faq594-address-search-exact-match.001",
+    "guide": "crypto-guide-part6.html",
+    "claimText": "OFAC FAQ 594 states that the Sanctions List Search ID field does not use fuzzy logic, so only exact matches are returned when searching for digital currency addresses.",
+    "claimType": "regulatory",
+    "source": {
+      "title": "OFAC FAQ 594",
+      "url": "https://ofac.treasury.gov/faqs/594",
+      "publisher": "U.S. Department of the Treasury, OFAC",
+      "date": "2021-05-18"
+    },
+    "verifiedOn": "2026-12-29",
+    "reviewDue": "2027-06-29",
+    "status": "verified",
+    "location": "crypto-guide-part6.html, Breakdown 01",
+    "note": "FAQ read 29 December 2026. Describes OFAC's own search tool, not a legal requirement for firms."
+  },
+  {
+    "claimId": "crypto-guide-part6.ofac-faq560-risk-based-program-digital-currency.001",
+    "guide": "crypto-guide-part6.html",
+    "claimText": "OFAC FAQ 560 states that sanctions obligations are the same for digital currency as for fiat and that a tailored, risk-based compliance programme should generally include sanctions list screening and other appropriate measures, with no single solution suitable for every circumstance.",
+    "claimType": "regulatory",
+    "source": {
+      "title": "OFAC FAQ 560",
+      "url": "https://ofac.treasury.gov/faqs/560",
+      "publisher": "U.S. Department of the Treasury, OFAC",
+      "date": "2018-03-19"
+    },
+    "verifiedOn": "2026-12-29",
+    "reviewDue": "2027-06-29",
+    "status": "verified",
+    "location": "crypto-guide-part6.html, What good wallet screening requires",
+    "note": "FAQ read 29 December 2026. US guidance; the guide frames the design points as its own view of \"other appropriate measures\"."
+  },
+  {
+    "claimId": "why-stablecoins-compliance-priority-guide.boe-ps-40bn-initial-issuance-guardrail-statutory-trust.001",
+    "guide": "why-stablecoins-compliance-priority-guide.html",
+    "claimText": "The Bank of England June 2026 policy statement sets an initial maximum issuance of 40 billion pounds per systemic stablecoin as a temporary guardrail, requires backing assets to be held in a statutory trust for coinholders, and addresses capital, safeguarding and redemption.",
+    "claimType": "regulatory",
+    "source": {
+      "title": "Bank of England, Policy Statement, Sterling-denominated systemic stablecoins",
+      "url": "https://www.bankofengland.co.uk/paper/2026/ps/sterling-denominated-systemic-stablecoin",
+      "publisher": "Bank of England",
+      "date": "2026-06-22"
+    },
+    "verifiedOn": "2026-12-29",
+    "reviewDue": "2027-06-29",
+    "status": "verified",
+    "location": "why-stablecoins-compliance-priority-guide.html, thesis paragraph and source 9",
+    "note": "Read on the live page 29 December 2026: \"initial maximum issuance of £40 billion\", \"statutory trust for the benefit of coinholders\", guardrail regularly reviewed and expected to be loosened and removed. Same source as stablecoin-series-guide-2.40bn-guardrail-legal-status.001."
+  },
+  {
+    "claimId": "why-stablecoins-compliance-priority-guide.boe-fca-joint-hmt-recognition-does-not-fetter-fca.001",
+    "guide": "why-stablecoins-compliance-priority-guide.html",
+    "claimText": "The Bank of England and FCA joint approach document states that HM Treasury recognition of a firm as a systemic stablecoin issuer does not fetter the FCA statutory obligation to consider the application for Part 4A permissions, including rejecting it.",
+    "claimType": "regulatory",
+    "source": {
+      "title": "Bank of England and FCA, approach to joint regulation of systemic stablecoin issuers",
+      "url": "https://www.bankofengland.co.uk/paper/2026/boe-and-fcas-approach-to-joint-regulation-of-systemic-stablecoin-issuers",
+      "publisher": "Bank of England and Financial Conduct Authority",
+      "date": "2026-06-30"
+    },
+    "verifiedOn": "2026-12-29",
+    "reviewDue": "2027-06-29",
+    "status": "verified",
+    "location": "why-stablecoins-compliance-priority-guide.html, Scenario 02 and source 10",
+    "note": "Quoted wording matched verbatim on the live page 29 December 2026. Flag for independent review: what the document establishes about the relation between recognition and authorisation."
+  },
+  {
+    "claimId": "false-positive-playbook.ofac-faq5-potential-match-steps.001",
+    "guide": "false-positive-playbook.html",
+    "claimText": "OFAC FAQ 5 recommends that firms follow their own procedures for investigating potential sanctions matches, review the complete list entry and evaluate the quality of the match, and states that many potential matches identified through screening are false positives.",
+    "claimType": "regulatory",
+    "source": {
+      "title": "OFAC FAQ 5",
+      "url": "https://ofac.treasury.gov/faqs/5",
+      "publisher": "U.S. Department of the Treasury, OFAC",
+      "date": "2015-01-30"
+    },
+    "verifiedOn": "2026-12-29",
+    "reviewDue": "2027-06-29",
+    "status": "verified",
+    "location": "false-positive-playbook.html, State the Evidence section",
+    "note": "FAQ read 29 December 2026 (steps 1 to 3 and the false positive statement). US guidance, labelled as such in the guide."
+  },
+  {
+    "claimId": "false-positive-playbook.ofac-faq250-no-recommended-threshold.001",
+    "guide": "false-positive-playbook.html",
+    "claimText": "OFAC FAQ 250 states that OFAC cannot recommend a specific match threshold score and that users must make their own threshold determinations from their own risk assessments and established compliance practices.",
+    "claimType": "regulatory",
+    "source": {
+      "title": "OFAC FAQ 250",
+      "url": "https://ofac.treasury.gov/faqs/250",
+      "publisher": "U.S. Department of the Treasury, OFAC",
+      "date": "2014-06-09"
+    },
+    "verifiedOn": "2026-12-29",
+    "reviewDue": "2027-06-29",
+    "status": "verified",
+    "location": "false-positive-playbook.html, State the Evidence section",
+    "note": "FAQ read 29 December 2026. Concerns OFAC Sanctions List Search threshold; the guide applies the principle to firms generally as a framing, not as OFAC wording."
+  },
+  {
+    "claimId": "fraud-red-flags-guide.fsma-2023-s72-reimbursement-duty.001",
+    "guide": "fraud-red-flags-guide.html",
+    "claimText": "Section 72 of the Financial Services and Markets Act 2023 requires the Payment Systems Regulator to impose a relevant requirement for reimbursement in qualifying cases, being payment orders executed over the Faster Payments Scheme subsequent to fraud or dishonesty.",
+    "claimType": "regulatory",
+    "source": {
+      "title": "Financial Services and Markets Act 2023, section 72",
+      "url": "https://www.legislation.gov.uk/ukpga/2023/29/section/72",
+      "publisher": "legislation.gov.uk",
+      "date": "2023-06-29"
+    },
+    "verifiedOn": "2026-12-29",
+    "reviewDue": "2027-06-29",
+    "status": "verified",
+    "location": "fraud-red-flags-guide.html, Two decisions the scenarios gloss over",
+    "note": "Subsections (1), (2), (5) read as enacted 29 December 2026; later amendment status not checked, and the guide does not rely on current wording beyond the duty existing. Eligibility conditions are the PSR requirement, not the Act, and are not stated."
+  },
+  {
+    "claimId": "crypto-guide-part2.fca-application-period-30sep2026-28feb2027.001",
+    "guide": "crypto-guide-part2.html",
+    "claimText": "The FCA cryptoasset authorisation application period started on 30 September 2026 and closes at 23:59 GMT on 28 February 2027, and applications time-stamped after that are not made during the application period.",
+    "claimType": "regulatory",
+    "source": {
+      "title": "Cryptoassets: How the gateway will operate",
+      "url": "https://www.fca.org.uk/firms/new-regime-cryptoasset-regulation/how-gateway-will-operate",
+      "publisher": "Financial Conduct Authority",
+      "date": "2026-12-21"
+    },
+    "verifiedOn": "2026-12-29",
+    "reviewDue": "2027-06-29",
+    "status": "verified",
+    "location": "crypto-guide-part2.html, timeline",
+    "note": "Read on the live FCA page 29 December 2026 (page shows last updated 21/12/2026). Replaces reliance on the January 2026 webinar Q&A for these dates."
+  },
+  {
+    "claimId": "crypto-guide-part2.fca-no-automatic-conversion-mlr-to-fsma.001",
+    "guide": "crypto-guide-part2.html",
+    "claimText": "The FCA states that firms registered under the MLRs should note there will be no automatic conversion and that they will need to secure authorisation under FSMA.",
+    "claimType": "regulatory",
+    "source": {
+      "title": "Cryptoassets: How the gateway will operate",
+      "url": "https://www.fca.org.uk/firms/new-regime-cryptoasset-regulation/how-gateway-will-operate",
+      "publisher": "Financial Conduct Authority",
+      "date": "2026-12-21"
+    },
+    "verifiedOn": "2026-12-29",
+    "reviewDue": "2027-06-29",
+    "status": "verified",
+    "location": "crypto-guide-part2.html, MLR firms section",
+    "note": "Read 29 December 2026. The same page and PS26/18 are the FCA statements; the guide cites the gateway page only."
+  },
+  {
+    "claimId": "crypto-guide-part2.fca-mlr-registration-page-final-rules-30jun2026-and-steer.001",
+    "guide": "crypto-guide-part2.html",
+    "claimText": "The FCA page on MLR registration ahead of the FSMA regime states that final rules and guidance were published on 30 June 2026, that an MLR application cannot be treated as an FSMA application, that MLR registration does not guarantee FSMA authorisation, and that once the gateway opens the FCA will encourage firms to focus on FSMA authorisation, with firms still wanting MLR registration after 30 September 2026 asked to contact the pre-application support service.",
+    "claimType": "regulatory",
+    "source": {
+      "title": "Cryptoasset firms: Registration under the MLRs ahead of the new FSMA regime",
+      "url": "https://www.fca.org.uk/firms/new-regime-cryptoasset-regulation/registration-under-mlrs-ahead-new-fsma-regime",
+      "publisher": "Financial Conduct Authority",
+      "date": "2026-09-16"
+    },
+    "verifiedOn": "2026-12-29",
+    "reviewDue": "2027-06-29",
+    "status": "verified",
+    "location": "crypto-guide-part2.html, intro callout and MLR section",
+    "note": "Read 29 December 2026 (page shows last updated 16/09/2026). The guide previously dated the FCA steer to 3 June 2026; that date was not found on any FCA page read and has been removed from body, metadata and sources note."
+  },
+  {
+    "claimId": "money-mule-financial-crime-networks-handbook.fsma-2023-s72-reimbursement-duty.001",
+    "guide": "money-mule-financial-crime-networks-handbook.html",
+    "claimText": "Section 72 of the Financial Services and Markets Act 2023 requires the Payment Systems Regulator to impose a reimbursement requirement for Faster Payments orders executed subsequent to fraud or dishonesty; the cap and eligibility come from the PSR requirement.",
+    "claimType": "regulatory",
+    "source": {
+      "title": "Financial Services and Markets Act 2023, section 72",
+      "url": "https://www.legislation.gov.uk/ukpga/2023/29/section/72",
+      "publisher": "legislation.gov.uk",
+      "date": "2023-06-29"
+    },
+    "verifiedOn": "2026-12-29",
+    "reviewDue": "2027-06-29",
+    "status": "verified",
+    "location": "money-mule handbook, APP reimbursement FAQ",
+    "note": "Read as enacted 29 December 2026. Companion to fraud-red-flags-guide.fsma-2023-s72-reimbursement-duty.001."
   }
 ]

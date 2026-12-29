@@ -311,7 +311,7 @@
     <section class="article-section" id="exact-match">
       <div class="section-num">Breakdown 01</div>
       <h2>Exact match is necessary but nowhere near sufficient</h2>
-      <p>Screening a wallet address against a sanctions list sounds simple: string match, done. It isn't, for two structural reasons.</p>
+      <p>Screening a wallet address against a sanctions list sounds simple: string match, done. It isn't, for two structural reasons. OFAC's own list search shows the floor: its ID field, used to look up a digital currency address, does not use fuzzy logic and returns only exact matches <a href="#src-2">[2]</a>. Exact matching against published addresses is the minimum, not the programme.</p>
 
       <h3>A designated person rarely operates only one address</h3>
       <p><a href="/crypto-guide-part4.html">Part 4</a> covered a real example, five Ethereum addresses attributed to a single sanctioned individual in one OFAC action. Screening only the addresses actually published on a sanctions list misses every unpublished address in that same person's cluster, and clusters are identified through blockchain analytics and heuristics, common-input-ownership, change address detection, exchange deposit tagging, not through the sanctions list itself.</p>
@@ -325,6 +325,15 @@
           <div class="callout-text">Confidence thresholds need to be explicit and adjustable, not baked in silently. Whoever owns the screening design has to decide, deliberately, where the line between "flag it" and "suppress it" actually sits.</div>
         </div>
       </div>
+    
+      <h3>Worked decision: what each confidence tier should do</h3>
+      <p>Setting tiers is easy; deciding what each one triggers is where programmes go wrong. This is our design recommendation, not a regulatory requirement, and the numbers of tiers and the service levels are for the firm to set.</p>
+      <ul>
+        <li><strong>High confidence</strong> (direct transactions with a listed address, or attribution from a source you trust). Treat as a sanctions escalation: hold activity on the wallet, escalate to the sanctions or MLRO function the same day, and make no release decision at analyst level.</li>
+        <li><strong>Medium confidence</strong> (an indirect link, or a cluster built on a single heuristic). Hold new outbound activity for a defined review window, ask the analyst to write down the attribution evidence, and require a second reviewer before the hold is lifted.</li>
+        <li><strong>Low confidence</strong> (pattern similarity with known behaviour and nothing more). Log it, do not alert it individually, and review the logged volume in aggregate on a schedule. Individually alerting this tier is how a team ends up tuning the whole system down.</li>
+      </ul>
+      <p>Two checks keep the tiers honest. Replay known past cases through the tool before go-live and record which tier each lands in, and review tier movements whenever the vendor changes its clustering. Where the tiers are set also needs to be explainable to an auditor in one paragraph: if it takes a page, the design is probably hiding a judgement nobody owns.</p>
     </section>
 
     <section class="article-section" id="mixing">
@@ -358,7 +367,7 @@
       </ol>
 
       <div class="pull-quote">The tool's job is to surface the right pattern with the right context.</div>
-      <p>None of this replaces human judgement, it structures what the human judgement is actually being applied to. The analyst's job, same as every case in <a href="/scenario-lab.html">Scenario Lab</a>, is deciding what that pattern actually means.</p>
+      <p>OFAC's FAQ on digital currency says the compliance obligations are the same as for fiat and that a tailored, risk-based programme should generally include sanctions list screening and other appropriate measures, with no single solution suitable for every circumstance <a href="#src-3">[3]</a>. The design points above are our view of what "other appropriate measures" can look like in practice. None of this replaces human judgement, it structures what the human judgement is actually being applied to. The analyst's job, same as every case in <a href="/scenario-lab.html">Scenario Lab</a>, is deciding what that pattern actually means.</p>
 
     </section>
 
@@ -480,6 +489,8 @@
       <p style="font-size:14px;color:var(--muted);">This guide does not use numbered inline citations. The list below sets out the sources recorded against specific statements in the guide, with the date each was checked against the statement it supports. A statement that does not appear under a source below has not been recorded against a source in this guide's claim register, so it should not be read as a sourced fact.</p>
       <ol style="font-size:14px; line-height:1.7; padding-left:1.25rem; overflow-wrap:anywhere;">
         <li id="src-1">International Financial Cryptography Association (IFCA), Address clustering heuristics for Ethereum (IFCA FC'20 preproceedings); Common-Input-Ownership Heuristic glossary (1 February 2020). <a href="https://www.ifca.ai/fc20/preproceedings/31.pdf" target="_blank" rel="noopener">www.ifca.ai/fc20/preproceedings/31.pdf</a>. Checked 21 August 2026. Supports: The common-input-ownership heuristic (inferring that addresses spent together as inputs in one transaction are controlled by the same entity) is a UTXO-chain concept, the basis of Bitcoin-style clustering.</li>
+        <li id="src-2">U.S. Department of the Treasury, Office of Foreign Assets Control, <a href="https://ofac.treasury.gov/faqs/594" target="_blank" rel="noopener">FAQ 594</a> (released 18 May 2021): the Sanctions List Search ID field does not use fuzzy logic, so only exact matches are returned when searching for digital currency addresses. Read 29 December 2026.</li>
+        <li id="src-3">U.S. Department of the Treasury, Office of Foreign Assets Control, <a href="https://ofac.treasury.gov/faqs/560" target="_blank" rel="noopener">FAQ 560</a> (released 19 March 2018): compliance obligations are the same for digital currency and fiat, and a tailored, risk-based compliance programme should generally include sanctions list screening and other appropriate measures. Read 29 December 2026.</li>
       </ol>
       <p style="font-size:14px;color:var(--muted);">How far a mixer obscures the link between deposit and withdrawal addresses depends on the protocol, and the scale figures given for pooled custodial wallets are illustrative. Both are practitioner characterisations, not sourced facts.</p>
     </section>
