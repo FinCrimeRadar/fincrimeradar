@@ -15698,7 +15698,7 @@
     "reviewDue": "2027-08-20",
     "status": "needs-review",
     "location": "learn.html, src-4",
-    "note": "Restates verified claim sanctions-compliance-guide.ofac-50pct-vs-ofsi-individual-basis.001 in simplified wording for the introductory page. The primary source was not re-read on 29 December 2026; verifiedOn and reviewDue are inherited from the parent claim. New wording on learn.html is flagged for independent regulatory review. || Status reconciled on 29 December 2026 after the user-reported external review of PR #66: these entries were first marked verified before that review, so they are now needs-review unless stated otherwise. || Corrected 29 December 2026 after external review. OFAC FAQ 398 (https://ofac.treasury.gov/faqs/398) rendered and read directly on 29 December 2026 for the OFAC wording; OFSI Russia FAQ 4 re-read for the aggregation exceptions, which are introduced by \"for example\" and are therefore illustrative."
+    "note": "Restates verified claim sanctions-compliance-guide.ofac-50pct-vs-ofsi-individual-basis.001 in simplified wording for the introductory page. The primary source was not re-read on 29 December 2026; verifiedOn and reviewDue are inherited from the parent claim. New wording on learn.html is flagged for independent regulatory review. || Status reconciled on 29 December 2026 after the user-reported external review of PR #66: these entries were first marked verified before that review, so they are now needs-review unless stated otherwise. || Corrected 29 December 2026 after external review. OFAC FAQ 398 (https://ofac.treasury.gov/faqs/398) rendered and read directly on 29 December 2026 for the OFAC wording; OFSI Russia FAQ 4 re-read for the aggregation exceptions, which are introduced by \"for example\" and are therefore illustrative. || The board-appointment limb is cited on the page to OFSI general guidance section 4.1 (read 29 December 2026), not to the Russia FAQ, which refers only to Regulation 7."
   },
   {
     "claimId": "learn.reg35-three-limbs.001",
@@ -15881,11 +15881,11 @@
       "publisher": "legislation.gov.uk (UK National Archives)",
       "date": "2003-02-24"
     },
-    "verifiedOn": "2026-12-29",
+    "verifiedOn": "2026-08-18",
     "reviewDue": "2027-02-18",
     "status": "verified",
     "location": "mlro-handbook-part2.html, src-2 and src-3",
-    "note": "Relies on verified claims aml-guide-part1.poca-s330-s334-penalties.002 and aml-guide-part1.poca-s333a-subsections-penalty.005. legislation.gov.uk returned no content to automated requests for these two sections on 29 December 2026, so they were NOT re-read; verifiedOn is inherited from the parent claim. || Status kept verified: the external review independently confirmed the five-year (s330, via s334) and two-year (s333A) maximum penalties on indictment. Tipping-off elements are recorded separately under mlro-handbook-part2.poca-s333a-elements.001."
+    "note": "Relies on verified claims aml-guide-part1.poca-s330-s334-penalties.002 and aml-guide-part1.poca-s333a-subsections-penalty.005. legislation.gov.uk returned no content to automated requests for these two sections on 29 December 2026, so they were NOT re-read; verifiedOn is inherited from the parent claim. || Status kept verified: the external review independently confirmed the five-year (s330, via s334) and two-year (s333A) maximum penalties on indictment. Tipping-off elements are recorded separately under mlro-handbook-part2.poca-s333a-elements.001. || verifiedOn restored to the parent claim read date (2026-08-18) after code review: the section was not re-read on 29 December 2026. The external review confirmation of the penalties is a user-reported review on 29 December 2026, recorded here and not as a re-read."
   },
   {
     "claimId": "mlro-handbook-part2.fca-2025-aml-fines.001",
