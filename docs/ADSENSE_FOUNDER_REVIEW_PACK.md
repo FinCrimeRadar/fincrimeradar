@@ -11,11 +11,11 @@ How to read it: substantive concerns are accuracy, currency or framing issues a 
 | /aml-guide-part1.html | Tranche 1 (founder reading) | Read; approve or hold at your discretion. | PARTIAL |  |  |
 | /customer-risk-score-decision-framework.html | Tranche 1 (founder reading) | Read, but hold approval until the external review outcome exists. | NOT RECORDED |  |  |
 | /e-commerce-fraud-system-guide.html | Tranche 1 (founder reading) | Read; approve or hold at your discretion. | RECORDED, page level |  |  |
-| /failure-to-prevent-fraud-evidence-essay.html | Tranche 1 (founder reading) | Read; recheck the overdue claims before approving. | PARTIAL |  |  |
+| /failure-to-prevent-fraud-evidence-essay.html | Tranche 1 (founder reading) | Read; overdue claim refreshed 29 Dec 2026 (SFO Evri investigation added), see detail. | PARTIAL |  |  |
 | /financial-crime-control-testing-framework.html | Tranche 1 (founder reading) | Read; approve or hold at your discretion. | RECORDED, page level |  |  |
 | /financial-crime-information-sharing-guide.html | Tranche 1 (founder reading) | Read; approve or hold at your discretion. | NOT RECORDED |  |  |
 | /gambling-white-label-blind-spot-guide.html | Tranche 1 (founder reading) | Read; approve or hold at your discretion. | NOT RECORDED |  |  |
-| /money-mule-or-victim-case-file.html | Tranche 1 (founder reading) | Read; recheck the overdue claims before approving. | RECORDED in ledger notes, claim level |  |  |
+| /money-mule-or-victim-case-file.html | Tranche 1 (founder reading) | Read; five overdue claims re-read against live sources 29 Dec 2026, see detail. | RECORDED in ledger notes, claim level |  |  |
 | /scam-compound-money-laundering-guide.html | Tranche 1 (founder reading) | Read; approve or hold at your discretion. | RECORDED in a ledger note, not as a page file: two-round Codex external adversarial review with four material corrections, four hardening edits and two items needing none |  |  |
 | /the-invisible-bank-guide.html | Tranche 1 (founder reading) | Approval already recorded (2026-12-20). Preserve unchanged. | RECORDED, page level |  |  |
 | /ai-agent-transaction-guide.html | Approve later (after listed items) | Read after the listed claims are rechecked. | PARTIAL |  |  |
@@ -25,7 +25,7 @@ How to read it: substantive concerns are accuracy, currency or framing issues a 
 | /crypto-travel-rule-sunrise-guide.html | Approve later (after listed items) | Read after the listed claims are rechecked. | NOT RECORDED |  |  |
 | /deepfake-onboarding-guide.html | Approve later (after listed items) | Read when tranche 1 is done. | NOT RECORDED |  |  |
 | /digital-identity-cdd-intelligence-brief.html | Approve later (after listed items) | Read when tranche 1 is done. | NOT RECORDED |  |  |
-| /fatf-recommendation-16-intelligence-brief.html | Approve later (after listed items) | Repair first (overdue claims and a past date), then read. | NOT RECORDED |  |  |
+| /fatf-recommendation-16-intelligence-brief.html | Approve later (after listed items) | Evidence refresh done 29 Dec 2026 for the wording; two adopted-text claims and the Swift position still need a human re-read, see detail. | NOT RECORDED |  |  |
 | /investment-scam-investigation-handbook.html | Approve later (after listed items) | Read when tranche 1 is done. | NOT RECORDED |  |  |
 | /learn.html | Approve later (after listed items) | Read when tranche 1 is done. | PARTIAL |  |  |
 | /mlro-handbook-part2.html | Approve later (after listed items) | Read when tranche 1 is done. | PARTIAL |  |  |
@@ -74,7 +74,7 @@ Recording an approval means setting, per page in `data/content_manifest.json`: `
 
 - **Tier:** Tranche 1 (founder reading). Words: 5763. Evidence recorded: see below.
 - **Source evidence:** 8 authoritative, 0 secondary by the validator. Authoritative hosts in the Sources section: legislation.gov.uk (5), gov.uk (2), cps.gov.uk (1). Other hosts: none.
-- **Ledger assessment:** 18 verified. Past review due date: `no-reported-judgment-search.017`.
+- **Ledger assessment:** 18 verified. `no-reported-judgment-search.017` refreshed 29 December 2026: the SFO announced its first public section 199 investigation (Evri) on 16 December 2026, and the essay and claim now say so. No charge or judgment found.
 - **Independent review outcome:** PARTIAL. Ledger notes refer to Task 7 external review remediation. No result line located.
 - **Substantive concerns:** Ledger claim no-reported-judgment-search.017 (a negative search statement dated 16 September 2026) passed its review due date of 2026-12-16 and has not been repeated. No section 199 prosecution or judgment is claimed on the page, but the statement is now 3.5 months old.
 - **Source-count warnings (not defects):** None. The page clears the 3 authoritative source gate with margin.
@@ -110,7 +110,7 @@ Recording an approval means setting, per page in `data/content_manifest.json`: `
 
 - **Tier:** Tranche 1 (founder reading). Words: 2016. Evidence recorded: see below.
 - **Source evidence:** 6 authoritative, 3 secondary by the validator. Authoritative hosts in the Sources section: gov.uk (3), fca.org.uk (2), nationalcrimeagency.gov.uk (1). Other hosts: cifas.org.uk (1), financial-ombudsman.org.uk (1), w3.org (1).
-- **Ledger assessment:** 12 verified. Past review due date: `nca-mule-definition.001`; `fca-mule-definition.001`; `fca-nfd-evidence-standard.001`; `cifas-nfd-principles.001`; `fos-fraud-markers-framing.001`.
+- **Ledger assessment:** 12 verified. The five previously overdue claims (`nca-mule-definition.001`, `fca-mule-definition.001`, `fca-nfd-evidence-standard.001`, `cifas-nfd-principles.001`, `fos-fraud-markers-framing.001`) were re-read against the live NCA, FCA, Cifas and FOS pages on 29 December 2026 and still match. Next review due 31 March 2027.
 - **Independent review outcome:** RECORDED in ledger notes, claim level. ChatGPT external adversarial review 2026-09-11: seven entries PASS, one PASS WITH PRECISION REFINEMENT. No page-level summary file located.
 - **Substantive concerns:** Five ledger entries (NCA, FCA, Cifas, FOS definitions) passed their review due date of 2026-12-11 and have not been rechecked. Case File format is labelled experimental on the Methodology page.
 - **Source-count warnings (not defects):** None. The page clears the 3 authoritative source gate with margin.
@@ -146,7 +146,7 @@ Recording an approval means setting, per page in `data/content_manifest.json`: `
 
 - **Tier:** Approve later (after listed items). Words: 4494. Evidence recorded: see below.
 - **Source evidence:** 10 authoritative, 0 secondary by the validator. Authoritative hosts in the Sources section: legislation.gov.uk (10), nationalcrimeagency.gov.uk (1). Other hosts: none.
-- **Ledger assessment:** 9 verified, 2 retained-as-estimate. Retained-as-estimate: `fca-multi-firm-review-2025.001`; `nca-sars-annual-report-2024-25.001`. Past review due date: `nca-sars-annual-report-2024-25.001`.
+- **Ledger assessment:** 10 verified, 1 retained-as-estimate (`fca-multi-firm-review-2025.001`). `nca-sars-annual-report-2024-25.001` was read from the NCA PDFs on 29 December 2026 and moved to verified; the NCA has published a 2025/26 report, so the page table now shows 2025/26 against 2024/25.
 - **Independent review outcome:** PARTIAL. Ledger note: independent external review of one batch passed on 28 December 2026 (s336C reading). Not a whole-page review.
 - **Substantive concerns:** NCA SARs Annual Report 2024/25 figures rest on secondary summaries because the NCA PDF could not be extracted; claim is retained-as-estimate and its review due date (2026-11-20) has passed. Confirm the page labels the figures as estimates. FCA multi-firm review finding was re-attributed to the 11 November 2025 review; confirm the page wording.
 - **Source-count warnings (not defects):** None. The page clears the 3 authoritative source gate with margin.
@@ -155,9 +155,9 @@ Recording an approval means setting, per page in `data/content_manifest.json`: `
 
 - **Tier:** Approve later (after listed items). Words: 3851. Evidence recorded: see below.
 - **Source evidence:** 11 authoritative, 2 secondary by the validator. Authoritative hosts in the Sources section: psr.org.uk (9), bankofengland.co.uk (1), fca.org.uk (1). Other hosts: wearepay.uk (1), financial-ombudsman.org.uk (1).
-- **Ledger assessment:** 13 verified. Past review due date: `psr-roadmap-december-2026.001`.
+- **Ledger assessment:** 13 verified. `psr-roadmap-december-2026.001` was renewed on 29 December 2026 (review due 15 February 2027).
 - **Independent review outcome:** NOT RECORDED. No review file or ledger note located. Claim-level checks are in the ledger only.
-- **Substantive concerns:** FIXED in this commit: the PSR roadmap timetable was stale (page said December 2026 consultation and May 2027 decision; the PSR now says January 2027 consultation and July 2027 decision). Corrected on the page and in the ledger, claim ID preserved. PSR reimbursement points were corrected in PR 68; they need the external regulatory review (CLAUDE.md section 7).
+- **Substantive concerns:** FIXED in PR 70 (merged, eb61de0): the PSR roadmap timetable was stale (page said December 2026 consultation and May 2027 decision; the PSR now says January 2027 consultation and July 2027 decision). Corrected on the page and in the ledger, claim ID preserved. PSR reimbursement points were corrected in PR 68; they need the external regulatory review (CLAUDE.md section 7).
 - **Source-count warnings (not defects):** None. The page clears the 3 authoritative source gate with margin.
 
 ### /classification-asymmetry-guide.html
@@ -200,7 +200,7 @@ Recording an approval means setting, per page in `data/content_manifest.json`: `
 
 - **Tier:** Approve later (after listed items). Words: 4146. Evidence recorded: see below.
 - **Source evidence:** 5 authoritative, 3 secondary by the validator. Authoritative hosts in the Sources section: fatf-gafi.org (5). Other hosts: ukfinance.org.uk (1), swift.com (1), wearepay.uk (1).
-- **Ledger assessment:** 8 verified. Past review due date: `adopted-standard-control-model.001`; `explanatory-note-policy-scope.001`; `draft-guidance-and-2030-horizon.001`; `swift-structured-address-deadline.001`.
+- **Ledger assessment:** 8 verified. `draft-guidance-and-2030-horizon.001` re-read on the FATF site 29 December 2026 (consultation closed, no final guidance seen). `swift-structured-address-deadline.001` was reworded as a dated statement because Swift blocks automated reading and the page was not re-read after 14 November 2026. `adopted-standard-control-model.001` and `explanatory-note-policy-scope.001` were NOT re-read (PDFs not extractable here) and remain past due, so a human re-read is outstanding.
 - **Independent review outcome:** NOT RECORDED. No review file or ledger note located. Claim-level checks are in the ledger only.
 - **Substantive concerns:** Four ledger entries passed their review due dates (15 November and 15 December 2026) and have not been rechecked. Evidence date is 14 September 2026. The Swift 14 November 2026 address requirement has now passed and the page still speaks of it as upcoming. On 29 December 2026 the FATF Recommendations topic page listed only the June 2026 consultation, with no final guidance visible (not conclusive).
 - **Source-count warnings (not defects):** None. The page clears the 3 authoritative source gate with margin.

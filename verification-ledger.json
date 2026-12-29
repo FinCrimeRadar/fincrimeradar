@@ -6074,18 +6074,18 @@
   {
     "claimId": "aml-guide-part2.nca-sars-annual-report-2024-25.001",
     "guide": "aml-guide-part2.html",
-    "claimText": "NCA UKFIU SARs Annual Report figures: 2024/25, 866,616 total SARs (~85.5% from banking), 57,666 DAML requests, 3,276 DAMLs refused (~6%), £382.6m assets denied under DAML. 2023/24 (prior year, shown for trend), 872,048 total SARs (~78.5% from banking), 57,081 DAML requests, 2,881 DAMLs refused (~5%), £240.1m assets denied. Original guide figures (~900,000 SARs, ~65% banking, ~35,000 DAMLs, <1% refused, £258m denied) did not match either published reporting year.",
+    "claimText": "NCA UKFIU SARs Annual Report 2025-26 headline figures, with 2024-25 as restated in that report: total SARs 896,414 (2024-25: 866,616); banking share of SAR Portal submissions 84.83% (2024-25: 83.71%; the 2024-25 report itself gave 85.54%); DAML requests 44,553 (2024-25: 57,666); DAMLs refused 3,943, stated as 9% of DAMLs received (2024-25: 3,276); funds denied from DAML requests £440.8m (2024-25: £382.6m). The NCA attributes the fall in DAML requests mainly to the July 2025 statutory instrument raising the DAML reporting threshold from £1,000 to £3,000. The earlier 2023/24 comparison column and the ~78.5% banking figure were removed from the page. Original guide figures (~900,000 SARs, ~65% banking, ~35,000 DAMLs, <1% refused, £258m denied) did not match any published reporting year.",
     "claimType": "statistic",
     "source": {
-      "title": "Suspicious Activity Reports Annual Report 2024/25 (April 2024-March 2025); 2023/24 Annual Report for the prior-year comparison",
-      "url": "https://www.nationalcrimeagency.gov.uk/who-we-are/publications/786-sars-annual-report-2025/file",
+      "title": "Suspicious Activity Reports Annual Report 2025-26 (April 2025 to March 2026); 2024-25 comparison column as restated in that report",
+      "url": "https://www.nationalcrimeagency.gov.uk/who-we-are/publications/831-sars-annual-report-2026/file",
       "publisher": "National Crime Agency (NCA), UKFIU",
       "date": "2025-11-01"
     },
-    "verifiedOn": "2026-08-20",
-    "reviewDue": "2026-11-20",
-    "status": "retained-as-estimate",
-    "note": "Direct PDF text extraction of the NCA's own report was not available in this environment (binary/encoded PDF); figures corroborated via multiple independent secondary summaries (Clifford Chance, ZIGRAM, Insolvency Practitioners Association) that agree with each other on all five metrics for both years, including exact totals and percentages. Logged as retained-as-estimate on that basis rather than verified, despite high cross-source agreement. reviewDue set to 3 months given the 2025/26 report is expected within that window and would supersede these as the current year. Year-choice judgement: guide's schema datePublished is 2026-05-01 and this correction is being made 2026-08-20, so 2024/25 (the most recently published complete NCA reporting year) was used as the primary/current figure, with 2023/24 retained alongside for trend context, rather than leaving the guide citing the older year by default.",
+    "verifiedOn": "2026-12-29",
+    "reviewDue": "2027-06-30",
+    "status": "verified",
+    "note": "29 December 2026 evidence refresh: the NCA's own PDFs were downloaded and text extracted (pdftotext), replacing the earlier secondary-summary basis. The 2024-25 report (786) and the 2025-26 report (831, now published) were both read. Every figure in claimText was read from the 2025-26 report's headline statistics, DAMLs in Detail and SARs Received pages. Two points to carry: (1) the banking percentage is a share of SAR Portal submissions, not of all SARs, and the 2025-26 report restates the 2024-25 value as 83.71% where the 2024-25 report said 85.54%, so the sector split is indicative; (2) the 2025-26 report states 3,276 refused DAMLs in 2024-25 as 7% of DAMLs received while the 2024-25 report said 6%, so the page gives the 2025-26 percentage only. The page no longer says 2024/25 is the most recent published report. Earlier note retained: status was retained-as-estimate on 2026-08-20 because PDF extraction was unavailable then. Other pages (aml-guide-part1, sar-guide-part1, sar-guide-part3) cite the dated 2023/24 figure of 872,048 and remain accurate as dated statements, but are no longer the latest year.",
     "location": "aml-guide-part2.html, Obligation 03 SARs, 'SAR statistics — the scale of the regime' table"
   },
   {
@@ -7628,10 +7628,10 @@
     "publisher": "National Crime Agency",
     "date": "2026-09-11"
   },
-  "verifiedOn": "2026-09-11",
-  "reviewDue": "2026-12-11",
+  "verifiedOn": "2026-12-29",
+  "reviewDue": "2027-03-31",
   "status": "verified",
-  "note": "CLAUDE.md section 7 external adversarial review completed 2026-09-11 (ChatGPT, outside this session). Result: PASS. The shipped claimText matches the approved scope's own first sentence (moving criminal money for other people, sometimes for payment) and is a narrower subset of the approved scope's fuller wording (which also lists examples: allowing account use, buying/selling cryptocurrency, cash withdrawal), not broader than it. No wording correction required."
+  "note": "CLAUDE.md section 7 external adversarial review completed 2026-09-11 (ChatGPT, outside this session). Result: PASS. The shipped claimText matches the approved scope's own first sentence (moving criminal money for other people, sometimes for payment) and is a narrower subset of the approved scope's fuller wording (which also lists examples: allowing account use, buying/selling cryptocurrency, cash withdrawal), not broader than it. No wording correction required. Evidence refresh: NCA Money Mules page re-read 29 December 2026: 'Money muling happens when someone moves criminal money for others, sometimes for payment', with the three examples. Claim text still matches."
 },
 {
   "claimId": "money-mule-or-victim-case-file.fca-mule-definition.001",
@@ -7644,10 +7644,10 @@
     "publisher": "Financial Conduct Authority",
     "date": "2023-10-19"
   },
-  "verifiedOn": "2026-09-11",
-  "reviewDue": "2026-12-11",
+  "verifiedOn": "2026-12-29",
+  "reviewDue": "2027-03-31",
   "status": "verified",
-  "note": "CLAUDE.md section 7 external adversarial review completed 2026-09-11 (ChatGPT, outside this session). Result: PASS. The shipped claimText is materially equivalent to the approved scope (recruited by criminals to move illegally obtained money, both knowingly and unknowingly involved money mules recognised). No wording correction required."
+  "note": "CLAUDE.md section 7 external adversarial review completed 2026-09-11 (ChatGPT, outside this session). Result: PASS. The shipped claimText is materially equivalent to the approved scope (recruited by criminals to move illegally obtained money, both knowingly and unknowingly involved money mules recognised). No wording correction required. Evidence refresh: FCA multi-firm review page re-read 29 December 2026 (page shows Published 19/10/2023, Last updated 03/12/2025): 'recruited by criminals to move illegally obtained money'; 'either knowingly involved or unknowingly involved'. Claim text still matches. The 03/12/2025 update did not change these sentences."
 },
 {
   "claimId": "money-mule-or-victim-case-file.ho-mule-definition.001",
@@ -7753,10 +7753,10 @@
     "publisher": "Financial Conduct Authority",
     "date": "2025-01-23"
   },
-  "verifiedOn": "2026-09-11",
-  "reviewDue": "2026-12-11",
+  "verifiedOn": "2026-12-29",
+  "reviewDue": "2027-03-31",
   "status": "verified",
-  "note": "CLAUDE.md section 7 external adversarial review completed 2026-09-11 (ChatGPT, outside this session). Result: PASS. The FCA's Standard of Proof for NFD submissions requires evidence the customer knew the funds were, or might be, proceeds of crime; the FCA describes the standard as high, recognises firms can find it difficult to demonstrate willing participation, and expects firms to thoroughly verify and document that the standard has been met. No wording correction required."
+  "note": "CLAUDE.md section 7 external adversarial review completed 2026-09-11 (ChatGPT, outside this session). Result: PASS. The FCA's Standard of Proof for NFD submissions requires evidence the customer knew the funds were, or might be, proceeds of crime; the FCA describes the standard as high, recognises firms can find it difficult to demonstrate willing participation, and expects firms to thoroughly verify and document that the standard has been met. No wording correction required. Evidence refresh: FCA NFD review page re-read 29 December 2026 (Published 23/01/2025, Last updated 03/12/2025): the standard of proof includes evidence that the customer knew the funds were, or might be, proceeds of crime; firms find it challenging to demonstrate conclusively whether the customer willingly participated; the evidential standard is high; firms should thoroughly verify and document the standard. Claim text still matches."
 },
 {
   "claimId": "money-mule-or-victim-case-file.cifas-nfd-principles.001",
@@ -7769,10 +7769,10 @@
     "publisher": "Cifas",
     "date": "2026-09-11"
   },
-  "verifiedOn": "2026-09-11",
-  "reviewDue": "2026-12-11",
+  "verifiedOn": "2026-12-29",
+  "reviewDue": "2027-03-31",
   "status": "verified",
-  "note": "CLAUDE.md section 7 external adversarial review completed 2026-09-11 (ChatGPT, outside this session). Result: PASS WITH PRECISION REFINEMENT. Cifas's Standard of Proof has four pillars (reasonable grounds; clear, relevant and rigorous evidence; satisfaction of a Case Type; the applicable product action condition); accuracy and proportional interpretation are separate, wider Cifas Principles, not part of the four-pillar Standard of Proof itself. The prior claimText and shipped page copy conflated all of these into one undifferentiated list and omitted the reasonable-grounds and product-action-condition pillars entirely. Corrected here and in js/money-mule-case-file-data.js (Stage 10 National Fraud Database operational-decision block) to the external review's preferred formulation, preserving the distinction between the four-pillar Standard of Proof and the wider Principles."
+  "note": "CLAUDE.md section 7 external adversarial review completed 2026-09-11 (ChatGPT, outside this session). Result: PASS WITH PRECISION REFINEMENT. Cifas's Standard of Proof has four pillars (reasonable grounds; clear, relevant and rigorous evidence; satisfaction of a Case Type; the applicable product action condition); accuracy and proportional interpretation are separate, wider Cifas Principles, not part of the four-pillar Standard of Proof itself. The prior claimText and shipped page copy conflated all of these into one undifferentiated list and omitted the reasonable-grounds and product-action-condition pillars entirely. Corrected here and in js/money-mule-case-file-data.js (Stage 10 National Fraud Database operational-decision block) to the external review's preferred formulation, preserving the distinction between the four-pillar Standard of Proof and the wider Principles. Evidence refresh: Cifas NFD Principles page re-read 29 December 2026: Principle 4 sets the four pillars of the Standard of Proof (reasonable grounds; clear, relevant and rigorous evidence; Case Type; product action condition). Principles 5 (proportionality) and 6 (accuracy) are separate. Claim text still matches the refined wording."
 },
 {
   "claimId": "money-mule-or-victim-case-file.fos-fraud-markers-framing.001",
@@ -7785,10 +7785,10 @@
     "publisher": "Financial Ombudsman Service",
     "date": "2026-09-11"
   },
-  "verifiedOn": "2026-09-11",
-  "reviewDue": "2026-12-11",
+  "verifiedOn": "2026-12-29",
+  "reviewDue": "2027-03-31",
   "status": "verified",
-  "note": "CLAUDE.md section 7 external adversarial review completed 2026-09-11 (ChatGPT, outside this session). Result: PASS. The Financial Ombudsman Service's own fraud markers page describes its approach to resolving fraud marker complaints (the applicable fraud prevention agency test, reasonable grounds, clear/relevant/rigorous evidence, and why the business considered the consumer involved rather than an innocent party), correctly framed on this page as practical complaint-handling guidance and case reasoning, not legislation, not binding precedent, and not itself the source of the Cifas Standard of Proof. No wording correction required."
+  "note": "CLAUDE.md section 7 external adversarial review completed 2026-09-11 (ChatGPT, outside this session). Result: PASS. The Financial Ombudsman Service's own fraud markers page describes its approach to resolving fraud marker complaints (the applicable fraud prevention agency test, reasonable grounds, clear/relevant/rigorous evidence, and why the business considered the consumer involved rather than an innocent party), correctly framed on this page as practical complaint-handling guidance and case reasoning, not legislation, not binding precedent, and not itself the source of the Cifas Standard of Proof. No wording correction required. Evidence refresh: FOS fraud markers page re-read 29 December 2026: it lists the tests (reasonable grounds, clear relevant and rigorous evidence, accuracy). The framing as complaint-handling guidance and not binding precedent is FinCrimeRadar's own characterisation and is unchanged."
 },
 {
   "claimId": "money-mule-or-victim-case-file.wcag-baseline.001",
@@ -7819,7 +7819,7 @@
   "verifiedOn": "2026-09-14",
   "reviewDue": "2026-12-15",
   "status": "verified",
-  "note": "Access date used because FATF identifies the consolidated Recommendations only as updated June 2026. Direct source check completed 2026-09-13 and independent Task 7 regulatory review completed 2026-09-14."
+  "note": "Access date used because FATF identifies the consolidated Recommendations only as updated June 2026. Direct source check completed 2026-09-13 and independent Task 7 regulatory review completed 2026-09-14. 29 December 2026: NOT re-read. The FATF PDFs could not be extracted through the browser or by automated fetch in this session; the FATF consultation page re-read that day still describes the revisions as agreed in June 2025, which is consistent with the claim but is not a re-check of the text. reviewDue left past due deliberately; a human re-read of the PDFs is outstanding."
 },
 {
   "claimId": "fatf-recommendation-16-intelligence-brief.explanatory-note-policy-scope.001",
@@ -7835,7 +7835,7 @@
   "verifiedOn": "2026-09-14",
   "reviewDue": "2026-12-15",
   "status": "verified",
-  "note": "Direct source check completed 2026-09-13 and independent Task 7 regulatory review completed 2026-09-14. The guide separately preserves applicable targeted financial sanctions duties and national implementation requirements."
+  "note": "Direct source check completed 2026-09-13 and independent Task 7 regulatory review completed 2026-09-14. The guide separately preserves applicable targeted financial sanctions duties and national implementation requirements. 29 December 2026: NOT re-read. The FATF PDFs could not be extracted through the browser or by automated fetch in this session; the FATF consultation page re-read that day still describes the revisions as agreed in June 2025, which is consistent with the claim but is not a re-check of the text. reviewDue left past due deliberately; a human re-read of the PDFs is outstanding."
 },
 {
   "claimId": "fatf-recommendation-16-intelligence-brief.first-consultation-timeline.001",
@@ -7878,10 +7878,10 @@
     "publisher": "Financial Action Task Force",
     "date": "2026-06-24"
   },
-  "verifiedOn": "2026-09-14",
-  "reviewDue": "2026-12-15",
+  "verifiedOn": "2026-12-29",
+  "reviewDue": "2027-03-29",
   "status": "verified",
-  "note": "The guide labels this material Draft Guidance and does not present the consultation as a reopened or replacement standard."
+  "note": "The guide labels this material Draft Guidance and does not present the consultation as a reopened or replacement standard. 29 December 2026 refresh: the FATF consultation page was re-read in a browser and still shows the 24 June 2026 launch, the 21 August 2026 deadline, the end of 2030 expectation and 'This consultation is now closed'. The FATF Recommendations topic page and a web search showed no final guidance. Absence of a visible final text is not conclusive; the page treats final guidance as still expected."
 },
 {
   "claimId": "fatf-recommendation-16-intelligence-brief.uk-finance-transformation-position.001",
@@ -7902,7 +7902,7 @@
 {
   "claimId": "fatf-recommendation-16-intelligence-brief.swift-structured-address-deadline.001",
   "guide": "fatf-recommendation-16-intelligence-brief.html",
-  "claimText": "Swift states that from 14 November 2026 town and country must be supplied in designated fields at a minimum for relevant CBPR+ parties and agents, and that messages using fully unstructured addresses will be rejected at network level.",
+  "claimText": "Swift's guidance, read on 14 September 2026, set 14 November 2026 as the date from which town and country must be supplied in designated fields at a minimum for relevant CBPR+ parties and agents, with fully unstructured address messages liable to be rejected or delayed. The date has passed and Swift's page was not re-read afterwards; the page does not state how the change has been applied.",
   "claimType": "regulatory",
   "source": {
     "title": "Swift, ISO 20022: The removal of unstructured address",
@@ -7911,9 +7911,9 @@
     "date": "2026-09-14"
   },
   "verifiedOn": "2026-09-14",
-  "reviewDue": "2026-11-15",
+  "reviewDue": "2027-01-31",
   "status": "verified",
-  "note": "Access date used because the live guidance page does not expose a publication date. The guide labels this as a Swift network requirement, not the FATF 2030 deadline."
+  "note": "Access date used because the live guidance page does not expose a publication date. The guide labels this as a Swift network requirement, not the FATF 2030 deadline. 29 December 2026 evidence refresh: the 14 November 2026 date has passed. Swift's pages returned 403 to automated fetching, so the primary page could not be re-read and the claim is NOT reverified for the post-deadline position. A search restricted to swift.com on 29 December 2026 returned snippets showing differing wording across Swift pages (one 'may be rejected or delayed', another 'will result in CBPR+ messages being rejected') and a Swift news page sidebar headline about accepting a community request to extend structured address migration, which could not be read or confirmed. The earlier claimText ('will be rejected at network level') was stronger than the page's 'may be rejected or delayed' and has been aligned to the weaker, safer wording. The page now says it cannot state how the change has been applied. Human action: read the Swift page and the extension headline in a browser and confirm."
 },
 {
   "claimId": "fatf-recommendation-16-intelligence-brief.payuk-confirmation-of-payee-example.001",
@@ -8179,12 +8179,18 @@
   {
     "claimId": "failure-to-prevent-fraud-evidence-essay.no-reported-judgment-search.017",
     "guide": "failure-to-prevent-fraud-evidence-essay.html",
-    "claimText": "A targeted search of official SFO, CPS, Judiciary and National Archives case-law sources on 16 September 2026 did not identify a reported judgment applying section 199 or an official announcement of a completed section 199 prosecution. That search result is not proof that no unreported investigation, charge or other matter exists.",
+    "claimText": "A targeted search of official SFO, CPS, Judiciary and National Archives case-law sources on 16 September 2026 did not identify a reported judgment applying section 199 or an official announcement of a completed section 199 prosecution. That search result is not proof that no unreported investigation, charge or other matter exists. Update checked 29 December 2026: on 16 December 2026 the SFO announced an investigation into alleged fraud by individuals at Evri and into whether the company failed to prevent that fraud under section 199, described by the SFO as believed to be the first public example of an investigation under the offence. The 29 December search found no charge, judgment or completed prosecution; an investigation establishes no finding against the company.",
     "claimType": "process-record",
-    "verifiedOn": "2026-09-16",
-    "reviewDue": "2026-12-16",
+    "source": {
+      "title": "Serious Fraud Office, Investigation into fraud at courier company Evri",
+      "url": "https://www.gov.uk/government/news/investigation-into-fraud-at-courier-company-evri",
+      "publisher": "Serious Fraud Office (gov.uk)",
+      "date": "2026-12-16"
+    },
+    "verifiedOn": "2026-12-29",
+    "reviewDue": "2027-03-29",
     "status": "verified",
-    "note": "Documents FinCrimeRadar's own search methodology and its limits, per CLAUDE.md's methodology-accuracy requirement. Refreshed during Task 5 with an independent web search on 2026-09-16 that corroborated no recorded section 199 prosecutions to date; the essay's wording is left as an honestly framed absence-of-result, not strengthened into a universal absence claim. Short review cycle because new enforcement activity could emerge at any time."
+    "note": "Documents FinCrimeRadar's own search methodology and its limits, per CLAUDE.md's methodology-accuracy requirement. Refreshed during Task 5 with an independent web search on 2026-09-16 that corroborated no recorded section 199 prosecutions to date; the essay's wording is left as an honestly framed absence-of-result, not strengthened into a universal absence claim. Short review cycle because new enforcement activity could emerge at any time. 29 December 2026 refresh: the gov.uk SFO press release and the SFO Evri case page (case state Open) were read directly. The earlier absence-of-result wording stays accurate for judgments and completed prosecutions, but the essay note was stale because it did not mention the first public s199 investigation; the essay text, a new Sources entry [9] and this claim were updated together. Not independently verified: any later SFO action after 16 December 2026."
   },
   {
     "claimId": "failure-to-prevent-fraud-evidence-essay.large-organisation-group-aggregation.018",
