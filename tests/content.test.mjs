@@ -853,3 +853,30 @@ test('18d. qualified headings still count and the threshold is unchanged', () =>
   const s = makeSite({ a: { sources: 0, extra: '<h3>Source</h3><h2>Sources and methodology</h2>' + gov(2) } });
   assert.ok(failedRules(validateSite(s.root), '/a.html').includes('sources'), 'two authoritative sources still fail');
 });
+
+test('18e. a singular Source heading does not capture list items under later sibling headings', () => {
+  const extra = '<h2>Case</h2><h3>Source</h3><p>Callout.</p><h3>Further detail</h3>' + gov(5) + '<h2>Sources</h2>' + gov(1);
+  assert.deepEqual(srcCounts(extra), [1, 0]);
+  const s = makeSite({ a: { sources: 0, extra: '<h3>Source</h3><p>x</p><h3>Related reading</h3>' + gov(4) } });
+  assert.ok(failedRules(validateSite(s.root), '/a.html').includes('sources'), 'items under a later h3 must not satisfy the gate');
+});
+
+test('18f. a plural Sources heading still owns its own subheadings', () => {
+  assert.deepEqual(srcCounts('<h2>Sources</h2><h3>Primary</h3>' + gov(2) + '<h3>Secondary</h3>' + gov(1)), [3, 0]);
+  assert.deepEqual(srcCounts('<h3>Sources</h3><h4>Legislation</h4>' + gov(3) + '<h2>Next</h2>' + gov(4)), [3, 0]);
+});
+
+test('18g. regulator hosts count as authoritative, with subdomains, and lookalikes do not', () => {
+  for (const h of ['psr.org.uk', 'ico.org.uk', 'ofcom.org.uk', 'rechtspraak.nl']) {
+    assert.equal(classifyHref('https://' + h + '/x'), 'authoritative', h);
+    assert.equal(classifyHref('https://www.' + h + '/x'), 'authoritative', 'www.' + h);
+    assert.equal(classifyHref('https://uitspraken.' + h + '/x'), 'authoritative', 'sub.' + h);
+    assert.equal(classifyHref('https://not' + h + '/x'), 'secondary', 'not' + h);
+    assert.equal(classifyHref('https://' + h + '.evil.example/x'), 'secondary', h + '.evil.example');
+    assert.equal(classifyHref('https://' + h.replace('.', '-') + '/x'), 'secondary', 'hyphen lookalike');
+    assert.equal(classifyHref('https://evil.example/' + h), 'secondary', 'path only');
+    assert.equal(classifyHref('https://' + h + '@evil.example/x'), 'secondary', 'userinfo trick');
+  }
+  assert.equal(classifyHref('https://www.acams.org/x'), 'secondary', 'commercial issuers are not regulators');
+  assert.equal(classifyHref('https://github.com/x/y'), 'secondary');
+});

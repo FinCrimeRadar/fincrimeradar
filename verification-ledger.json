@@ -3804,7 +3804,7 @@
   {
     "claimId": "sar-guide-part3.poca-s331-vs-ta-s21a-nominated-officer.001",
     "guide": "sar-guide-part3.html",
-    "claimText": "POCA s.331 (failure to disclose: nominated officers in the regulated sector) applies to the 'nominated officer', a specific statutory role, not generically to 'the MLRO' as a job title, though most firms designate their MLRO to hold it. Section 331 covers money laundering specifically. The terrorist-financing failure-to-disclose offence sits separately in Terrorism Act 2000 s.21A, which applies to a person in the regulated sector who fails to disclose to a constable or a nominated officer, not to the nominated officer alone. Section 330 applies to any person in the regulated sector who meets its statutory conditions, not exclusively the MLRO.",
+    "claimText": "POCA s331 places the failure-to-disclose obligation on the nominated officer in the regulated sector (money laundering). Terrorism Act 2000 s21A is a separate offence framed differently: it applies to a person who, in the course of a business in the regulated sector, knows or suspects, or has reasonable grounds for knowing or suspecting, that another person has committed or attempted an offence under ss15 to 18, and who does not disclose to a constable or a nominated officer as soon as is practicable. It is not limited to the nominated officer. No offence arises where the person has a reasonable excuse, is a professional legal adviser or relevant professional adviser who received the information in privileged circumstances (not where given to further a criminal purpose), or assists such an adviser; the court must consider approved guidance followed.",
     "claimType": "regulatory",
     "source": {
       "title": "POCA 2002 s.331 (Failure to disclose: nominated officers in the regulated sector) and s.330; TA 2000 s.21A",
@@ -3816,7 +3816,14 @@
     "reviewDue": "2027-06-29",
     "status": "verified",
     "location": "sar-guide-part3.html, FAQ 'How should we handle a situation where a business line pushes back against filing a SAR?', FAQ 'Can we use AI to help write or triage SARs?', FAQ 'What happens if we discover we should have filed a SAR six months ago but didn't?' (3 locations)",
-    "note": "29 December 2026: Terrorism Act 2000 s.21A read on legislation.gov.uk (subsections (2) to (4) and (7)). The page wording that attributed the terrorist-financing obligation to the nominated officer was incorrect and has been corrected in the body and FAQ. Section 331 half was read on 6 December 2026. Earlier note: 6 December 2026: POCA s331 cited on the page at src-2; section 331(1) to (3) read. The Terrorism Act s21A half is NOT cited and needs a legal check: section 21A applies to a person in the regulated sector and refers to disclosure to a constable or a nominated officer; no separate nominated officer offence appears in the text read, so the page's wording that s21A places accountability on the nominated officer role is not confirmed."
+    "note": "29 December 2026: Terrorism Act 2000 s21A read in full on legislation.gov.uk: three conditions in (1) to (4), exceptions in (5) and (5A), privilege in (8) and (9), approved guidance in (6), nominated officer disclosure in (7). Now cited on the page at src-5. The earlier page wording that attributed the obligation to the nominated officer alone was corrected.",
+    "additionalSources": [
+      {
+        "title": "Terrorism Act 2000, section 21A (failure to disclose: regulated sector)",
+        "url": "https://www.legislation.gov.uk/ukpga/2000/11/section/21A",
+        "publisher": "legislation.gov.uk"
+      }
+    ]
   },
   {
     "claimId": "sar-guide-part3.original-internal-targets-and-ai-2026-claim.001",
@@ -4319,7 +4326,7 @@
     "verifiedOn": "2026-12-29",
     "reviewDue": "2027-06-29",
     "status": "unverifiable-remove",
-    "note": "29 December 2026: AMLA's own 'About AMLA' page (amla.europa.eu) read. It gives legal existence from 26 June 2024, operations starting in summer 2025 and the start of direct supervision during 2028. The earlier '1 July 2025 assumed its powers' and 'January 2028' wording is not on that page and has been removed from the guide. Reworded in 3 locations (2 hero-stat-tile captions, 1 intro paragraph) to attribute the 85-95% figure honestly as vendor-reported rather than benchmarked, and to state AMLA's actual supervision timeline (2028) rather than implying an operational 95% supervisory-flag policy since 2025."
+    "note": "29 December 2026: the 85-95% range, the 'up to 90% of investigation time' figure, the 95% hero stat tile and the AMLA false-positive flag claim were all removed from the article (the page now says only that vendors quote very high rates and that no independently benchmarked figure was found, so none is used). The AMLA timeline is cited directly on the page at src-2 (amla.europa.eu About AMLA: legal existence since 26 June 2024, operations from summer 2025, direct supervision during 2028). The claim stays unverifiable-remove, kept so the claim ID is preserved. Earlier note: 29 December 2026: AMLA's own 'About AMLA' page (amla.europa.eu) read. It gives legal existence from 26 June 2024, operations starting in summer 2025 and the start of direct supervision during 2028. The earlier '1 July 2025 assumed its powers' and 'January 2028' wording is not on that page and has been removed from the guide. Reworded in 3 locations (2 hero-stat-tile captions, 1 intro paragraph) to attribute the 85-95% figure honestly as vendor-reported rather than benchmarked, and to state AMLA's actual supervision timeline (2028) rather than implying an operational 95% supervisory-flag policy since 2025."
   },
   {
     "claimId": "source-of-wealth-investigation-handbook.original-cross-jurisdictional-regulator-consistency-claim.001",
@@ -4368,7 +4375,7 @@
   {
     "claimId": "sanctions-compliance-guide.ofac-50pct-vs-ofsi-individual-basis.001",
     "guide": "sanctions-compliance-guide.html",
-    "claimText": "OFAC's 50 Percent Rule aggregates multiple blocked persons' combined holdings toward the 50% threshold. OFSI's UK ownership and control test is different: it assesses each designated person's shareholding individually against the 50%/majority-board-appointment threshold, plus a separate qualitative control test, and does not aggregate different designated persons' shareholdings unless the shares/rights are subject to a joint arrangement between them or one designated person controls the other's rights.",
+    "claimText": "OFAC's 50 Percent Rule treats an entity as blocked if one or more blocked persons own it, directly or indirectly, 50 percent or more in the aggregate; indirect ownership runs through entities that are themselves owned 50 percent or more in the aggregate by blocked persons. OFSI's UK ownership and control test is different: it assesses each designated person's shareholding individually against the 50%/majority-board-appointment threshold, plus a separate qualitative control test, and does not aggregate different designated persons' shareholdings unless the shares/rights are subject to a joint arrangement between them or one designated person controls the other's rights.",
     "claimType": "regulatory",
     "source": {
       "title": "UK Financial Sanctions FAQs, Russia section FAQ 4 (ownership and control, aggregation)",
@@ -4380,11 +4387,16 @@
     "reviewDue": "2027-08-20",
     "status": "verified",
     "location": "sanctions-compliance-guide.html, 'Fifty percent rule' flashcard, and FAQ 'If a name is not on any sanctions list, is it definitely safe?'",
-    "note": "29 December 2026: the OFAC half was read directly in OFAC FAQ 399 (released 13 August 2014): the 50 Percent Rule applies to entities owned 50 percent or more in the aggregate by one or more blocked persons, with the 25 percent plus 25 percent example. It is now cited on the page at src-4. The OFSI half is cited at src-2 (read 6 December 2026). Earlier note: 6 December 2026: the OFSI half is cited on the page at src-2: OFSI FAQ (Russia, question 4) says OFSI would not aggregate different designated persons' shareholdings unless, for example, the shares or rights are subject to a joint arrangement or one designated person controls another's rights. The OFAC 50 Percent Rule half was not rechecked and is not cited.",
+    "note": "29 December 2026: OFAC half read in OFAC FAQ 399 (aggregation, 25 plus 25 percent example) and FAQ 401 (indirect ownership, definition and examples); cited on the page at src-4 and src-5. OFSI half cited at src-2 (read 6 December 2026).",
     "additionalSources": [
       {
         "title": "OFAC FAQ 399 (50 Percent Rule: aggregation of blocked persons' ownership), released 13 August 2014",
         "url": "https://ofac.treasury.gov/faqs/399",
+        "publisher": "Office of Foreign Assets Control, US Treasury"
+      },
+      {
+        "title": "OFAC FAQ 401 (50 Percent Rule: indirect ownership)",
+        "url": "https://ofac.treasury.gov/faqs/401",
         "publisher": "Office of Foreign Assets Control, US Treasury"
       }
     ]

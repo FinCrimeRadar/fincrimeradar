@@ -13,6 +13,8 @@ const AUTH_HOSTS = [
   /(^|\.)fatf-gafi\.org$/, /(^|\.)un\.org$/, /(^|\.)imf\.org$/, /(^|\.)worldbank\.org$/, /(^|\.)bis\.org$/,
   /(^|\.)oecd\.org$/, /(^|\.)egmontgroup\.org$/, /(^|\.)judiciary\.uk$/, /(^|\.)supremecourt\.uk$/,
   /(^|\.)fincen\.gov$/, /(^|\.)treasury\.gov$/, /(^|\.)sec\.gov$/,
+  // UK statutory regulators and the Dutch judiciary. Whole label match, so lookalikes such as notpsr.org.uk fail.
+  /(^|\.)psr\.org\.uk$/, /(^|\.)ico\.org\.uk$/, /(^|\.)ofcom\.org\.uk$/, /(^|\.)rechtspraak\.nl$/,
 ];
 
 export function classifyHref(href) {

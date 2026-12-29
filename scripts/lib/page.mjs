@@ -57,7 +57,12 @@ export function sourcesSection(body) {
     const text = stripTags(m[2]);
     if (!SRC_HEADING.test(text)) continue;
     const rest = body.slice(m.index + m[0].length);
-    const end = rest.search(/<h2\b|<\/main>|<footer\b|<aside\b/i);
+    // A plural heading owns its subheadings, so it ends at the next heading of the same or a higher level.
+    // A singular "Source" or "Reference" heading is a per-section label: it ends at the next heading of any
+    // level, so list items under later sibling headings are never attributed to it.
+    const singular = /^(?:(?:primary|key|official|legal|regulatory) )?(?:source|reference)\s*[:.]?$/i.test(text);
+    const stop = singular ? '<h[1-6]\\b' : '<h[1-' + m[1] + ']\\b';
+    const end = rest.search(new RegExp(stop + '|<\\/main>|<footer\\b|<aside\\b', 'i'));
     const seg = end === -1 ? rest : rest.slice(0, end);
     const items = (seg.match(/<li\b/gi) || []).length;
     if (!best || items > best.count) best = { found: true, count: items, ...classifySources(seg) };
