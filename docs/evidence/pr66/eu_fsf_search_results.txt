@@ -1,0 +1,41 @@
+EU consolidated financial sanctions file (xmlFullSanctionsList_1_1), generationDate=2026-12-16T17:36:34.526+01:00, globalFileId=267728, entities=8009
+Search: case-insensitive substring over every nameAlias wholeName.
+
+TERM 'old vector': 1 match(es)
+   EU.13765.64 | ['Old Vector Korlátolt Felelősségű Társaság', 'Kumpanija b’Responsabbiltà Limitata Old Vector', 'Limited Liability Company Old Vector'] | [('2025/2035 (OJ L202502035)', '2025-10-23', 'UKR')]
+TERM 'grinex': 1 match(es)
+   EU.13770.38 | ['Grinex', 'Гринекс'] | [('2025/2035 (OJ L202502035)', '2025-10-23', 'UKR')]
+TERM 'tengri': 1 match(es)
+   EU.14026.15 | ['ЗАО «ТенгриКоин»', 'CJSC TengriCoin'] | [('2026/509 (OJ L202600509)', '2026-04-23', 'UKR')]
+TERM 'tengricoin': 1 match(es)
+   EU.14026.15 | ['ЗАО «ТенгриКоин»', 'CJSC TengriCoin'] | [('2026/509 (OJ L202600509)', '2026-04-23', 'UKR')]
+TERM 'meer': 3 match(es)
+   EU.785.28 | ['Utn', 'Ummah Tameer E-Nau'] | [('2026/1960 (OJ L202601960)', '2026-08-21', 'TAQA')]
+   EU.2905.91 | ['سمير جمعة', 'Samir JOUMAA', 'Abou Sami'] | [('2024/1517 (OJ L28052024)', '2024-05-28', 'SYR')]
+   EU.3756.35 | ['Maalim Salman', "Mu'alim Salman", 'Mualem Suleiman'] | [('2017/395 (OJ L60)', '2017-03-08', 'SOM')]
+TERM 'limited liability company a7': 2 match(es)
+   EU.13798.65 | ['Дружество с ограничена отговорност „А7“', 'Limited Liability Company A7', 'Общество С Ограниченной Ответственностью “А7”'] | [('2025/2035 (OJ L202502035)', '2025-10-23', 'UKR')]
+   EU.14776.20 | ['Общество с ограниченной ответственностью  А71', 'Limited Liability Company A71'] | [('2026/1845 (OJ L202601845)', '2026-07-23', 'UKR')]
+TERM 'a7 llc': 1 match(es)
+   EU.13437.31 | ['A7 OOO', 'A7 LLC'] | [('2025/1434 (OJ L202501434)', '2025-07-15', 'MDA')]
+TERM 'a7 ooo': 1 match(es)
+   EU.13437.31 | ['A7 OOO', 'A7 LLC'] | [('2025/1434 (OJ L202501434)', '2025-07-15', 'MDA')]
+TERM 'a71': 1 match(es)
+   EU.14776.20 | ['Общество с ограниченной ответственностью  А71', 'Limited Liability Company A71'] | [('2026/1845 (OJ L202601845)', '2026-07-23', 'UKR')]
+TERM 'a7 agent': 1 match(es)
+   EU.14775.21 | ['A7 Agent Limited Liability Company  a.k.a. A7 AGENT  LLC', 'Общество с ограниченной ответственностью  А7-Агент'] | [('2026/1845 (OJ L202601845)', '2026-07-23', 'UKR')]
+TERM 'a7-агент': 0 match(es)
+TERM 'mira serda': 0 match(es)
+TERM 'karavatsky': 0 match(es)
+TERM 'mendeleev': 1 match(es)
+   EU.11254.75 | ['Joint Stock Company “Central Research Institute of Materials Named After D.I. Mendeleev”', 'Joint Stock Company “Central Research Institute of Materials”', 'АО “ЦНИИМ”'] | [('2024/753 (OJ L23022024)', '2024-02-23', 'UKR')]
+TERM 'garantex': 1 match(es)
+   EU.12747.39 | ['Garantex'] | [('2025/389 (OJ L24022025)', '2025-02-24', 'UKR')]
+TERM 'a7a5': 0 match(es)
+TERM 'promsvyaz': 1 match(es)
+   EU.7395.36 | ['PROMSVJAZBANK', 'ПАО “Промсвязьбанк"', 'PROMSVYAZBANK'] | [('2024/2455 (OJ L13092024)', '2024-09-14', 'UKR')]
+TERM 'mendeleyev': 1 match(es)
+   EU.13161.14 | ['Олеся Анатольевна МЕНДЕЛЕЕВА', 'Olesya Anatoleyevna MENDELEYEVA'] | [('2025/958 (OJ L202500958)', '2025-05-20', 'RUS')]
+TERM 'serda': 0 match(es)
+TERM 'pavel karavatsk': 0 match(es)
+TERM 'sergey mendel': 0 match(es)

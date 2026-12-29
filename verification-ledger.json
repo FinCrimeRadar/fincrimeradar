@@ -290,7 +290,7 @@
   {
     "claimId": "mlro-handbook-2.cfp-management-fine.001",
     "guide": "mlro-handbook-part2.html",
-    "claimText": "The former CFP Management Ltd MLRO was fined £465,415, the figure the Upper Tribunal endorsed in June 2025 after revising down the FCA's original £632,594 proposal",
+    "claimText": "The former CFP Management Ltd MLRO was fined £465,415, the figure the FCA announced on 30 May 2025 following the Upper Tribunal ruling, after the Tribunal revised down the FCA's original £632,594 proposal.",
     "claimType": "enforcement",
     "source": {
       "title": "Upper Tribunal ruling in the cases of Toni Fox and David Brian Price",
@@ -300,7 +300,8 @@
     },
     "verifiedOn": "2026-08-07",
     "reviewDue": "2027-08-07",
-    "status": "verified"
+    "status": "verified",
+    "note": "29 December 2026: date corrected from June 2025 to 30 May 2025 (FCA announcement) after external review; the cited FCA press release is dated 30 May 2025."
   },
   {
     "claimId": "fraud-investigation-playbook.poca-333a-strict-liability.001",
@@ -602,7 +603,8 @@
       "url": "https://www.acfcs.org/certification-pricing",
       "publisher": "ACFCS",
       "date": "2026-12-29"
-    }
+    },
+    "note": "29 December 2026 evidence: non-member prices ($1,625 Self-Study, $2,200 Accelerator) independently confirmed in the external review. Member ($1,395, $1,990) and member plus government agency ($1,045, $1,640) prices are captured in docs/evidence/pr66 (acfcs.json and three full-page PNGs, SHA-256 values in MANIFEST.md). Note the government state was captured with the member selector also set to Yes, so the page wording is limited to the combined member and government view."
   },
   {
     "claimId": "certifications-dilemma.cfcs.eligibility.001",
@@ -4435,8 +4437,8 @@
     "claimId": "pep-guide-part1.fg253-local-councillor-categorical-exclusion.001",
     "guide": "pep-guide-part1.html",
     "claimType": "regulatory",
-    "status": "verified",
-    "claimText": "FG25/3 excludes local councillors from the PEP definition categorically, regardless of seniority or financial power within local government; this is not a risk-based or judgement-dependent determination that firms can expand.",
+    "status": "needs-review",
+    "claimText": "FG25/3 says the PEP definition does not include local government in the UK, so a UK local councillor does not qualify as a PEP solely through that role, however senior within local government. This is a limit on the definition and not a risk-based judgement call, but it is not a blanket exclusion of the person: a councillor who also holds a role that qualifies could still be a PEP, and local government abroad is different.",
     "source": {
       "title": "FCA Finalised Guidance FG25/3, treatment of politically exposed persons",
       "url": "https://www.fca.org.uk/publications/finalised-guidance/fg25-3-treatment-politically-exposed-persons",
@@ -4445,7 +4447,7 @@
     },
     "verifiedOn": "2026-08-21",
     "reviewDue": "2027-08-21",
-    "note": "6 December 2026: cited on the page at src-2. FG25/3 says firms should not apply the PEP definition to local government and that the definition 'does not include local government in the UK' (it may be appropriate in other countries where higher risks are assessed). The page now says UK local government; the 'categorical exclusion, not a risk-based judgement call' phrasing is the guide's reading of those words and is not an FG25/3 quotation."
+    "note": "6 December 2026: cited on the page at src-2. FG25/3 says firms should not apply the PEP definition to local government and that the definition 'does not include local government in the UK' (it may be appropriate in other countries where higher risks are assessed). The page now says UK local government; the 'categorical exclusion, not a risk-based judgement call' phrasing is the guide's reading of those words and is not an FG25/3 quotation. || 29 December 2026: wording narrowed from a categorical exclusion after external review and a direct read of FG25/3 (no use of the word councillor; the text says the definition does not include local government in the UK). pep-guide-part1.html table and FAQ updated to match. Pending independent confirmation."
   },
   {
     "claimId": "pep-guide-part1.fatf-listing-vs-cpi-distinct-measures.001",
@@ -7301,7 +7303,7 @@
         "date": "2026-12-06"
       }
     ],
-    "note": "28 December 2026 (R07): page sentence 'will miss this entirely' replaced by 'may fail to identify the direct UK or EU designation through SDN matching alone'. The dated, list-specific negative OFAC search result is retained unchanged. The EU Financial Sanctions File (generated 27 November 2026, downloaded 6 December 2026) was NOT refreshed on 28 December 2026; the consolidated Regulation 269/2014 text (version of 16 November 2026) was independently checked instead, and the page source 15 says so. Status stays needs-review. Earlier note retained: 28 December 2026: Refresh of the negative OFAC search and of the UK row RUS2984 (listed 20/08/2025 in the 23 Dec 2026 report) and EU entry 725 (23.4.2026, consolidated Reg 269/2014 of 16 Nov 2026). Evidence refresh files (retrieved 28 December 2026 UTC): UK-Sanctions-List.csv report date 23 Dec 2026, 16:36 UTC, SHA-256 35b215bff9583954cb0b6b3eaef0b85f2f43052e85a04691916d1e3ce6a05d7c; OFAC sdn.csv SHA-256 067395a42033cca889fc746155a93f79a566d625c94673ae0e34c12714ceb0f8 and alt.csv SHA-256 311110463230496d876ea15dab1030d7aae84e05d73ae9a08938389cbfffc59d (add.csv e834a249...bb93); consolidated Regulation 269/2014 version 16 Nov 2026 from EUR-Lex, 16:37 UTC, SHA-256 5ad65109c598822a70d11376b6d47351fd2d70839f7ed39e85a972716392db98. Search terms and aliases in the evidence log. Earlier note retained for audit: Earlier basis was Kyrgyz news reporting. The primary EUR-Lex text (entry 725, 23.4.2026) now supports the EU designation and names Meer; UK row RUS2984 read from the UK list CSV; SDN searched for TENGRI and MEER with no entity match. Left needs-review because needs-review claims are not promoted without human review. 29 December 2026 refresh: the EU consolidated financial sanctions file generated 16 December 2026 was downloaded (SHA-256 af6edb0865138980c1c556cc32e0572da2fd8d9fef3d4cecc9555428f13a434a, 8,009 entities) and searched by name. It confirms: Old Vector (EU.13765.64) and Grinex (EU.13770.38) and Limited Liability Company A7 (EU.13798.65) under 2025/2035 (23 October 2025); CJSC TengriCoin (EU.14026.15) under 2026/509 (23 April 2026); A71 LLC (EU.14776.20) and A7 Agent (EU.14775.21) at 23 July 2026; Garantex (EU.12747.39) under 2025/389 (24 February 2025); A7 OOO / A7 LLC (EU.13437.31) under the Moldova regime, 2025/1434 (15 July 2025). No entity match for Aleksandr Mira Serda or Pavel Karavatsky; the only 'mendeleev' match is an institute, not Sergey Mendeleev. The file cites 2026/1845 for A71 and A7 Agent. Rendering EUR-Lex showed 2026/1845 is the companion Council Decision and 2026/1843 is the Implementing Regulation, whose text lists A7 Agent as entry 952 and A71 as entry 953 (23.7.2026), so the guide's citation of 2026/1843 stands. Absence in a search is a result for those names in that file on that date, not proof of no designation. Status stays needs-review pending the independent regulatory review."
+    "note": "28 December 2026 (R07): page sentence 'will miss this entirely' replaced by 'may fail to identify the direct UK or EU designation through SDN matching alone'. The dated, list-specific negative OFAC search result is retained unchanged. The EU Financial Sanctions File (generated 27 November 2026, downloaded 6 December 2026) was NOT refreshed on 28 December 2026; the consolidated Regulation 269/2014 text (version of 16 November 2026) was independently checked instead, and the page source 15 says so. Status stays needs-review. Earlier note retained: 28 December 2026: Refresh of the negative OFAC search and of the UK row RUS2984 (listed 20/08/2025 in the 23 Dec 2026 report) and EU entry 725 (23.4.2026, consolidated Reg 269/2014 of 16 Nov 2026). Evidence refresh files (retrieved 28 December 2026 UTC): UK-Sanctions-List.csv report date 23 Dec 2026, 16:36 UTC, SHA-256 35b215bff9583954cb0b6b3eaef0b85f2f43052e85a04691916d1e3ce6a05d7c; OFAC sdn.csv SHA-256 067395a42033cca889fc746155a93f79a566d625c94673ae0e34c12714ceb0f8 and alt.csv SHA-256 311110463230496d876ea15dab1030d7aae84e05d73ae9a08938389cbfffc59d (add.csv e834a249...bb93); consolidated Regulation 269/2014 version 16 Nov 2026 from EUR-Lex, 16:37 UTC, SHA-256 5ad65109c598822a70d11376b6d47351fd2d70839f7ed39e85a972716392db98. Search terms and aliases in the evidence log. Earlier note retained for audit: Earlier basis was Kyrgyz news reporting. The primary EUR-Lex text (entry 725, 23.4.2026) now supports the EU designation and names Meer; UK row RUS2984 read from the UK list CSV; SDN searched for TENGRI and MEER with no entity match. Left needs-review because needs-review claims are not promoted without human review. 29 December 2026 refresh: the EU consolidated financial sanctions file generated 16 December 2026 was downloaded (SHA-256 af6edb0865138980c1c556cc32e0572da2fd8d9fef3d4cecc9555428f13a434a, 8,009 entities) and searched by name. It confirms: Old Vector (EU.13765.64) and Grinex (EU.13770.38) and Limited Liability Company A7 (EU.13798.65) under 2025/2035 (23 October 2025); CJSC TengriCoin (EU.14026.15) under 2026/509 (23 April 2026); A71 LLC (EU.14776.20) and A7 Agent (EU.14775.21) at 23 July 2026; Garantex (EU.12747.39) under 2025/389 (24 February 2025); A7 OOO / A7 LLC (EU.13437.31) under the Moldova regime, 2025/1434 (15 July 2025). No entity match for Aleksandr Mira Serda or Pavel Karavatsky; the only 'mendeleev' match is an institute, not Sergey Mendeleev. The file cites 2026/1845 for A71 and A7 Agent. Rendering EUR-Lex showed 2026/1845 is the companion Council Decision and 2026/1843 is the Implementing Regulation, whose text lists A7 Agent as entry 952 and A71 as entry 953 (23.7.2026), so the guide's citation of 2026/1843 stands. Absence in a search is a result for those names in that file on that date, not proof of no designation. Status stays needs-review pending the independent regulatory review. || Evidence, 29 December 2026: EU consolidated list generationDate 2026-12-16, 8,009 entities, SHA-256 af6edb0865138980c1c556cc32e0572da2fd8d9fef3d4cecc9555428f13a434a (export saved outside the repo; hash and search output in docs/evidence/pr66, eu_fsf_search_results.txt SHA-256 849b04c3d2a76a91cd780d2db180a7eaf55c8edb9c0e95240a0ce44805021a9c). Independently confirmed by the external review: entries 952 (A7 Agent) and 953 (A71) in Implementing Regulation (EU) 2026/1843. The rest of the list refresh is NOT recorded as independently verified; it remains needs-review pending independent confirmation of the supplied export and search results."
   },
   {
     "claimId": "a7a5-sanctions-evasion-guide.a71-a7agent-later-designations.001",
@@ -7357,7 +7359,7 @@
     "verifiedOn": "2026-12-06",
     "reviewDue": "2027-06-06",
     "status": "needs-review",
-    "note": "28 December 2026: UK row RUS2718 'A7 Limited Liability Company', designated 20/05/2025, re-read in the UK Sanctions List CSV report date 23 Dec 2026; EU entry 683 'Limited Liability Company A7', 23.10.2025, read in the consolidated Regulation 269/2014 of 16 Nov 2026. [Superseded, see the end of this note: The Moldova-regime side finding (Regulation 2025/1434) remains unchecked.] Status left needs-review. Evidence refresh files (retrieved 28 December 2026 UTC): UK-Sanctions-List.csv report date 23 Dec 2026, 16:36 UTC, SHA-256 35b215bff9583954cb0b6b3eaef0b85f2f43052e85a04691916d1e3ce6a05d7c; OFAC sdn.csv SHA-256 067395a42033cca889fc746155a93f79a566d625c94673ae0e34c12714ceb0f8 and alt.csv SHA-256 311110463230496d876ea15dab1030d7aae84e05d73ae9a08938389cbfffc59d (add.csv e834a249...bb93); consolidated Regulation 269/2014 version 16 Nov 2026 from EUR-Lex, 16:37 UTC, SHA-256 5ad65109c598822a70d11376b6d47351fd2d70839f7ed39e85a972716392db98. Search terms and aliases in the evidence log. Earlier note retained for audit: Earlier text said the UK date could not be confirmed. Primary UK list row read on 6 December 2026 (Date Designated 20/05/2025). Status deliberately left needs-review pending human review; not promoted. Side finding, not on the page: the EU consolidated list also shows A7 LLC under the Moldova regime (Regulation 2025/1434, 15 July 2025), which has not been checked against EUR-Lex text. 28 December 2026 (blocker review): the Moldova-regime side finding is now read: Regulation (EU) 2025/1434 (EUR-Lex, read 28 December 2026) lists 'A7 OOO (A7 LLC)' under legal persons with a listing date of 15 July 2025. Status stays needs-review; this session did not analyse that regime beyond confirming the listing. 29 December 2026 refresh: the EU consolidated financial sanctions file generated 16 December 2026 was downloaded (SHA-256 af6edb0865138980c1c556cc32e0572da2fd8d9fef3d4cecc9555428f13a434a, 8,009 entities) and searched by name. It confirms: Old Vector (EU.13765.64) and Grinex (EU.13770.38) and Limited Liability Company A7 (EU.13798.65) under 2025/2035 (23 October 2025); CJSC TengriCoin (EU.14026.15) under 2026/509 (23 April 2026); A71 LLC (EU.14776.20) and A7 Agent (EU.14775.21) at 23 July 2026; Garantex (EU.12747.39) under 2025/389 (24 February 2025); A7 OOO / A7 LLC (EU.13437.31) under the Moldova regime, 2025/1434 (15 July 2025). No entity match for Aleksandr Mira Serda or Pavel Karavatsky; the only 'mendeleev' match is an institute, not Sergey Mendeleev. The file cites 2026/1845 for A71 and A7 Agent. Rendering EUR-Lex showed 2026/1845 is the companion Council Decision and 2026/1843 is the Implementing Regulation, whose text lists A7 Agent as entry 952 and A71 as entry 953 (23.7.2026), so the guide's citation of 2026/1843 stands. Absence in a search is a result for those names in that file on that date, not proof of no designation. Status stays needs-review pending the independent regulatory review."
+    "note": "28 December 2026: UK row RUS2718 'A7 Limited Liability Company', designated 20/05/2025, re-read in the UK Sanctions List CSV report date 23 Dec 2026; EU entry 683 'Limited Liability Company A7', 23.10.2025, read in the consolidated Regulation 269/2014 of 16 Nov 2026. [Superseded, see the end of this note: The Moldova-regime side finding (Regulation 2025/1434) remains unchecked.] Status left needs-review. Evidence refresh files (retrieved 28 December 2026 UTC): UK-Sanctions-List.csv report date 23 Dec 2026, 16:36 UTC, SHA-256 35b215bff9583954cb0b6b3eaef0b85f2f43052e85a04691916d1e3ce6a05d7c; OFAC sdn.csv SHA-256 067395a42033cca889fc746155a93f79a566d625c94673ae0e34c12714ceb0f8 and alt.csv SHA-256 311110463230496d876ea15dab1030d7aae84e05d73ae9a08938389cbfffc59d (add.csv e834a249...bb93); consolidated Regulation 269/2014 version 16 Nov 2026 from EUR-Lex, 16:37 UTC, SHA-256 5ad65109c598822a70d11376b6d47351fd2d70839f7ed39e85a972716392db98. Search terms and aliases in the evidence log. Earlier note retained for audit: Earlier text said the UK date could not be confirmed. Primary UK list row read on 6 December 2026 (Date Designated 20/05/2025). Status deliberately left needs-review pending human review; not promoted. Side finding, not on the page: the EU consolidated list also shows A7 LLC under the Moldova regime (Regulation 2025/1434, 15 July 2025), which has not been checked against EUR-Lex text. 28 December 2026 (blocker review): the Moldova-regime side finding is now read: Regulation (EU) 2025/1434 (EUR-Lex, read 28 December 2026) lists 'A7 OOO (A7 LLC)' under legal persons with a listing date of 15 July 2025. Status stays needs-review; this session did not analyse that regime beyond confirming the listing. 29 December 2026 refresh: the EU consolidated financial sanctions file generated 16 December 2026 was downloaded (SHA-256 af6edb0865138980c1c556cc32e0572da2fd8d9fef3d4cecc9555428f13a434a, 8,009 entities) and searched by name. It confirms: Old Vector (EU.13765.64) and Grinex (EU.13770.38) and Limited Liability Company A7 (EU.13798.65) under 2025/2035 (23 October 2025); CJSC TengriCoin (EU.14026.15) under 2026/509 (23 April 2026); A71 LLC (EU.14776.20) and A7 Agent (EU.14775.21) at 23 July 2026; Garantex (EU.12747.39) under 2025/389 (24 February 2025); A7 OOO / A7 LLC (EU.13437.31) under the Moldova regime, 2025/1434 (15 July 2025). No entity match for Aleksandr Mira Serda or Pavel Karavatsky; the only 'mendeleev' match is an institute, not Sergey Mendeleev. The file cites 2026/1845 for A71 and A7 Agent. Rendering EUR-Lex showed 2026/1845 is the companion Council Decision and 2026/1843 is the Implementing Regulation, whose text lists A7 Agent as entry 952 and A71 as entry 953 (23.7.2026), so the guide's citation of 2026/1843 stands. Absence in a search is a result for those names in that file on that date, not proof of no designation. Status stays needs-review pending the independent regulatory review. || Evidence, 29 December 2026: EU consolidated list generationDate 2026-12-16, 8,009 entities, SHA-256 af6edb0865138980c1c556cc32e0572da2fd8d9fef3d4cecc9555428f13a434a (export saved outside the repo; hash and search output in docs/evidence/pr66, eu_fsf_search_results.txt SHA-256 849b04c3d2a76a91cd780d2db180a7eaf55c8edb9c0e95240a0ce44805021a9c). Independently confirmed by the external review: entries 952 (A7 Agent) and 953 (A71) in Implementing Regulation (EU) 2026/1843. The rest of the list refresh is NOT recorded as independently verified; it remains needs-review pending independent confirmation of the supplied export and search results."
   },
   {
     "claimId": "freezing-a-stablecoin-guide.fincen-huione-29m-freeze.001",
@@ -15487,7 +15489,7 @@
     "verifiedOn": "2026-12-06",
     "reviewDue": "2027-06-06",
     "status": "needs-review",
-    "note": "28 December 2026: Finding: negative-search statements refreshed against current primary exports. Evidence refresh files (retrieved 28 December 2026 UTC): UK-Sanctions-List.csv report date 23 Dec 2026, 16:36 UTC, SHA-256 35b215bff9583954cb0b6b3eaef0b85f2f43052e85a04691916d1e3ce6a05d7c; OFAC sdn.csv SHA-256 067395a42033cca889fc746155a93f79a566d625c94673ae0e34c12714ceb0f8 and alt.csv SHA-256 311110463230496d876ea15dab1030d7aae84e05d73ae9a08938389cbfffc59d (add.csv e834a249...bb93); consolidated Regulation 269/2014 version 16 Nov 2026 from EUR-Lex, 16:37 UTC, SHA-256 5ad65109c598822a70d11376b6d47351fd2d70839f7ed39e85a972716392db98. Search terms and aliases in the evidence log. The EU Financial Sanctions File export was not re-downloaded (needs interactive access); the 27 November 2026 file remains cited for that source. Status stays needs-review; no promotion. Earlier note retained for audit: All US entries on the page (Garantex, Grinex, A7, A71, A7 Agent, Old Vector, Mendeleev, Mira Serda, Karavatsky) matched to SDN.CSV rows (programmes CYBER4, and RUSSIA-EO14024 for Garantex). 'Not listed' means not found on the list as checked on that date, nothing wider. The EU file labels the 23 July 2026 entries 2026/1845; the EUR-Lex text is 2026/1843 and is the reference used. The EU file is a convenience file, not the legal text. Needs-review pending regulatory review under CLAUDE.md section 7. 28 December 2026 (blocker review): Council Implementing Regulation (EU) 2026/1843 of 23 July 2026 read on EUR-Lex: entry 952 'A7 Agent Limited Liability Company' and entry 953 'Limited Liability Company A71'. The different instrument number shown in the 27 November EU file label was not re-checked because the file was not re-downloaded; the Official Journal text is relied on. Status stays needs-review. 29 December 2026 refresh: the EU consolidated financial sanctions file generated 16 December 2026 was downloaded (SHA-256 af6edb0865138980c1c556cc32e0572da2fd8d9fef3d4cecc9555428f13a434a, 8,009 entities) and searched by name. It confirms: Old Vector (EU.13765.64) and Grinex (EU.13770.38) and Limited Liability Company A7 (EU.13798.65) under 2025/2035 (23 October 2025); CJSC TengriCoin (EU.14026.15) under 2026/509 (23 April 2026); A71 LLC (EU.14776.20) and A7 Agent (EU.14775.21) at 23 July 2026; Garantex (EU.12747.39) under 2025/389 (24 February 2025); A7 OOO / A7 LLC (EU.13437.31) under the Moldova regime, 2025/1434 (15 July 2025). No entity match for Aleksandr Mira Serda or Pavel Karavatsky; the only 'mendeleev' match is an institute, not Sergey Mendeleev. The file cites 2026/1845 for A71 and A7 Agent. Rendering EUR-Lex showed 2026/1845 is the companion Council Decision and 2026/1843 is the Implementing Regulation, whose text lists A7 Agent as entry 952 and A71 as entry 953 (23.7.2026), so the guide's citation of 2026/1843 stands. Absence in a search is a result for those names in that file on that date, not proof of no designation. Status stays needs-review pending the independent regulatory review."
+    "note": "28 December 2026: Finding: negative-search statements refreshed against current primary exports. Evidence refresh files (retrieved 28 December 2026 UTC): UK-Sanctions-List.csv report date 23 Dec 2026, 16:36 UTC, SHA-256 35b215bff9583954cb0b6b3eaef0b85f2f43052e85a04691916d1e3ce6a05d7c; OFAC sdn.csv SHA-256 067395a42033cca889fc746155a93f79a566d625c94673ae0e34c12714ceb0f8 and alt.csv SHA-256 311110463230496d876ea15dab1030d7aae84e05d73ae9a08938389cbfffc59d (add.csv e834a249...bb93); consolidated Regulation 269/2014 version 16 Nov 2026 from EUR-Lex, 16:37 UTC, SHA-256 5ad65109c598822a70d11376b6d47351fd2d70839f7ed39e85a972716392db98. Search terms and aliases in the evidence log. The EU Financial Sanctions File export was not re-downloaded (needs interactive access); the 27 November 2026 file remains cited for that source. Status stays needs-review; no promotion. Earlier note retained for audit: All US entries on the page (Garantex, Grinex, A7, A71, A7 Agent, Old Vector, Mendeleev, Mira Serda, Karavatsky) matched to SDN.CSV rows (programmes CYBER4, and RUSSIA-EO14024 for Garantex). 'Not listed' means not found on the list as checked on that date, nothing wider. The EU file labels the 23 July 2026 entries 2026/1845; the EUR-Lex text is 2026/1843 and is the reference used. The EU file is a convenience file, not the legal text. Needs-review pending regulatory review under CLAUDE.md section 7. 28 December 2026 (blocker review): Council Implementing Regulation (EU) 2026/1843 of 23 July 2026 read on EUR-Lex: entry 952 'A7 Agent Limited Liability Company' and entry 953 'Limited Liability Company A71'. The different instrument number shown in the 27 November EU file label was not re-checked because the file was not re-downloaded; the Official Journal text is relied on. Status stays needs-review. 29 December 2026 refresh: the EU consolidated financial sanctions file generated 16 December 2026 was downloaded (SHA-256 af6edb0865138980c1c556cc32e0572da2fd8d9fef3d4cecc9555428f13a434a, 8,009 entities) and searched by name. It confirms: Old Vector (EU.13765.64) and Grinex (EU.13770.38) and Limited Liability Company A7 (EU.13798.65) under 2025/2035 (23 October 2025); CJSC TengriCoin (EU.14026.15) under 2026/509 (23 April 2026); A71 LLC (EU.14776.20) and A7 Agent (EU.14775.21) at 23 July 2026; Garantex (EU.12747.39) under 2025/389 (24 February 2025); A7 OOO / A7 LLC (EU.13437.31) under the Moldova regime, 2025/1434 (15 July 2025). No entity match for Aleksandr Mira Serda or Pavel Karavatsky; the only 'mendeleev' match is an institute, not Sergey Mendeleev. The file cites 2026/1845 for A71 and A7 Agent. Rendering EUR-Lex showed 2026/1845 is the companion Council Decision and 2026/1843 is the Implementing Regulation, whose text lists A7 Agent as entry 952 and A71 as entry 953 (23.7.2026), so the guide's citation of 2026/1843 stands. Absence in a search is a result for those names in that file on that date, not proof of no designation. Status stays needs-review pending the independent regulatory review. || Evidence, 29 December 2026: EU consolidated list generationDate 2026-12-16, 8,009 entities, SHA-256 af6edb0865138980c1c556cc32e0572da2fd8d9fef3d4cecc9555428f13a434a (export saved outside the repo; hash and search output in docs/evidence/pr66, eu_fsf_search_results.txt SHA-256 849b04c3d2a76a91cd780d2db180a7eaf55c8edb9c0e95240a0ce44805021a9c). Independently confirmed by the external review: entries 952 (A7 Agent) and 953 (A71) in Implementing Regulation (EU) 2026/1843. The rest of the list refresh is NOT recorded as independently verified; it remains needs-review pending independent confirmation of the supplied export and search results."
   },
   {
     "claimId": "freezing-a-stablecoin-guide.occ-genius-final-rule-23oct2026.001",
@@ -15643,9 +15645,9 @@
     },
     "verifiedOn": "2026-08-20",
     "reviewDue": "2027-08-20",
-    "status": "verified",
+    "status": "needs-review",
     "location": "learn.html, src-1",
-    "note": "Restates verified claim sanctions-compliance-guide.sanctions-legal-test-not-blanket-list.001 in simplified wording for the introductory page. The primary source was not re-read on 29 December 2026; verifiedOn and reviewDue are inherited from the parent claim. New wording on learn.html is flagged for independent regulatory review."
+    "note": "Restates verified claim sanctions-compliance-guide.sanctions-legal-test-not-blanket-list.001 in simplified wording for the introductory page. The primary source was not re-read on 29 December 2026; verifiedOn and reviewDue are inherited from the parent claim. New wording on learn.html is flagged for independent regulatory review. || Status reconciled on 29 December 2026 after the user-reported external review of PR #66: these entries were first marked verified before that review, so they are now needs-review unless stated otherwise."
   },
   {
     "claimId": "learn.uk-list-fcdo.001",
@@ -15660,9 +15662,9 @@
     },
     "verifiedOn": "2026-08-20",
     "reviewDue": "2027-08-20",
-    "status": "verified",
+    "status": "needs-review",
     "location": "learn.html, src-2",
-    "note": "Restates verified claim sanctions-compliance-guide.uk-sanctions-list-fcdo-not-ofsi.001 in simplified wording for the introductory page. The primary source was not re-read on 29 December 2026; verifiedOn and reviewDue are inherited from the parent claim. New wording on learn.html is flagged for independent regulatory review."
+    "note": "Restates verified claim sanctions-compliance-guide.uk-sanctions-list-fcdo-not-ofsi.001 in simplified wording for the introductory page. The primary source was not re-read on 29 December 2026; verifiedOn and reviewDue are inherited from the parent claim. New wording on learn.html is flagged for independent regulatory review. || Status reconciled on 29 December 2026 after the user-reported external review of PR #66: these entries were first marked verified before that review, so they are now needs-review unless stated otherwise."
   },
   {
     "claimId": "learn.missed-alert.001",
@@ -15677,14 +15679,14 @@
     },
     "verifiedOn": "2026-08-21",
     "reviewDue": "2027-08-21",
-    "status": "verified",
+    "status": "needs-review",
     "location": "learn.html, src-3",
-    "note": "Restates verified claim screening-alerts-guide.line622-missed-alert-not-automatic-breach.001 in simplified wording for the introductory page. The primary source was not re-read on 29 December 2026; verifiedOn and reviewDue are inherited from the parent claim. New wording on learn.html is flagged for independent regulatory review."
+    "note": "Restates verified claim screening-alerts-guide.line622-missed-alert-not-automatic-breach.001 in simplified wording for the introductory page. The primary source was not re-read on 29 December 2026; verifiedOn and reviewDue are inherited from the parent claim. New wording on learn.html is flagged for independent regulatory review. || Status reconciled on 29 December 2026 after the user-reported external review of PR #66: these entries were first marked verified before that review, so they are now needs-review unless stated otherwise."
   },
   {
     "claimId": "learn.fifty-pct.001",
     "guide": "learn.html",
-    "claimText": "OFAC aggregates blocked persons' holdings under its 50 Percent Rule; OFSI assesses each designated person's shareholding individually against its 50 per cent or majority-board threshold, with a separate control test.",
+    "claimText": "OFAC's 50 Percent Rule applies to ownership only: entities owned 50 percent or more in the aggregate by one or more blocked persons are blocked (OFAC FAQ 398). In the UK, as OFSI describes it for the Russia regime, each designated person's holding is assessed separately against more than 50 per cent of shares or voting rights or the right to appoint or remove a majority of the board, with a separate control test; OFSI would not aggregate different designated persons' holdings unless, for example, the shares or rights are subject to a joint arrangement or one designated person controls the other's rights.",
     "claimType": "regulatory",
     "source": {
       "title": "UK Financial Sanctions FAQs, Russia section FAQ 4 (ownership and control, aggregation)",
@@ -15694,9 +15696,9 @@
     },
     "verifiedOn": "2026-08-20",
     "reviewDue": "2027-08-20",
-    "status": "verified",
+    "status": "needs-review",
     "location": "learn.html, src-4",
-    "note": "Restates verified claim sanctions-compliance-guide.ofac-50pct-vs-ofsi-individual-basis.001 in simplified wording for the introductory page. The primary source was not re-read on 29 December 2026; verifiedOn and reviewDue are inherited from the parent claim. New wording on learn.html is flagged for independent regulatory review."
+    "note": "Restates verified claim sanctions-compliance-guide.ofac-50pct-vs-ofsi-individual-basis.001 in simplified wording for the introductory page. The primary source was not re-read on 29 December 2026; verifiedOn and reviewDue are inherited from the parent claim. New wording on learn.html is flagged for independent regulatory review. || Status reconciled on 29 December 2026 after the user-reported external review of PR #66: these entries were first marked verified before that review, so they are now needs-review unless stated otherwise. || Corrected 29 December 2026 after external review. OFAC FAQ 398 (https://ofac.treasury.gov/faqs/398) rendered and read directly on 29 December 2026 for the OFAC wording; OFSI Russia FAQ 4 re-read for the aggregation exceptions, which are introduced by \"for example\" and are therefore illustrative."
   },
   {
     "claimId": "learn.reg35-three-limbs.001",
@@ -15711,9 +15713,9 @@
     },
     "verifiedOn": "2026-08-20",
     "reviewDue": "2027-08-20",
-    "status": "verified",
+    "status": "needs-review",
     "location": "learn.html, src-5",
-    "note": "Restates verified claim pep-guide-part2.mlr-reg35-5-three-limbs.001 in simplified wording for the introductory page. The primary source was not re-read on 29 December 2026; verifiedOn and reviewDue are inherited from the parent claim. New wording on learn.html is flagged for independent regulatory review."
+    "note": "Restates verified claim pep-guide-part2.mlr-reg35-5-three-limbs.001 in simplified wording for the introductory page. The primary source was not re-read on 29 December 2026; verifiedOn and reviewDue are inherited from the parent claim. New wording on learn.html is flagged for independent regulatory review. || Status reconciled on 29 December 2026 after the user-reported external review of PR #66: these entries were first marked verified before that review, so they are now needs-review unless stated otherwise."
   },
   {
     "claimId": "learn.reg35-14-functions.001",
@@ -15728,9 +15730,9 @@
     },
     "verifiedOn": "2026-08-19",
     "reviewDue": "2027-08-19",
-    "status": "verified",
+    "status": "needs-review",
     "location": "learn.html, src-5",
-    "note": "Restates verified claim pep-guide-part1.category-source-attribution.001 in simplified wording for the introductory page. The primary source was not re-read on 29 December 2026; verifiedOn and reviewDue are inherited from the parent claim. New wording on learn.html is flagged for independent regulatory review."
+    "note": "Restates verified claim pep-guide-part1.category-source-attribution.001 in simplified wording for the introductory page. The primary source was not re-read on 29 December 2026; verifiedOn and reviewDue are inherited from the parent claim. New wording on learn.html is flagged for independent regulatory review. || Status reconciled on 29 December 2026 after the user-reported external review of PR #66: these entries were first marked verified before that review, so they are now needs-review unless stated otherwise."
   },
   {
     "claimId": "learn.fg253-treatment.001",
@@ -15745,14 +15747,14 @@
     },
     "verifiedOn": "2026-08-18",
     "reviewDue": "2027-02-18",
-    "status": "verified",
+    "status": "needs-review",
     "location": "learn.html, src-6",
-    "note": "Restates verified claim aml-guide-part1.fg25-3-pep-exclusions.003 in simplified wording for the introductory page. The primary source was not re-read on 29 December 2026; verifiedOn and reviewDue are inherited from the parent claim. New wording on learn.html is flagged for independent regulatory review."
+    "note": "Restates verified claim aml-guide-part1.fg25-3-pep-exclusions.003 in simplified wording for the introductory page. The primary source was not re-read on 29 December 2026; verifiedOn and reviewDue are inherited from the parent claim. New wording on learn.html is flagged for independent regulatory review. || Status reconciled on 29 December 2026 after the user-reported external review of PR #66: these entries were first marked verified before that review, so they are now needs-review unless stated otherwise."
   },
   {
     "claimId": "learn.fg253-councillors.001",
     "guide": "learn.html",
-    "claimText": "FG25/3 excludes local councillors from the PEP definition.",
+    "claimText": "FG25/3 says the PEP definition should not be applied to local government in the UK, so a UK local councillor does not qualify as a PEP solely through that role; it does not say a councillor can never be a PEP on another basis, and the position for local government abroad is different.",
     "claimType": "regulatory",
     "source": {
       "title": "FCA Finalised Guidance FG25/3, treatment of politically exposed persons",
@@ -15762,9 +15764,9 @@
     },
     "verifiedOn": "2026-08-21",
     "reviewDue": "2027-08-21",
-    "status": "verified",
+    "status": "needs-review",
     "location": "learn.html, src-6",
-    "note": "Restates verified claim pep-guide-part1.fg253-local-councillor-categorical-exclusion.001 in simplified wording for the introductory page. The primary source was not re-read on 29 December 2026; verifiedOn and reviewDue are inherited from the parent claim. New wording on learn.html is flagged for independent regulatory review."
+    "note": "Restates verified claim pep-guide-part1.fg253-local-councillor-categorical-exclusion.001 in simplified wording for the introductory page. The primary source was not re-read on 29 December 2026; verifiedOn and reviewDue are inherited from the parent claim. New wording on learn.html is flagged for independent regulatory review. || Status reconciled on 29 December 2026 after the user-reported external review of PR #66: these entries were first marked verified before that review, so they are now needs-review unless stated otherwise. || FG25/3 PDF (19 pages) downloaded and text-searched 29 December 2026: the word councillor does not appear; the relevant wording is that the definition does not include local government in the UK. Corrected wording is narrower than the parent claim."
   },
   {
     "claimId": "learn.adverse-media-mlr.001",
@@ -15779,9 +15781,9 @@
     },
     "verifiedOn": "2026-08-21",
     "reviewDue": "2027-08-21",
-    "status": "verified",
+    "status": "needs-review",
     "location": "learn.html, src-7",
-    "note": "Restates verified claim aml-guide-part1.adverse-media-not-universal-mlr-requirement.022 in simplified wording for the introductory page. The primary source was not re-read on 29 December 2026; verifiedOn and reviewDue are inherited from the parent claim. New wording on learn.html is flagged for independent regulatory review."
+    "note": "Restates verified claim aml-guide-part1.adverse-media-not-universal-mlr-requirement.022 in simplified wording for the introductory page. The primary source was not re-read on 29 December 2026; verifiedOn and reviewDue are inherited from the parent claim. New wording on learn.html is flagged for independent regulatory review. || Status reconciled on 29 December 2026 after the user-reported external review of PR #66: these entries were first marked verified before that review, so they are now needs-review unless stated otherwise."
   },
   {
     "claimId": "learn.adverse-media-fatf.001",
@@ -15796,9 +15798,9 @@
     },
     "verifiedOn": "2026-08-21",
     "reviewDue": "2027-08-21",
-    "status": "verified",
+    "status": "needs-review",
     "location": "learn.html, src-8",
-    "note": "Restates verified claim adverse-media-intelligence-guide.fatf-r12-peps-not-mandatory-adverse-media.001 in simplified wording for the introductory page. The primary source was not re-read on 29 December 2026; verifiedOn and reviewDue are inherited from the parent claim. New wording on learn.html is flagged for independent regulatory review."
+    "note": "Restates verified claim adverse-media-intelligence-guide.fatf-r12-peps-not-mandatory-adverse-media.001 in simplified wording for the introductory page. The primary source was not re-read on 29 December 2026; verifiedOn and reviewDue are inherited from the parent claim. New wording on learn.html is flagged for independent regulatory review. || Status reconciled on 29 December 2026 after the user-reported external review of PR #66: these entries were first marked verified before that review, so they are now needs-review unless stated otherwise."
   },
   {
     "claimId": "learn.two-stage.001",
@@ -15813,9 +15815,9 @@
     },
     "verifiedOn": "2026-08-10",
     "reviewDue": "2027-08-10",
-    "status": "verified",
+    "status": "needs-review",
     "location": "learn.html, src-9",
-    "note": "Restates verified claim screening-algorithm-tuning-guide.two-stage-pipeline.001 in simplified wording for the introductory page. The primary source was not re-read on 29 December 2026; verifiedOn and reviewDue are inherited from the parent claim. New wording on learn.html is flagged for independent regulatory review."
+    "note": "Restates verified claim screening-algorithm-tuning-guide.two-stage-pipeline.001 in simplified wording for the introductory page. The primary source was not re-read on 29 December 2026; verifiedOn and reviewDue are inherited from the parent claim. New wording on learn.html is flagged for independent regulatory review. || Status reconciled on 29 December 2026 after the user-reported external review of PR #66: these entries were first marked verified before that review, so they are now needs-review unless stated otherwise."
   },
   {
     "claimId": "learn.ofac-faq124.001",
@@ -15830,14 +15832,14 @@
     },
     "verifiedOn": "2026-08-21",
     "reviewDue": "2027-08-21",
-    "status": "verified",
+    "status": "needs-review",
     "location": "learn.html, src-10",
-    "note": "Restates verified claim sanctions-compliance-guide.ofac-faq124-weak-aka-no-prescribed-regime.007 in simplified wording for the introductory page. The primary source was not re-read on 29 December 2026; verifiedOn and reviewDue are inherited from the parent claim. New wording on learn.html is flagged for independent regulatory review."
+    "note": "Restates verified claim sanctions-compliance-guide.ofac-faq124-weak-aka-no-prescribed-regime.007 in simplified wording for the introductory page. The primary source was not re-read on 29 December 2026; verifiedOn and reviewDue are inherited from the parent claim. New wording on learn.html is flagged for independent regulatory review. || Status reconciled on 29 December 2026 after the user-reported external review of PR #66: these entries were first marked verified before that review, so they are now needs-review unless stated otherwise."
   },
   {
     "claimId": "mlro-handbook-part2.reg86-offence-penalty.001",
     "guide": "mlro-handbook-part2.html",
-    "claimText": "MLR 2017 Regulation 86(1): a person who contravenes a relevant requirement imposed on that person commits an offence, liable on conviction on indictment to imprisonment for up to two years, a fine, or both (three months on summary conviction in England and Wales).",
+    "claimText": "MLR 2017 Regulation 86(1): a person who contravenes a relevant requirement imposed on that person commits an offence, liable on conviction on indictment to imprisonment for up to two years, a fine, or both (three months on summary conviction in England and Wales). Regulation 86(2): the court must decide whether the person followed relevant FCA guidance or guidance issued by another supervisory authority or appropriate body and approved by the Treasury. Regulation 86(3): a person is not guilty if they took all reasonable steps and exercised all due diligence to avoid committing the offence.",
     "claimType": "regulatory",
     "source": {
       "title": "Regulation 86, MLR 2017",
@@ -15847,9 +15849,9 @@
     },
     "verifiedOn": "2026-12-29",
     "reviewDue": "2027-06-29",
-    "status": "verified",
+    "status": "needs-review",
     "location": "mlro-handbook-part2.html, src-4",
-    "note": "Read on legislation.gov.uk 29 December 2026. Page wording changed from \"failure to comply with the regulations\" to \"contravening a relevant requirement\". Flagged for independent regulatory review."
+    "note": "Read on legislation.gov.uk 29 December 2026. Page wording changed from \"failure to comply with the regulations\" to \"contravening a relevant requirement\". Flagged for independent regulatory review. || Status reconciled on 29 December 2026 after the user-reported external review of PR #66: these entries were first marked verified before that review, so they are now needs-review unless stated otherwise. || Regulation 86(2) and (3) text re-read in the downloaded legislation.gov.uk copy on 29 December 2026."
   },
   {
     "claimId": "mlro-handbook-part2.fsma-s56-s66-powers.001",
@@ -15864,9 +15866,9 @@
     },
     "verifiedOn": "2026-12-29",
     "reviewDue": "2027-06-29",
-    "status": "verified",
+    "status": "needs-review",
     "location": "mlro-handbook-part2.html, src-5",
-    "note": "Both sections read on legislation.gov.uk 29 December 2026 (s56(1) and s66(3)(a), (aa), (ab), (b)). Flagged for independent regulatory review, in particular whether the page should say who counts as an approved person for s66."
+    "note": "Both sections read on legislation.gov.uk 29 December 2026 (s56(1) and s66(3)(a), (aa), (ab), (b)). Flagged for independent regulatory review, in particular whether the page should say who counts as an approved person for s66. || Status reconciled on 29 December 2026 after the user-reported external review of PR #66: these entries were first marked verified before that review, so they are now needs-review unless stated otherwise."
   },
   {
     "claimId": "mlro-handbook-part2.poca-s330-s333a-penalties.001",
@@ -15879,11 +15881,11 @@
       "publisher": "legislation.gov.uk (UK National Archives)",
       "date": "2003-02-24"
     },
-    "verifiedOn": "2026-08-18",
+    "verifiedOn": "2026-12-29",
     "reviewDue": "2027-02-18",
     "status": "verified",
     "location": "mlro-handbook-part2.html, src-2 and src-3",
-    "note": "Relies on verified claims aml-guide-part1.poca-s330-s334-penalties.002 and aml-guide-part1.poca-s333a-subsections-penalty.005. legislation.gov.uk returned no content to automated requests for these two sections on 29 December 2026, so they were NOT re-read; verifiedOn is inherited from the parent claim."
+    "note": "Relies on verified claims aml-guide-part1.poca-s330-s334-penalties.002 and aml-guide-part1.poca-s333a-subsections-penalty.005. legislation.gov.uk returned no content to automated requests for these two sections on 29 December 2026, so they were NOT re-read; verifiedOn is inherited from the parent claim. || Status kept verified: the external review independently confirmed the five-year (s330, via s334) and two-year (s333A) maximum penalties on indictment. Tipping-off elements are recorded separately under mlro-handbook-part2.poca-s333a-elements.001."
   },
   {
     "claimId": "mlro-handbook-part2.fca-2025-aml-fines.001",
@@ -15898,9 +15900,9 @@
     },
     "verifiedOn": "2026-12-29",
     "reviewDue": "2027-06-29",
-    "status": "verified",
+    "status": "needs-review",
     "location": "mlro-handbook-part2.html, src-6",
-    "note": "FCA 2025 fines list read 29 December 2026 in own headless browser (amounts and dates, and the breached rules for Nationwide and Barclays UK). Final notices not individually opened. The Barclays plc description of its breach was seen only in a search summary."
+    "note": "FCA 2025 fines list read 29 December 2026 in own headless browser (amounts and dates, and the breached rules for Nationwide and Barclays UK). Final notices not individually opened. The Barclays plc description of its breach was seen only in a search summary. || Status reconciled on 29 December 2026 after the user-reported external review of PR #66: these entries were first marked verified before that review, so they are now needs-review unless stated otherwise."
   },
   {
     "claimId": "crypto-guide-part4.ofsi-retrospective-identification.001",
@@ -15915,9 +15917,9 @@
     },
     "verifiedOn": "2026-12-29",
     "reviewDue": "2027-06-29",
-    "status": "verified",
+    "status": "needs-review",
     "location": "crypto-guide-part4.html, src-4; crypto-guide-part5.html, src-1",
-    "note": "Replaces the earlier characterisation \"recurring, reportable failure pattern\", which overstated the source. PDF (OFSI_Cryptoassets_Threat_Assessment.pdf, 34 pages) downloaded 29 December 2026 and text-searched; the relevant passages were read in context, not every page."
+    "note": "Replaces the earlier characterisation \"recurring, reportable failure pattern\", which overstated the source. PDF (OFSI_Cryptoassets_Threat_Assessment.pdf, 34 pages) downloaded 29 December 2026 and text-searched; the relevant passages were read in context, not every page. || Status reconciled on 29 December 2026 after the user-reported external review of PR #66: these entries were first marked verified before that review, so they are now needs-review unless stated otherwise."
   },
   {
     "claimId": "crypto-guide-part3.ofsi-hop-scan-recommendation.001",
@@ -15932,8 +15934,76 @@
     },
     "verifiedOn": "2026-12-29",
     "reviewDue": "2027-06-29",
-    "status": "verified",
+    "status": "needs-review",
     "location": "crypto-guide-part3.html, src-1",
-    "note": "The sentence that a long peel chain makes the hop count a floor is FinCrimeRadar judgement, not OFSI wording, and is labelled so on the page. PDF (OFSI_Cryptoassets_Threat_Assessment.pdf, 34 pages) downloaded 29 December 2026 and text-searched; the relevant passages were read in context, not every page."
+    "note": "The sentence that a long peel chain makes the hop count a floor is FinCrimeRadar judgement, not OFSI wording, and is labelled so on the page. PDF (OFSI_Cryptoassets_Threat_Assessment.pdf, 34 pages) downloaded 29 December 2026 and text-searched; the relevant passages were read in context, not every page. || Status reconciled on 29 December 2026 after the user-reported external review of PR #66: these entries were first marked verified before that review, so they are now needs-review unless stated otherwise."
+  },
+  {
+    "claimId": "mlro-handbook-part2.poca-s333a-elements.001",
+    "guide": "mlro-handbook-part2.html",
+    "claimText": "POCA s333A (tipping off, regulated sector): an offence is committed by a person who discloses that a disclosure has been made under Part 7 to a constable, HMRC officer, nominated officer or NCA officer, or that a Part 7 investigation is contemplated or under way, where the disclosure is likely to prejudice an investigation and the information came to the person in the course of a business in the regulated sector. It is subject to ss333B (disclosures within an undertaking or group), 333C (between institutions) and 333D (other permitted disclosures).",
+    "claimType": "regulatory",
+    "source": {
+      "title": "Proceeds of Crime Act 2002, section 333A",
+      "url": "https://www.legislation.gov.uk/ukpga/2002/29/section/333A",
+      "publisher": "legislation.gov.uk",
+      "date": "2007-12-26"
+    },
+    "verifiedOn": "2026-12-29",
+    "reviewDue": "2027-06-29",
+    "status": "needs-review",
+    "location": "mlro-handbook-part2.html, src-3",
+    "note": "ss333A to 333D rendered and read in own headless Chrome on 29 December 2026 (saved text in evidence folder p6). Wording corrected after external review to include likely prejudice, regulated-sector scope and ss333B to 333D. Pending independent confirmation."
+  },
+  {
+    "claimId": "learn.sanction-types.001",
+    "guide": "learn.html",
+    "claimText": "OFSI's general guidance lists the most common types of UK financial sanction as targeted asset freezes, restrictions on a wide variety of financial markets and services (to date investment bans, restrictions on access to capital markets and directions to cease banking relationships and activities), and directions to cease all business; asset freezes are one type, listed persons appear on the UK Sanctions List.",
+    "claimType": "regulatory",
+    "source": {
+      "title": "UK financial sanctions general guidance, section 1.3 Types of financial sanctions",
+      "url": "https://www.gov.uk/government/publications/financial-sanctions-general-guidance/uk-financial-sanctions-general-guidance",
+      "publisher": "Office of Financial Sanctions Implementation (OFSI), HM Treasury",
+      "date": "2017-06-26"
+    },
+    "verifiedOn": "2026-12-29",
+    "reviewDue": "2027-06-29",
+    "status": "needs-review",
+    "location": "learn.html, src-1",
+    "note": "Section 1.3 rendered and read directly on 29 December 2026. New wording after external review. Pending independent confirmation."
+  },
+  {
+    "claimId": "ai-agent-transaction-guide.reg67-series-consent-open-question.001",
+    "guide": "ai-agent-transaction-guide.html",
+    "claimText": "Regulation 67 of the Payment Services Regulations 2017 treats a payment transaction as authorised only if the payer consented to its execution or to a series of payment transactions of which it forms part, in the form and procedure agreed with the payment service provider, and consent may be given via the payee or a payment initiation service provider. It does not require a human to approve each individual payment. Whether a general agent mandate amounts to consent to a specific later payment, and who bears the loss when an agent errs, is FinCrimeRadar's reading of an open question.",
+    "claimType": "regulatory",
+    "source": {
+      "title": "Payment Services Regulations 2017, regulation 67",
+      "url": "https://www.legislation.gov.uk/uksi/2017/752/regulation/67",
+      "publisher": "legislation.gov.uk",
+      "date": "2017-07-13"
+    },
+    "verifiedOn": "2026-12-29",
+    "reviewDue": "2027-06-29",
+    "status": "verified",
+    "location": "ai-agent-transaction-guide.html, src-3 and quiz qq2",
+    "note": "Regulation 67(1) to (4) rendered and read directly on 29 December 2026 and independently confirmed in the external review. The open-question sentence is judgement, not statutory text, and is labelled so on the page. Replaces earlier page wording that said the regulation requires consent to a specific transaction."
+  },
+  {
+    "claimId": "ai-agent-transaction-guide.taylor-wessing-commentary.001",
+    "guide": "ai-agent-transaction-guide.html",
+    "claimText": "Taylor Wessing argues that existing rules struggle to separate unauthorised use from user negligence when an agent misdirects funds, and that the framework does not clearly allocate liability between payment initiation providers, account servicing providers and AI technology providers. This is attributed law-firm commentary, not settled law.",
+    "claimType": "regulatory",
+    "source": {
+      "title": "Agentic AI in payments: Key regulatory considerations",
+      "url": "https://www.taylorwessing.com/en/insights-and-events/insights/2026/02/agentic-ai-in-payments",
+      "publisher": "Taylor Wessing",
+      "date": "2026-02-17"
+    },
+    "verifiedOn": "2026-12-29",
+    "reviewDue": "2027-06-29",
+    "status": "retained-as-estimate",
+    "location": "ai-agent-transaction-guide.html, src-8",
+    "note": "The full commentary could not be retrieved independently, so it is retained as attributed commentary pending supporting evidence. Source details are as cited in the page source list (src-8)."
   }
 ]
