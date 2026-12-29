@@ -15512,5 +15512,56 @@
     "status": "needs-review",
     "location": "freezing-a-stablecoin-guide.html, GENIUS timing section and source-12",
     "note": "Added 28 December 2026. Federal Register API metadata (effective_on 2027-01-18) and full text XML read; 'The final rule is effective on January 18, 2027' and 'will become effective on January 18, 2027' confirmed. The rule applies only to FDIC-supervised entities. Left needs-review pending human regulatory review under CLAUDE.md section 7."
+  },
+  {
+    "claimId": "source-of-wealth-investigation-handbook.fcg-3-2-6-sow-sof-defined-separately.001",
+    "guide": "source-of-wealth-investigation-handbook.html",
+    "claimText": "The FCA Financial Crime Guide, paragraph FCG 3.2.6G, defines 'source of wealth' (how a customer or beneficial owner acquired their total wealth) and 'source of funds' (the origin of the funds involved in the business relationship or occasional transaction, including the activity that generated them and the means by which they were transferred) as two separate concepts. Paragraph FCG 3.2.8G lists, as an example of poor practice in enhanced due diligence, that a firm 'does not distinguish between the customer's source of funds and their source of wealth'. The guide's sentence 'The FCA's Financial Crime Guide defines the two concepts separately (FCG 3.2.6G)' rests on FCG 3.2.6G; FCG 3.2.8G is recorded as supporting context.",
+    "claimType": "regulatory",
+    "source": {
+      "title": "FCG 3.2 Themes, paragraph FCG 3.2.6G (Source of wealth and source of funds)",
+      "url": "https://handbook.fca.org.uk/handbook/FCG/3/2.html",
+      "publisher": "Financial Conduct Authority (FCA Handbook)",
+      "date": "2024-11-29"
+    },
+    "verifiedOn": "2026-12-29",
+    "reviewDue": "2027-06-29",
+    "status": "verified",
+    "location": "source-of-wealth-investigation-handbook.html, opening explanation of source of wealth versus source of funds, and src-1",
+    "note": "Replaces the earlier wording 'FCA material on enhanced due diligence draws a clear line between the two concepts', which no ledger entry supported with a paragraph reference. FCG 3.2.6G text read on the rendered Handbook page (page last updated 29/11/2024; paragraph 3.2.6 dated 13/12/2018). The classification of the FCG 3.2.8G line as an example of poor practice could not be confirmed from the extracted page text (the list heading was lost) and was confirmed in the external review. External adversarial review (CLAUDE.md section 7, run by the human outside Claude Code) was reported as successful by the user on 29 December 2026. The reviewer's name and transcript are not stored in this repository."
+  },
+  {
+    "claimId": "source-of-wealth-investigation-handbook.mlr-reg35-5b-establish-sow-sof.002",
+    "guide": "source-of-wealth-investigation-handbook.html",
+    "claimText": "Regulation 35(5)(b) of the Money Laundering Regulations 2017 requires a relevant person who proposes to have or continue a business relationship with a politically exposed person, a family member of a PEP or a known close associate of a PEP to take adequate measures to establish the source of wealth and source of funds involved in the proposed business relationship or transactions, in addition to the measures required by regulation 33. Regulation 35(13) provides that, for the purposes of paragraph (5), a reference to a business relationship with an individual includes a business relationship with a person of which the individual is a beneficial owner, so the measures extend to a customer that such an individual beneficially owns. The regulation says 'establish', not 'verify'. The guide's statement that a plausible story alone is unlikely to discharge that obligation, and that establishing source of wealth to that standard is not required for every customer, is the guide's application of these provisions and of its own firm-level EDD triggers, not language of the regulation.",
+    "claimType": "regulatory",
+    "source": {
+      "title": "The Money Laundering, Terrorist Financing and Transfer of Funds (Information on the Payer) Regulations 2017, regulation 35(5)(b)",
+      "url": "https://www.legislation.gov.uk/uksi/2017/692/regulation/35",
+      "publisher": "legislation.gov.uk (UK Statutory Instruments)",
+      "date": "2017-06-26"
+    },
+    "verifiedOn": "2026-12-29",
+    "reviewDue": "2027-06-29",
+    "status": "verified",
+    "location": "source-of-wealth-investigation-handbook.html, 'A plausible story is a claim' memory card, and src-2",
+    "note": "Replaces 'MLR 2017 Regulation 35 ... actually require source of wealth verification'. Structural check against the current legislation.gov.uk text read on 29 December 2026: regulation 35(5) applies where the relevant person proposes to have or continue a relationship with a PEP, family member or known close associate; its limbs are (a) senior management approval, (b) adequate measures to establish source of wealth and source of funds, (c) enhanced ongoing monitoring. Regulation 35(13) extends the business relationship scope to beneficial ownership, as quoted in the claim text. Consistent with verified entries pep-guide-part2.mlr-reg35-5-three-limbs.001 and private-markets-financial-crime-investigation-handbook.reg35-13-pep-bridge.009. External adversarial review (CLAUDE.md section 7, run by the human outside Claude Code) was reported as successful by the user on 29 December 2026. The reviewer's name and transcript are not stored in this repository."
+  },
+  {
+    "claimId": "source-of-wealth-investigation-handbook.fg25-3-adequate-measures-risk-based.003",
+    "guide": "source-of-wealth-investigation-handbook.html",
+    "claimText": "FCA finalised guidance FG25/3 (first published 7 July 2025; a revised version was published on 15 July 2025) says the 'adequate measures' to establish source of wealth and source of funds for PEPs, family members and known close associates vary with the assessed risk: in lower risk situations a firm may rely on information already available to it and should minimise what it collects and how it verifies it, while in higher risk situations it may take more intrusive and exhaustive steps. This supports the guide's position that source of wealth work is risk-based rather than uniform. It does not itself say that no customer outside the PEP population needs source of wealth work, which is a matter for regulation 33 and the firm's own EDD triggers.",
+    "claimType": "regulatory",
+    "source": {
+      "title": "FG25/3: The treatment of politically exposed persons for anti-money laundering purposes",
+      "url": "https://www.fca.org.uk/publications/finalised-guidance/fg25-3-treatment-politically-exposed-persons",
+      "publisher": "Financial Conduct Authority (FCA)",
+      "date": "2025-07-07"
+    },
+    "verifiedOn": "2026-12-29",
+    "reviewDue": "2027-06-29",
+    "status": "verified",
+    "location": "source-of-wealth-investigation-handbook.html, src-3 (supports the risk-based framing of the memory card)",
+    "note": "FG25/3 PDF (fg25-3.pdf) fetched and read directly on 29 December 2026, not a secondary summary. The FCA page states that on 15 July 2025 it published a revised version of FG25/3 (page last updated 16/07/2025); the PDF read is the current revised version. External adversarial review (CLAUDE.md section 7, run by the human outside Claude Code) was reported as successful by the user on 29 December 2026. The reviewer's name and transcript are not stored in this repository."
   }
 ]

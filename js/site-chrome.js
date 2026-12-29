@@ -514,7 +514,7 @@
     footer.appendChild(document.createElement('br'));
 
     var span = document.createElement('span');
-    span.style.fontSize = '11px';
+    span.style.fontSize = '12px';
     span.style.color = '#9ca3af';
     span.textContent = text;
     footer.appendChild(span);
@@ -537,4 +537,58 @@
 
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start);
   else start();
+})();
+
+/* Keyboard access for click-only controls (FAQ rows, checklist items, step
+   headers, flip cards). Any element that carries an inline onclick but is
+   not natively interactive gets role="button", tabindex="0", Enter and
+   Space activation, and a state attribute kept in step with the class the
+   page's own toggle function flips. Existing mouse behaviour is untouched.
+   Lives here, not in brand.js, because every page loads this file. */
+(function(){
+  "use strict";
+  var NATIVE={A:1,BUTTON:1,INPUT:1,SELECT:1,TEXTAREA:1,SUMMARY:1};
+  var ON=/(^|\s)(open|flipped|expanded|checked|done|active)(\s|$)/;
+  function isOn(n){return !!(n&&n.className&&typeof n.className==='string'&&ON.test(n.className));}
+  var seq=0;
+  function enhance(){
+    document.querySelectorAll('[onclick]').forEach(function(el){
+      if(NATIVE[el.tagName]||el.hasAttribute('role')||el.hasAttribute('tabindex')) return;
+      var cls=typeof el.className==='string'?el.className:'';
+      var expands=/(^|\s)faq-q(\s|$)|-head(\s|$)/.test(cls)&&!!el.nextElementSibling;
+      var check=/(^|\s)(cl-box|checklist-item)(\s|$)/.test(cls);
+      var attr=check?'aria-checked':expands?'aria-expanded':'aria-pressed';
+      var peers=[el,el.nextElementSibling,el.parentElement];
+      var sync=function(){el.setAttribute(attr,peers.some(isOn)?'true':'false');};
+      el.setAttribute('role',check?'checkbox':'button');
+      el.setAttribute('tabindex','0');
+      if(check&&!el.textContent.trim()&&el.nextElementSibling){
+        var t=el.nextElementSibling; if(!t.id) t.id='fcr-cl-'+(++seq);
+        el.setAttribute('aria-labelledby',t.id);
+      }
+      sync();
+      if('MutationObserver' in window){
+        var mo=new MutationObserver(sync);
+        peers.forEach(function(p){if(p) mo.observe(p,{attributes:true,attributeFilter:['class']});});
+        el.querySelectorAll('[class]').forEach(function(c){mo.observe(c,{attributes:true,attributeFilter:['class']});});
+      }
+      el.addEventListener('keydown',function(ev){
+        if(ev.target!==el) return;
+        if(ev.key==='Enter'||ev.key===' '||ev.key==='Spacebar'){ev.preventDefault();el.click();}
+      });
+    });
+  }
+  if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',enhance);
+  else enhance();
+})();
+
+/* Mark links that are the whole content of a list item or table cell, so the target-size CSS
+   touches only standalone links and never links inside running prose. */
+(function(){
+  function mark(){
+    document.querySelectorAll('main li>a:only-child,aside li>a:only-child,td>a:only-child').forEach(function(a){
+      if(a.parentNode.textContent.trim()===a.textContent.trim()) a.classList.add('fcr-solo-link');
+    });
+  }
+  if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',mark); else mark();
 })();

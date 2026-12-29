@@ -54,7 +54,7 @@ body{
   background:var(--off);
   -webkit-font-smoothing:antialiased;
 }
-h1,h2,h3,
+h1,h2,h3:where(:not(.fcr-as-h4)),
 .hero h1,.page-title,.section-title{
   font-family:'Playfair Display',Georgia,serif !important;
   letter-spacing:-.012em;
@@ -100,7 +100,9 @@ button:active,
 
 /* Keyboard focus, always visible */
 :focus-visible{
-  outline:2px solid var(--teal);
+  /* #047857 is 5.48:1 on white and about 3.4:1 on the darkest site surfaces. The brand teal alone is
+     2.54:1 on white, below the 3:1 non-text minimum (WCAG 1.4.11). */
+  outline:2px solid #047857;
   outline-offset:3px;
   border-radius:4px;
 }
@@ -219,7 +221,7 @@ footer[style*="071912"],
    which measures well under WCAG AA's 4.5:1 against this #071912
    background) so the legal line stays readable rather than merely quiet. */
 .site-footer-copyright{margin:0;font-size:12px;color:#94a3b8}
-.site-footer-legal{margin:0;font-size:11px;color:#94a3b8;line-height:1.6}
+.site-footer-legal{margin:0;font-size:12px;color:#94a3b8;line-height:1.6}
 
 /* ---------- 7. Mobile horizontal overflow fix ----------
    Root cause found on inspection: the outer footer grids already had
@@ -385,3 +387,61 @@ nav .nav-links{gap:14px}
 @media (max-width:767px){
   nav .nav-brand img{height:48px!important;max-width:170px!important}
 }
+
+/* ---------- Accessibility repair layer (WCAG 2.2 AA), 28 Dec 2026 ----------
+   Namespaced fixes only. Heading alias classes keep the visual level of a
+   heading whose tag was changed to repair the outline (h4 shown as h3 etc).
+   The :where() resets restore the browser default size and margin of the
+   original level at zero specificity, so every page rule still wins. */
+/* h3 shown as h4: restate what a plain h4 inherited, so site-wide h1-h3 rules
+   (Playfair face, tracking) and page-level h3 rules do not leak in. A page rule
+   written for the h4 variant (e.g. .step-body h3.fcr-as-h4) still wins. */
+html body h3.fcr-as-h4{letter-spacing:normal;color:inherit;font-weight:700;margin-top:0}
+:where(h3.fcr-as-h4){font-size:1em}
+:where(h2.fcr-as-h3){font-size:1.17em}
+[role="button"][tabindex]:focus-visible,[role="checkbox"][tabindex]:focus-visible{outline:2px solid #047857;outline-offset:2px}
+/* Primary controls: 44px minimum height (WCAG 2.5.5 target, 2.5.8 floor is 24px). */
+html body .nav-hamburger,
+html body button.quiz-opt,html body button.quiz-option,html body button.sa-opt,html body button.kh-dom,
+html body button.dtree-option,html body button.apv-predict-btn,html body button.a1-button,
+html body #saveCardsImgBtn,html body #saveTableImgBtn,html body #savePatterns,html body .footer-subscribe-btn{min-height:44px}
+html body .nav-hamburger{min-width:44px}
+/* Standalone text links in footer, breadcrumbs and contents lists: at least 24px tall. */
+html body .site-footer-links .footer-link{display:inline-flex;align-items:center;min-height:32px}
+html body [class*="breadcrumb"] a{display:inline-flex;align-items:center;min-height:24px}
+html body a.fcr-solo-link{display:inline-block;padding-block:4px;min-width:24px}
+html body ul.fcw-supporting-list a,html body a.ticker-item,html body a.fcw-cta,html body a.fcw-archive-link,html body a.cc-link,html body a.fcw-pager-link{display:inline-block;padding-block:4px}
+html body .footer-link{min-height:32px;box-sizing:border-box}
+html body input[type="range"]{min-height:24px}
+/* Long unbroken URLs inside source lists and article text must wrap, not widen the page (WCAG 1.4.10 reflow). */
+html body .sources-list .src-meta,html body .sources-list li,html body .article-section a,html body main li a{overflow-wrap:anywhere}
+html body a.hm{display:inline-flex;align-items:center;min-height:24px}
+
+/* Accessible teal (WCAG 2.2 AA 1.4.3). The brand teal #12B981 is 2.54:1 on white, so it stays for
+   decoration and dark backgrounds only. Where teal is text on a light surface, or the surface behind
+   white text, these rules use #047857 (5.48:1 with white). Hover and focus use a darker step. */
+:root{--teal-text:#047857;--teal-text-h:#065f46}
+/* Specificity is kept at (0,0,2) so any page rule that styles a link in its own component (a CTA, a card)
+   still wins, and only the default link colour is replaced. */
+body a:where(:not([class])){color:var(--teal-text)}
+body a:where(:not([class])):is(:hover,:focus-visible){color:var(--teal-text-h)}
+html body :is(a.part-link.done,a.part-link.active,a.sn-link.done,a.sn-link.active,a.sns-link.active,button.pill.active,span#thresholdVal,a.ss-link.done,a.sns-link.done,a.pf-link,a.cc-link,a.hm.active,
+  .section-num,.section-number,.section-eyebrow,.dt-time,.timeline-year,.tl-year,.story-year,.j-regulator,.tc-role,.next-part-label,
+  span.yes,.status-pill.status-published){color:var(--teal-text)}
+html body :is(a.nav-cta,a.itp-btn.summary-snapshot-download,a.skip-link,button.footer-subscribe-btn,button.btn.btn-primary,button#submitBtn,button#searchBtn){background:var(--teal-text);color:#fff}
+html body :is(a.nav-cta,a.itp-btn.summary-snapshot-download,a.skip-link,button.footer-subscribe-btn,button.btn.btn-primary,button#submitBtn,button#searchBtn):is(:hover,:focus-visible){background:var(--teal-text-h)}
+
+/* Focus rings on dark surfaces and form fields (WCAG 1.4.11). #047857 is too dark against the darkest
+   panels, so those use the bright brand teal. Form fields whose page CSS removes the outline get a ring. */
+html body :is(#cookieBanner a,a.fcw-archive-link,a.ticker-item,a.fcw-lead,a.fcw-item,a.fcw-cta,button.sim-btn,button.sim-btn-close,button.kh-flag-navitem,.cta-form input):focus-visible{outline:2px solid #3be8b0;outline-offset:2px}
+html body button.apv-tab:focus-visible{outline:2px solid #047857;outline-offset:2px}
+html body :is(input,select,textarea):focus-visible{outline:2px solid #047857 !important;outline-offset:2px}
+html body .cta-form input:focus-visible{outline-color:#3be8b0 !important}
+
+/* Plain links on dark panels keep the bright brand teal, which is 6:1 or better there. */
+body :where(footer,.site-footer,.fcr-radar,.experiment-note,.ecf-hero,.kh-hero,.kh-rail-tool,.hero) a:where(:not([class])){color:var(--teal)}
+body :where(footer,.site-footer,.fcr-radar,.experiment-note,.ecf-hero,.kh-hero,.kh-rail-tool,.hero) a:where(:not([class])):is(:hover,:focus-visible){color:#3be8b0}
+
+/* Source lists sit on light cards on every page, and some pages style their links in the brand teal. */
+html body #sources a:not([class]){color:var(--teal-text)}
+html body #sources a:not([class]):is(:hover,:focus-visible){color:var(--teal-text-h)}

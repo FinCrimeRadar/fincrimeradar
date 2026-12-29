@@ -72,12 +72,12 @@
 
     .article-layout { display:grid; grid-template-columns:220px 1fr; gap:2rem; max-width:1080px; margin:0 auto; padding:2.5rem 1.5rem; align-items:start; }
     .toc { position:sticky; top:105px; background:var(--white); border:1px solid var(--border); border-radius:12px; padding:1.25rem; }
-    .toc-title { font-size:11px; font-weight:700; text-transform:uppercase; letter-spacing:0.8px; color:var(--muted); margin-bottom:0.875rem; }
+    .toc-title { font-size:12px; font-weight:700; text-transform:uppercase; letter-spacing:0.8px; color:var(--muted); margin-bottom:0.875rem; }
     .toc-list { list-style:none; }
     .toc-list a { font-size:12.5px; color:var(--muted); text-decoration:none; display:block; padding:5px 8px; border-radius:6px; transition:all 0.15s; border-left:2px solid transparent; }
     .toc-list a:hover,.toc-list a.active { color:var(--accent); background:var(--accent-light); border-left-color:var(--accent); }
     .toc-progress { margin-top:1rem; padding-top:1rem; border-top:1px solid var(--border); }
-    .toc-progress-label { font-size:11px; color:var(--muted); margin-bottom:6px; display:flex; justify-content:space-between; }
+    .toc-progress-label { font-size:12px; color:var(--muted); margin-bottom:6px; display:flex; justify-content:space-between; }
     .toc-bar { height:4px; background:var(--border); border-radius:99px; overflow:hidden; }
     .toc-fill { height:100%; background:var(--accent); border-radius:99px; transition:width 0.2s; width:0%; }
     .part-links-sidebar { margin-top:1rem; padding-top:1rem; border-top:1px solid var(--border); display:flex; flex-direction:column; gap:5px; }
@@ -87,7 +87,7 @@
 
     .article-body { min-width:0; }
     .article-section { background:var(--white); border:1px solid var(--border); border-radius:14px; padding:2.25rem; margin-bottom:1.25rem; }
-    .section-num { font-size:11px; font-weight:700; text-transform:uppercase; letter-spacing:1px; color:var(--accent); margin-bottom:0.5rem; }
+    .section-num { font-size:12px; font-weight:700; text-transform:uppercase; letter-spacing:1px; color:var(--accent); margin-bottom:0.5rem; }
     .article-section h2 { font-family:'DM Serif Display',Georgia,serif; font-size:24px; font-weight:400; color:var(--navy); margin-bottom:1rem; line-height:1.3; }
     .article-section h3 { font-size:16px; font-weight:600; color:var(--navy); margin:1.75rem 0 0.65rem; }
     .article-section p { font-size:14.5px; color:#374151; margin-bottom:0.9rem; line-height:1.75; }
@@ -102,7 +102,7 @@
     .cdd-tier.sdd { background:#f0fdf4; border:1px solid #86efac; border-top:3px solid var(--success); }
     .cdd-tier.standard { background:#eff6ff; border:1px solid #bfdbfe; border-top:3px solid var(--blue); }
     .cdd-tier.edd { background:#fff5f5; border:1px solid #fca5a5; border-top:3px solid var(--danger); }
-    .cdd-tier-label { font-size:11px; font-weight:700; text-transform:uppercase; letter-spacing:0.4px; margin-bottom:6px; }
+    .cdd-tier-label { font-size:12px; font-weight:700; text-transform:uppercase; letter-spacing:0.4px; margin-bottom:6px; }
     .sdd .cdd-tier-label { color:var(--success); }
     .standard .cdd-tier-label { color:var(--teal); }
     .edd .cdd-tier-label { color:var(--danger); }
@@ -121,7 +121,8 @@
     .steps { margin:1.5rem 0; }
     .step { display:flex; gap:14px; margin-bottom:1rem; align-items:flex-start; }
     .step-n { width:30px; height:30px; border-radius:50%; background:var(--accent); color:#fff; font-size:13px; font-weight:700; display:flex; align-items:center; justify-content:center; flex-shrink:0; margin-top:2px; }
-    .step-body h4 { font-size:14px; font-weight:600; color:var(--navy); margin-bottom:3px; }
+    .step-body h4,
+    .step-body h3.fcr-as-h4 { font-size:14px; font-weight:600; color:var(--navy); margin-bottom:3px; }
     .step-body p { font-size:13px; color:var(--muted); margin:0; }
 
     /* SAR FLOWCHART */
@@ -134,17 +135,18 @@
     .sf-dot.red { background:#fee2e2; }
     .sf-dot.purple { background:#ede9fe; }
     .sf-body { flex:1; background:var(--off); border:1px solid var(--border); border-radius:8px; padding:0.75rem 1rem; }
-    .sf-body h4 { font-size:13px; font-weight:600; color:var(--navy); margin-bottom:3px; }
+    .sf-body h4,
+    .sf-body h3.fcr-as-h4 { font-size:13px; font-weight:600; color:var(--navy); margin-bottom:3px; }
     .sf-body p { font-size:12.5px; color:var(--muted); margin:0; }
     .sf-arrow { text-align:center; color:var(--muted); margin:2px 0 2px 18px; font-size:16px; }
-    .sf-time { display:inline-block; font-size:11px; font-weight:600; color:var(--danger); background:#fee2e2; padding:2px 7px; border-radius:4px; margin-top:4px; }
+    .sf-time { display:inline-block; font-size:12px; font-weight:600; color:var(--danger); background:#fee2e2; padding:2px 7px; border-radius:4px; margin-top:4px; }
 
     /* RISK MATRIX */
     .risk-grid { display:grid; grid-template-columns:1fr 1fr; gap:10px; margin:1.25rem 0; }
     .risk-cell { border-radius:10px; padding:1rem 1.1rem; }
     .risk-high { background:#fff5f5; border:1px solid #fca5a5; }
     .risk-medium { background:#fef3c7; border:1px solid #fcd34d; }
-    .risk-cell .rc-label { font-size:11px; font-weight:700; text-transform:uppercase; letter-spacing:0.4px; margin-bottom:6px; }
+    .risk-cell .rc-label { font-size:12px; font-weight:700; text-transform:uppercase; letter-spacing:0.4px; margin-bottom:6px; }
     .risk-high .rc-label { color:var(--danger); }
     .risk-medium .rc-label { color:var(--warning); }
     .risk-cell ul { padding-left:1rem; margin:0; }
@@ -154,7 +156,7 @@
 
     /* RECORD TABLE */
     .data-table { width:100%; border-collapse:collapse; margin:1.25rem 0; font-size:13.5px; }
-    .data-table th { background:var(--navy); color:#fff; padding:9px 13px; text-align:left; font-size:11px; font-weight:600; text-transform:uppercase; letter-spacing:0.4px; }
+    .data-table th { background:var(--navy); color:#fff; padding:9px 13px; text-align:left; font-size:12px; font-weight:600; text-transform:uppercase; letter-spacing:0.4px; }
     .data-table th:first-child { border-radius:8px 0 0 0; }
     .data-table th:last-child { border-radius:0 8px 0 0; }
     .data-table td { padding:9px 13px; border-bottom:1px solid var(--border); color:var(--text); vertical-align:top; }
@@ -186,7 +188,7 @@
     /* TRY TOOL */
     .try-tool { background:linear-gradient(135deg,#2d1b69 0%,#4c1d95 100%); border-radius:12px; padding:1.5rem 1.75rem; margin:1.75rem 0; display:flex; align-items:center; justify-content:space-between; gap:1.25rem; flex-wrap:wrap; }
     .try-tool .tl { flex:1; }
-    .try-tool .tl-eyebrow { font-size:11px; font-weight:700; text-transform:uppercase; letter-spacing:0.8px; color:#c4b5fd; margin-bottom:5px; }
+    .try-tool .tl-eyebrow { font-size:12px; font-weight:700; text-transform:uppercase; letter-spacing:0.8px; color:#c4b5fd; margin-bottom:5px; }
     .try-tool .tl-title { font-size:16px; font-weight:600; color:#fff; margin-bottom:4px; line-height:1.4; }
     .try-tool .tl-sub { font-size:13px; color:#a78bfa; }
     .try-tool .tl-btn { padding:10px 20px; background:var(--accent); color:#fff; border-radius:8px; font-size:13px; font-weight:600; text-decoration:none; white-space:nowrap; transition:all 0.15s; }
@@ -194,7 +196,7 @@
 
     /* QUIZ */
     .quiz { background:var(--accent-light); border:1px solid var(--accent-border); border-radius:12px; padding:1.4rem; margin:1.5rem 0; }
-    .quiz-label { font-size:11px; font-weight:700; color:#5b21b6; text-transform:uppercase; letter-spacing:0.4px; margin-bottom:0.65rem; }
+    .quiz-label { font-size:12px; font-weight:700; color:#5b21b6; text-transform:uppercase; letter-spacing:0.4px; margin-bottom:0.65rem; }
     .quiz-q { font-size:15px; font-weight:600; color:var(--navy); margin-bottom:0.875rem; }
     .quiz-opts { display:flex; flex-direction:column; gap:7px; }
     .quiz-opt { padding:9px 13px; border:1.5px solid var(--accent-border); border-radius:7px; font-size:13.5px; cursor:pointer; background:var(--white); color:var(--text); transition:all 0.15s; text-align:left; font-family:'Inter',sans-serif; }
@@ -219,15 +221,15 @@
 
     .part-footer { background:var(--white); border:1px solid var(--border); border-radius:12px; padding:1.5rem; margin-top:1.5rem; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:1rem; }
     .pf-prev,.pf-next { display:flex; flex-direction:column; gap:4px; }
-    .pf-label { font-size:11px; font-weight:700; text-transform:uppercase; letter-spacing:0.4px; color:var(--muted); }
+    .pf-label { font-size:12px; font-weight:700; text-transform:uppercase; letter-spacing:0.4px; color:var(--muted); }
     .pf-link { font-size:14px; font-weight:600; color:var(--blue); text-decoration:none; }
     .pf-link:hover { text-decoration:underline; }
     .pf-next { text-align:right; }
     .pf-center { font-size:13px; color:var(--muted); }
 
-    .badge-5yr { background:#dbeafe; color:#1e40af; padding:2px 8px; border-radius:4px; font-size:11px; font-weight:700; }
-    .badge-10yr { background:#ede9fe; color:#5b21b6; padding:2px 8px; border-radius:4px; font-size:11px; font-weight:700; }
-    .badge-req { background:#fee2e2; color:#991b1b; padding:2px 8px; border-radius:4px; font-size:11px; font-weight:700; }
+    .badge-5yr { background:#dbeafe; color:#1e40af; padding:2px 8px; border-radius:4px; font-size:12px; font-weight:700; }
+    .badge-10yr { background:#ede9fe; color:#5b21b6; padding:2px 8px; border-radius:4px; font-size:12px; font-weight:700; }
+    .badge-req { background:#fee2e2; color:#991b1b; padding:2px 8px; border-radius:4px; font-size:12px; font-weight:700; }
 
     footer { background:var(--white); border-top:1px solid var(--border); padding:2rem; text-align:center; font-size:12px; color:var(--muted); margin-top:2rem; }
     footer a { color:var(--muted); text-decoration:none; margin:0 8px; }
@@ -450,11 +452,11 @@
       <h2>Five core compliance obligations, FinCrimeRadar's practical grouping</h2>
       <p>The Money Laundering Regulations 2017 impose numerous specific legal requirements. For working purposes, we group them here into five core operational obligations every firm in scope needs to get right, this is FinCrimeRadar's own editorial grouping for practical clarity, not a fixed statutory list of five items. Each requirement within it, however grouped, is a genuine legal requirement, breaches of which can result in FCA enforcement action, criminal prosecution of the MLRO, and unlimited fines.</p>
       <div class="steps">
-        <div class="step"><div class="step-n">1</div><div class="step-body"><h4>Firm-wide risk assessment</h4><p>Identify and document your organisation's exposure to ML/TF risk across products, customers, geographies, and channels.</p></div></div>
-        <div class="step"><div class="step-n">2</div><div class="step-body"><h4>Customer Due Diligence (CDD)</h4><p>Identify and verify your customers and beneficial owners. Apply SDD, standard CDD, or EDD proportionate to risk.</p></div></div>
-        <div class="step"><div class="step-n">3</div><div class="step-body"><h4>Suspicious Activity Reports (SARs)</h4><p>Report suspected money laundering or terrorist financing to the NCA via UKFIU as soon as practicable.</p></div></div>
-        <div class="step"><div class="step-n">4</div><div class="step-body"><h4>Record keeping</h4><p>Retain CDD documents and transaction records for 5 years. Delete after 5 years under UK GDPR (with limited exceptions).</p></div></div>
-        <div class="step"><div class="step-n">5</div><div class="step-body"><h4>Staff training</h4><p>Ensure all relevant employees understand AML law, the firm's risk assessment, CDD procedures, and how to report suspicions.</p></div></div>
+        <div class="step"><div class="step-n">1</div><div class="step-body"><h3 class="fcr-as-h4">Firm-wide risk assessment</h3><p>Identify and document your organisation's exposure to ML/TF risk across products, customers, geographies, and channels.</p></div></div>
+        <div class="step"><div class="step-n">2</div><div class="step-body"><h3 class="fcr-as-h4">Customer Due Diligence (CDD)</h3><p>Identify and verify your customers and beneficial owners. Apply SDD, standard CDD, or EDD proportionate to risk.</p></div></div>
+        <div class="step"><div class="step-n">3</div><div class="step-body"><h3 class="fcr-as-h4">Suspicious Activity Reports (SARs)</h3><p>Report suspected money laundering or terrorist financing to the NCA via UKFIU as soon as practicable.</p></div></div>
+        <div class="step"><div class="step-n">4</div><div class="step-body"><h3 class="fcr-as-h4">Record keeping</h3><p>Retain CDD documents and transaction records for 5 years. Delete after 5 years under UK GDPR (with limited exceptions).</p></div></div>
+        <div class="step"><div class="step-n">5</div><div class="step-body"><h3 class="fcr-as-h4">Staff training</h3><p>Ensure all relevant employees understand AML law, the firm's risk assessment, CDD procedures, and how to report suspicions.</p></div></div>
       </div>
       <div class="pull-quote">MLR 2017 is not a compliance checklist, in our view. It is a risk-based framework, and the FCA assesses whether your controls are proportionate to the risks your firm actually faces, not whether you have ticked boxes.</div>
     </section>

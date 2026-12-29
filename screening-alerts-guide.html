@@ -69,19 +69,19 @@
     /* LAYOUT */
     .article-layout { display:grid; grid-template-columns:220px 1fr; gap:2rem; max-width:1080px; margin:0 auto; padding:2.5rem 1.5rem; align-items:start; }
     .toc { position:sticky; top:105px; background:var(--white); border:1px solid var(--border); border-radius:12px; padding:1.25rem; }
-    .toc-title { font-size:11px; font-weight:700; text-transform:uppercase; letter-spacing:0.8px; color:var(--muted); margin-bottom:0.875rem; }
+    .toc-title { font-size:12px; font-weight:700; text-transform:uppercase; letter-spacing:0.8px; color:var(--muted); margin-bottom:0.875rem; }
     .toc-list { list-style:none; }
     .toc-list a { font-size:12.5px; color:var(--muted); text-decoration:none; display:block; padding:5px 8px; border-radius:6px; transition:all 0.15s; border-left:2px solid transparent; }
     .toc-list a:hover,.toc-list a.active { color:var(--accent); background:var(--accent-light); border-left-color:var(--accent); }
     .toc-progress { margin-top:1rem; padding-top:1rem; border-top:1px solid var(--border); }
-    .toc-progress-label { font-size:11px; color:var(--muted); margin-bottom:6px; display:flex; justify-content:space-between; }
+    .toc-progress-label { font-size:12px; color:var(--muted); margin-bottom:6px; display:flex; justify-content:space-between; }
     .toc-bar { height:4px; background:var(--border); border-radius:99px; overflow:hidden; }
     .toc-fill { height:100%; background:var(--accent); border-radius:99px; transition:width 0.2s; width:0%; }
 
     /* ARTICLE SECTIONS */
     .article-body { min-width:0; }
     .article-section { background:var(--white); border:1px solid var(--border); border-radius:14px; padding:2.25rem; margin-bottom:1.25rem; }
-    .section-num { font-size:11px; font-weight:700; text-transform:uppercase; letter-spacing:1px; color:var(--accent); margin-bottom:0.5rem; }
+    .section-num { font-size:12px; font-weight:700; text-transform:uppercase; letter-spacing:1px; color:var(--accent); margin-bottom:0.5rem; }
     .article-section h2 { font-family:'DM Serif Display',Georgia,serif; font-size:24px; font-weight:400; color:var(--navy); margin-bottom:1rem; line-height:1.3; }
     .article-section h3 { font-size:16px; font-weight:600; color:var(--navy); margin:1.75rem 0 0.65rem; }
     .article-section p { font-size:14.5px; color:#374151; margin-bottom:0.9rem; line-height:1.75; }
@@ -96,7 +96,7 @@
     .cc-header { padding:1rem 1.4rem; display:flex; align-items:center; gap:12px; }
     .cc-num { width:34px; height:34px; border-radius:50%; display:flex; align-items:center; justify-content:center; font-size:14px; font-weight:700; color:#fff; flex-shrink:0; }
     .cc-header-text h3 { font-size:15px; font-weight:700; color:var(--navy); margin:0; }
-    .cc-header-text .cc-tag { font-size:11px; font-weight:600; text-transform:uppercase; letter-spacing:0.4px; }
+    .cc-header-text .cc-tag { font-size:12px; font-weight:600; text-transform:uppercase; letter-spacing:0.4px; }
     .cc-body { padding:1rem 1.4rem 1.25rem; border-top:1px solid var(--border); background:var(--off); }
     .cc-body p { font-size:14px; color:#374151; margin-bottom:0.75rem; line-height:1.7; }
     .cc-body p:last-child { margin:0; }
@@ -120,7 +120,8 @@
     .stat-highlight { background:var(--navy); border-radius:12px; padding:1.5rem; margin:1.5rem 0; display:grid; grid-template-columns:auto 1fr; gap:1.25rem; align-items:center; }
     .sh-num { font-size:52px; font-weight:700; color:#fff; font-family:'DM Serif Display',Georgia,serif; line-height:1; }
     .sh-num span { font-size:28px; }
-    .sh-body h4 { font-size:15px; font-weight:600; color:#fff; margin-bottom:4px; }
+    .sh-body h4,
+    .sh-body h3.fcr-as-h4 { font-size:15px; font-weight:600; color:#fff; margin-bottom:4px; }
     .sh-body p { font-size:13px; color:#94a3b8; margin:0; line-height:1.5; }
 
     /* NAME GAME VISUAL */
@@ -132,7 +133,7 @@
     .ng-card.innocent { background:#dcfce7; border:1.5px solid #86efac; }
     .ng-card.confused { background:#fef3c7; border:1.5px solid #fcd34d; }
     .ng-name { font-size:13px; font-weight:700; color:var(--navy); margin-bottom:3px; }
-    .ng-status { font-size:11px; font-weight:600; }
+    .ng-status { font-size:12px; font-weight:600; }
     .ng-card.sanctioned .ng-status { color:var(--danger); }
     .ng-card.innocent .ng-status { color:var(--success); }
     .ng-card.confused .ng-status { color:var(--warning); }
@@ -146,8 +147,10 @@
     .dt-card.neutral { background:var(--off); border:1px solid var(--border); }
     .dt-card.worse { background:#fff1f2; border:1px solid #fda4af; }
     .dt-card.dark { background:#1e293b; border:1px solid #334155; }
-    .dt-card h4 { font-size:13px; font-weight:600; color:var(--navy); margin-bottom:3px; }
-    .dt-card.dark h4 { color:#e2e8f0; }
+    .dt-card h4,
+    .dt-card h3.fcr-as-h4 { font-size:13px; font-weight:600; color:var(--navy); margin-bottom:3px; }
+    .dt-card.dark h4,
+    .dt-card.dark h3.fcr-as-h4 { color:#e2e8f0; }
     .dt-card p { font-size:12.5px; color:var(--muted); margin:0; line-height:1.5; }
     .dt-card.dark p { color:#94a3b8; }
     .dt-emoji { font-size:16px; margin-right:5px; }
@@ -181,7 +184,7 @@
     /* TRY TOOL */
     .try-tool { background:linear-gradient(135deg,#0f2044 0%,#1d3a6e 100%); border-radius:12px; padding:1.5rem 1.75rem; margin:1.75rem 0; display:flex; align-items:center; justify-content:space-between; gap:1.25rem; flex-wrap:wrap; }
     .try-tool .tl { flex:1; }
-    .try-tool .tl-eyebrow { font-size:11px; font-weight:700; text-transform:uppercase; letter-spacing:0.8px; color:#93c5fd; margin-bottom:5px; }
+    .try-tool .tl-eyebrow { font-size:12px; font-weight:700; text-transform:uppercase; letter-spacing:0.8px; color:#93c5fd; margin-bottom:5px; }
     .try-tool .tl-title { font-size:16px; font-weight:600; color:#fff; margin-bottom:4px; line-height:1.4; }
     .try-tool .tl-sub { font-size:13px; color:#94a3b8; }
     .try-tool .tl-btn { padding:10px 20px; background:var(--accent); color:#fff; border-radius:8px; font-size:13px; font-weight:600; text-decoration:none; white-space:nowrap; transition:all 0.15s; }
@@ -198,7 +201,7 @@
 
     /* DATA TABLE */
     .data-table { width:100%; border-collapse:collapse; margin:1.25rem 0; font-size:13.5px; }
-    .data-table th { background:var(--navy); color:#fff; padding:9px 13px; text-align:left; font-size:11px; font-weight:600; text-transform:uppercase; letter-spacing:0.4px; }
+    .data-table th { background:var(--navy); color:#fff; padding:9px 13px; text-align:left; font-size:12px; font-weight:600; text-transform:uppercase; letter-spacing:0.4px; }
     .data-table th:first-child { border-radius:8px 0 0 0; }
     .data-table th:last-child { border-radius:0 8px 0 0; }
     .data-table td { padding:9px 13px; border-bottom:1px solid var(--border); color:var(--text); vertical-align:top; }
@@ -447,7 +450,7 @@
       <div class="stat-highlight">
         <div class="sh-num">95<span>%</span></div>
         <div class="sh-body">
-          <h4>An illustrative false positive rate</h4>
+          <h3 class="fcr-as-h4">An illustrative false positive rate</h3>
           <p>Illustrative example: at a 95% false positive rate, 10,000 alerts produce 9,500 false positive alerts. The remaining 500 alerts fall outside the false positive count. These are alert counts, not analyst hours. Converting them into time requires a stated average handling time.</p>
         </div>
       </div>
@@ -466,31 +469,31 @@
       <div class="day-timeline">
         <div class="dt-item">
           <div class="dt-time">08:30</div>
-          <div class="dt-card neutral"><h4><span class="dt-emoji">☕</span>Arrive at desk, coffee in hand</h4><p>Open the alert queue. 847 alerts overnight. Take a slow sip of coffee. Take a faster sip of coffee.</p></div>
+          <div class="dt-card neutral"><h3 class="fcr-as-h4"><span class="dt-emoji">☕</span>Arrive at desk, coffee in hand</h3><p>Open the alert queue. 847 alerts overnight. Take a slow sip of coffee. Take a faster sip of coffee.</p></div>
         </div>
         <div class="dt-item">
           <div class="dt-time">08:45</div>
-          <div class="dt-card bad"><h4><span class="dt-emoji">😐</span>Alert #1: Mohammed Al-Ahmed</h4><p>Flagged against OFAC SDN list. Match score: 78%. Pull the file. Date of birth: not on record. Country: not on record. Occupation: not on record. Begin manual research. 25 minutes later: different person, different country, different everything. Clear.</p></div>
+          <div class="dt-card bad"><h3 class="fcr-as-h4"><span class="dt-emoji">😐</span>Alert #1: Mohammed Al-Ahmed</h3><p>Flagged against OFAC SDN list. Match score: 78%. Pull the file. Date of birth: not on record. Country: not on record. Occupation: not on record. Begin manual research. 25 minutes later: different person, different country, different everything. Clear.</p></div>
         </div>
         <div class="dt-item">
           <div class="dt-time">09:12</div>
-          <div class="dt-card bad"><h4><span class="dt-emoji">😑</span>Alerts #2-#47: Variations of Mohammed Al-Ahmed</h4><p>The system has helpfully generated 46 additional alerts for 46 different customers whose names are similar to the same SDN entry. Each requires individual review. Each is a different person. Clear, clear, clear, clear...</p></div>
+          <div class="dt-card bad"><h3 class="fcr-as-h4"><span class="dt-emoji">😑</span>Alerts #2-#47: Variations of Mohammed Al-Ahmed</h3><p>The system has helpfully generated 46 additional alerts for 46 different customers whose names are similar to the same SDN entry. Each requires individual review. Each is a different person. Clear, clear, clear, clear...</p></div>
         </div>
         <div class="dt-item">
           <div class="dt-time">11:30</div>
-          <div class="dt-card worse"><h4><span class="dt-emoji">😤</span>Alert #48: "Ali Hassan"</h4><p>Matched against 14 different entries across OFAC, UN, and EU lists simultaneously. 14 separate investigations. 14 separate documentation entries. 14 separate "false positive" conclusions. One person. Two hours.</p></div>
+          <div class="dt-card worse"><h3 class="fcr-as-h4"><span class="dt-emoji">😤</span>Alert #48: "Ali Hassan"</h3><p>Matched against 14 different entries across OFAC, UN, and EU lists simultaneously. 14 separate investigations. 14 separate documentation entries. 14 separate "false positive" conclusions. One person. Two hours.</p></div>
         </div>
         <div class="dt-item">
           <div class="dt-time">13:30</div>
-          <div class="dt-card neutral"><h4><span class="dt-emoji">🥪</span>Lunch: eaten at desk</h4><p>Technically 30 minutes. Actually 12 minutes because 650 alerts still in queue.</p></div>
+          <div class="dt-card neutral"><h3 class="fcr-as-h4"><span class="dt-emoji">🥪</span>Lunch: eaten at desk</h3><p>Technically 30 minutes. Actually 12 minutes because 650 alerts still in queue.</p></div>
         </div>
         <div class="dt-item">
           <div class="dt-time">14:00</div>
-          <div class="dt-card bad"><h4><span class="dt-emoji">😮</span>Alert #49: Actually suspicious</h4><p>Wait, this one looks... real? Rapidly declining payments to a high-risk jurisdiction, no business rationale on file, customer occupation inconsistent with transaction value. This is what we're here for. But the documentation takes 45 minutes because the system requires 23 separate data fields to be completed.</p></div>
+          <div class="dt-card bad"><h3 class="fcr-as-h4"><span class="dt-emoji">😮</span>Alert #49: Actually suspicious</h3><p>Wait, this one looks... real? Rapidly declining payments to a high-risk jurisdiction, no business rationale on file, customer occupation inconsistent with transaction value. This is what we're here for. But the documentation takes 45 minutes because the system requires 23 separate data fields to be completed.</p></div>
         </div>
         <div class="dt-item">
           <div class="dt-time">17:00</div>
-          <div class="dt-card dark"><h4><span class="dt-emoji">😵</span>End of day: 312 alerts cleared, 535 remaining</h4><p>Of the 312 cleared: 311 false positives. 1 escalated to MLRO. Tomorrow: repeat. Queue never reaches zero.</p></div>
+          <div class="dt-card dark"><h3 class="fcr-as-h4"><span class="dt-emoji">😵</span>End of day: 312 alerts cleared, 535 remaining</h3><p>Of the 312 cleared: 311 false positives. 1 escalated to MLRO. Tomorrow: repeat. Queue never reaches zero.</p></div>
         </div>
       </div>
 

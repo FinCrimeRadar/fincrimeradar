@@ -10,7 +10,7 @@
 }
 .delta-page .eyebrow{
   font-family:'IBM Plex Mono',ui-monospace,monospace;
-  font-size:.74rem;
+  font-size:.75rem;
   letter-spacing:.3em;
   text-transform:uppercase;
   color:var(--teal-deep);
@@ -58,7 +58,7 @@
 .delta-table thead th{
   text-align:left;
   font-family:'IBM Plex Mono',ui-monospace,monospace;
-  font-size:.7rem;
+  font-size:.75rem;
   letter-spacing:.14em;
   text-transform:uppercase;
   color:var(--muted);
@@ -103,7 +103,7 @@
 
 .delta-disclaimer{
   font-family:'IBM Plex Mono',ui-monospace,monospace;
-  font-size:.72rem;
+  font-size:.75rem;
   color:var(--muted);
   border-top:1px solid var(--border);
   padding-top:24px;
