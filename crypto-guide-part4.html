@@ -218,7 +218,7 @@
     }
   </style>
 
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"The Crypto Guide Part 4: How Crypto Wallets Actually End Up Sanctioned","url":"https://fincrimeradar.org/crypto-guide-part4.html","author":{"@type":"Person","name":"Pratik Zanke","url":"https://fincrimeradar.org/about.html"},"publisher":{"@type":"Organization","name":"FinCrimeRadar","url":"https://fincrimeradar.org"},"datePublished":"2026-07-13","dateModified":"2026-12-06","image":"https://fincrimeradar.org/og-image.png","mainEntityOfPage":{"@type":"WebPage","@id":"https://fincrimeradar.org/crypto-guide-part4.html"}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"The Crypto Guide Part 4: How Crypto Wallets Actually End Up Sanctioned","url":"https://fincrimeradar.org/crypto-guide-part4.html","author":{"@type":"Person","name":"Pratik Zanke","url":"https://fincrimeradar.org/about.html"},"publisher":{"@type":"Organization","name":"FinCrimeRadar","url":"https://fincrimeradar.org"},"datePublished":"2026-07-13","dateModified":"2026-12-29","image":"https://fincrimeradar.org/og-image.png","mainEntityOfPage":{"@type":"WebPage","@id":"https://fincrimeradar.org/crypto-guide-part4.html"}}</script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Knowledge Hub","item":"https://fincrimeradar.org/knowledge.html"},{"@type":"ListItem","position":2,"name":"Crypto","item":"https://fincrimeradar.org/knowledge.html?domain=crypto"},{"@type":"ListItem","position":3,"name":"The Crypto Guide Part 4: How Crypto Wallets Actually End Up Sanctioned","item":"https://fincrimeradar.org/crypto-guide-part4.html"}]}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -392,7 +392,7 @@
         </div>
       </div>
 
-      <p>OFSI has flagged a specific, recurring failure pattern in how UK firms handle this: identifying a sanctioned transaction only retrospectively, once the firm gains access to better blockchain analytics, well after the transaction has already occurred. That delay creates a reporting problem on top of the underlying exposure, since UK firms classed as relevant firms are legally required to report to OFSI as soon as practicable once they know or have reasonable cause to suspect a breach, and a late-discovered breach is still a breach that needed reporting when it was found, not when it happened.</p>
+      <p>OFSI's July 2025 threat assessment says UK cryptoasset firms sometimes identify transactions with sanctioned parties significantly after they occurred, or retrospectively once the firm gains access to blockchain analytics, and that this has delayed reports to OFSI, although OFSI also notes that reporting timeliness has been improving <a href="#src-4">[4]</a>. That delay creates a reporting problem on top of the underlying exposure, since UK firms classed as relevant firms are legally required to report to OFSI as soon as practicable once they know or have reasonable cause to suspect a breach, and a late-discovered breach is still a breach that needed reporting when it was found, not when it happened.</p>
 
       <p>A structural point worth understanding, not just memorising: unlike a bank, a crypto-asset firm generally can't simply reject an incoming transaction the way a bank can decline to open an account. Once value that turns out to be blocked property arrives on-chain, the firm has to deal with what's now sitting in a wallet it controls, freeze it, report it, and manage it under license conditions, rather than having declined it at the door; incoming transactions that don't involve blocked property carry no such obligation. That changes the practical shape of sanctions compliance in this sector compared to traditional finance.</p>
     </section>
@@ -427,7 +427,7 @@
       <p>The practical takeaway isn't "screen wallet addresses too", most teams already know that much. It's that wallet screening needs a fundamentally different design than name screening:</p>
       <ol>
         <li><strong>Exact match isn't enough, but neither is fuzzy match.</strong> A wallet address is a cryptographic string, there's no "close enough" the way there is with name spelling variants. Cluster-level screening, checking whether an address has ever transacted with a known designated wallet across its historical hops, not just whether it matches one directly, is a recommended design choice for closing that gap, not a prescribed statutory method.</li>
-        <li><strong>Near-real-time monitoring reduces the retrospective-discovery risk OFSI has flagged.</strong> OFSI's own assessment flags retrospective discovery as a recurring, reportable failure. A wallet clean at onboarding can become exposed the moment it receives funds from a newly designated source; how frequently to rescreen is a firm's own risk-based design decision, not a fixed statutory cadence.</li>
+        <li><strong>Near-real-time monitoring reduces the retrospective-discovery risk OFSI has described.</strong> OFSI's July 2025 threat assessment records that UK cryptoasset firms sometimes identify sanctioned transactions only after the event, which has delayed reports to OFSI <a href="#src-4">[4]</a>. A wallet clean at onboarding can become exposed the moment it receives funds from a newly designated source; how frequently to rescreen is a firm's own risk-based design decision, not a fixed statutory cadence.</li>
         <li><strong>The old OFSI Consolidated List is dead as a data source.</strong> If your tooling, or a vendor's, hasn't migrated to the UK Sanctions List as the primary source, that's a live gap worth checking today, not filed away as background reading.</li>
       </ol>
 
@@ -524,6 +524,7 @@
         <li id="src-1">Foreign, Commonwealth and Development Office, The UK Sanctions List (last updated 2 December 2026; states the OFSI Consolidated List of Asset Freeze Targets closed on 28 January 2026 and that the UK Sanctions List is now the only source for all UK sanctions designations). <a href="https://www.gov.uk/government/publications/the-uk-sanctions-list" target="_blank" rel="noopener">gov.uk/government/publications/the-uk-sanctions-list</a></li>
         <li id="src-2">Office of Foreign Assets Control, Frequently Asked Question 562 (digital currency addresses on the SDN List), released 19 March 2018. <a href="https://ofac.treasury.gov/faqs/562" target="_blank" rel="noopener">ofac.treasury.gov/faqs/562</a></li>
         <li id="src-3">Office of Foreign Assets Control, Frequently Asked Question 560 (compliance obligations for digital currency transactions). <a href="https://ofac.treasury.gov/faqs/560" target="_blank" rel="noopener">ofac.treasury.gov/faqs/560</a></li>
+        <li id="src-4">Office of Financial Sanctions Implementation, <a href="https://www.gov.uk/government/publications/sanctions-compliance-in-the-cryptoassets-sector-threat-assessment" target="_blank" rel="noopener">Cryptoassets Threat Assessment</a> (July 2025), downloaded as a PDF and the relevant passages read on 29 December 2026. Source for the retrospective identification and reporting delay observation.</li>
       </ol>
       <p style="font-size:14px;color:var(--muted);">Not cited to a source on this page: the July 2026 ISIS-K wallet designation and the May 2026 Sinaloa Cartel-linked designation (the ledger records a Chainalysis blog and industry commentary, which are secondary, and the OFAC notices were not re-read in this edit), and the page's account of how OFAC adds addresses. They remain in FinCrimeRadar's verification ledger and need a fresh check against the OFAC notices.</p>
     </section>
@@ -539,7 +540,7 @@
   </main>
 </div>
 
-<div id="page-disclaimer" data-disclaimer="Decision support, not legal advice. Always verify against official OFAC and OFSI sources before acting on a live case. Last updated July 2026."></div>
+<div id="page-disclaimer" data-disclaimer="Decision support, not legal advice. Always verify against official OFAC and OFSI sources before acting on a live case. Last updated December 2026."></div>
 <div id="site-footer"></div>
 
 <script>

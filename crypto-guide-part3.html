@@ -225,7 +225,7 @@
     }
   </style>
 
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"The Crypto Guide Part 3: Typologies, Mixers, Layering, and Rug Pulls Explained","url":"https://fincrimeradar.org/crypto-guide-part3.html","author":{"@type":"Person","name":"Pratik Zanke","url":"https://fincrimeradar.org/about.html"},"publisher":{"@type":"Organization","name":"FinCrimeRadar","url":"https://fincrimeradar.org"},"datePublished":"2026-07-12","dateModified":"2026-08-21","image":"https://fincrimeradar.org/og-image.png","mainEntityOfPage":{"@type":"WebPage","@id":"https://fincrimeradar.org/crypto-guide-part3.html"}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"The Crypto Guide Part 3: Typologies, Mixers, Layering, and Rug Pulls Explained","url":"https://fincrimeradar.org/crypto-guide-part3.html","author":{"@type":"Person","name":"Pratik Zanke","url":"https://fincrimeradar.org/about.html"},"publisher":{"@type":"Organization","name":"FinCrimeRadar","url":"https://fincrimeradar.org"},"datePublished":"2026-07-12","dateModified":"2026-12-29","image":"https://fincrimeradar.org/og-image.png","mainEntityOfPage":{"@type":"WebPage","@id":"https://fincrimeradar.org/crypto-guide-part3.html"}}</script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Knowledge Hub","item":"https://fincrimeradar.org/knowledge.html"},{"@type":"ListItem","position":2,"name":"Crypto","item":"https://fincrimeradar.org/knowledge.html?domain=crypto"},{"@type":"ListItem","position":3,"name":"The Crypto Guide Part 3: Typologies, Mixers, Layering, and Rug Pulls Explained","item":"https://fincrimeradar.org/crypto-guide-part3.html"}]}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -352,6 +352,7 @@
 
       <h3>Peel chains</h3>
       <p>Peel chains resemble the on-chain equivalent of structuring, an investigative indicator, not a fixed technical classification. A large sum moves through a sequence of addresses, peeling off a smaller amount at each hop while the bulk continues onward, mimicking normal transactional behaviour rather than one large, conspicuous transfer. The individual peeled amounts often sit comfortably under whatever threshold triggers automated review, which is precisely the point.</p>
+      <p>For UK firms, OFSI's July 2025 cryptoassets threat assessment recommends scanning at least three to five hops of transaction history, or until the funds reach an attributed service provider <a href="#src-1">[1]</a>. Our reading, and it is judgement and not OFSI's wording, is that a long peel chain is exactly the case where three hops will not reach the origin, so a hop count is a floor to be extended when the pattern warrants it.
 
       <div class="peel-chain-wrap">
         <div class="peel-chain-strip">
@@ -556,7 +557,10 @@
     <section class="article-section" id="sources">
       <div class="section-num">Sources</div>
       <h2>Sources and methodology</h2>
-      <p style="font-size:14px;color:var(--muted);">This guide does not cite an external source for specific statements. It is practitioner analysis and illustration, and nothing in it should be read as a sourced fact or as the position of a regulator.</p>
+      <p style="font-size:14px;color:var(--muted);">With one exception, this guide does not cite an external source for specific statements. It is practitioner analysis and illustration, and nothing without a numbered marker should be read as a sourced fact or as the position of a regulator. The dollar figures in the peel-chain walkthrough are invented for illustration.</p>
+      <ol style="font-size:14px; line-height:1.7; padding-left:1.25rem; overflow-wrap:anywhere;">
+        <li id="src-1">Office of Financial Sanctions Implementation, <a href="https://www.gov.uk/government/publications/sanctions-compliance-in-the-cryptoassets-sector-threat-assessment" target="_blank" rel="noopener">Cryptoassets Threat Assessment</a> (July 2025), downloaded as a PDF and the relevant passages read on 29 December 2026. The 3 to 5 hop recommendation appears in its discussion of chain-hopping.</li>
+      </ol>
       <p style="font-size:14px;color:var(--muted);">Two framing points are practitioner judgement, not sourced fact: how far a mixing or tumbling service breaks the on-chain link depends on the protocol and its weaknesses, and the peel-chain and liquidity-lock descriptions are investigative heuristics, not formal technical classifications.</p>
     </section>
 
@@ -572,7 +576,7 @@
   </main>
 </div>
 
-<div id="page-disclaimer" data-disclaimer="Decision support, not legal advice. Always verify against official FCA and HM Treasury sources before acting on a live case. Last updated August 2026."></div>
+<div id="page-disclaimer" data-disclaimer="Decision support, not legal advice. Always verify against official FCA and HM Treasury sources before acting on a live case. Last updated December 2026."></div>
 <div id="site-footer"></div>
 
 <script>
