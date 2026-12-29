@@ -803,11 +803,15 @@ async function footerSignup() {
     const cardStyle = hasResults ? 'cursor:pointer;transition:transform 0.15s,box-shadow 0.15s;' : '';
     const cardHover = hasResults ? `onmouseenter="this.style.transform='translateY(-2px)';this.style.boxShadow='0 4px 16px rgba(0,0,0,0.12)'" onmouseleave="this.style.transform='';this.style.boxShadow=''"` : '';
 
+    // A jump card is only live when the section it points at is rendered below: a filtered search
+    // (type=sanctions, pep or adverse) and an empty result both skip sections.
+    const rendered = t => hasResults && (currentType==='all' || currentType===t);
+
     let html = `<div class="summary-bar">
       <div class="summary-card risk-${s.risk_level}"><div class="summary-num">${riskLabel}</div><div class="summary-label">Overall risk</div></div>
-      ${jumpCard('section-sanctions','var(--danger)',s.sanctions_hits,'Sanctions hits','Sanctions',hasResults,cardStyle,cardHover)}
-      ${jumpCard('section-pep','var(--purple)',s.pep_hits,'PEP matches','PEP matches',hasResults,cardStyle,cardHover)}
-      ${jumpCard('section-adverse','var(--warning)',s.adverse_hits,'Adverse media','Adverse media',hasResults,cardStyle,cardHover)}
+      ${jumpCard('section-sanctions','var(--danger)',s.sanctions_hits,'Sanctions hits','Sanctions',rendered('sanctions'),cardStyle,cardHover)}
+      ${jumpCard('section-pep','var(--purple)',s.pep_hits,'PEP matches','PEP matches',rendered('pep'),cardStyle,cardHover)}
+      ${jumpCard('section-adverse','var(--warning)',s.adverse_hits,'Adverse media','Adverse media',rendered('adverse'),cardStyle,cardHover)}
       ${s.highest_score?`<div class="summary-card"><div class="summary-num" style="color:var(--accent)">${s.highest_score}%</div><div class="summary-label">Highest score</div></div>`:''}
     </div>`;
 
