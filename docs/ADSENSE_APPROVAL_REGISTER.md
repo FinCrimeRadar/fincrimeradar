@@ -2,6 +2,8 @@
 
 Status: assessment, not an approval. Prepared by Claude Code on 29 December 2026 against `main` at `2c9afabd35285ea09b62cfe9eea1d37ba052198f`, plus the corrections in PR 69. No human editorial approval is recorded here, no review date is recorded for any page, no page is made advertising eligible, and AdSense resubmission stays on HOLD. Every row is a recommendation.
 
+The reading pack for the 28 candidates, with source evidence, ledger assessment, independent review outcome and concerns per page, is `docs/ADSENSE_FOUNDER_REVIEW_PACK.md`. The Customer Risk Score external review package is `docs/review-queue/customer-risk-score-decision-framework-external-review-package.md`.
+
 Founder decision recorded in the PR 69 brief of 29 December 2026: the ten-page tranche below is accepted **for founder reading only**. That is not an approval of any page. `supporters.html` stays indexable and permanently advertising-ineligible.
 
 ## What this assessment did and did not do
@@ -143,6 +145,9 @@ Outside the 73: 20 pages are not in the sitemap (17 archives, 2 tools, 1 incompl
 6. Sanctions compliance guide: the OFAC 50 Percent Rule statement uses "blocked persons", includes indirect ownership, and is cited to OFAC FAQs 399 and 401.
 7. FATF guide part 2 and KYC onboarding dilemma: lists compared with the FATF publications of 30 October 2026 (same three call for action jurisdictions, same 22 under increased monitoring; Lebanon monitored, Libya on neither list).
 8. Methodology page: ledger statistics synchronised to 1,028 entries: 952 verified, 55 retained as estimates, 0 needing review, 21 removed.
+
+9. SAR guide part 3: the s21A(5A) support-staff exception now states its three cumulative conditions (employed by or in partnership with the adviser to provide assistance or support; information comes to the person in connection with that support; information came to the adviser in privileged circumstances).
+10. APP scam decision framework: the PSR roadmap timetable was stale. The PSR now states a January 2027 consultation and a July 2027 decision with revised legal directions; the page and ledger said December 2026 and May 2027. Corrected, claim ID preserved.
 
 Checked and found accurate, no change: the Deepfake onboarding guide ABN AMRO facts and the International Group of P&I Clubs figure of 12 member clubs.
 
