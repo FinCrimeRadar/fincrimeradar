@@ -876,6 +876,16 @@
         <strong>✅ FCA Skilled Persons (Section 166) Reviews of TM Effectiveness</strong>
         <p>The FCA can commission a skilled persons report under Section 166 of the Financial Services and Markets Act 2000 to independently assess a firm's transaction monitoring <a href="#src-4">[4]</a>. In practice, such reviews commonly examine alert volume against SAR yield, time-to-close on escalated alerts, documentation quality, and evidence of rule tuning. A TM programme with a persistently high false positive rate and no documented tuning history is a regulatory liability.</p>
       </div>
+
+      <h3>A tuning decision, worked through</h3>
+      <p>Everything in this subsection is illustrative: the rule, the volumes and the outcomes are invented to show the reasoning, and they are not benchmarks. Suppose a cash-structuring rule produced 600 alerts last quarter and 6 became SARs. The tempting move is to raise the aggregate threshold until volume falls to something the team can carry. That is the wrong first move, because it changes the rule without telling you what you would stop seeing.</p>
+      <ul>
+        <li><strong>Step one, find out what the 6 had in common.</strong> If all six sat in a narrow band (say four or more deposits in 72 hours, each under the single-deposit ceiling), the band is the rule and the other 594 alerts are noise around it. If they were scattered, the rule is not discriminating and the problem is design, not threshold.</li>
+        <li><strong>Step two, test the change below the line.</strong> Before raising anything, run the proposed threshold against the historical alerts and also against a sample of transactions that would no longer alert. Read that sample. If you find even one that you would have wanted escalated, you have learned what the change costs. If you find none in a sample large enough to be credible for the volume, you have a defensible reason.</li>
+        <li><strong>Step three, write the memo before the change goes live.</strong> What was changed, what was tested, what was expected to be lost, who approved it, and when it will be re-examined. If the change is later questioned, the memo is the evidence that the decision was made deliberately.</li>
+        <li><strong>Step four, do not tune a rule to hide a data problem.</strong> If a large share of alerts come from one customer segment with a systematic explanation (payroll-run employers, for example), the cleaner answer is usually a segment-specific threshold or an exclusion with a documented rationale, not a global change that also blinds the rule for everyone else.</li>
+      </ul>
+      <p>The same discipline applies in reverse. If a rule has never produced a true positive in 18 months, retiring it is a decision that needs the same memo as tightening it, because the absence of alerts can mean the typology is not present or can mean the rule cannot see it. Our recommendation is to keep a small, deliberately sensitive "challenger" version running in test mode alongside the production rule, so you can tell which it is. That is an operational judgement and not a regulatory requirement.</p>
     </div>
 
     <!-- SECTION 9: KNOWLEDGE CHECK QUIZ -->
