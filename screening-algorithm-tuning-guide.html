@@ -313,9 +313,8 @@
   <div class="nav-links">
     <a href="/knowledge.html">Knowledge Hub</a>
     <a href="/scenario-lab.html">Scenario Lab</a>
-    <a href="/screen.html">Screen</a>
     <a href="/kyb-lab.html">KYB Lab</a>
-    <a href="/screen.html" class="nav-cta">Try the tool &rarr;</a>
+    <a href="/learn.html" class="nav-cta">Start here →</a>
   </div>
   <button class="nav-hamburger" id="navHamburger" onclick="toggleMobileNav()" aria-label="Toggle menu">&#9776;</button>
 </nav>
@@ -324,7 +323,7 @@
   <a href="/scenario-lab.html">Scenario Lab</a>
   <a href="/about.html">About</a>
   <a href="/kyb-lab.html">KYB Lab</a>
-  <a href="/screen.html" class="mobile-nav-cta">Try the tool &rarr;</a>
+  <a href="/learn.html" class="mobile-nav-cta">Start here →</a>
 </div>
 
 <nav class="breadcrumb" aria-label="Breadcrumb">
@@ -390,10 +389,6 @@
       <a href="#quiz">Knowledge check</a>
       <a href="#related-topics">Related topics</a>
     </div>
-    <div class="tool-cta">
-      <p>Screen a name and see OpenSanctions retrieval and scoring run for real.</p>
-      <a href="/screen.html">Try the tool &rarr;</a>
-    </div>
   </aside>
 
   <main class="article-body">
@@ -407,7 +402,7 @@
 
       <p>Fuzzy matching means comparing a submitted name against a reference list not by exact string equality but by a calculated similarity score. Real names arrive misspelled, transliterated, reordered, or shortened, sometimes several of those at once, and a system that only catches an exact character-for-character match catches almost nothing that actually matters in practice.</p>
 
-      <p>This guide grounds every claim in one real, currently running production system rather than a textbook abstraction: OpenSanctions, the sanctions and PEP data provider behind a meaningful share of the industry's screening tools, including FinCrimeRadar's own. OpenSanctions documents its matching approaches openly, and the actual options are worth naming precisely rather than treating as interchangeable. Two older approaches, name-based and name-qualified, compare names using Jaro-Winkler string similarity combined with Soundex phonetic matching. Both are now deprecated, and OpenSanctions' own documentation is explicit that neither one reaches parity with OFAC's public Sanctions List Search tool <a href="#src-1">[1]</a>. A separate algorithm exists specifically for that purpose, reverse-engineered from OFAC's own scoring FAQ and calibrated to emulate the live public tool's behaviour <a href="#src-2">[2]</a>. The current recommended default is logic-v2, a deterministic, rule-based system that annotates parts of a name using curated, multilingual reference data before comparing anything, purpose-built to improve cross-language and cross-script matching over its predecessor <a href="#src-3">[3]</a>. Alongside it sits a regression-based approach, a logistic regression model scored across 18 separate features spanning name similarity, dates, and identifiers, not the name string alone <a href="#src-4">[4]</a>.</p>
+      <p>This guide grounds every claim in one real, currently running production system rather than a textbook abstraction: OpenSanctions, the sanctions and PEP data provider behind a meaningful share of the industry's screening tools, including the one FinCrimeRadar's paused tool was built on. OpenSanctions documents its matching approaches openly, and the actual options are worth naming precisely rather than treating as interchangeable. Two older approaches, name-based and name-qualified, compare names using Jaro-Winkler string similarity combined with Soundex phonetic matching. Both are now deprecated, and OpenSanctions' own documentation is explicit that neither one reaches parity with OFAC's public Sanctions List Search tool <a href="#src-1">[1]</a>. A separate algorithm exists specifically for that purpose, reverse-engineered from OFAC's own scoring FAQ and calibrated to emulate the live public tool's behaviour <a href="#src-2">[2]</a>. The current recommended default is logic-v2, a deterministic, rule-based system that annotates parts of a name using curated, multilingual reference data before comparing anything, purpose-built to improve cross-language and cross-script matching over its predecessor <a href="#src-3">[3]</a>. Alongside it sits a regression-based approach, a logistic regression model scored across 18 separate features spanning name similarity, dates, and identifiers, not the name string alone <a href="#src-4">[4]</a>.</p>
 
       <p>Underneath every one of these sits a tension that no amount of tuning removes. Tighten the match threshold to cut false positives and a genuine match can slip through unflagged. Loosen it to catch more genuine matches and analysts drown in noise that was never a real hit. There is no setting that solves both problems at once. There is only an informed trade-off, made deliberately, rather than one made by accident and never revisited.</p>
 
@@ -673,7 +668,7 @@
 
       <div class="callout callout-teal" style="margin-top:1.5rem;">
         <strong>Where this runs for real</strong>
-        <p>FinCrimeRadar's own screening tool calls OpenSanctions' live <code>/match/default</code> endpoint, the same retrieval-and-scoring pipeline described above, not a simulation of it. <a href="/screen.html" style="color:var(--accent);font-weight:600;">Try a real name against it &rarr;</a></p>
+        <p>FinCrimeRadar's screening tool, which is currently paused, was built on OpenSanctions' <code>/match/default</code> endpoint, the same retrieval-and-scoring pipeline described above, not a simulation of it.</p>
       </div>
     </section>
 

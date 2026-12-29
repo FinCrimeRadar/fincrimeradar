@@ -12,7 +12,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 GUIDE = ROOT / "app-scam-decision-framework.html"
 SCRIPT = ROOT / "js" / "app-scam-decision-framework.js"
-METHODOLOGY_UPDATE_DATE = "13 September 2026"
+METHODOLOGY_UPDATE_DATE = "29 December 2026"
 
 
 class KnowledgeCountParser(HTMLParser):

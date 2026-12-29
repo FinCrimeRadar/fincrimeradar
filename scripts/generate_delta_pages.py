@@ -251,7 +251,7 @@ def render_group(kind, items):
         return ""
     title, steps = ACTIONS[kind]
     rows = "\n".join(
-        f'<tr><td><a href="/screen.html?q={esc(i["name"])}" class="delta-name">{esc(i["name"])}</a></td>'
+        f'<tr><td><span class="delta-name">{esc(i["name"])}</span></td>'
         f"<td>{esc(i['lists'])}</td></tr>"
         for i in sorted(items, key=lambda x: x["name"])[:400]
     )
@@ -276,7 +276,7 @@ def render_renamed(items):
         return ""
     title, steps = ACTIONS["RENAMED"]
     rows = "\n".join(
-        f'<tr><td><a href="/screen.html?q={esc(i["name"])}" class="delta-name">{esc(i["name"])}</a></td>'
+        f'<tr><td><span class="delta-name">{esc(i["name"])}</span></td>'
         f"<td>{esc(i['old_id'])}</td><td>{esc(i['new_id'])}</td></tr>"
         for i in sorted(items, key=lambda x: x["name"])[:400]
     )
@@ -327,8 +327,7 @@ def render_page(changes):
   <p class="eyebrow">Sanctions Delta Tracker</p>
   <h1>Watchlist changes: {TODAY}</h1>
   <p class="delta-lede">{total} change{'s' if total != 1 else ''} recorded across monitored regimes today.
-  Compiled automatically from official public sources, with practitioner guidance from a financial crime specialist and former Acting MLRO.
-  Screen any name directly by clicking it.</p>
+  Compiled automatically from official public sources, with practitioner guidance from a financial crime specialist and former Acting MLRO.</p>
   {body}
   <p class="delta-disclaimer">Decision support, not legal advice. Always verify against the official source list before acting.</p>
 </main>
