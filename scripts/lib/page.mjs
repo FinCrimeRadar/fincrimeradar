@@ -45,20 +45,24 @@ export function jsonLdNodes(blocks) {
 }
 const typesOf = (n) => [].concat(n['@type'] ?? []);
 
-// Sources section: a heading whose text is Sources/References/etc, counted
-// as <li> items (fallback: distinct external links) up to the next h2.
-const SRC_HEADING = /^((primary|key|official|legal|regulatory) )?(sources?|references?|sources and (further )?(reading|references)|further reading|notes and sources|legislation and sources)\b/i;
+// Sources section: a heading whose whole text is Sources/References/etc (optionally with a
+// qualifier such as "and methodology"), counted as <li> items up to the next h2. Per section labels
+// such as "Source", "Source of funds vs source of wealth" or "Source Established" are not a sources
+// section, and when several headings qualify the one carrying the most entries is the page's
+// sources section, so an early callout heading cannot hide the real list.
+const SRC_HEADING = /^((primary|key|official|legal|regulatory) )?(sources?|references?|sources and (further )?(reading|references)|further reading|notes and sources|legislation and sources)(\s+(and|&)\s+(methodology|method|notes|limitations))?\s*[:.]?$/i;
 export function sourcesSection(body) {
+  let best = null;
   for (const m of body.matchAll(/<h([23])\b[^>]*>([\s\S]*?)<\/h\1>/gi)) {
-    if (!SRC_HEADING.test(stripTags(m[2]))) continue;
-    const start = m.index + m[0].length;
-    const rest = body.slice(start);
+    const text = stripTags(m[2]);
+    if (!SRC_HEADING.test(text)) continue;
+    const rest = body.slice(m.index + m[0].length);
     const end = rest.search(/<h2\b|<\/main>|<footer\b|<aside\b/i);
     const seg = end === -1 ? rest : rest.slice(0, end);
     const items = (seg.match(/<li\b/gi) || []).length;
-    return { found: true, count: items, ...classifySources(seg) };
+    if (!best || items > best.count) best = { found: true, count: items, ...classifySources(seg) };
   }
-  return { found: false, count: 0, authoritative: 0, secondary: 0, internal: 0 };
+  return best ?? { found: false, count: 0, authoritative: 0, secondary: 0, internal: 0 };
 }
 
 // An advertising attribute counts only in a context where it is used, whatever its value:

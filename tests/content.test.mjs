@@ -826,3 +826,30 @@ test('41e. the real repository still has zero advertising artefacts', () => {
     assert.deepEqual(adsenseInfo(readFileSync(join(root, f), 'utf8'), kind).artefacts, [], f);
   }
 });
+
+// ---- sources section selection (false negative regressions) ----
+const gov = (n, base = 'https://example.gov/') => `<ol>${Array.from({ length: n }, (_, i) => `<li><a href="${base}${i}">Reference ${i}</a></li>`).join('')}</ol>`;
+const srcCounts = (extra) => {
+  const s = makeSite({ a: { sources: 0, extra } });
+  validateSite(s.root);
+  const a = s.rec('/a.html');
+  return [a.authoritative_source_count, a.secondary_source_count];
+};
+
+test('18b. a per section "Source" label before the real list does not hide the list', () => {
+  const extra = '<h2>Case one</h2><h3>Source</h3><p>Callout with no list.</p><h2>Sources and methodology</h2>' + gov(3);
+  assert.deepEqual(srcCounts(extra), [3, 0]);
+});
+
+test('18c. headings that merely start with Source are not a sources section', () => {
+  assert.deepEqual(srcCounts('<h2>Source of funds vs source of wealth</h2>' + gov(4) + '<h2>Sources</h2>' + gov(1)), [1, 0]);
+  const s = makeSite({ a: { sources: 0, extra: '<h2>Source Established</h2>' + gov(4) } });
+  assert.ok(failedRules(validateSite(s.root), '/a.html').includes('sources'), 'no real sources heading means no sources section');
+});
+
+test('18d. qualified headings still count and the threshold is unchanged', () => {
+  assert.deepEqual(srcCounts('<h2>Primary sources</h2>' + gov(3)), [3, 0]);
+  assert.deepEqual(srcCounts('<h2>Sources and method</h2>' + gov(3)), [3, 0]);
+  const s = makeSite({ a: { sources: 0, extra: '<h3>Source</h3><h2>Sources and methodology</h2>' + gov(2) } });
+  assert.ok(failedRules(validateSite(s.root), '/a.html').includes('sources'), 'two authoritative sources still fail');
+});
