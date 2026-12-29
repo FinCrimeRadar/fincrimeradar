@@ -54,7 +54,7 @@ body{
   background:var(--off);
   -webkit-font-smoothing:antialiased;
 }
-h1,h2,h3,
+h1,h2,h3:where(:not(.fcr-as-h4)),
 .hero h1,.page-title,.section-title{
   font-family:'Playfair Display',Georgia,serif !important;
   letter-spacing:-.012em;
@@ -394,7 +394,7 @@ nav .nav-links{gap:14px}
 /* h3 shown as h4: restate what a plain h4 inherited, so site-wide h1-h3 rules
    (Playfair face, tracking) and page-level h3 rules do not leak in. A page rule
    written for the h4 variant (e.g. .step-body h3.fcr-as-h4) still wins. */
-html body h3.fcr-as-h4{font-family:inherit !important;letter-spacing:normal;color:inherit;font-weight:700;margin-top:0}
+html body h3.fcr-as-h4{letter-spacing:normal;color:inherit;font-weight:700;margin-top:0}
 :where(h3.fcr-as-h4){font-size:1em}
 :where(h2.fcr-as-h3){font-size:1.17em}
 [role="button"][tabindex]:focus-visible{outline:2px solid var(--teal,#12b981);outline-offset:2px}
@@ -407,9 +407,10 @@ html body .nav-hamburger{min-width:44px}
 /* Standalone text links in footer, breadcrumbs and contents lists: at least 24px tall. */
 html body .site-footer-links .footer-link{display:inline-flex;align-items:center;min-height:32px}
 html body [class*="breadcrumb"] a{display:inline-flex;align-items:center;min-height:24px}
-html body main li>a:only-child,html body aside li>a:only-child{display:inline-block;padding-block:4px;min-width:24px}
-html body td>a:only-child,html body ul.fcw-supporting-list a,html body a.ticker-item,html body a.fcw-cta,html body a.fcw-archive-link,html body a.cc-link,html body a.fcw-pager-link{display:inline-block;padding-block:4px}
+html body a.fcr-solo-link{display:inline-block;padding-block:4px;min-width:24px}
+html body ul.fcw-supporting-list a,html body a.ticker-item,html body a.fcw-cta,html body a.fcw-archive-link,html body a.cc-link,html body a.fcw-pager-link{display:inline-block;padding-block:4px}
 html body .footer-link{min-height:32px;box-sizing:border-box}
 html body input[type="range"]{min-height:24px}
 /* Long unbroken URLs inside source lists and article text must wrap, not widen the page (WCAG 1.4.10 reflow). */
 html body .sources-list .src-meta,html body .sources-list li,html body .article-section a,html body main li a{overflow-wrap:anywhere}
+html body a.hm{display:inline-flex;align-items:center;min-height:24px}

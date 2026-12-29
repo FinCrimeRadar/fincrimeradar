@@ -575,3 +575,14 @@
   if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',enhance);
   else enhance();
 })();
+
+/* Mark links that are the whole content of a list item or table cell, so the target-size CSS
+   touches only standalone links and never links inside running prose. */
+(function(){
+  function mark(){
+    document.querySelectorAll('main li>a:only-child,aside li>a:only-child,td>a:only-child').forEach(function(a){
+      if(a.parentNode.textContent.trim()===a.textContent.trim()) a.classList.add('fcr-solo-link');
+    });
+  }
+  if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',mark); else mark();
+})();
