@@ -6074,7 +6074,7 @@
   {
     "claimId": "aml-guide-part2.nca-sars-annual-report-2024-25.001",
     "guide": "aml-guide-part2.html",
-    "claimText": "NCA UKFIU SARs Annual Report 2025-26 headline figures, with 2024-25 as restated in that report: total SARs 896,414 (2024-25: 866,616); banking share of SAR Portal submissions 84.83% (2024-25: 83.71%; the 2024-25 report itself gave 85.54%); DAML requests 44,553 (2024-25: 57,666); DAMLs refused 3,943, stated as 9% of DAMLs received (2024-25: 3,276); funds denied from DAML requests £440.8m (2024-25: £382.6m). The NCA attributes the fall in DAML requests mainly to the July 2025 statutory instrument raising the DAML reporting threshold from £1,000 to £3,000. The earlier 2023/24 comparison column and the ~78.5% banking figure were removed from the page. Original guide figures (~900,000 SARs, ~65% banking, ~35,000 DAMLs, <1% refused, £258m denied) did not match any published reporting year.",
+    "claimText": "NCA UKFIU SARs Annual Report 2025-26 headline figures, with 2024-25 as restated in that report: total SARs 896,414 (2024-25: 866,616); banking share of SAR Portal and API submissions (not all submissions) 84.83% (2024-25: 83.71%; the 2024-25 report itself gave 85.54%); DAML requests 44,553 (2024-25: 57,666); DAMLs refused 3,943, stated as 9% of DAMLs received (2024-25: 3,276); funds denied from DAML requests £440.8m (2024-25: £382.6m). The NCA attributes the fall in DAML requests mainly to the July 2025 statutory instrument raising the DAML reporting threshold from £1,000 to £3,000. The earlier 2023/24 comparison column and the ~78.5% banking figure were removed from the page. Original guide figures (~900,000 SARs, ~65% banking, ~35,000 DAMLs, <1% refused, £258m denied) did not match any published reporting year.",
     "claimType": "statistic",
     "source": {
       "title": "Suspicious Activity Reports Annual Report 2025-26 (April 2025 to March 2026); 2024-25 comparison column as restated in that report",
@@ -6085,7 +6085,7 @@
     "verifiedOn": "2026-12-29",
     "reviewDue": "2027-06-30",
     "status": "verified",
-    "note": "29 December 2026 evidence refresh: the NCA's own PDFs were downloaded and text extracted (pdftotext), replacing the earlier secondary-summary basis. The 2024-25 report (786) and the 2025-26 report (831, now published) were both read. Every figure in claimText was read from the 2025-26 report's headline statistics, DAMLs in Detail and SARs Received pages. Two points to carry: (1) the banking percentage is a share of SAR Portal submissions, not of all SARs, and the 2025-26 report restates the 2024-25 value as 83.71% where the 2024-25 report said 85.54%, so the sector split is indicative; (2) the 2025-26 report states 3,276 refused DAMLs in 2024-25 as 7% of DAMLs received while the 2024-25 report said 6%, so the page gives the 2025-26 percentage only. The page no longer says 2024/25 is the most recent published report. Earlier note retained: status was retained-as-estimate on 2026-08-20 because PDF extraction was unavailable then. Other pages (aml-guide-part1, sar-guide-part1, sar-guide-part3) cite the dated 2023/24 figure of 872,048 and remain accurate as dated statements, but are no longer the latest year.",
+    "note": "29 December 2026 evidence refresh: the NCA's own PDFs were downloaded and text extracted (pdftotext), replacing the earlier secondary-summary basis. The 2024-25 report (786) and the 2025-26 report (831, now published) were both read. Every figure in claimText was read from the 2025-26 report's headline statistics, DAMLs in Detail and SARs Received pages. Two points to carry: (1) the banking percentage is a share of SAR Portal and API submissions, not of all SARs, and the 2025-26 report restates the 2024-25 value as 83.71% where the 2024-25 report said 85.54%; this note does not speculate about the reason for the difference; (2) the 2025-26 report states 3,276 refused DAMLs in 2024-25 as 7% of DAMLs received while the 2024-25 report said 6%, so the page gives the 2025-26 percentage only. The page no longer says 2024/25 is the most recent published report. Earlier note retained: status was retained-as-estimate on 2026-08-20 because PDF extraction was unavailable then. Other pages (aml-guide-part1, sar-guide-part1, sar-guide-part3) cite the dated 2023/24 figure of 872,048 and remain accurate as dated statements, but are no longer the latest year.",
     "location": "aml-guide-part2.html, Obligation 03 SARs, 'SAR statistics — the scale of the regime' table"
   },
   {
@@ -7808,7 +7808,7 @@
 {
   "claimId": "fatf-recommendation-16-intelligence-brief.adopted-standard-control-model.001",
   "guide": "fatf-recommendation-16-intelligence-brief.html",
-  "claimText": "The current FATF Recommendation 16 and Interpretive Note define responsibilities along the payment instruction chain, require structured originator and beneficiary information, distinguish information requirements by payment type, and introduce beneficiary alignment measures with pre-validation, post-validation or holistic ongoing monitoring routes.",
+  "claimText": "The current FATF Recommendation 16 and Interpretive Note define responsibilities along the payment instruction chain, require originator and beneficiary information to be structured to the extent possible, distinguish information requirements by payment type, and introduce beneficiary alignment measures with pre-validation, post-validation or holistic ongoing monitoring routes.",
   "claimType": "regulatory",
   "source": {
     "title": "Financial Action Task Force, The FATF Recommendations",
@@ -7816,10 +7816,10 @@
     "publisher": "Financial Action Task Force",
     "date": "2026-09-14"
   },
-  "verifiedOn": "2026-09-14",
-  "reviewDue": "2026-12-15",
+  "verifiedOn": "2026-12-29",
+  "reviewDue": "2027-03-29",
   "status": "verified",
-  "note": "Access date used because FATF identifies the consolidated Recommendations only as updated June 2026. Direct source check completed 2026-09-13 and independent Task 7 regulatory review completed 2026-09-14. 29 December 2026: NOT re-read. The FATF PDFs could not be extracted through the browser or by automated fetch in this session; the FATF consultation page re-read that day still describes the revisions as agreed in June 2025, which is consistent with the claim but is not a re-check of the text. reviewDue left past due deliberately; a human re-read of the PDFs is outstanding."
+  "note": "Access date used because FATF identifies the consolidated Recommendations only as updated June 2026. Direct source check completed 2026-09-13 and independent Task 7 regulatory review completed 2026-09-14. 29 December 2026: the external reviewer accessed the current consolidated FATF Recommendations (updated June 2026, fatf-recommendations-2012.pdf) and reviewed Recommendation 16 and its Interpretive Note: paragraphs 4 to 6 (structured information and scope), paragraphs 20 to 31 (institutional responsibilities), paragraph 30 (beneficiary alignment options) and footnote 51 (sanctions screening distinction). This is the reviewer's reading, reported to Claude; Claude could not extract the PDF in this session and did not itself re-read it. The page keeps adopted FATF standards, domestic implementation and draft consultation guidance separate, qualifies structured information as required to the extent possible, and retains the end of 2030 implementation horizon."
 },
 {
   "claimId": "fatf-recommendation-16-intelligence-brief.explanatory-note-policy-scope.001",
@@ -7832,10 +7832,10 @@
     "publisher": "Financial Action Task Force",
     "date": "2025-06-18"
   },
-  "verifiedOn": "2026-09-14",
-  "reviewDue": "2026-12-15",
+  "verifiedOn": "2026-12-29",
+  "reviewDue": "2027-03-29",
   "status": "verified",
-  "note": "Direct source check completed 2026-09-13 and independent Task 7 regulatory review completed 2026-09-14. The guide separately preserves applicable targeted financial sanctions duties and national implementation requirements. 29 December 2026: NOT re-read. The FATF PDFs could not be extracted through the browser or by automated fetch in this session; the FATF consultation page re-read that day still describes the revisions as agreed in June 2025, which is consistent with the claim but is not a re-check of the text. reviewDue left past due deliberately; a human re-read of the PDFs is outstanding."
+  "note": "Direct source check completed 2026-09-13 and independent Task 7 regulatory review completed 2026-09-14. The guide separately preserves applicable targeted financial sanctions duties and national implementation requirements. 29 December 2026: the external reviewer accessed the current consolidated FATF Recommendations (updated June 2026, fatf-recommendations-2012.pdf) and reviewed Recommendation 16 and its Interpretive Note: paragraphs 4 to 6 (structured information and scope), paragraphs 20 to 31 (institutional responsibilities), paragraph 30 (beneficiary alignment options) and footnote 51 (sanctions screening distinction). This is the reviewer's reading, reported to Claude; Claude could not extract the PDF in this session and did not itself re-read it. The page keeps adopted FATF standards, domestic implementation and draft consultation guidance separate, qualifies structured information as required to the extent possible, and retains the end of 2030 implementation horizon. The sanctions-screening distinction in this claim corresponds to footnote 51 of the consolidated text."
 },
 {
   "claimId": "fatf-recommendation-16-intelligence-brief.first-consultation-timeline.001",
@@ -7902,18 +7902,18 @@
 {
   "claimId": "fatf-recommendation-16-intelligence-brief.swift-structured-address-deadline.001",
   "guide": "fatf-recommendation-16-intelligence-brief.html",
-  "claimText": "Swift's guidance, read on 14 September 2026, set 14 November 2026 as the date from which town and country must be supplied in designated fields at a minimum for relevant CBPR+ parties and agents, with fully unstructured address messages liable to be rejected or delayed. The date has passed and Swift's page was not re-read afterwards; the page does not state how the change has been applied.",
+  "claimText": "Swift's CBPR+ roadmap, dated December 2026, extends the readiness period for structured postal addresses to November 2027; where an address is supplied, structured or hybrid addresses are to be mandated through a textual usage guideline rule in SR2027, and formal removal of unstructured addresses follows in a future standards release. This supersedes the 14 November 2026 timetable in Swift's earlier FAQ. The claim does not state that unstructured address messages are universally rejected, and does not assume other payment infrastructures share Swift's dates.",
   "claimType": "regulatory",
   "source": {
-    "title": "Swift, ISO 20022: The removal of unstructured address",
-    "url": "https://www.swift.com/standards/iso-20022/iso-20022-faqs/iso-20022-removal-unstructured-address",
+    "title": "Swift, CBPR+ Phase 2 detailed roadmap",
+    "url": "https://www.swift.com/sites/default/files/files/cbpr-phase2_roadmap_detailed_0.pdf",
     "publisher": "Swift",
-    "date": "2026-09-14"
+    "date": "2026-12-01"
   },
-  "verifiedOn": "2026-09-14",
-  "reviewDue": "2027-01-31",
+  "verifiedOn": "2026-12-29",
+  "reviewDue": "2027-03-29",
   "status": "verified",
-  "note": "Access date used because the live guidance page does not expose a publication date. The guide labels this as a Swift network requirement, not the FATF 2030 deadline. 29 December 2026 evidence refresh: the 14 November 2026 date has passed. Swift's pages returned 403 to automated fetching, so the primary page could not be re-read and the claim is NOT reverified for the post-deadline position. A search restricted to swift.com on 29 December 2026 returned snippets showing differing wording across Swift pages (one 'may be rejected or delayed', another 'will result in CBPR+ messages being rejected') and a Swift news page sidebar headline about accepting a community request to extend structured address migration, which could not be read or confirmed. The earlier claimText ('will be rejected at network level') was stronger than the page's 'may be rejected or delayed' and has been aligned to the weaker, safer wording. The page now says it cannot state how the change has been applied. Human action: read the Swift page and the extension headline in a browser and confirm."
+  "note": "29 December 2026 correction. The earlier claim rested on Swift's FAQ read on 14 September 2026 (14 November 2026 deadline). The December 2026 CBPR+ roadmap, supplied by the user as the primary source and read by the external reviewer, replaces it: readiness extended to November 2027, structured or hybrid addresses mandated through a textual usage guideline rule in SR2027 when an address is supplied, and formal removal of unstructured addresses in a future standards release. Claude could not retrieve the PDF (Swift returns 403 to automated requests and the browser PDF text could not be extracted) and has not itself read it; a web search showed Swift pages mentioning a community-requested extension but gave no details. The claim ID keeps the old word 'deadline' for continuity. The guide labels this a Swift network requirement, not the FATF 2030 deadline. The page does not claim universal message rejection and does not assume other payment infrastructure deadlines match. A human re-read of the roadmap is recommended when SR2027 usage guidelines are published."
 },
 {
   "claimId": "fatf-recommendation-16-intelligence-brief.payuk-confirmation-of-payee-example.001",
