@@ -109,6 +109,8 @@
     .type-sub { font-size:12.5px; color:var(--muted); margin-bottom:0.6rem; }
     .type-detail { font-size:13px; color:#374151; line-height:1.6; display:none; padding-top:0.5rem; border-top:1px solid var(--border); margin-top:0.5rem; }
     .type-card.open .type-detail { display:block; }
+    .type-card-btn { font:inherit; color:inherit; background:none; border:0; padding:0; margin:0; text-align:left; cursor:pointer; }
+    .type-card-btn:focus-visible { outline:2px solid #047857; outline-offset:3px; }
     .type-card-toggle { font-size:12px; color:var(--accent); font-weight:600; }
 
     .data-table { width:100%; border-collapse:collapse; margin:1.25rem 0; font-size:13.5px; }
@@ -257,29 +259,29 @@
       <p>Most people think a sanction only means one thing, freeze the money. In practice there are four distinct flavours, and mixing them up is one of the most common mistakes junior analysts make.</p>
 
       <div class="type-grid">
-        <div class="type-card" onclick="this.classList.toggle('open')">
-          <div class="type-card-head"><span class="type-icon">👤</span><span class="type-name">Individual and entity sanctions</span></div>
+        <div class="type-card">
+          <div class="type-card-head"><span class="type-icon">👤</span><span class="type-name"><button type="button" class="type-card-btn" aria-expanded="false" aria-controls="type-detail-1">Individual and entity sanctions</button></span></div>
           <div class="type-sub">Named people or companies</div>
           <span class="type-card-toggle">Tap to expand</span>
-          <div class="type-detail">The most common form. A specific person or company is named, added to a list such as the OFAC SDN list or the FCDO's UK Sanctions List, and any asset belonging to them is frozen the moment the designation takes effect. This is what most screening tools check for first.</div>
+          <div class="type-detail" id="type-detail-1">The most common form. A specific person or company is named, added to a list such as the OFAC SDN list or the FCDO's UK Sanctions List, and any asset belonging to them is frozen the moment the designation takes effect. This is what most screening tools check for first.</div>
         </div>
-        <div class="type-card" onclick="this.classList.toggle('open')">
-          <div class="type-card-head"><span class="type-icon">🏭</span><span class="type-name">Sectoral sanctions</span></div>
+        <div class="type-card">
+          <div class="type-card-head"><span class="type-icon">🏭</span><span class="type-name"><button type="button" class="type-card-btn" aria-expanded="false" aria-controls="type-detail-2">Sectoral sanctions</button></span></div>
           <div class="type-sub">A whole industry, not a name</div>
           <span class="type-card-toggle">Tap to expand</span>
-          <div class="type-detail">Instead of naming a person, an entire sector such as Russian defence manufacturing or oil extraction technology is restricted. A company can be perfectly legitimate and still be caught if it operates in a sector on the restricted list, which is why sanctions screening cannot rely on name matching alone.</div>
+          <div class="type-detail" id="type-detail-2">Instead of naming a person, an entire sector such as Russian defence manufacturing or oil extraction technology is restricted. A company can be perfectly legitimate and still be caught if it operates in a sector on the restricted list, which is why sanctions screening cannot rely on name matching alone.</div>
         </div>
-        <div class="type-card" onclick="this.classList.toggle('open')">
-          <div class="type-card-head"><span class="type-icon">🌍</span><span class="type-name">Country and comprehensive sanctions</span></div>
+        <div class="type-card">
+          <div class="type-card-head"><span class="type-icon">🌍</span><span class="type-name"><button type="button" class="type-card-btn" aria-expanded="false" aria-controls="type-detail-3">Country and comprehensive sanctions</button></span></div>
           <div class="type-sub">An entire nation, no exceptions</div>
           <span class="type-card-toggle">Tap to expand</span>
-          <div class="type-detail">The most severe form. North Korea faces close to a comprehensive embargo under UN Security Council sanctions, reinforced by US and UK measures. Iran and Cuba are often cited alongside it, but the actual scope varies sharply by regime and by period: Iran's UK and EU measures are targeted rather than a blanket embargo, and Cuba's comprehensive embargo is specifically a US programme, the UK has no equivalent Cuba-wide embargo. Treat "country-wide embargo" as regime-specific and date-specific, not a single fixed category.</div>
+          <div class="type-detail" id="type-detail-3">The most severe form. North Korea faces close to a comprehensive embargo under UN Security Council sanctions, reinforced by US and UK measures. Iran and Cuba are often cited alongside it, but the actual scope varies sharply by regime and by period: Iran's UK and EU measures are targeted rather than a blanket embargo, and Cuba's comprehensive embargo is specifically a US programme, the UK has no equivalent Cuba-wide embargo. Treat "country-wide embargo" as regime-specific and date-specific, not a single fixed category.</div>
         </div>
-        <div class="type-card" onclick="this.classList.toggle('open')">
-          <div class="type-card-head"><span class="type-icon">🔗</span><span class="type-name">Secondary sanctions</span></div>
+        <div class="type-card">
+          <div class="type-card-head"><span class="type-icon">🔗</span><span class="type-name"><button type="button" class="type-card-btn" aria-expanded="false" aria-controls="type-detail-4">Secondary sanctions</button></span></div>
           <div class="type-sub">Punishing anyone who deals with them</div>
           <span class="type-card-toggle">Tap to expand</span>
-          <div class="type-detail">The most misunderstood category. A secondary sanction does not target the original sanctioned party at all, it targets any third country business that continues trading with them. A bank in a completely unsanctioned country can still be cut off from the US financial system for facilitating a sanctioned Russian bank's payments, even without breaking its own country's law.</div>
+          <div class="type-detail" id="type-detail-4">The most misunderstood category. A secondary sanction does not target the original sanctioned party at all, it targets any third country business that continues trading with them. A bank in a completely unsanctioned country can still be cut off from the US financial system for facilitating a sanctioned Russian bank's payments, even without breaking its own country's law.</div>
         </div>
       </div>
     </section>
@@ -643,6 +645,12 @@
 </footer>
 
 <script>
+document.addEventListener('click',function(e){
+  var card=e.target.closest&&e.target.closest('.type-card');
+  if(!card||e.target.closest('a')) return;
+  var open=card.classList.toggle('open');
+  var b=card.querySelector('.type-card-btn'); if(b) b.setAttribute('aria-expanded',open?'true':'false');
+});
 function toggleFaq(el){
   el.nextElementSibling.classList.toggle('open');
   el.querySelector('.faq-icon').classList.toggle('open');

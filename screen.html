@@ -160,7 +160,12 @@
     .result-card.medium { border-left: 3px solid var(--warning); }
     .result-card.low { border-left: 3px solid var(--success); }
 
-    .result-header { display: flex; align-items: center; gap: 12px; padding: 1rem 1.25rem; cursor: pointer; }
+    .result-header { display: flex; align-items: center; gap: 12px; padding: 1rem 1.25rem; cursor: pointer; width: 100%; background: transparent; border: 0; font: inherit; color: inherit; text-align: left; }
+    .result-header .result-name, .result-header .result-meta { display: block; }
+    .result-header:focus-visible { outline: 2px solid #047857; outline-offset: -2px; box-shadow: none; }
+    button.summary-card { font: inherit; color: inherit; width: 100%; cursor: pointer; }
+    button.summary-card .summary-num, button.summary-card .summary-label { display: block; }
+    button.summary-card:focus-visible { outline: 2px solid #047857; outline-offset: 2px; }
     .result-header:hover { background: var(--off); }
     .result-left { flex: 1; min-width: 0; }
     .result-name { font-size: 14px; font-weight: 600; color: var(--navy); }
@@ -636,8 +641,9 @@ async function footerSignup() {
   function scoreClass(s) { return s >= 90 ? 'high' : s >= 75 ? 'medium' : 'low'; }
 
   function toggleDetail(id) {
-    document.getElementById('detail-'+id)?.classList.toggle('open');
+    const open = document.getElementById('detail-'+id)?.classList.toggle('open');
     document.getElementById('chev-'+id)?.classList.toggle('open');
+    document.getElementById('head-'+id)?.setAttribute('aria-expanded', open ? 'true' : 'false');
   }
 
   function toggleToolContext() {
@@ -654,17 +660,17 @@ async function footerSignup() {
     return hits.map((h,i) => {
       const sc = scoreClass(h.score);
       return `<div class="result-card ${sc}">
-        <div class="result-header" onclick="toggleDetail('s${i}')">
-          <div class="result-left">
-            <div class="result-name">${h.primary_name}</div>
-            <div class="result-meta">Matched: ${h.matched_name} · ${h.entity_type}</div>
-            <div class="tags">${(h.sanctions_lists||[]).slice(0,3).map(l=>`<span class="tag sanction">${l}</span>`).join('')}</div>
-          </div>
-          <div class="result-right">
+        <button type="button" class="result-header" id="head-s${i}" aria-expanded="false" aria-controls="detail-s${i}" onclick="toggleDetail('s${i}')">
+          <span class="result-left">
+            <span class="result-name">${h.primary_name}</span>
+            <span class="result-meta">Matched: ${h.matched_name} · ${h.entity_type}</span>
+            <span class="tags">${(h.sanctions_lists||[]).slice(0,3).map(l=>`<span class="tag sanction">${l}</span>`).join('')}</span>
+          </span>
+          <span class="result-right">
             <span class="score-badge score-${sc}">${h.score}%</span>
             <span class="chevron" id="chev-s${i}">▼</span>
-          </div>
-        </div>
+          </span>
+        </button>
         <div class="result-detail" id="detail-s${i}">
           <div class="detail-grid">
             <div><div class="detail-key">Sanctions lists</div><div class="detail-val">${(h.sanctions_lists||[]).join(', ')||'-'}</div></div>
@@ -684,17 +690,17 @@ async function footerSignup() {
     return hits.map((h,i) => {
       const sc = scoreClass(h.score);
       return `<div class="result-card ${sc}">
-        <div class="result-header" onclick="toggleDetail('p${i}')">
-          <div class="result-left">
-            <div class="result-name">${h.primary_name}</div>
-            <div class="result-meta">Matched: ${h.matched_name} · ${h.entity_type}</div>
-            <div class="tags">${(h.pep_categories||['PEP']).map(c=>`<span class="tag pep">${c}</span>`).join('')}</div>
-          </div>
-          <div class="result-right">
+        <button type="button" class="result-header" id="head-p${i}" aria-expanded="false" aria-controls="detail-p${i}" onclick="toggleDetail('p${i}')">
+          <span class="result-left">
+            <span class="result-name">${h.primary_name}</span>
+            <span class="result-meta">Matched: ${h.matched_name} · ${h.entity_type}</span>
+            <span class="tags">${(h.pep_categories||['PEP']).map(c=>`<span class="tag pep">${c}</span>`).join('')}</span>
+          </span>
+          <span class="result-right">
             <span class="score-badge score-${sc}">${h.score}%</span>
             <span class="chevron" id="chev-p${i}">▼</span>
-          </div>
-        </div>
+          </span>
+        </button>
         <div class="result-detail" id="detail-p${i}">
           <div class="detail-grid">
             <div><div class="detail-key">Position</div><div class="detail-val">${(h.position||[]).join(', ')||'-'}</div></div>
@@ -773,6 +779,14 @@ async function footerSignup() {
     btn.disabled = false; btn.textContent = 'Screen';
   }
 
+  // Summary figures that jump to a result section are native buttons when there is something to jump to.
+  // They are plain navigation, so they carry no pressed state.
+  function jumpCard(target, colour, count, label, where, live, style, hover) {
+    const inner = `<span class="summary-num" style="color:${colour}">${count}</span><span class="summary-label">${label} ${count>0?'↓':''}</span>`;
+    if (!live) return `<div class="summary-card"><div class="summary-num" style="color:${colour}">${count}</div><div class="summary-label">${label}</div></div>`;
+    return `<button type="button" class="summary-card" style="${style}" onclick="scrollToSection('${target}')" ${hover} title="Jump to ${where}">${inner}</button>`;
+  }
+
   function scrollToSection(id) {
     const el = document.getElementById(id);
     if (el) {
@@ -791,18 +805,9 @@ async function footerSignup() {
 
     let html = `<div class="summary-bar">
       <div class="summary-card risk-${s.risk_level}"><div class="summary-num">${riskLabel}</div><div class="summary-label">Overall risk</div></div>
-      <div class="summary-card" style="${cardStyle}" onclick="scrollToSection('section-sanctions')" ${cardHover} title="Click to jump to Sanctions">
-        <div class="summary-num" style="color:var(--danger)">${s.sanctions_hits}</div>
-        <div class="summary-label">Sanctions hits ${s.sanctions_hits>0?'↓':''}</div>
-      </div>
-      <div class="summary-card" style="${cardStyle}" onclick="scrollToSection('section-pep')" ${cardHover} title="Click to jump to PEP matches">
-        <div class="summary-num" style="color:var(--purple)">${s.pep_hits}</div>
-        <div class="summary-label">PEP matches ${s.pep_hits>0?'↓':''}</div>
-      </div>
-      <div class="summary-card" style="${cardStyle}" onclick="scrollToSection('section-adverse')" ${cardHover} title="Click to jump to Adverse media">
-        <div class="summary-num" style="color:var(--warning)">${s.adverse_hits}</div>
-        <div class="summary-label">Adverse media ${s.adverse_hits>0?'↓':''}</div>
-      </div>
+      ${jumpCard('section-sanctions','var(--danger)',s.sanctions_hits,'Sanctions hits','Sanctions',hasResults,cardStyle,cardHover)}
+      ${jumpCard('section-pep','var(--purple)',s.pep_hits,'PEP matches','PEP matches',hasResults,cardStyle,cardHover)}
+      ${jumpCard('section-adverse','var(--warning)',s.adverse_hits,'Adverse media','Adverse media',hasResults,cardStyle,cardHover)}
       ${s.highest_score?`<div class="summary-card"><div class="summary-num" style="color:var(--accent)">${s.highest_score}%</div><div class="summary-label">Highest score</div></div>`:''}
     </div>`;
 

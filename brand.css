@@ -100,7 +100,9 @@ button:active,
 
 /* Keyboard focus, always visible */
 :focus-visible{
-  outline:2px solid var(--teal);
+  /* #047857 is 5.48:1 on white and about 3.4:1 on the darkest site surfaces. The brand teal alone is
+     2.54:1 on white, below the 3:1 non-text minimum (WCAG 1.4.11). */
+  outline:2px solid #047857;
   outline-offset:3px;
   border-radius:4px;
 }
@@ -397,7 +399,7 @@ nav .nav-links{gap:14px}
 html body h3.fcr-as-h4{letter-spacing:normal;color:inherit;font-weight:700;margin-top:0}
 :where(h3.fcr-as-h4){font-size:1em}
 :where(h2.fcr-as-h3){font-size:1.17em}
-[role="button"][tabindex]:focus-visible{outline:2px solid var(--teal,#12b981);outline-offset:2px}
+[role="button"][tabindex]:focus-visible,[role="checkbox"][tabindex]:focus-visible{outline:2px solid #047857;outline-offset:2px}
 /* Primary controls: 44px minimum height (WCAG 2.5.5 target, 2.5.8 floor is 24px). */
 html body .nav-hamburger,
 html body button.quiz-opt,html body button.quiz-option,html body button.sa-opt,html body button.kh-dom,
@@ -414,3 +416,32 @@ html body input[type="range"]{min-height:24px}
 /* Long unbroken URLs inside source lists and article text must wrap, not widen the page (WCAG 1.4.10 reflow). */
 html body .sources-list .src-meta,html body .sources-list li,html body .article-section a,html body main li a{overflow-wrap:anywhere}
 html body a.hm{display:inline-flex;align-items:center;min-height:24px}
+
+/* Accessible teal (WCAG 2.2 AA 1.4.3). The brand teal #12B981 is 2.54:1 on white, so it stays for
+   decoration and dark backgrounds only. Where teal is text on a light surface, or the surface behind
+   white text, these rules use #047857 (5.48:1 with white). Hover and focus use a darker step. */
+:root{--teal-text:#047857;--teal-text-h:#065f46}
+/* Specificity is kept at (0,0,2) so any page rule that styles a link in its own component (a CTA, a card)
+   still wins, and only the default link colour is replaced. */
+body a:where(:not([class])){color:var(--teal-text)}
+body a:where(:not([class])):is(:hover,:focus-visible){color:var(--teal-text-h)}
+html body :is(a.part-link.done,a.part-link.active,a.sn-link.done,a.sn-link.active,a.sns-link.active,button.pill.active,span#thresholdVal,a.ss-link.done,a.sns-link.done,a.pf-link,a.cc-link,a.hm.active,
+  .section-num,.section-number,.section-eyebrow,.dt-time,.timeline-year,.tl-year,.story-year,.j-regulator,.tc-role,.next-part-label,
+  span.yes,.status-pill.status-published){color:var(--teal-text)}
+html body :is(a.nav-cta,a.itp-btn.summary-snapshot-download,a.skip-link,button.footer-subscribe-btn,button.btn.btn-primary,button#submitBtn,button#searchBtn){background:var(--teal-text);color:#fff}
+html body :is(a.nav-cta,a.itp-btn.summary-snapshot-download,a.skip-link,button.footer-subscribe-btn,button.btn.btn-primary,button#submitBtn,button#searchBtn):is(:hover,:focus-visible){background:var(--teal-text-h)}
+
+/* Focus rings on dark surfaces and form fields (WCAG 1.4.11). #047857 is too dark against the darkest
+   panels, so those use the bright brand teal. Form fields whose page CSS removes the outline get a ring. */
+html body :is(#cookieBanner a,a.fcw-archive-link,a.ticker-item,a.fcw-lead,a.fcw-item,a.fcw-cta,button.sim-btn,button.sim-btn-close,button.kh-flag-navitem,.cta-form input):focus-visible{outline:2px solid #3be8b0;outline-offset:2px}
+html body button.apv-tab:focus-visible{outline:2px solid #047857;outline-offset:2px}
+html body :is(input,select,textarea):focus-visible{outline:2px solid #047857 !important;outline-offset:2px}
+html body .cta-form input:focus-visible{outline-color:#3be8b0 !important}
+
+/* Plain links on dark panels keep the bright brand teal, which is 6:1 or better there. */
+body :where(footer,.site-footer,.fcr-radar,.experiment-note,.ecf-hero,.kh-hero,.kh-rail-tool,.hero) a:where(:not([class])){color:var(--teal)}
+body :where(footer,.site-footer,.fcr-radar,.experiment-note,.ecf-hero,.kh-hero,.kh-rail-tool,.hero) a:where(:not([class])):is(:hover,:focus-visible){color:#3be8b0}
+
+/* Source lists sit on light cards on every page, and some pages style their links in the brand teal. */
+html body #sources a:not([class]){color:var(--teal-text)}
+html body #sources a:not([class]):is(:hover,:focus-visible){color:var(--teal-text-h)}

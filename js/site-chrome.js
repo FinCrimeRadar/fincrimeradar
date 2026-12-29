@@ -550,16 +550,22 @@
   var NATIVE={A:1,BUTTON:1,INPUT:1,SELECT:1,TEXTAREA:1,SUMMARY:1};
   var ON=/(^|\s)(open|flipped|expanded|checked|done|active)(\s|$)/;
   function isOn(n){return !!(n&&n.className&&typeof n.className==='string'&&ON.test(n.className));}
+  var seq=0;
   function enhance(){
     document.querySelectorAll('[onclick]').forEach(function(el){
       if(NATIVE[el.tagName]||el.hasAttribute('role')||el.hasAttribute('tabindex')) return;
       var cls=typeof el.className==='string'?el.className:'';
       var expands=/(^|\s)faq-q(\s|$)|-head(\s|$)/.test(cls)&&!!el.nextElementSibling;
-      var attr=expands?'aria-expanded':'aria-pressed';
+      var check=/(^|\s)(cl-box|checklist-item)(\s|$)/.test(cls);
+      var attr=check?'aria-checked':expands?'aria-expanded':'aria-pressed';
       var peers=[el,el.nextElementSibling,el.parentElement];
       var sync=function(){el.setAttribute(attr,peers.some(isOn)?'true':'false');};
-      el.setAttribute('role','button');
+      el.setAttribute('role',check?'checkbox':'button');
       el.setAttribute('tabindex','0');
+      if(check&&!el.textContent.trim()&&el.nextElementSibling){
+        var t=el.nextElementSibling; if(!t.id) t.id='fcr-cl-'+(++seq);
+        el.setAttribute('aria-labelledby',t.id);
+      }
       sync();
       if('MutationObserver' in window){
         var mo=new MutationObserver(sync);
