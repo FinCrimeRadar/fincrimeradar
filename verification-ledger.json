@@ -3804,7 +3804,7 @@
   {
     "claimId": "sar-guide-part3.poca-s331-vs-ta-s21a-nominated-officer.001",
     "guide": "sar-guide-part3.html",
-    "claimText": "POCA s331 places the failure-to-disclose obligation on the nominated officer in the regulated sector (money laundering). Terrorism Act 2000 s21A is a separate offence framed differently: it applies to a person who, in the course of a business in the regulated sector, knows or suspects, or has reasonable grounds for knowing or suspecting, that another person has committed or attempted an offence under ss15 to 18, and who does not disclose to a constable or a nominated officer as soon as is practicable. It is not limited to the nominated officer. No offence arises where the person has a reasonable excuse, is a professional legal adviser or relevant professional adviser who received the information in privileged circumstances (not where given to further a criminal purpose), or assists such an adviser; the court must consider approved guidance followed.",
+    "claimText": "POCA s331 places the failure-to-disclose obligation on the nominated officer in the regulated sector (money laundering). Terrorism Act 2000 s21A is a separate offence framed differently: it applies to a person who, in the course of a business in the regulated sector, knows or suspects, or has reasonable grounds for knowing or suspecting, that another person has committed or attempted an offence under ss15 to 18, and who does not disclose to a constable or a nominated officer as soon as is practicable. It is not limited to the nominated officer. No offence arises where the person has a reasonable excuse, is a professional legal adviser or relevant professional adviser who received the information in privileged circumstances (not where given to further a criminal purpose), or falls within the s21A(5A) exception for a person who supports such an adviser, which applies only if all three conditions are met: (a) the person is employed by, or in partnership with, the adviser to provide the adviser with assistance or support; (b) the information comes to the person in connection with providing that assistance or support; and (c) the information came to the adviser in privileged circumstances. The court must consider whether the person followed relevant approved guidance.",
     "claimType": "regulatory",
     "source": {
       "title": "POCA 2002 s.331 (Failure to disclose: nominated officers in the regulated sector) and s.330; TA 2000 s.21A",
@@ -3816,7 +3816,7 @@
     "reviewDue": "2027-06-29",
     "status": "verified",
     "location": "sar-guide-part3.html, FAQ 'How should we handle a situation where a business line pushes back against filing a SAR?', FAQ 'Can we use AI to help write or triage SARs?', FAQ 'What happens if we discover we should have filed a SAR six months ago but didn't?' (3 locations)",
-    "note": "29 December 2026: Terrorism Act 2000 s21A read in full on legislation.gov.uk: three conditions in (1) to (4), exceptions in (5) and (5A), privilege in (8) and (9), approved guidance in (6), nominated officer disclosure in (7). Now cited on the page at src-5. The earlier page wording that attributed the obligation to the nominated officer alone was corrected.",
+    "note": "29 December 2026: Terrorism Act 2000 s21A read in full on legislation.gov.uk: three conditions in (1) to (4), exceptions in (5) and (5A), privilege in (8) and (9), approved guidance in (6), nominated officer disclosure in (7). Now cited on the page at src-5. The earlier page wording that attributed the obligation to the nominated officer alone was corrected. 29 December 2026 (second pass): s21A(5A) re-read; its three cumulative conditions (a) to (c) are now stated on the page and in the claim text, replacing the looser 'assists such an adviser'.",
     "additionalSources": [
       {
         "title": "Terrorism Act 2000, section 21A (failure to disclose: regulated sector)",
@@ -7603,10 +7603,11 @@
   {
     "claimId": "app-scam-decision-framework.psr-roadmap-december-2026.001",
     "guide": "app-scam-decision-framework.html",
-    "claimText": "The PSR's July 2026 APP scams policy roadmap plans a formal consultation in December 2026. Its stated consistency topics include possible further clarity on the Consumer Standard of Caution, civil disputes and me-to-me transactions. It plans to publish a decision and revised legal directions in May 2027, then confirm an implementation date. The guide presents these as planned work, not confirmed rule changes.",
+    "claimText": "The PSR's APP scams policy roadmap, as revised to a new publication timetable, plans a formal consultation in January 2027. Its stated consistency topics include possible further clarity on the Consumer Standard of Caution, civil disputes and me-to-me transactions. It plans to publish a decision and revised legal directions in July 2027 and to confirm the implementation date within six months of the decision being published. The guide presents these as planned work, not confirmed rule changes.",
     "claimType": "regulatory",
     "source": {"title": "Payment Systems Regulator, APP scams policy roadmap", "url": "https://www.psr.org.uk/our-work/app-scams/app-scams-policy-roadmap/", "publisher": "Payment Systems Regulator", "date": "2026-07-01"},
-    "verifiedOn": "2026-09-08", "reviewDue": "2026-12-20", "status": "verified"
+    "verifiedOn": "2026-12-29", "reviewDue": "2027-02-15", "status": "verified",
+    "note": "29 December 2026: the PSR roadmap page now states a revised timetable (consultation January 2027, policy statement July 2027; the roadmap table gives 'Publish decision and revised legal directions' in July 2027 and implementation within six months of the decision). The earlier wording (December 2026 consultation, decision May 2027) was stale and was corrected on the page. The claim ID is unchanged."
   },
   {
     "claimId": "app-scam-decision-framework.frontier-evaluation-73m-consistency.001",
