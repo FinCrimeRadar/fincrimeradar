@@ -37,7 +37,7 @@
       },
       "url": "https://fincrimeradar.org/stablecoin-financial-crime-guide.html",
       "datePublished": "2026-08-30",
-      "dateModified": "2026-09-06",
+      "dateModified": "2026-12-28",
       "image": "https://fincrimeradar.org/stablecoin-financial-crime-guide-social-card.png",
       "mainEntityOfPage": {
           "@type": "WebPage",
@@ -568,7 +568,7 @@
 
       <div class="case-study">
         <div class="case-study-label">FATF-published case example, Singapore</div>
-        <p>A licensed Major Payment Institution conducting cross-border money transfer and digital payment token services reviewed two wallets it held and found indirect exposure to a wallet linked to terrorism financing. The institution used blockchain analytics tools to review high-risk transactions one hop away, which surfaced the exposure: the two wallets had received stablecoin USDT from an external wallet, which had itself received USDT on Tron from a wallet with a nexus to terrorism financing. That external wallet had already been blacklisted by the stablecoin issuer from transacting to or from it, likely due to its direct nexus to a sanctioned address.</p>
+        <p>A licensed Major Payment Institution conducting cross-border money transfer and digital payment token services reviewed two wallets it held and found indirect exposure to a wallet linked to terrorism financing. The institution used blockchain analytics tools to review high-risk transactions one hop away, which surfaced the exposure: the two wallets had received stablecoin USDT from an external wallet, which had itself received USDT on Tron from a wallet with a nexus to terrorism financing. <a href="#src-1">[1]</a> That external wallet had already been blacklisted by the stablecoin issuer from transacting to or from it, likely due to its direct nexus to a sanctioned address.</p>
       </div>
     </div>
 
@@ -609,7 +609,7 @@
       <h2>Questions to ask before assuming a freeze will work</h2>
       <p><strong>Source:</strong> FATF's Recommended Actions call on jurisdictions to prioritise robust technical capabilities among supervisors and law enforcement, including expertise in smart contract functionalities and cross-chain transaction mechanics. Separately, FATF states that interoperability across chains may weaken an issuer's freeze or blacklist control where the original token circulates elsewhere as a newly created wrapped version.</p>
       <p><strong>Application:</strong> the questions below are FinCrimeRadar's own practitioner decomposition of that combined risk, not a checklist FATF itself publishes field by field. They translate FATF's general warning into the specific facts an investigator needs to establish for a given wallet or transaction.</p>
-      <p>Circle's own Bridged USDC Standard documentation shows this is a control question, not an existence question. A standard-compliant bridged USDC contract is built from the same FiatToken source code as native USDC and is expected to be code-identical to it from deployment, meaning it already carries the Owner, Pauser, Blacklister, and MasterMinter role structure, freeze and blacklist mechanism included, from day one. What Circle's optional upgrade changes is not whether that mechanism exists but who controls it: the upgrade transfers those roles to a Circle-owned address, using a role-transfer function the bridge is required to expose. Before any such upgrade, those roles typically sit with the bridge operator or another third party, not with Circle and not with nobody. That is a materially different, arguably harder, risk picture than "no freeze mechanism yet": the capability usually already exists, under control an investigator hasn't yet identified or verified. This is a Circle/USDC-specific illustration, drawn from Circle's own Bridged USDC Standard and token design documentation; Tether's own bridging mechanics haven't been separately verified here and shouldn't be assumed identical.</p>
+      <p>Circle's own Bridged USDC Standard documentation shows this is a control question, not an existence question. <a href="#src-3">[3]</a> A standard-compliant bridged USDC contract is built from the same FiatToken source code as native USDC and is expected to be code-identical to it from deployment, meaning it already carries the Owner, Pauser, Blacklister, and MasterMinter role structure, freeze and blacklist mechanism included, from day one. What Circle's optional upgrade changes is not whether that mechanism exists but who controls it: the upgrade transfers those roles to a Circle-owned address, using a role-transfer function the bridge is required to expose. Before any such upgrade, those roles typically sit with the bridge operator or another third party, not with Circle and not with nobody. That is a materially different, arguably harder, risk picture than "no freeze mechanism yet": the capability usually already exists, under control an investigator hasn't yet identified or verified. This is a Circle/USDC-specific illustration, drawn from Circle's own Bridged USDC Standard and token design documentation; Tether's own bridging mechanics haven't been separately verified here and shouldn't be assumed identical.</p>
       <ol>
         <li>Is this the issuer's native token, or a bridged or wrapped representation of it?</li>
         <li>Which contract address, and on which chain, actually holds the funds in question?</li>
@@ -644,7 +644,7 @@
     <div class="article-section" id="continuity">
       <div class="section-eyebrow" style="color:var(--c-chain)">Travel Rule Continuity Map</div>
       <h2>Where information continuity exists, and where it breaks</h2>
-      <p>The Travel Rule obligation, under FATF Recommendation 15's Interpretive Note applying Recommendation 16 to VASPs, attaches specifically to a VA transfer, or related message operation, between a VASP and another obliged entity, not to every point an obliged entity happens to touch the funds. The map below shows exactly which hop types carry that continuity and which don't, and is explicit about the difference between the Travel Rule specifically and the broader CDD/AML obligations that also apply to obliged entities.</p>
+      <p>The Travel Rule obligation, under FATF Recommendation 15's Interpretive Note applying Recommendation 16 to VASPs, attaches specifically to a VA transfer, or related message operation, between a VASP and another obliged entity, not to every point an obliged entity happens to touch the funds. <a href="#src-4">[4]</a> The map below shows exactly which hop types carry that continuity and which don't, and is explicit about the difference between the Travel Rule specifically and the broader CDD/AML obligations that also apply to obliged entities.</p>
       <div class="continuity-table-wrap">
         <table class="continuity-table">
           <thead><tr><th>Transfer type</th><th>Continuity</th><th>Why</th></tr></thead>
@@ -663,7 +663,7 @@
 
       <div class="callout callout-navy">
         <strong>Why this map matters in practice, not just on paper</strong>
-        <p>As of FATF's July 2026 Seventh Targeted Update, 83% of surveyed jurisdictions (91 of 109) had passed legislation implementing the Travel Rule at all, and of those, 60% (55 of 91) had not yet issued findings, directives, or taken enforcement or supervisory action on Travel Rule compliance. The continuity gaps mapped above exist on top of that uneven implementation picture, not instead of it; a "VASP → VASP" row that should carry full continuity in principle may still not, depending on which two jurisdictions are actually involved.</p>
+        <p>As of FATF's July 2026 Seventh Targeted Update, 83% of surveyed jurisdictions (91 of 109) had passed legislation implementing the Travel Rule at all, and of those, 60% (55 of 91) had not yet issued findings, directives, or taken enforcement or supervisory action on Travel Rule compliance. <a href="#src-2">[2]</a> The continuity gaps mapped above exist on top of that uneven implementation picture, not instead of it; a "VASP → VASP" row that should carry full continuity in principle may still not, depending on which two jurisdictions are actually involved.</p>
       </div>
     </div>
 
