@@ -3,10 +3,13 @@
  * only by `node scripts/ad_activation.mjs apply`, which stays refused until the founder authorises it.
  *
  * Fail closed. Nothing is requested from Google unless the TCF API reports ALL of: a loaded CMP, an event of
- * tcloaded or useractioncomplete, gdprApplies === true, a well formed TC string, consent for Google
+ * tcloaded or useractioncomplete, gdprApplies === true, a TC string that passes a PRELIMINARY FORMAT CHECK, consent for Google
  * (vendor 755), consent for purpose 1, and for purposes 2, 7, 9 and 10 either consent or legitimate interest
  * (the latter only with vendor 755 legitimate interest). Purposes 3 and 4 (personalisation) are not required,
- * so a visitor who refuses them can still receive limited, non personalised ads. Purpose 1 alone is never enough.
+ * so a visitor who refuses them can still receive non-personalised ads. This loader never serves Google's separate "limited ads" mode, which is for visitors without consent. Purpose 1 alone is never enough.
+ * The TC string check is format only (leading C for TCF v2, base64url characters, minimum length). It does NOT decode the
+ * string, check the TCF version (v2.3 required by Google), vendor list version, timestamps, vendor disclosure or publisher
+ * restrictions. Those are activation requirements, verified against the real Google CMP, not performed here.
  * gdprApplies false or unknown is NOT permission: this build has no US state or other regime handling, so it fails closed.
  * Rules follow Google's AdSense TCF guidance (vendor 755; purposes 1, 3, 4 strict; 2, 7, 9, 10 flexible). They must be
  * re-confirmed against the live Google CMP before activation.

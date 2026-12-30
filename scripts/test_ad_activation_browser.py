@@ -129,7 +129,7 @@ def run() -> None:
             req(not s["box"] and ads(t) == 0 and s["s"] in ("declined", "waiting"), f"partial or malformed consent fails closed ({name})")
 
         t, s = scenario(h, "partial: personalisation refused", stub(), [(tc(consent=[1, 2, 7, 9, 10]), 0.5)])
-        req(s["s"] == "shown" and ads(t) == 1, "purposes 3 and 4 are not required, so limited ads may be shown")
+        req(s["s"] == "shown" and ads(t) == 1, "purposes 3 and 4 are not required, so non-personalised ads may be shown")
         t, s = scenario(h, "legitimate interest for 2, 7, 9, 10", stub(), [(tc(consent=[1], li=[2, 7, 9, 10], vendor_li=True), 0.5)])
         req(s["s"] == "shown" and ads(t) == 1, "legitimate interest satisfies purposes 2, 7, 9 and 10 when vendor LI is present")
 
