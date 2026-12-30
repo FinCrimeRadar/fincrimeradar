@@ -2,6 +2,8 @@
 
 Status: **PREPARED, NOT REVIEWED. No review outcome exists and none is recorded here.** The outcome section at the end is deliberately blank. Only the founder records a reviewer name, date and verdict, after a human has run the review outside Claude Code (CLAUDE.md sections 7 and 15).
 
+Update, 30 December 2026: an independent ChatGPT review of main `a8c01f4` (reported by the founder) held this page pending bounded corrections. The corrections are listed in `docs/review-queue/remediation-2026-12-30-crs-di.md`. The claim, scenario and quiz sections below describe main `a8c01f4` and are superseded where that record says so. No PASS is recorded and the outcome table remains blank.
+
 Page: `customer-risk-score-decision-framework.html`. Prepared on 29 December 2026 against `main` at `ca9376998ead2614122b389f86d20dc62c02a0b8`. Extended on 30 December 2026 against `main` at `9c1f4ec5114304b4d430203094e323bf154a7668` with the exact ledger claims, primary sources, scenarios and quiz answers (sections 6 to 9), so the reviewer does not need the repository. This package belongs to review batch `docs/review-queue/external-review-batch-2026-12-30.md`.
 
 ## 1. What this package adds to the existing brief

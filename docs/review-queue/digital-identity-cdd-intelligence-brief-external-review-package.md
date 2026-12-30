@@ -2,6 +2,8 @@
 
 Status: **PREPARED, NOT REVIEWED. No external review outcome exists for this page and none is recorded here.** The outcome section at the end is blank. Only the founder records a reviewer name, date and verdict, after a human has run the review outside Claude Code (CLAUDE.md sections 7 and 15). The `PASS` in the source pack (section 8, Codex, 6 October 2026) is a queue-gate decision that the topic may proceed to drafting. It is not an independent review of the published page and must not be described as one.
 
+Update, 30 December 2026: an independent ChatGPT review of main `a8c01f4` (reported by the founder) held this page pending bounded corrections. The corrections are listed in `docs/review-queue/remediation-2026-12-30-crs-di.md`. The claim, scenario and quiz sections below describe main `a8c01f4` and are superseded where that record says so. No PASS is recorded and the outcome table remains blank.
+
 Page: `digital-identity-cdd-intelligence-brief.html` (public URL `https://fincrimeradar.org/digital-identity-cdd-intelligence-brief.html`). Prepared on 30 December 2026 against `main` at `9c1f4ec5114304b4d430203094e323bf154a7668`. Source pack: `docs/review-queue/digital-identity-cdd-source-pack.md`. Evidence date of the page: 6 October 2026. The page text has not changed in substance since publication on 6 October 2026; later commits changed navigation, consent, byline and accessibility markup only (`git log` for the file lists them). Review batch: `docs/review-queue/external-review-batch-2026-12-30.md`.
 
 ## 1. What the reviewer is being asked to decide

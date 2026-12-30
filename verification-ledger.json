@@ -9900,7 +9900,7 @@
     "reviewDue": "2027-01-05",
     "status": "verified",
     "location": "digital-identity-cdd-intelligence-brief.html, Intelligence status, Executive assessment, Worked decisions and FAQ",
-    "note": "The page confines the conclusion to the identity-verification proposition and does not say that every Regulation 28 duty is fulfilled. Flagged for independent regulatory review before publication."
+    "note": "The page confines the conclusion to the identity-verification proposition and does not say that every Regulation 28 duty is fulfilled. Flagged for independent regulatory review before publication. Corrected on 30 December 2026 after an independent ChatGPT review of 30 December 2026 which held the page pending bounded corrections (reported by the founder; no PASS is recorded). The page now states that the approved February guidance supports identification and verification, not wider CDD, and that certification is not a blanket statutory safe harbour. Claim text unchanged."
   },
   {
     "claimId": "digital-identity-cdd.guidance-residual-duties.002",
@@ -9917,7 +9917,7 @@
     "reviewDue": "2027-01-05",
     "status": "verified",
     "location": "digital-identity-cdd-intelligence-brief.html, Executive assessment, What changed, Proof Boundary Record and Scenario 1",
-    "note": "Government guidance, not a transfer of responsibility. Flagged for independent regulatory review before publication."
+    "note": "Government guidance, not a transfer of responsibility. Flagged for independent regulatory review before publication. 30 December 2026: the page now says preserving valid identity evidence does not permit a relationship or transaction to proceed where mandatory CDD cannot be completed, citing regulations 30 and 31 (see digital-identity-cdd.reg30-31-verification-timing-and-incomplete-cdd.014). Claim text unchanged."
   },
   {
     "claimId": "digital-identity-cdd.reg28-core-and-corporate-duties.003",
@@ -9939,7 +9939,7 @@
   {
     "claimId": "digital-identity-cdd.reg28-risk-monitoring-electronic-id.004",
     "guide": "digital-identity-cdd-intelligence-brief.html",
-    "claimText": "Regulation 28 requires ongoing monitoring and keeping customer due diligence information current, makes the extent of measures risk-sensitive and demonstrable to the supervisor, defines verification by reference to documents or information from a reliable source independent of the person being verified, and permits electronic identification where the process is secure from fraud and misuse and provides the assurance necessary to manage money-laundering and terrorist-financing risks effectively.",
+    "claimText": "Regulation 28 requires ongoing monitoring and keeping customer due diligence information current, makes the extent of measures risk-sensitive and demonstrable to the supervisor, and permits electronic identification where the process is secure from fraud and misuse and provides the assurance necessary to manage money-laundering and terrorist-financing risks effectively. Regulation 28(18)(a) defines verify, except in paragraph (10), by reference to documents or information from a reliable source independent of the person whose identity is being verified. Regulation 28(10)(c) separately requires the identity of a person purporting to act on behalf of the customer to be verified on the basis of documents or information from a reliable source independent of both that person and the customer.",
     "claimType": "regulatory",
     "source": {
       "title": "Money Laundering Regulations 2017, Regulation 28",
@@ -9947,11 +9947,11 @@
       "publisher": "legislation.gov.uk (UK National Archives)",
       "date": "2017-06-22"
     },
-    "verifiedOn": "2026-10-05",
-    "reviewDue": "2027-04-05",
+    "verifiedOn": "2026-12-30",
+    "reviewDue": "2027-06-30",
     "status": "verified",
     "location": "digital-identity-cdd-intelligence-brief.html, Intelligence status, Executive assessment, Proof Boundary Record, Decision Horizon and FAQ",
-    "note": "Current revised text checked through legislation.gov.uk XML."
+    "note": "Current revised text checked through legislation.gov.uk XML. Corrected on 30 December 2026 after an independent ChatGPT review of 30 December 2026 which held the page pending bounded corrections (reported by the founder; no PASS is recorded). Regulation 28(18)(a) excludes paragraph (10), and regulation 28(10)(c) separately requires independence from both the representative and the customer. Regulation 28 re-read on legislation.gov.uk on 30 December 2026."
   },
   {
     "claimId": "digital-identity-cdd.reg40-record-retention.005",
@@ -9973,7 +9973,7 @@
   {
     "claimId": "digital-identity-cdd.reg76-approved-guidance.006",
     "guide": "digital-identity-cdd-intelligence-brief.html",
-    "claimText": "Under Regulation 76, when deciding whether a relevant requirement was contravened, the designated supervisory authority must consider whether the person followed relevant FCA guidance or guidance issued by another supervisory authority or appropriate body and approved by the Treasury.",
+    "claimText": "Under Regulation 76(6), in deciding whether a person has contravened a relevant requirement, the designated supervisory authority (the FCA or the Commissioners for HMRC) must consider whether at the time the person followed any relevant guidance issued by the FCA, or issued by another supervisory authority or appropriate body and approved by the Treasury. Regulation 76 is the authority's power to impose a penalty or publish a statement of censure. Regulation 76(6) is not a safe harbour.",
     "claimType": "regulatory",
     "source": {
       "title": "Money Laundering Regulations 2017, Regulation 76",
@@ -9981,11 +9981,11 @@
       "publisher": "legislation.gov.uk (UK National Archives)",
       "date": "2017-06-22"
     },
-    "verifiedOn": "2026-10-05",
-    "reviewDue": "2027-04-05",
+    "verifiedOn": "2026-12-30",
+    "reviewDue": "2027-06-30",
     "status": "verified",
     "location": "digital-identity-cdd-intelligence-brief.html, Settled and unresolved",
-    "note": "The page expressly avoids describing approved guidance as a safe harbour. Flagged for independent regulatory review before publication."
+    "note": "The page expressly avoids describing approved guidance as a safe harbour. Flagged for independent regulatory review before publication. Corrected on 30 December 2026 after an independent ChatGPT review of 30 December 2026 which held the page pending bounded corrections (reported by the founder; no PASS is recorded). Regulation 76 re-read on legislation.gov.uk on 30 December 2026: paragraph (6) concerns what the designated supervisory authority must consider in its civil penalty framework."
   },
   {
     "claimId": "digital-identity-cdd.duaa-service-specific-register.007",
@@ -10041,7 +10041,7 @@
   {
     "claimId": "digital-identity-cdd.ofdia-confidence-attributes.010",
     "guide": "digital-identity-cdd-intelligence-brief.html",
-    "claimText": "OfDIA's August 2026 clarification says the regulated firm selects the GPG 45 level of confidence commensurate with customer risk, and distinguishes an identity outcome from additional attributes such as address information, PEP checks and sanctions screening, whose coverage depends on service role and scope.",
+    "claimText": "OfDIA's August 2026 clarification says the regulated firm selects the GPG 45 level of confidence commensurate with customer risk, and distinguishes an identity outcome from additional attributes such as address information, PEP checks and sanctions screening, whose coverage depends on service role and scope. It says that where a service is certified as an identity service provider but not as an attribute service provider, attributes it creates and shares as part of a GPG 45 compliant identity check fall within its certified identity service, while any other attributes fall outside the scope of that certification, and that there is no obligation to source attributes from certified and registered services, although doing so is strongly recommended.",
     "claimType": "regulatory",
     "source": {
       "title": "OfDIA, How digital verification services can help businesses meet their obligations under the Money Laundering Regulations",
@@ -10049,11 +10049,11 @@
       "publisher": "Office for Digital Identities and Attributes",
       "date": "2026-08-20"
     },
-    "verifiedOn": "2026-10-05",
-    "reviewDue": "2027-01-05",
+    "verifiedOn": "2026-12-30",
+    "reviewDue": "2027-06-30",
     "status": "verified",
     "location": "digital-identity-cdd-intelligence-brief.html, Intelligence timeline, Proof boundary, Proof Boundary Record, Settled and unresolved and FAQ",
-    "note": "Official clarification, not legislation. Flagged for independent review of all attribute-scope conclusions before publication."
+    "note": "Official clarification, not legislation. Flagged for independent review of all attribute-scope conclusions before publication. Corrected on 30 December 2026 after an independent ChatGPT review of 30 December 2026 which held the page pending bounded corrections (reported by the founder; no PASS is recorded). The OfDIA post of 20 August 2026 was read directly in a browser on 30 December 2026; the identity service provider attribute scope and the no obligation statement are taken from it."
   },
   {
     "claimId": "digital-identity-cdd.fca-cdd-findings.011",
@@ -10477,7 +10477,7 @@
   {
     "claimId": "customer-risk-score-decision-framework.reg33-1-fact-based-and-assessment-based-cases.001",
     "guide": "customer-risk-score-decision-framework.html",
-    "claimText": "Regulation 33(1) requires enhanced customer due diligence and enhanced ongoing monitoring in listed cases. Paragraph (a) (a case identified as high risk by the relevant person under regulation 18(1) or in supervisory information) and paragraph (g) (any other case that by its nature can present a higher risk) depend on the firm's assessment. Paragraph (b) (a person established in a FATF call for action country), paragraph (c) (correspondent relationships caught by regulation 33(1)(c), in accordance with regulation 34, whose own scope conditions the guide does not analyse; not every correspondent relationship with a credit or financial institution is asserted to be caught), paragraph (d) (a customer determined to be a PEP, family member or known close associate), paragraph (e) (false or stolen identification where the firm proposes to continue dealing) and paragraph (f) (unusual transactions) turn on facts, not on a rating.",
+    "claimText": "Regulation 33(1) requires enhanced customer due diligence and enhanced ongoing monitoring, in addition to the regulation 28 measures, in listed cases. Paragraph (a) (any case identified as high risk, either by the relevant person under regulation 18(1) or in information made available to it under regulations 17(9) and 47, which is supervisory information) and paragraph (g) (any other case that by its nature can present a higher risk) turn on an assessment of risk. Paragraph (b) (a business relationship with a person established in a FATF call for action country, or a relevant transaction where either party is so established), paragraph (c) (correspondent relationships with a credit institution or a financial institution caught by regulation 33(1)(c), in accordance with regulation 34, whose own scope conditions the guide does not analyse; not every correspondent relationship with a credit or financial institution is asserted to be caught), paragraph (d) (a customer or potential customer the relevant person has determined to be a PEP, family member or known close associate), paragraph (e) (false or stolen identification where the firm proposes to continue dealing) and paragraph (f) (a transaction that is unusually complex or unusually large given its nature, an unusual pattern of transactions, or a transaction or transactions with no apparent economic or legal purpose) turn on facts, not on a rating.",
     "claimType": "regulatory",
     "source": {
       "title": "Money Laundering, Terrorist Financing and Transfer of Funds (Information on the Payer) Regulations 2017, regulation 33, as revised",
@@ -10485,16 +10485,16 @@
       "publisher": "UK Government (legislation.gov.uk)",
       "date": "2026-06-30"
     },
-    "verifiedOn": "2026-10-24",
-    "reviewDue": "2027-04-24",
+    "verifiedOn": "2026-12-30",
+    "reviewDue": "2027-06-30",
     "status": "verified",
     "location": "customer-risk-score-decision-framework.html, #outside (control point 4); Figure 3; Knowledge check Q2",
-    "note": "The guide does not analyse regulation 35 (PEP), which paragraph (d) cross-refers to."
+    "note": "The guide does not analyse regulation 35 (PEP), which paragraph (d) cross-refers to. Corrected on 30 December 2026 after an independent ChatGPT review of 30 December 2026 which held the page pending bounded corrections (reported by the founder; no PASS is recorded). Paragraph (a) now includes supervisory information, paragraph (d) now covers potential customers, paragraph (f) is specified, and the regulation 34 qualification is retained. Regulation 33 read on legislation.gov.uk on 30 December 2026 (up to date to 29 December 2026)."
   },
   {
     "claimId": "customer-risk-score-decision-framework.reg33-1b-call-for-action-and-exception.001",
     "guide": "customer-risk-score-decision-framework.html",
-    "claimText": "Regulation 33(1)(b) applies to a business relationship with a person established in a FATF call for action country, or a relevant transaction where either party is so established. Regulation 33(3)(a) defines the term as a country named on the FATF list of High-Risk Jurisdictions subject to a Call for Action as that list has effect from time to time. Regulation 33(2) gives a narrow exception for a branch or majority owned subsidiary of an entity established in a third country where its three conditions are met.",
+    "claimText": "Regulation 33(1)(b) applies to a business relationship with a person established in a FATF call for action country, or a relevant transaction where either party is so established. Regulation 33(3)(a) defines the term as a country named on the FATF list of High-Risk Jurisdictions subject to a Call for Action as that list has effect from time to time. Regulation 33(2) gives an exception where the customer is a branch or majority owned subsidiary undertaking of an entity established in a third country and all of three conditions are satisfied: (a) the entity is subject to requirements equivalent to those of the fourth money laundering directive on an obliged entity and supervised for compliance in an equivalent manner; (b) the branch or subsidiary complies fully with procedures and policies established for the group under requirements equivalent to Article 45 of that directive; and (c) the relevant person, applying a risk based approach, does not consider it necessary to apply enhanced customer due diligence measures. Whether these conditions are satisfied cannot be inferred from a model score alone (FinCrimeRadar assessment).",
     "claimType": "regulatory",
     "source": {
       "title": "Money Laundering, Terrorist Financing and Transfer of Funds (Information on the Payer) Regulations 2017, regulation 33, as revised",
@@ -10502,9 +10502,10 @@
       "publisher": "UK Government (legislation.gov.uk)",
       "date": "2026-06-30"
     },
-    "verifiedOn": "2026-10-24",
-    "reviewDue": "2027-04-24",
+    "verifiedOn": "2026-12-30",
+    "reviewDue": "2027-06-30",
     "status": "verified",
+    "note": "Corrected on 30 December 2026 after an independent ChatGPT review of 30 December 2026 which held the page pending bounded corrections (reported by the founder; no PASS is recorded). The three cumulative conditions in regulation 33(2) are now set out. Regulation 33 read on legislation.gov.uk on 30 December 2026.",
     "location": "customer-risk-score-decision-framework.html, #outside; Knowledge check Q2 and answer note"
   },
   {
@@ -10839,7 +10840,7 @@
     "reviewDue": "2027-04-24",
     "status": "verified",
     "location": "customer-risk-score-decision-framework.html, #inside-number; #thresholds; #overrides; Scenarios 1 and 2; Knowledge check Q4",
-    "note": "Good and poor practice columns attributed from the Handbook page table markup on 24 October 2026."
+    "note": "Good and poor practice columns attributed from the Handbook page table markup on 24 October 2026. Corrected on 30 December 2026 after an independent ChatGPT review of 30 December 2026 which held the page pending bounded corrections (reported by the founder; no PASS is recorded). FCG 3.2.3 re-read in the FCA Handbook on 30 December 2026: relationship manager proximity is listed as an example of good practice (identified and effectively managed), not poor practice. The page statements to the contrary were corrected in three places. This claim text is unchanged and correct."
   },
   {
     "claimId": "customer-risk-score-decision-framework.fcg-3-2-3-good-practice-examples.001",
@@ -10855,6 +10856,7 @@
     "verifiedOn": "2026-10-24",
     "reviewDue": "2027-04-24",
     "status": "verified",
+    "note": "Corrected on 30 December 2026 after an independent ChatGPT review of 30 December 2026 which held the page pending bounded corrections (reported by the founder; no PASS is recorded). FCG 3.2.3 re-read on 30 December 2026: the page now cites relationship manager proximity as good practice when identified and effectively managed. This claim text is unchanged and correct.",
     "location": "customer-risk-score-decision-framework.html, #inside-number (control point 1); #overrides"
   },
   {
@@ -16363,5 +16365,39 @@
     "status": "verified",
     "location": "kyc-onboarding-dilemma charity scenario",
     "note": "Read in a browser on 29 December 2026 (increased monitoring and call for action pages). Status is as of the October 2026 plenary and will change."
+  },
+  {
+    "claimId": "customer-risk-score-decision-framework.si-2026-621-reg-20-36b-commencement.001",
+    "guide": "customer-risk-score-decision-framework.html",
+    "claimText": "Regulation 20 of SI 2026/621 (which inserts regulation 34A, enhanced customer due diligence for cryptoasset exchange providers and custodian wallet providers in correspondent relationships with third country respondents) and regulation 36(b) (which inserts a reference to regulation 34A in Schedule 6) come into force on 1 February 2027 under regulation 1(4) of that instrument. They are not in force at the date of the page's implementation note, 30 December 2026.",
+    "claimType": "regulatory",
+    "source": {
+      "title": "The Money Laundering and Terrorist Financing (Amendment) Regulations 2026, SI 2026/621, regulation 1(4)",
+      "url": "https://www.legislation.gov.uk/uksi/2026/621/made",
+      "publisher": "UK Government (legislation.gov.uk)",
+      "date": "2026-06-09"
+    },
+    "verifiedOn": "2026-12-30",
+    "reviewDue": "2027-06-30",
+    "status": "verified",
+    "location": "customer-risk-score-decision-framework.html, #outside (implementation note); Sources [9]",
+    "note": "SI 2026/621 was made on 9 June 2026. Read on legislation.gov.uk on 30 December 2026. The revised regulation 33 page lists 'reg. 34A inserted by S.I. 2026/621 reg. 20' and 'Sch. 6 para. 7(ga) inserted by S.I. 2026/621 reg. 36(b)' as changes yet to be applied. The page does not describe either as in force."
+  },
+  {
+    "claimId": "digital-identity-cdd.reg30-31-verification-timing-and-incomplete-cdd.014",
+    "guide": "digital-identity-cdd-intelligence-brief.html",
+    "claimText": "Regulation 30(2) requires verification of the identity of the customer, any person purporting to act on behalf of the customer and any beneficial owner before the establishment of a business relationship or the carrying out of the transaction, subject to the limited exceptions in regulation 30(3) (completion as soon as practicable during establishment where necessary not to interrupt normal business and there is little risk) and 30(4) (credit and financial institutions opening an account with adequate safeguards against transactions before verification). Where a relevant person is unable to apply customer due diligence measures as required by regulation 28, regulation 31(1) requires it not to carry out any transaction through a bank account, not to establish a business relationship or carry out a transaction otherwise than through a bank account, to terminate any existing business relationship, and to consider whether a disclosure is required. Regulation 31(2), (3) and (5) provide limited exceptions, including repayment of deposited money subject to the stated consent conditions.",
+    "claimType": "regulatory",
+    "source": {
+      "title": "Money Laundering Regulations 2017, regulations 30 and 31, as revised",
+      "url": "https://www.legislation.gov.uk/uksi/2017/692/regulation/31",
+      "publisher": "UK Government (legislation.gov.uk)",
+      "date": "2026-06-30"
+    },
+    "verifiedOn": "2026-12-30",
+    "reviewDue": "2027-06-30",
+    "status": "verified",
+    "location": "digital-identity-cdd-intelligence-brief.html, scenarios 1 and 2 (Source and Action); Reviewers and MLRO teams",
+    "note": "Regulations 30 and 31 read on legislation.gov.uk on 30 December 2026. Regulation 30 was amended with effect from 30 June 2026 (paragraphs (1), (1A) and (8)). The page does not say whether any given scenario is a case where CDD cannot be completed; it says that preserved identity evidence does not permit the relationship or transaction to proceed if it cannot. Flagged for independent review."
   }
 ]

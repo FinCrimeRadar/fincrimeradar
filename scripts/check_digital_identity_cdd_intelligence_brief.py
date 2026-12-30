@@ -148,7 +148,7 @@ def main() -> None:
         '<meta property="og:title" content="Digital Identity Is Not the Whole of CDD">',
         f'<meta property="og:url" content="{CANONICAL}">',
         f'<meta property="og:image" content="{CARD_URL}">',
-        '<meta property="article:modified_time" content="2026-10-06">',
+        '<meta property="article:modified_time" content="2026-12-30">',
         '<meta name="twitter:card" content="summary_large_image">',
         f'<meta name="twitter:image" content="{CARD_URL}">',
     )
@@ -158,7 +158,7 @@ def main() -> None:
     require("A pass is not a customer verdict. It is a bounded evidence result." in html, "thesis missing")
     contract_pins = {
         "approved-guidance status": "published approved guidance for MLR compliance",
-        "Regulation 76 without safe harbour": "Regulation 76 gives approved guidance relevance, but not a safe harbour",
+        "Regulation 76 without safe harbour": "but it is not a safe harbour, and the guidance supports identification and verification, not wider CDD",
         "qualified unregistered-service boundary": "cannot reliably be deemed suitable under that guidance. This is not presented as a universal statutory ban",
         "attribute separation": "An address attribute answers a different question. PEP and sanctions screening concern different propositions",
         "director boundary": "A director result does not prove the corporate customer, authority, ownership, control or beneficial ownership",
@@ -186,7 +186,7 @@ def main() -> None:
     require(article.get("description") == DESCRIPTION, "Article description differs")
     require(article.get("image") == CARD_URL, "Article image differs")
     require(article.get("datePublished") == "2026-10-05", "Article date differs")
-    require(article.get("dateModified") == "2026-10-06", "Article modification date differs")
+    require(article.get("dateModified") == "2026-12-30", "Article modification date differs")
     modified_meta = re.search(r'<meta property="article:modified_time" content="([^"]+)">', html)
     require(
         modified_meta is not None and modified_meta.group(1) == article.get("dateModified"),
@@ -214,7 +214,7 @@ def main() -> None:
     assessment = re.search(r'<section[^>]+id="assessment-change".*?</section>', html, re.S)
     require(assessment is not None and assessment.group(0).count("<li>") == 6, "assessment triggers differ")
     require(html.count("Evidence checked 6 October 2026") == 1, "hero evidence date differs")
-    require(html.count("<dt>Evidence checked</dt><dd>6 October 2026</dd>") == 2, "status evidence dates differ")
+    require(html.count("<dt>Evidence checked</dt><dd>6 October 2026, with regulations 28, 30, 31 and 76 and the OfDIA post rechecked on 30 December 2026</dd>") == 2, "status evidence dates differ")
     require("<strong>Last reviewed:</strong> 6 October 2026" in html, "last-reviewed date missing")
 
     scenarios = re.findall(r'<article class="dicdd-scenario".*?</article>', html, re.S)
@@ -270,18 +270,19 @@ def main() -> None:
 
     source_ids = set(re.findall(r'id="source-(\d+)"', html))
     cited_ids = set(re.findall(r'href="#source-(\d+)"', html))
-    require(source_ids == set(map(str, range(1, 10))), "expected sources 1 to 9")
+    require(source_ids == set(map(str, range(1, 11))), "expected sources 1 to 10")
     require(cited_ids == source_ids, "every source must be cited")
     source_urls = set(re.findall(r'<li id="source-\d+">(.*?)</li>', html, re.S))
     public_urls = set(re.findall(r'href="(https://[^"]+)"', " ".join(source_urls)))
-    require(len(public_urls) == 10, f"expected ten unique public source URLs, found {len(public_urls)}")
+    require(len(public_urls) == 12, f"expected twelve unique public source URLs, found {len(public_urls)}")
 
     claims = [item for item in ledger if item.get("guide") == GUIDE_NAME]
-    require(len(claims) == 13, f"expected thirteen ledger claims, found {len(claims)}")
+    require(len(claims) == 14, f"expected fourteen ledger claims, found {len(claims)}")
     require(all(item.get("status") == "verified" for item in claims), "ledger claims must be verified")
     verification_dates = [item.get("verifiedOn") for item in claims]
-    require(set(verification_dates) == {"2026-10-05", "2026-10-06"}, "ledger verification date set differs")
+    require(set(verification_dates) == {"2026-10-05", "2026-10-06", "2026-12-30"}, "ledger verification date set differs")
     require(verification_dates.count("2026-10-06") == 2, "expected two remediation-date ledger claims")
+    require(verification_dates.count("2026-12-30") == 4, "expected four 30 December 2026 correction ledger claims")
     claim_ids = {item.get("claimId") for item in claims}
     require("digital-identity-cdd.guidance-approved-status.012" in claim_ids, "approved-guidance ledger claim missing")
     require("digital-identity-cdd.certification-scheme-live-transition.013" in claim_ids, "certification transition ledger claim missing")
@@ -344,7 +345,7 @@ def main() -> None:
     print("PASS: Digital Identity CDD Intelligence Brief static release contract")
     print(
         f"OK: {len(ids)} IDs, 18 sections, 2 scenarios, 5 pattern families, "
-        f"5 questions, 6 FAQs, 9 source records and 13 ledger claims"
+        f"5 questions, 6 FAQs, 10 source records and 14 ledger claims"
     )
 
 
