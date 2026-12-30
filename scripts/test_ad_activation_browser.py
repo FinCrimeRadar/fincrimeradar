@@ -31,10 +31,20 @@ def stub(extra: str = "") -> str:
             "window.__tcfSet=function(d){__tcfD=d;__tcfL.forEach(function(cb){cb(Object.assign({listenerId:1},d),true);});};" + extra)
 
 
-def tc(purpose1: bool | None, event: str = "useractioncomplete", status: str = "loaded", gdpr: bool | None = True) -> str:
-    d: dict = {"cmpStatus": status, "eventStatus": event, "purpose": {"consents": {"1": purpose1}}}
+VALID = "CQabcdefghijklmnopqrstuvwxyz0123456789"
+FULL = [1, 2, 7, 9, 10]
+
+
+def tc(consent=FULL, li=(), vendor=True, vendor_li=False, tcs=VALID, event="useractioncomplete", status="loaded", gdpr=True, raw=None) -> str:
+    d: dict = {"cmpStatus": status, "eventStatus": event,
+               "purpose": {"consents": {str(n): True for n in consent}, "legitimateInterests": {str(n): True for n in li}},
+               "vendor": {"consents": {"755": vendor}, "legitimateInterests": {"755": vendor_li}}}
+    if tcs is not None:
+        d["tcString"] = tcs
     if gdpr is not None:
         d["gdprApplies"] = gdpr
+    if raw is not None:
+        d = raw
     return f"__tcfSet({json.dumps(d)})"
 
 
@@ -81,21 +91,57 @@ def run() -> None:
         req(s["s"] == "waiting" and not s["box"] and ads(t) == 0, "no ad unit and no Google ad request before a decision")
         req(not t.analytics_requests(), "no analytics request before a decision")
 
-        t, s = scenario(h, "acceptance", stub(), [(tc(True), 0.6)])
-        req(s["s"] == "shown" and s["box"] and s["before"] and ads(t) == 1, "acceptance shows one unit before Sources and requests ad script once")
+        t, s = scenario(h, "acceptance", stub(), [(tc(), 0.6)])
+        req(s["s"] == "shown" and s["box"] and s["before"] and ads(t) == 1, "full consent shows one unit before Sources and requests the ad script once")
         req(t.js("document.querySelector('aside.fcr-ad').getAttribute('aria-label')") == "Advertisement" and "Advertisement" in t.js("document.querySelector('aside.fcr-ad').textContent"), "unit is labelled Advertisement")
         req(t.js("(function(){var i=document.querySelector('aside.fcr-ad ins');return i.getAttribute('data-ad-slot')==='1234567890'&&i.getAttribute('data-ad-client')==='ca-pub-1158691611711023';})()"), "unit carries the configured client and slot")
-        req(s["decision"] is None and not t.analytics_requests(), "ad acceptance does not touch the analytics consent record or load analytics")
+        req(s["decision"] is None and not t.analytics_requests(), "ad consent does not touch the analytics consent record or load analytics")
         req(t.js("(window.adsbygoogle||[]).length") == 1, "exactly one explicit unit was pushed, no page level call")
 
-        t, s = scenario(h, "rejection", stub(), [(tc(False), 0.6)])
+        t, s = scenario(h, "rejection", stub(), [(tc(consent=[], vendor=False), 0.6)])
         req(s["s"] == "declined" and not s["box"] and ads(t) == 0, "rejection shows no unit and sends no ad request")
 
-        t, s = scenario(h, "withdrawal", stub(), [(tc(True), 0.5), (tc(False), 0.6)])
+        refused = {
+            "purpose 1 only": tc(consent=[1]),
+            "purpose 1 only with vendor LI": tc(consent=[1], vendor_li=True),
+            "vendor not consented": tc(vendor=False),
+            "purpose 1 missing": tc(consent=[2, 7, 9, 10]),
+            "purpose 10 missing": tc(consent=[1, 2, 7, 9]),
+            "LI for 7 without vendor LI": tc(consent=[1, 2, 9, 10], li=[7]),
+            "no tcString": tc(tcs=None),
+            "empty tcString": tc(tcs=""),
+            "short tcString": tc(tcs="CQabc"),
+            "tcString not v2": tc(tcs="BQabcdefghijklmnopqrstuvwxyz0123"),
+            "tcString bad chars": tc(tcs="CQabcdefghijklmnopqrs tuvwxyz!!"),
+            "tcString number": tc(raw={"cmpStatus": "loaded", "eventStatus": "useractioncomplete", "gdprApplies": True, "tcString": 12345678901234567890123, "purpose": {"consents": {"1": True}}, "vendor": {"consents": {"755": True}}}),
+            "no vendor object": tc(raw={"cmpStatus": "loaded", "eventStatus": "useractioncomplete", "gdprApplies": True, "tcString": VALID, "purpose": {"consents": {"1": True, "2": True, "7": True, "9": True, "10": True}}}),
+            "no purpose object": tc(raw={"cmpStatus": "loaded", "eventStatus": "useractioncomplete", "gdprApplies": True, "tcString": VALID, "vendor": {"consents": {"755": True}}}),
+            "consent values are strings": tc(raw={"cmpStatus": "loaded", "eventStatus": "useractioncomplete", "gdprApplies": True, "tcString": VALID, "purpose": {"consents": {"1": "true", "2": "true", "7": "true", "9": "true", "10": "true"}}, "vendor": {"consents": {"755": "true"}}}),
+            "stub CMP status": tc(status="stub"),
+            "cmpuishown event": tc(event="cmpuishown"),
+            "gdprApplies unknown": tc(gdpr=None),
+            "gdprApplies false": tc(gdpr=False),
+            "payload is null": "__tcfSet(null)",
+            "payload is a string": "__tcfSet('granted')",
+        }
+        for name, js in refused.items():
+            t, s = scenario(h, "refused: " + name, stub(), [(js, 0.5)])
+            req(not s["box"] and ads(t) == 0 and s["s"] in ("declined", "waiting"), f"partial or malformed consent fails closed ({name})")
+
+        t, s = scenario(h, "partial: personalisation refused", stub(), [(tc(consent=[1, 2, 7, 9, 10]), 0.5)])
+        req(s["s"] == "shown" and ads(t) == 1, "purposes 3 and 4 are not required, so limited ads may be shown")
+        t, s = scenario(h, "legitimate interest for 2, 7, 9, 10", stub(), [(tc(consent=[1], li=[2, 7, 9, 10], vendor_li=True), 0.5)])
+        req(s["s"] == "shown" and ads(t) == 1, "legitimate interest satisfies purposes 2, 7, 9 and 10 when vendor LI is present")
+
+        t, s = scenario(h, "withdrawal", stub(), [(tc(), 0.5), (tc(consent=[], vendor=False), 0.6)])
         req(s["s"] == "withdrawn" and not s["box"] and ads(t) == 1, "withdrawal removes the unit and makes no further ad request")
-        t.js(tc(True)); t.pump(0.6)
+        t.js(tc(consent=[1], vendor=True)); t.pump(0.5)
+        req(not state(t)["box"] and ads(t) == 1, "a partial re-consent does not bring the unit back")
+        t.js(tc()); t.pump(0.6)
         s2 = state(t)
-        req(s2["s"] == "shown" and s2["box"] and ads(t) == 1 and t.js("(window.adsbygoogle||[]).length") == 2, "re-acceptance shows a unit again without reloading the ad script")
+        req(s2["s"] == "shown" and s2["box"] and ads(t) == 1 and t.js("(window.adsbygoogle||[]).length") == 2, "full re-consent shows a unit again without reloading the ad script")
+        t.js(tc(tcs="garbage")); t.pump(0.5)
+        req(not state(t)["box"], "a later malformed event removes the unit")
 
         t, s = scenario(h, "CMP unavailable", "", [("", 5.8)])
         req(s["s"] == "unavailable" and not s["box"] and ads(t) == 0, "absent CMP fails closed")
@@ -103,18 +149,12 @@ def run() -> None:
         req(s["s"] == "unavailable" and ads(t) == 0, "throwing CMP fails closed")
         t, s = scenario(h, "CMP silent", "window.__tcfapi=function(){};", [("", 1.0)])
         req(s["s"] == "waiting" and not s["box"] and ads(t) == 0, "silent CMP never loads an ad")
-        t, s = scenario(h, "CMP stub", stub(), [(tc(True, status="stub"), 0.6)])
-        req(not s["box"] and ads(t) == 0, "a stub CMP status is not consent")
-        t, s = scenario(h, "banner shown, no decision yet", stub(), [(tc(True, event="cmpuishown"), 0.6)])
-        req(not s["box"] and ads(t) == 0, "event cmpuishown is not a decision")
-        t, s = scenario(h, "gdpr unknown", stub(), [(tc(True, gdpr=None), 0.6)])
-        req(not s["box"] and ads(t) == 0, "unknown gdprApplies fails closed")
-        t, s = scenario(h, "gdpr not applicable", stub(), [(tc(None, gdpr=False), 0.6)])
-        req(s["s"] == "shown" and ads(t) == 1, "loaded CMP reporting gdprApplies false permits the unit")
-        t, s = scenario(h, "late consent after rejection", stub(), [(tc(False), 0.4), (tc(True), 0.6)])
-        req(s["s"] == "shown" and ads(t) == 1, "a later acceptance after a rejection shows the unit")
+        t, s = scenario(h, "late consent after rejection", stub(), [(tc(consent=[], vendor=False), 0.4), (tc(), 0.6)])
+        req(s["s"] == "shown" and ads(t) == 1, "a later full acceptance after a rejection shows the unit")
+        t, s = scenario(h, "before any decision", stub(), [("", 0.5)])
+        req(s["s"] == "waiting" and not s["box"] and ads(t) == 0 and not t.analytics_requests(), "nothing is requested before a decision")
 
-        t, s = scenario(h, "page outside allowlist", stub(), [(tc(True), 0.6)], page=OUTSIDE)
+        t, s = scenario(h, "page outside allowlist", stub(), [(tc(), 0.6)], page=OUTSIDE)
         req(s.get("s") is None and not s["box"] and ads(t) == 0 and t.js("!document.querySelector('script[src*=\"fcr-ads\"]')"), "a page outside the allowlist carries no loader and makes no ad request")
     finally:
         h.stop()

@@ -31,7 +31,7 @@ test('apply is refused without authorisation, while disabled, and without a slot
 test('loader template has no auto ads or page level options', () => {
   const src = readFileSync(join(root, cfg.loader_source), 'utf8');
   assert.ok(!/enable_page_level_ads|google_ad_client|overlays/.test(src));
-  assert.ok(/__tcfapi/.test(src) && /consents\[1\]/.test(src));
+  assert.ok(/__tcfapi/.test(src) && /consents/.test(src) && /VENDOR = 755/.test(src) && /tcString/.test(src));
 });
 
 test('apply then revert on a copy touches only the ten pages and restores them byte for byte', () => {

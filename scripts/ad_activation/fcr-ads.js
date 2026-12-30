@@ -2,8 +2,14 @@
  * fcr-ads.js: one consent-gated, manually placed ad unit. A TEMPLATE. It is copied to js/ and referenced
  * only by `node scripts/ad_activation.mjs apply`, which stays refused until the founder authorises it.
  *
- * Fail closed. Nothing is requested from Google unless the TCF API reports a loaded CMP, an event of
- * tcloaded or useractioncomplete, and either gdprApplies === false or consent for purpose 1.
+ * Fail closed. Nothing is requested from Google unless the TCF API reports ALL of: a loaded CMP, an event of
+ * tcloaded or useractioncomplete, gdprApplies === true, a well formed TC string, consent for Google
+ * (vendor 755), consent for purpose 1, and for purposes 2, 7, 9 and 10 either consent or legitimate interest
+ * (the latter only with vendor 755 legitimate interest). Purposes 3 and 4 (personalisation) are not required,
+ * so a visitor who refuses them can still receive limited, non personalised ads. Purpose 1 alone is never enough.
+ * gdprApplies false or unknown is NOT permission: this build has no US state or other regime handling, so it fails closed.
+ * Rules follow Google's AdSense TCF guidance (vendor 755; purposes 1, 3, 4 strict; 2, 7, 9, 10 flexible). They must be
+ * re-confirmed against the live Google CMP before activation.
  * Absent, stub, silent, throwing or late CMP: no request, status 'unavailable'.
  * Withdrawal (a later event without consent): the unit is removed and no further request is made.
  * Limit: adsbygoogle.js, once loaded, stays in the page until reload. This code stops using it.
@@ -33,11 +39,25 @@
     return;
   }
 
+  var VENDOR = 755;
+  var FLEX = [2, 7, 9, 10];
+
+  function has(o, k) { return !!o && typeof o === 'object' && o[k] === true; }
+
   function permitted(tc) {
-    if (!tc || tc.cmpStatus !== 'loaded') return false;
+    if (!tc || typeof tc !== 'object' || tc.cmpStatus !== 'loaded') return false;
     if (tc.eventStatus !== 'tcloaded' && tc.eventStatus !== 'useractioncomplete') return false;
-    if (tc.gdprApplies === false) return true;
-    return tc.gdprApplies === true && !!(tc.purpose && tc.purpose.consents && tc.purpose.consents[1] === true);
+    if (tc.gdprApplies !== true) return false;
+    var s = tc.tcString;
+    if (typeof s !== 'string' || s.length < 20 || !/^C[A-Za-z0-9_-]+(\.[A-Za-z0-9_-]+)*$/.test(s)) return false;
+    var p = tc.purpose, v = tc.vendor;
+    if (!p || !v || typeof p !== 'object' || typeof v !== 'object') return false;
+    if (!has(v.consents, VENDOR) || !has(p.consents, 1)) return false;
+    for (var i = 0; i < FLEX.length; i++) {
+      var n = FLEX[i];
+      if (!has(p.consents, n) && !(has(p.legitimateInterests, n) && has(v.legitimateInterests, VENDOR))) return false;
+    }
+    return true;
   }
 
   function remove() {
