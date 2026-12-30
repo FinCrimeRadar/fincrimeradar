@@ -53,7 +53,7 @@
           "url": "https://fincrimeradar.org"
       },
       "datePublished": "2026-06-28",
-      "dateModified": "2026-12-28",
+      "dateModified": "2026-12-30",
       "url": "https://fincrimeradar.org/tm-guide.html",
       "image": "https://fincrimeradar.org/og-image.png",
       "mainEntityOfPage": {
@@ -349,7 +349,7 @@
   <div class="hero-inner">
     <div class="series-tag">⚡ Deep Dive · Transaction Monitoring</div>
     <h1>Transaction Monitoring:<br><em>From Rules to AI</em></h1>
-    <p class="hero-sub">A practitioner's guide to how TM systems actually work: the logic behind the rules, why industry estimates put false positive rates as high as 95%, how machine learning is rewriting the playbook, and what analysts actually do when the queue hits 400.</p>
+    <p class="hero-sub">A practitioner's guide to how TM systems actually work: the logic behind the rules, why alert queues fill with noise, how machine learning is rewriting the playbook, and what analysts actually do when the queue hits 400.</p>
     <p style="font-size:13px;color:#93c5fd;margin-bottom:1.5rem;">Written by <a href="/about.html" style="color:#93c5fd;text-decoration:underline;">Pratik Zanke</a></p>
     <div class="hero-meta">
       <span>✍️ Pratik Zanke</span>
@@ -371,24 +371,24 @@
       <div class="section-eyebrow">The Reality Check</div>
       <h2>The dirty secret nobody puts in the vendor deck</h2>
       <p>Transaction monitoring is, on paper, one of the most powerful tools in the financial crime compliance arsenal. In practice, at most firms, it spends most of its time generating noise.</p>
-      <p>Industry benchmarking commonly puts rule-based TM systems at <strong>85 to 97% false positives</strong> (estimates vary by vendor and methodology; no single verified study covers the whole market). That means for every 100 alerts your analysts review, roughly three to fifteen are estimated to actually matter. The rest are your salaried compliance team doing elaborate paperwork to confirm that a retired schoolteacher in Solihull did, in fact, make their usual monthly transfer to their daughter.</p>
+      <p>Rule-based monitoring typically produces far more alerts than genuine suspicion, and most alerts are closed without a report. No verified market-wide benchmark exists for how many, and published figures vary with vendor, definition and method, so this guide does not rely on one. The practical cost is familiar to anyone who has worked a queue: much of the time goes on elaborate paperwork to confirm that a retired schoolteacher in Solihull did, in fact, make their usual monthly transfer to their daughter.</p>
 
       <div class="stat-row">
         <div class="stat-box">
-          <div class="num">~95%</div>
-          <div class="lbl">Commonly cited average false positive rate in rule-based TM (industry estimate, not a single verified study)</div>
+          <div class="num">&ge;160</div>
+          <div class="lbl">SARs FinCEN found Canaccord Genuity had failed to file, based on preliminary results of a lookback <a href="#src-1">[1]</a></div>
         </div>
         <div class="stat-box">
-          <div class="num">~30-40%</div>
-          <div class="lbl">Widely cited estimate of compliance capacity consumed by alert triage</div>
+          <div class="num">&ldquo;thousands&rdquo;</div>
+          <div class="lbl">FinCEN's estimate of the underlying suspicious transactions in the same matter <a href="#src-1">[1]</a></div>
         </div>
         <div class="stat-box">
           <div class="num">$80M</div>
-          <div class="lbl">FinCEN penalty on Canaccord Genuity, March 2026, for TM failures <a href="#src-1">[1]</a></div>
+          <div class="lbl">FinCEN civil money penalty on Canaccord Genuity, March 2026, for AML programme failures ($35M payable after suspended amounts and credits) <a href="#src-1">[1]</a></div>
         </div>
       </div>
 
-      <p>And yet, get it wrong, let the real signals slip through, and the consequences are existential. The Canaccord Genuity consent order, issued in March 2026, found at least 160 SARs unfiled and thousands of suspicious transactions flowing undetected <a href="#src-1">[1]</a>, all because TM design relied on static reports reviewed by overwhelmed staff.</p>
+      <p>And yet, get it wrong, let the real signals slip through, and the consequences are existential. FinCEN's consent order against Canaccord Genuity, issued in March 2026, found multiple programme deficiencies. They included trade surveillance reports that were poorly designed or not reviewed, with two compliance employees falsifying records of those reviews, together with customer due diligence and other SAR-related weaknesses. Based on preliminary results of a lookback, FinCEN found at least 160 SARs unfiled, relating to underlying suspicious transactions it estimates to be in the thousands <a href="#src-1">[1]</a>. The order does not trace the failure to one cause, and it is not a general finding about rule-based monitoring.</p>
 
       <div class="callout callout-purple">
         <strong>💡 The Central Tension</strong>
@@ -419,7 +419,7 @@
         <span class="trigger">ALERT SCORE: HIGH (72)</span> &nbsp;&nbsp;<span class="comment">→ Route to Senior Analyst queue</span>
       </div>
 
-      <p>Industry estimates suggest many banks run on the order of <strong>200 to 500 rules simultaneously</strong> (exact counts aren't publicly benchmarked and vary widely by firm size), each designed for a different typology. The problem: rules are static. They can't learn. And criminals have learned to live below them.</p>
+      <p>Many firms run large rule inventories, each rule designed for a different typology; no verified count is available and sizes vary widely by firm. The problem: rules are static. They can't learn. And criminals have learned to live below them.</p>
 
       <h3>The four inputs every TM system uses</h3>
       <ul>
@@ -431,7 +431,7 @@
 
       <div class="callout callout-navy">
         <strong>📋 The FCA's Expectations (SYSC 6.3)</strong>
-        <p>The FCA's Financial Crime Guide (FCG 3.2.5A, last updated 29 November 2024) recognises that rule-driven monitoring can be poorly calibrated for complex or high-volume payment flows, and names machine learning and AI-based tools as examples of "sophisticated technologies" that can help firms detect suspicious activity or triage existing alerts <a href="#src-2">[2]</a>. Firms should evidence they have considered whether ML-enhanced detection is appropriate for their risk profile.</p>
+        <p>The FCA's Financial Crime Guide (FCG 3.2.5A, last updated 29 November 2024) recognises that rule-driven monitoring can be poorly calibrated for complex or high-volume payment flows, and names machine learning and AI-based tools as examples of "sophisticated technologies" that can help firms detect suspicious activity or triage existing alerts <a href="#src-2">[2]</a>. The guidance recognises the potential benefits of such technology. It does not require a firm to use machine learning or AI, and it does not say that a rule-based system is inadequate for that reason alone.</p>
       </div>
     </div>
 
@@ -565,7 +565,7 @@
                 <strong>Rule Logic</strong>
                 IF account_dormancy ≥ 90d AND sudden_inflow ≥ £5,000 AND outbound_within = 48h AND sender_count ≥ 3 → ALERT
               </div>
-              <div><span class="tc-verdict verdict-high">🔴 High Detection Difficulty: AI outperforms rules significantly here due to network analysis</span></div>
+              <div><span class="tc-verdict verdict-high">🔴 High Detection Difficulty: network-level analysis is usually needed, which single-account rules struggle to express</span></div>
             </div>
           </div>
         </div>
@@ -623,31 +623,31 @@
       <p>Rule-based TM was fit for purpose in an era when financial crime was slower, simpler, and less global. That era is over. Here's the structural breakdown:</p>
 
       <div class="fp-visual">
-        <h3 style="font-size:14px; font-weight:700; color:var(--navy); margin-bottom:0.5rem;">The False Positive Problem, visualised</h3>
-        <p style="font-size:13px; color:var(--muted); margin-bottom:1rem;">To illustrate the shift in effectiveness across approaches, a hypothetical distribution of 1,000 alerts, not measured data from a specific study:</p>
+        <h3 style="font-size:14px; font-weight:700; color:var(--navy); margin-bottom:0.5rem;">The false positive problem, with invented numbers</h3>
+        <p style="font-size:13px; color:var(--muted); margin-bottom:1rem;">Three hypothetical queues of 1,000 alerts, with numbers invented to show what a change in alert precision would mean for analyst workload. They are not measurements and do not describe how any real system performs:</p>
 
         <div class="fp-bar-container">
-          <div class="fp-label"><span>Legacy rules-only system</span><strong>5% real risk / 95% noise</strong></div>
+          <div class="fp-label"><span>Hypothetical A: low-precision rule set</span><strong>5% real risk / 95% noise</strong></div>
           <div class="fp-bar">
             <div class="fp-real" style="width:5%;" id="fpReal1">50</div>
             <div class="fp-false" style="width:95%;" id="fpFalse1">950 false positives</div>
           </div>
         </div>
         <div class="fp-bar-container" style="margin-top:1rem;">
-          <div class="fp-label"><span>ML-augmented system (typical)</span><strong>25-40% real risk</strong></div>
+          <div class="fp-label"><span>Hypothetical B: same rules with a scoring layer</span><strong>32% real risk</strong></div>
           <div class="fp-bar">
             <div class="fp-real" style="width:32%;" id="fpReal2">320</div>
             <div class="fp-false" style="width:68%;" id="fpFalse2">680 false positives</div>
           </div>
         </div>
         <div class="fp-bar-container" style="margin-top:1rem;">
-          <div class="fp-label"><span>Fully AI-native system (emerging leaders)</span><strong>60-70% real risk</strong></div>
+          <div class="fp-label"><span>Hypothetical C: further tuned</span><strong>65% real risk</strong></div>
           <div class="fp-bar">
             <div class="fp-real" style="width:65%;" id="fpReal3">650</div>
             <div class="fp-false" style="width:35%;" id="fpFalse3">350 false positives</div>
           </div>
         </div>
-        <p style="font-size:12px; color:var(--muted); margin-top:0.75rem;">Note: these ranges are illustrative and directional, reflecting commonly cited industry estimates. They are not drawn from a single verified benchmark study.</p>
+        <p style="font-size:12px; color:var(--muted); margin-top:0.75rem;">Note: every figure in this graphic is hypothetical. No verified benchmark supports any of these splits, and a firm's actual figures depend on its rules, data and definition of a true positive.</p>
       </div>
 
       <h3>The five structural failures</h3>
@@ -656,12 +656,12 @@
         <li><strong>No memory</strong>: Each transaction is assessed in isolation unless the rule specifically looks at historical patterns. A criminal who spaces out suspicious activity over months can stay invisible.</li>
         <li><strong>No context</strong>: A rule can't know that a spike in outbound transfers is because your customer just sold their house. Analysts have to figure that out manually.</li>
         <li><strong>Typology lag</strong>: New crime methods emerge constantly. Building and validating a new rule takes weeks or months. By then, criminals have moved on.</li>
-        <li><strong>Tuning debt</strong>: Every rule that isn't regularly reviewed accumulates stale logic. Firms running large rule inventories rarely review all of them annually. Dead rules generate false positives forever.</li>
+        <li><strong>Tuning debt</strong>: Every rule that isn't regularly reviewed accumulates stale logic. Rules that are never reviewed accumulate stale logic. Dead rules generate false positives forever.</li>
       </ul>
 
       <div class="callout callout-red">
         <strong>⚠️ The Regulatory Tipping Point</strong>
-        <p>FinCEN's original AML/CFT programme-effectiveness proposal, issued 3 July 2024, cited machine learning as a tool that can improve customer risk assessment and reduce false positives. That proposal was withdrawn and fully superseded by a new NPRM FinCEN issued on 7 April 2026, which keeps the same emphasis on programme effectiveness and lists a bank's use of innovative tools such as AI as a factor examiners may weigh <a href="#src-3">[3]</a>. The FCA's Financial Crime Guide similarly recognises that rule-driven transaction monitoring can be poorly calibrated for complex payment flows <a href="#src-2">[2]</a>. Rule-only systems are no longer just inefficient. They're increasingly hard to defend under examination.</p>
+        <p>FinCEN's original AML/CFT programme-effectiveness proposal, issued 3 July 2024, cited machine learning as a tool that can improve customer risk assessment and reduce false positives. That proposal was withdrawn and fully superseded by a new NPRM FinCEN issued on 7 April 2026, which keeps the same emphasis on programme effectiveness and lists a bank's use of innovative tools such as AI as a factor examiners may weigh <a href="#src-3">[3]</a>. The FCA's Financial Crime Guide similarly recognises that rule-driven transaction monitoring can be poorly calibrated for complex payment flows <a href="#src-2">[2]</a>. Neither source requires a firm to use AI. A well-designed, calibrated and regularly reviewed rule set remains a legitimate approach, and the risk is in rules that are left uncalibrated or unreviewed.</p>
       </div>
     </div>
 
@@ -686,7 +686,7 @@
           <div>
             <div class="tl-era">2015-2020</div>
             <div class="tl-title">Statistical Scoring & Peer Grouping</div>
-            <div class="tl-body">Rules stayed, but firms added statistical baselines. Customers grouped by similar profiles. Transactions scored against peer-group norms rather than absolute thresholds. False positive rates improved modestly. Alert volumes rose as firms added more rules to catch more typologies.</div>
+            <div class="tl-body">Rules stayed, but firms added statistical baselines. Customers grouped by similar profiles. Transactions scored against peer-group norms rather than absolute thresholds. Some firms reported fewer false positives. Alert volumes rose as firms added more rules to catch more typologies.</div>
             <span class="tl-tag tl-tag-old">Still widely deployed</span>
           </div>
         </div>
@@ -695,7 +695,7 @@
           <div>
             <div class="tl-era">2020-2024</div>
             <div class="tl-title">Hybrid ML Augmentation</div>
-            <div class="tl-body">Machine learning models deployed <em>above</em> existing rule layers. Rules still generate alerts, but an ML model scores them, suppressing likely false positives before they hit analyst queues. Vendors and adopters commonly report a false positive reduction in the region of 30 to 50%, though results are implementation-specific and not independently benchmarked. Regulatory explainability maintained because rules still drive alerts; ML is a filter.</div>
+            <div class="tl-body">Machine learning models deployed <em>above</em> existing rule layers. Rules still generate alerts, but an ML model scores them, suppressing likely false positives before they hit analyst queues. Vendors and adopters report reductions in false positives, but results are implementation-specific and no independent benchmark is available. Regulatory explainability maintained because rules still drive alerts; ML is a filter.</div>
             <span class="tl-tag tl-tag-current">Current best practice for mid-size firms</span>
           </div>
         </div>
@@ -713,7 +713,7 @@
           <div>
             <div class="tl-era">Emerging</div>
             <div class="tl-title">LLM-Assisted Investigation & Autonomous Triage</div>
-            <div class="tl-body">Large language models that can read an alert, pull contextual data, summarise the risk case, and draft a SAR narrative, leaving the analyst to approve rather than write from scratch. Autonomous L1 triage for lower-risk alerts, with full audit trail. Still nascent; regulatory acceptance varies. Early adopters report large reductions in analyst time per alert, with some citing figures of 60 to 70%+, though these are self-reported pilot results rather than independently verified benchmarks.</div>
+            <div class="tl-body">Large language models that can read an alert, pull contextual data, summarise the risk case, and draft a SAR narrative, leaving the analyst to approve rather than write from scratch. Autonomous L1 triage for lower-risk alerts, with full audit trail. Still nascent; regulatory acceptance varies. Some early adopters report reductions in analyst time per alert, but these are self-reported pilot results, not independently verified benchmarks.</div>
             <span class="tl-tag tl-tag-emerging">Pilots underway at Tier 1 banks</span>
           </div>
         </div>
@@ -738,15 +738,15 @@
           </tr>
           <tr>
             <td>Adapt to new crime patterns</td>
-            <td class="bad">✗ Weeks/months</td>
+            <td class="bad">✗ New rules need design and testing</td>
             <td class="ok">~ Partial</td>
-            <td class="good">✓ Real-time</td>
+            <td class="ok">~ Designed to adapt faster, if validated</td>
           </tr>
           <tr>
             <td>Reduce false positives</td>
-            <td class="bad">✗ 85-97% FP rate</td>
-            <td class="ok">~ 50-70% FP rate</td>
-            <td class="good">✓ 30-40% FP rate</td>
+            <td class="bad">✗ Often high alert volumes</td>
+            <td class="ok">~ A scoring layer can suppress some alerts</td>
+            <td class="ok">~ Aims to cut noise further; evidence is mostly vendor reported</td>
           </tr>
           <tr>
             <td>Network / relationship analysis</td>
@@ -770,11 +770,11 @@
             <td>Handles real-time payments</td>
             <td class="bad">✗ Batch typically</td>
             <td class="ok">~ Partially</td>
-            <td class="good">✓ Millisecond scoring</td>
+            <td class="ok">~ Designed for low-latency scoring</td>
           </tr>
         </tbody>
       </table>
-      <p style="font-size:12px;color:var(--muted);margin-top:0.5rem;">False positive rate figures above are commonly cited industry ranges, not a single verified benchmark study.</p>
+      <p style="font-size:12px;color:var(--muted);margin-top:0.5rem;">The table describes typical design characteristics, not measured performance. No false positive rates are given because no verified benchmark exists.</p>
     </div>
 
     <!-- SECTION 7: ALERT SIMULATOR -->
@@ -796,7 +796,7 @@
           <div class="sim-alert-desc">
             <strong style="color:#e2e8f0;">Customer:</strong> Maria S., 67, retired teacher. Account 4 years old. Previously low activity.<br>
             <strong style="color:#e2e8f0;">Trigger:</strong> 5 cash deposits in 3 days totalling £18,400. Largest single: £4,100. All branch deposits, different locations.<br>
-            <strong style="color:#e2e8f0;">Context note:</strong> Account notes show customer called in last week: "selling personal items after house clearance."
+            <strong style="color:#e2e8f0;">Context note:</strong> Account notes show customer called in last week: "selling personal items after house clearance." Nothing on file corroborates this.
           </div>
           <div class="sim-btns">
             <button class="sim-btn sim-btn-close" onclick="checkAnswer(1, 'close')">✓ Close: False Positive</button>
@@ -814,8 +814,8 @@
           </div>
           <div class="sim-alert-desc">
             <strong style="color:#e2e8f0;">Customer:</strong> Tech startup, incorporated 6 months ago. No transaction history prior to this month.<br>
-            <strong style="color:#e2e8f0;">Trigger:</strong> £85,000 received from 3 different UK companies. £82,000 transferred out within 6 hours to accounts in UAE and Hong Kong. Balance: £3,000.<br>
-            <strong style="color:#e2e8f0;">Context note:</strong> No CDD notes on counterparties. Director is a PEP (local councillor).
+            <strong style="color:#e2e8f0;">Trigger:</strong> £85,000 received from 3 different UK companies. £82,000 transferred out within 6 hours to accounts in the UAE and Hong Kong, with no apparent link to the company's stated business. Balance: £3,000.<br>
+            <strong style="color:#e2e8f0;">Context note:</strong> No CDD notes on counterparties. The director is a local councillor; PEP status has not been assessed.
           </div>
           <div class="sim-btns">
             <button class="sim-btn sim-btn-close" onclick="checkAnswer(2, 'close')">✓ Close: False Positive</button>
@@ -859,7 +859,7 @@
       <p>Not all alerts go to the same queue. High-score complex alerts go to experienced analysts. Low-score routine alerts go to L1 triage with structured decision aids. This preserves experienced analyst capacity for the cases that need it.</p>
 
       <h3>3. Tuning cycles, not tuning panic</h3>
-      <p>Threshold adjustments happen on a documented cycle, quarterly or after significant product changes, not reactively when an examiner asks why alert volume is 800% above industry benchmark. Every tuning decision has a rationale memo.</p>
+      <p>Threshold adjustments happen on a documented cycle, quarterly or after significant product changes, not reactively when an examiner asks why alert volume has risen sharply. Every tuning decision has a rationale memo.</p>
 
       <h3>4. The feedback loop is closed</h3>
       <p>SAR outcomes, case dispositions, and law enforcement feedback (where received) feed back into rule calibration. TM systems that don't learn from their own outputs degrade year on year.</p>
@@ -875,7 +875,7 @@
       <h3>A tuning decision, worked through</h3>
       <p>Everything in this subsection is illustrative: the rule, the volumes and the outcomes are invented to show the reasoning, and they are not benchmarks. Suppose a cash-structuring rule produced 600 alerts last quarter and 6 became SARs. The tempting move is to raise the aggregate threshold until volume falls to something the team can carry. That is the wrong first move, because it changes the rule without telling you what you would stop seeing.</p>
       <ul>
-        <li><strong>Step one, find out what the 6 had in common.</strong> If all six sat in a narrow band (say four or more deposits in 72 hours, each under the single-deposit ceiling), the band is the rule and the other 594 alerts are noise around it. If they were scattered, the rule is not discriminating and the problem is design, not threshold.</li>
+        <li><strong>Step one, find out what the 6 had in common.</strong> If all six sat in a narrow band (say four or more deposits in 72 hours, each under the single-deposit ceiling), the band is a candidate for what the rule should focus on. That does not make the other 594 false positives: an alert that did not lead to a SAR may have been closed on review for good reasons, or may have been under-investigated, and the SAR count cannot tell you which. Review a sample of the 594 before treating them as noise. If the six were scattered, the rule is not obviously discriminating and the problem may be design, not threshold.</li>
         <li><strong>Step two, test the change below the line.</strong> Before raising anything, run the proposed threshold against the historical alerts and also against a sample of transactions that would no longer alert. Read that sample. If you find even one that you would have wanted escalated, you have learned what the change costs. If you find none in a sample large enough to be credible for the volume, you have a defensible reason.</li>
         <li><strong>Step three, write the memo before the change goes live.</strong> What was changed, what was tested, what was expected to be lost, who approved it, and when it will be re-examined. If the change is later questioned, the memo is the evidence that the decision was made deliberately.</li>
         <li><strong>Step four, do not tune a rule to hide a data problem.</strong> If a large share of alerts come from one customer segment with a systematic explanation (payroll-run employers, for example), the cleaner answer is usually a segment-specific threshold or an exclusion with a documented rationale, not a global change that also blinds the rule for everyone else.</li>
@@ -904,13 +904,13 @@
       <div class="quiz" id="q2" style="margin-top:1rem;">
         <div class="quiz-q">2. Your TM system generates 1,000 alerts per month. 15 result in SARs. What is the SAR yield rate, and is this good?</div>
         <div class="quiz-options">
-          <button class="quiz-opt" onclick="answerQ('q2','a','b')">a) 1.5%: this is excellent</button>
-          <button class="quiz-opt" onclick="answerQ('q2','b','b')">b) 1.5%: this is typical but not a sign of a healthy programme</button>
+          <button class="quiz-opt" onclick="answerQ('q2','a','b')">a) 1.5%: this is excellent, the system is working well</button>
+          <button class="quiz-opt" onclick="answerQ('q2','b','b')">b) 1.5%: a signal to examine, not proof the system is working well or badly</button>
           <button class="quiz-opt" onclick="answerQ('q2','c','b')">c) 15%: this suggests the system is well-tuned</button>
-          <button class="quiz-opt" onclick="answerQ('q2','d','b')">d) You can't assess this without knowing the false positive rate</button>
+          <button class="quiz-opt" onclick="answerQ('q2','d','b')">d) 1.5%: so 98.5% of alerts were false positives</button>
         </div>
         <div class="quiz-explain" id="q2-explain">
-          <strong>Answer: b).</strong> A 1.5% SAR yield means 98.5% of alerts were closed as false positives. This is sadly common, but it is not good. It suggests rules are miscalibrated or thresholds are too low. A well-tuned programme should aim for significantly higher yield: industry commentary suggests some best-in-class TM operations achieve true positive rates in the 10 to 20%+ range, though this isn't independently benchmarked. Persistently low SAR yield is widely regarded as a signal worth examining when assessing whether TM design needs review.
+          <strong>Answer: b).</strong> Fifteen SARs from 1,000 alerts is a 1.5% SAR yield. That does not establish that 98.5% of alerts were false positives. An alert can be a true positive (the activity really was unusual and was investigated) without ending in a SAR, one SAR can cover several alerts, and some alerts lead to other outcomes such as enhanced due diligence. Yield is one signal to read alongside alert-to-case conversion, SAR quality and what the rule is meant to detect. A persistently low or falling yield is a reasonable prompt to review the rule, but there is no verified benchmark in this guide to say what a good yield is.
         </div>
       </div>
 
@@ -933,7 +933,7 @@
       <div class="section-eyebrow">Wrapping Up</div>
       <h2>The practitioner's honest verdict</h2>
       <p>Transaction monitoring is not a solved problem. It is a continuous calibration exercise between detection sensitivity, analyst capacity, and regulatory expectation, played against an adversary who is actively trying to stay invisible.</p>
-      <p>Rule-based systems built the foundations. They're auditable, explainable, and understood by examiners. They'll remain part of the picture for years. But they are no longer sufficient on their own for firms processing complex or high-volume payment flows.</p>
+      <p>Rule-based systems built the foundations. They're auditable, explainable, and understood by examiners. They'll remain part of the picture for years. Our view is that, for firms processing complex or high-volume payment flows, rules alone are often not enough, though no regulator requires AI.</p>
       <p>The firms doing this well aren't the ones who have replaced rules with AI. They're the ones who have built a feedback loop: rules that learn, thresholds that move, analysts who spend their time on genuine risk rather than noise, and a clear audit trail that tells regulators a coherent story.</p>
       <p>That's the standard. Most firms aren't there yet. The ones who will get there fastest are the ones who understand that TM effectiveness is a design problem, not a headcount problem.</p>
 
@@ -947,9 +947,9 @@
       <figure>
         <img
           src="/tm-guide-summary-snapshot.png"
-          alt="Transaction monitoring summary infographic showing the commonly cited ~95% industry estimate for rule-based false positive rates, the FinCEN penalty of $80 million against Canaccord Genuity in March 2026 with 160 SARs unfiled, the core distinction between rule-based and AI-augmented monitoring, five failure patterns including threshold rigidity and tuning debt, and the same Canaccord Genuity case as the real-world example."
+          alt="Transaction monitoring summary infographic showing the FinCEN civil money penalty of $80 million against Canaccord Genuity in March 2026, at least 160 SARs unfiled and thousands of underlying suspicious transactions estimated by FinCEN, the core distinction between rule-based and AI-augmented monitoring, five failure patterns including threshold rigidity and tuning debt, and the Canaccord Genuity case as the real-world example."
           width="968"
-          height="1625"
+          height="1570"
           loading="lazy"
           class="summary-snapshot-img"
         />
@@ -963,7 +963,7 @@
       <h2>Sources</h2>
       <p style="font-size:14px;color:var(--muted);">Each numbered claim above is checked against the specific source below it. Figures without a bracketed number are industry estimates or illustrative examples rather than verified facts; the surrounding text says which.</p>
       <ol style="font-size:14px; line-height:1.7; padding-left:1.25rem;">
-        <li id="src-1">FinCEN, <em>In the Matter of Canaccord Genuity LLC</em> (consent order), 6 March 2026. <a href="https://www.fincen.gov/news/enforcement-actions/matter-canaccord-genuity-llc" target="_blank" rel="noopener">fincen.gov/news/enforcement-actions/matter-canaccord-genuity-llc</a></li>
+        <li id="src-1">FinCEN, <em>In the Matter of Canaccord Genuity LLC</em>, Consent Order No. 2026-01, 6 March 2026 (civil money penalty of $80 million, $5 million suspended and $40 million credited against payments to the SEC and FINRA, $35 million payable to the Treasury; Statement of Facts on the programme deficiencies, trade surveillance reports and the SAR Lookback), read from the PDF on 30 December 2026. <a href="https://www.fincen.gov/news/enforcement-actions/matter-canaccord-genuity-llc" target="_blank" rel="noopener">fincen.gov/news/enforcement-actions/matter-canaccord-genuity-llc</a></li>
         <li id="src-2">Financial Conduct Authority, <em>Financial Crime Guide</em>, FCG 3.2.5A ("The use of transaction monitoring"), last updated 29 November 2024. <a href="https://handbook.fca.org.uk/handbook/fcg3/fcg3s2" target="_blank" rel="noopener">handbook.fca.org.uk/handbook/fcg3/fcg3s2</a></li>
         <li id="src-3">FinCEN, <em>Fact Sheet: Proposed Rule to Fundamentally Reform Financial Institution AML/CFT Programs</em>, 7 April 2026 (confirms withdrawal and supersession of the 3 July 2024 NPRM). <a href="https://www.fincen.gov/system/files/2026-04/Program-NPRM-FactSheet.pdf" target="_blank" rel="noopener">fincen.gov/system/files/2026-04/Program-NPRM-FactSheet.pdf</a></li>
         <li id="src-4">Financial Conduct Authority, <em>Enforcement Guide</em> EG 3.3 ("Reports by skilled persons (section 166)") and <em>Supervision Manual</em> SUP 5. <a href="https://www.handbook.fca.org.uk/handbook/EG/3/3.html" target="_blank" rel="noopener">handbook.fca.org.uk/handbook/EG/3/3.html</a></li>
@@ -971,6 +971,7 @@
         <li id="src-6">Proceeds of Crime Act 2002, section 335 (appropriate consent, notice period and moratorium period), and sections 336A and 336C (court extension and automatic extension of the moratorium period). <a href="https://www.legislation.gov.uk/ukpga/2002/29/section/335" target="_blank" rel="noopener">legislation.gov.uk/ukpga/2002/29/section/335</a></li>
         <li id="src-7">National Crime Agency, <em>Suspicious Activity Reports</em> (UKFIU guidance on the SAR Portal, DAML notice period and moratorium), read 6 December 2026. <a href="https://www.nationalcrimeagency.gov.uk/what-we-do/crime-threats/money-laundering-and-illicit-finance/suspicious-activity-reports" target="_blank" rel="noopener">nationalcrimeagency.gov.uk/.../suspicious-activity-reports</a></li>
         <li id="src-8">National Crime Agency, <em>UKFIU SARs Best Practice Guidance, Chapter 3: Understanding DAMLs and DATFs</em> (December 2025, version 1.1), section on closure of a defence request, read 28 December 2026. UKFIU procedural guidance, not statute. <a href="https://www.nationalcrimeagency.gov.uk/who-we-are/publications/776-ukfiu-chapter-3-understanding-damls-and-datfs" target="_blank" rel="noopener">nationalcrimeagency.gov.uk/.../776-ukfiu-chapter-3-understanding-damls-and-datfs</a></li>
+        <li id="src-9">Money Laundering, Terrorist Financing and Transfer of Funds (Information on the Payer) Regulations 2017, regulation 35(12) and (14) (meaning of politically exposed person; prominent public functions other than middle-ranking or more junior officials). <a href="https://www.legislation.gov.uk/uksi/2017/692/regulation/35" target="_blank" rel="noopener">legislation.gov.uk/uksi/2017/692/regulation/35</a></li>
       </ol>
     </div>
 
@@ -1175,23 +1176,23 @@ function showTypology(id) {
 // Alert simulator
 var simScore = 0;
 var answered = {};
-// Correct answers: 1=close (context explains it), 2=escalate (PEP + rapid outbound), 3=info (ambiguous, could be mule)
-var correctAnswers = { 1: 'close', 2: 'escalate', 3: 'info' };
+// Correct answers: 1=info (explanation plausible but uncorroborated), 2=escalate (new entity, rapid pass-through, no counterparty CDD), 3=info (ambiguous, could be mule)
+var correctAnswers = { 1: 'info', 2: 'escalate', 3: 'info' };
 var feedbackText = {
   1: {
-    close: { cls: 'correct', msg: '✅ Correct. The account note explains the behaviour: house clearance proceeds. The amounts are below threshold and the context is plausible. Document the rationale and close. Classic example of how context kills what looks like a structuring alert.' },
-    info: { cls: 'wrong', msg: '⚠️ Defensible, but the account note already provides context. In a high-volume environment, requesting more info when the answer is in the CRM adds friction and delays. Review the note more carefully before escalating to info-request.' },
-    escalate: { cls: 'wrong', msg: '❌ Escalation here without reviewing the account context is premature. There is a documented explanation from the customer. Escalating every cash deposit pattern without reading the notes creates noise and erodes MLRO trust in analyst triage.' }
+    close: { cls: 'wrong', msg: '❌ Too fast on this record. The explanation is plausible, but it is the customer\'s own and nothing corroborates it. A plausible account of the funds is not evidence, and closing on it alone would leave a thin rationale if the activity is reviewed later. Proportionate corroboration first, then close if it holds.' },
+    info: { cls: 'correct', msg: '✅ Good call. The house clearance explanation is plausible for a customer with this profile, but it is uncorroborated and five branch deposits in three days is the pattern the rule exists to catch. Ask for something proportionate (for example evidence of the sales or the source of the items) or check other records, without tipping off, and document the outcome. If it corroborates, close with a clear rationale; if not, escalate.' },
+    escalate: { cls: 'wrong', msg: '⚠️ Premature. There is a plausible explanation and nothing else adverse, so the next step is to test it, not to escalate. Escalate if corroboration fails or other indicators appear.' }
   },
   2: {
-    close: { cls: 'wrong', msg: '❌ Wrong call. Six-month-old company, PEP director, £82k out to high-risk jurisdictions within 6 hours, no counterparty CDD on file. This has multiple serious red flags that require proper investigation. Closing this alert would be a significant failure.' },
-    info: { cls: 'wrong', msg: '⚠️ Closer, but the PEP connection and rapid outbound to UAE/HK in a new account with no history warrants immediate escalation, not an information request loop. Time is a factor if funds need to be frozen. Go straight to L2.' },
-    escalate: { cls: 'correct', msg: '✅ Correct. PEP director, new entity, rapid layering-style outbound to high-risk jurisdictions with no CDD on counterparties. This needs L2 investigation now. If L2 confirms suspicion, MLRO should be briefed within the same working day. This is exactly what TM is for.' }
+    close: { cls: 'wrong', msg: '❌ Wrong call. A six-month-old company with no history, £85k in and £82k out within hours, overseas destinations with no apparent link to the business, and no counterparty CDD on file. These are pass-through indicators that need proper investigation. Closing this alert would be a significant failure.' },
+    info: { cls: 'wrong', msg: '⚠️ Closer, but the rapid pass-through in a new account with no history is time-sensitive, and an information request loop delays the investigation. Our recommendation is to go straight to L2, which can decide what to ask the customer and how.' },
+    escalate: { cls: 'correct', msg: '✅ Correct, on our reading. New entity, rapid pass-through of almost the full amount, overseas destinations with no apparent business link, and no CDD on counterparties. This needs L2 investigation now. Two cautions. A local councillor is not automatically a PEP under the UK Money Laundering Regulations 2017 (regulation 35, source 9), which cover prominent public functions other than middle-ranking or junior roles, so L2 should assess status rather than assume it. And the UAE and Hong Kong are not high risk by label: the destinations matter here because they have no apparent link to the business, within the firm\'s own risk assessment. If L2 confirms suspicion, brief the MLRO promptly.' }
   },
   3: {
-    close: { cls: 'wrong', msg: '❌ Too fast. Multiple senders of varying amounts to a student account is a classic money mule red flag. The fact that funds haven\'t moved out yet is actually more suspicious: the account may be being set up. Do not close without asking why four people sent money to a student.' },
-    info: { cls: 'correct', msg: '✅ Good call. This is genuinely ambiguous. Could be a shared house deposit, could be a mule account being primed. The right move is to contact the customer (carefully, no tipping off) or review device/IP data before deciding. Document the ambiguity and your reasoning.' },
-    escalate: { cls: 'wrong', msg: '⚠️ Defensible, but premature without gathering more context. A 61-score alert with ambiguous signals is a request-more-info case, not an immediate escalation. Escalating without additional context makes the MLRO\'s job harder and may not be proportionate.' }
+    close: { cls: 'wrong', msg: '❌ Too fast. Four different senders paying a student account amounts well above its usual credits is an indicator worth examining, and nothing on the record explains it. The absence of onward movement is neutral: it does not make the activity more suspicious, and it does not clear it. Do not close on the record as it stands. Look for an explanation (a shared house deposit, repayment of money lent, a gift) and check further context first.' },
+    info: { cls: 'correct', msg: '✅ Good call, on our reading. The pattern is unusual for this profile but has plausible innocent explanations, and nothing here shows onward movement or other adverse indicators. Whether to escalate depends on what further review shows and on the firm\'s own risk assessment and policy. Proportionate steps include contacting the customer carefully (no tipping off) or reviewing other available data. Document your reasoning either way.' },
+    escalate: { cls: 'wrong', msg: '⚠️ Defensible in some firms, but on this record it looks premature. Escalation should follow the firm\'s own risk assessment and escalation policy, and a medium-score alert with no corroborating adverse indicator usually calls for proportionate further review first. Escalate if that review does not resolve the question or other indicators appear.' }
   }
 };
 
