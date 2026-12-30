@@ -6149,7 +6149,7 @@
     "claimText": "FATF's 1 July 2026 publication on the UK taking over the FATF Presidency reports an estimated global loss to scams of nearly USD 500 billion across 2024 and 2025. Attributed solely to that FATF publication as FATF's own estimate; FinCrimeRadar has not independently established the methodology, and it is not a UK Fraud Strategy figure.",
     "claimType": "statistic",
     "source": {
-      "title": "FATF Roadmap 2026 to 2028 on Combatting Fraud, launch remarks",
+      "title": "UK takes over Presidency of Financial Action Task Force (2026-2028), FATF, 1 July 2026",
       "url": "https://www.fatf-gafi.org/en/publications/Fatfgeneral/fatf-roadmap-26-28-fraud-launch-event.html",
       "publisher": "Financial Action Task Force",
       "date": "2026-07-01"
@@ -7623,7 +7623,7 @@
   {
     "claimId": "app-scam-decision-framework.frontier-evaluation-73m-consistency.001",
     "guide": "app-scam-decision-framework.html",
-    "claimText": "WCAG 2.2 AA was the design target for this Case File's interactive elements. Compliance has not been independently demonstrated or audited.",
+    "claimText": "In its July 2026 summary of Frontier Economics' independent evaluation, the PSR reports an estimated GBP 73 million annual reduction in APP fraud losses attributable to the policy. The PSR also states that inconsistent implementation means outcomes can still vary according to the consumer's provider and links that finding to its policy roadmap. The guide attributes both points to the PSR summary and does not present the estimate as a direct FinCrimeRadar calculation.",
     "claimType": "statistic",
     "source": {"title": "Payment Systems Regulator, Payment fraud falls by GBP 73m following PSR reimbursement scheme", "url": "https://www.psr.org.uk/news-and-updates/latest-news/news/payment-fraud-falls-by-73m-following-psr-reimbursement-scheme/", "publisher": "Payment Systems Regulator", "date": "2026-07-01"},
     "verifiedOn": "2026-09-08", "reviewDue": "2027-01-08", "status": "verified"
@@ -7642,7 +7642,7 @@
   "verifiedOn": "2026-12-29",
   "reviewDue": "2027-03-31",
   "status": "verified",
-  "note": "30 Dec 2026: the page methodology previously described sources 6 to 8 as background that the Case File does not rely on directly. They are used directly in the National Fraud Database decision reasoning in js/money-mule-case-file-data.js, and the methodology now says so. Review evidence must include that data file alongside the published HTML. Prior note: 30 Dec 2026: the page methodology previously described sources 6 to 8 as background that the Case File does not rely on directly. They are used directly in the National Fraud Database decision reasoning in js/money-mule-case-file-data.js, and the methodology now says so. Review evidence must include that data file alongside the published HTML. Prior note: 30 Dec 2026: the page methodology previously described sources 6 to 8 as background that the Case File does not rely on directly. They are used directly in the National Fraud Database decision reasoning in js/money-mule-case-file-data.js, and the methodology now says so. Review evidence must include that data file alongside the published HTML. Prior note: Reworded 30 Dec 2026: the earlier wording said the elements were built to a WCAG 2.2 AA baseline, which read as demonstrated compliance. The page now states it as a design target only. The W3C source supports the standard, not the page conformance. Prior note: CLAUDE.md section 7 external adversarial review completed 2026-09-11 (ChatGPT, outside this session). Result: PASS. The shipped claimText matches the approved scope's own first sentence (moving criminal money for other people, sometimes for payment) and is a narrower subset of the approved scope's fuller wording (which also lists examples: allowing account use, buying/selling cryptocurrency, cash withdrawal), not broader than it. No wording correction required. Evidence refresh: NCA Money Mules page re-read 29 December 2026: 'Money muling happens when someone moves criminal money for others, sometimes for payment', with the three examples. Claim text still matches."
+  "note": "CLAUDE.md section 7 external adversarial review completed 2026-09-11 (ChatGPT, outside this session). Result: PASS. The shipped claimText matches the approved scope's own first sentence (moving criminal money for other people, sometimes for payment) and is a narrower subset of the approved scope's fuller wording (which also lists examples: allowing account use, buying/selling cryptocurrency, cash withdrawal), not broader than it. No wording correction required. Evidence refresh: NCA Money Mules page re-read 29 December 2026: 'Money muling happens when someone moves criminal money for others, sometimes for payment', with the three examples. Claim text still matches."
 },
 {
   "claimId": "money-mule-or-victim-case-file.fca-mule-definition.001",
@@ -7767,7 +7767,7 @@
   "verifiedOn": "2026-12-29",
   "reviewDue": "2027-03-31",
   "status": "verified",
-  "note": "CLAUDE.md section 7 external adversarial review completed 2026-09-11 (ChatGPT, outside this session). Result: PASS. The FCA's Standard of Proof for NFD submissions requires evidence the customer knew the funds were, or might be, proceeds of crime; the FCA describes the standard as high, recognises firms can find it difficult to demonstrate willing participation, and expects firms to thoroughly verify and document that the standard has been met. No wording correction required. Evidence refresh: FCA NFD review page re-read 29 December 2026 (Published 23/01/2025, Last updated 03/12/2025): the standard of proof includes evidence that the customer knew the funds were, or might be, proceeds of crime; firms find it challenging to demonstrate conclusively whether the customer willingly participated; the evidential standard is high; firms should thoroughly verify and document the standard. Claim text still matches."
+  "note": "30 Dec 2026: the page methodology previously described sources 6 to 8 as background that the Case File does not rely on directly. They are used directly in the National Fraud Database decision reasoning in js/money-mule-case-file-data.js, and the methodology now says so. Review evidence must include that data file alongside the published HTML. Prior note: CLAUDE.md section 7 external adversarial review completed 2026-09-11 (ChatGPT, outside this session). Result: PASS. The FCA's Standard of Proof for NFD submissions requires evidence the customer knew the funds were, or might be, proceeds of crime; the FCA describes the standard as high, recognises firms can find it difficult to demonstrate willing participation, and expects firms to thoroughly verify and document that the standard has been met. No wording correction required. Evidence refresh: FCA NFD review page re-read 29 December 2026 (Published 23/01/2025, Last updated 03/12/2025): the standard of proof includes evidence that the customer knew the funds were, or might be, proceeds of crime; firms find it challenging to demonstrate conclusively whether the customer willingly participated; the evidential standard is high; firms should thoroughly verify and document the standard. Claim text still matches."
 },
 {
   "claimId": "money-mule-or-victim-case-file.cifas-nfd-principles.001",
@@ -7783,7 +7783,7 @@
   "verifiedOn": "2026-12-29",
   "reviewDue": "2027-03-31",
   "status": "verified",
-  "note": "CLAUDE.md section 7 external adversarial review completed 2026-09-11 (ChatGPT, outside this session). Result: PASS WITH PRECISION REFINEMENT. Cifas's Standard of Proof has four pillars (reasonable grounds; clear, relevant and rigorous evidence; satisfaction of a Case Type; the applicable product action condition); accuracy and proportional interpretation are separate, wider Cifas Principles, not part of the four-pillar Standard of Proof itself. The prior claimText and shipped page copy conflated all of these into one undifferentiated list and omitted the reasonable-grounds and product-action-condition pillars entirely. Corrected here and in js/money-mule-case-file-data.js (Stage 10 National Fraud Database operational-decision block) to the external review's preferred formulation, preserving the distinction between the four-pillar Standard of Proof and the wider Principles. Evidence refresh: Cifas NFD Principles page re-read 29 December 2026: Principle 4 sets the four pillars of the Standard of Proof (reasonable grounds; clear, relevant and rigorous evidence; Case Type; product action condition). Principles 5 (proportionality) and 6 (accuracy) are separate. Claim text still matches the refined wording."
+  "note": "30 Dec 2026: the page methodology previously described sources 6 to 8 as background that the Case File does not rely on directly. They are used directly in the National Fraud Database decision reasoning in js/money-mule-case-file-data.js, and the methodology now says so. Review evidence must include that data file alongside the published HTML. Prior note: CLAUDE.md section 7 external adversarial review completed 2026-09-11 (ChatGPT, outside this session). Result: PASS WITH PRECISION REFINEMENT. Cifas's Standard of Proof has four pillars (reasonable grounds; clear, relevant and rigorous evidence; satisfaction of a Case Type; the applicable product action condition); accuracy and proportional interpretation are separate, wider Cifas Principles, not part of the four-pillar Standard of Proof itself. The prior claimText and shipped page copy conflated all of these into one undifferentiated list and omitted the reasonable-grounds and product-action-condition pillars entirely. Corrected here and in js/money-mule-case-file-data.js (Stage 10 National Fraud Database operational-decision block) to the external review's preferred formulation, preserving the distinction between the four-pillar Standard of Proof and the wider Principles. Evidence refresh: Cifas NFD Principles page re-read 29 December 2026: Principle 4 sets the four pillars of the Standard of Proof (reasonable grounds; clear, relevant and rigorous evidence; Case Type; product action condition). Principles 5 (proportionality) and 6 (accuracy) are separate. Claim text still matches the refined wording."
 },
 {
   "claimId": "money-mule-or-victim-case-file.fos-fraud-markers-framing.001",
@@ -7799,12 +7799,12 @@
   "verifiedOn": "2026-12-29",
   "reviewDue": "2027-03-31",
   "status": "verified",
-  "note": "CLAUDE.md section 7 external adversarial review completed 2026-09-11 (ChatGPT, outside this session). Result: PASS. The Financial Ombudsman Service's own fraud markers page describes its approach to resolving fraud marker complaints (the applicable fraud prevention agency test, reasonable grounds, clear/relevant/rigorous evidence, and why the business considered the consumer involved rather than an innocent party), correctly framed on this page as practical complaint-handling guidance and case reasoning, not legislation, not binding precedent, and not itself the source of the Cifas Standard of Proof. No wording correction required. Evidence refresh: FOS fraud markers page re-read 29 December 2026: it lists the tests (reasonable grounds, clear relevant and rigorous evidence, accuracy). The framing as complaint-handling guidance and not binding precedent is FinCrimeRadar's own characterisation and is unchanged."
+  "note": "30 Dec 2026: the page methodology previously described sources 6 to 8 as background that the Case File does not rely on directly. They are used directly in the National Fraud Database decision reasoning in js/money-mule-case-file-data.js, and the methodology now says so. Review evidence must include that data file alongside the published HTML. Prior note: CLAUDE.md section 7 external adversarial review completed 2026-09-11 (ChatGPT, outside this session). Result: PASS. The Financial Ombudsman Service's own fraud markers page describes its approach to resolving fraud marker complaints (the applicable fraud prevention agency test, reasonable grounds, clear/relevant/rigorous evidence, and why the business considered the consumer involved rather than an innocent party), correctly framed on this page as practical complaint-handling guidance and case reasoning, not legislation, not binding precedent, and not itself the source of the Cifas Standard of Proof. No wording correction required. Evidence refresh: FOS fraud markers page re-read 29 December 2026: it lists the tests (reasonable grounds, clear relevant and rigorous evidence, accuracy). The framing as complaint-handling guidance and not binding precedent is FinCrimeRadar's own characterisation and is unchanged."
 },
 {
   "claimId": "money-mule-or-victim-case-file.wcag-baseline.001",
   "guide": "money-mule-or-victim-case-file.html",
-  "claimText": "This Case File's interactive elements were built to a WCAG 2.2 AA accessibility baseline.",
+  "claimText": "WCAG 2.2 AA was the design target for this Case File's interactive elements. Compliance has not been independently demonstrated or audited.",
   "claimType": "regulatory",
   "source": {
     "title": "World Wide Web Consortium, Web Content Accessibility Guidelines (WCAG) 2.2",
@@ -7814,7 +7814,8 @@
   },
   "verifiedOn": "2026-09-11",
   "reviewDue": "2027-09-11",
-  "status": "verified"
+  "status": "verified",
+  "note": "Reworded 30 Dec 2026: the earlier wording said the elements were built to a WCAG 2.2 AA baseline, which read as demonstrated compliance. The page now states it as a design target only. The W3C source supports the standard, not the page conformance."
 },
 {
   "claimId": "fatf-recommendation-16-intelligence-brief.adopted-standard-control-model.001",
