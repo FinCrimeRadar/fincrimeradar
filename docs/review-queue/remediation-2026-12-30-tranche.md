@@ -31,3 +31,18 @@ Ledger: 1,030 claim IDs preserved, 3 added (1,033 entries: 958 verified, 54 reta
 - The Commission's pages for FSB, PPB and LCCP were read directly on 30 December 2026. The anonymised Section 9 finding in the 2026 risk assessment was not re-read, so the page records no date for it.
 - The AML part 1 SAR routes claim cites the NCA annual report publications and relies on the Part 2 verified channel split; no percentage is stated in Part 1.
 - The AML part 1 Regulation 35(9)(b) and 35(3A) statements were not re-checked in this pass.
+
+## Final bounded correction round (independent review of cad926f)
+
+Source of the review outcome: reported by the founder in chat on 30 December 2026. It was not produced by FinCrimeRadar tooling, and the reviewer name and review time are not recorded here because they were not supplied. Reported outcome: the failure to prevent fraud essay and the money mule case file PASS on the reviewed corrections and are not reopened; bounded corrections were requested for the other pages and are applied in this PR.
+
+| Page | Correction applied |
+| --- | --- |
+| AML part 1, AML part 2, PEP guide part 1 | TA 2000 s21A(5A) three cumulative conditions (AML part 1 and ledger .007; SAR part 3 already matched). Regulation 35(9)(b) described as the longer risk-based period only, with the documentation expectation attributed to FG25/3. Regulation 35(3A) lower starting point and less extensive EDD where no enhanced risk factors are present. Vice Admiral, Lieutenant General and Air Marshal guidance restricted to UK positions. PEP guide part 1 not-a-PEP table and quiz q2 options and feedback aligned with FG25/3 wording (central government boards, in another capacity exception). SI 2026/621 regulation 37 split commencement per regulation 1(5). AML part 1 UKFIU callout no longer says no SAR breakdown is published and points to the channel figures in Part 2. |
+| Scam compound | The nearly USD 500bn figure is described as an estimate cited by FATF (linking to the Global Anti-Scam Alliance), not as an estimate FATF calculated. Hero stat label, section heading, source entry and ledger fatf-global-estimate.001 updated. Methodology limitation and dated UNODC estimates preserved. |
+| Information sharing | Section 189(2) (sender A) and 189(5) (intermediary B) separated. Civil liability protection described as liability to the person the information relates to, subject to 189(10). Section 333A first limb now names an authorised NCA officer and the regulated-sector origin of both the reported information and the information on which the later disclosure is based. Reading time and Knowledge Hub card minutes realigned (54). |
+| Gambling white label | LCCP 1.1.2 described as accountability plus mandatory contract terms with the dispute resolution qualification and the licensee's reasonable opinion condition; ownership, funding and partner verification labelled as risk-based practitioner controls. FSB banner distinguished from unauthorised access to copyrighted content. The H2 2025 figure reframed as 12 operator-related enforcement announcements. LCCP 12.1.1 and 12.1.2 cited directly (new sources 12 and 13). |
+
+Ledger: all 1,033 claim IDs preserved; ten entries updated at text level. No founder approval recorded, no advertising eligibility change, no AdSense resubmission.
+
+Claims flagged again for manual external review (CLAUDE.md section 7): s21A(5A) conditions; regulation 35(3A), 35(9)(b) versus FG25/3 attribution; SI 2026/621 regulation 1(5) split for regulation 37; ECCTA 189(2) versus 189(5) allocation; POCA 333A first limb origin conditions; LCCP 1.1.2 contract terms and the 12.1.1 and 12.1.2 scope statements.

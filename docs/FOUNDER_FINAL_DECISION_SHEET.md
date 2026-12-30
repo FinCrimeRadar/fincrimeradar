@@ -61,3 +61,7 @@ Before any of the six packages is run, regulatory corrections were applied to al
 | 10 | /customer-risk-score-decision-framework.html | | | |
 
 Recording an approval later means setting the page's `approved_by` fields in the content manifest in a separate, explicit step. Approval does not by itself make a page advertising-eligible.
+
+### Final bounded correction round
+
+The founder reported an independent review of PR 76 head cad926f: PASS for the essay and the money mule case file, bounded corrections for the other pages. Those corrections are applied in the same PR (see `docs/review-queue/remediation-2026-12-30-tranche.md`). Reviewer name and time were not supplied and are not recorded. This sheet still records no approvals.

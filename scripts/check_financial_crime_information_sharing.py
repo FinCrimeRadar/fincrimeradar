@@ -403,7 +403,7 @@ LEDGER = ROOT / "verification-ledger.json"
 # claim suffix -> (page source numbers it covers, phrases that must appear in the visible body copy)
 CLAIM_PLAN = {
     "eccta-direct-conditions.001": ((1,), ["the information must relate to a customer or former customer of the sender", "the request or warning condition must be met",
-        "the disclosure must not be a privileged disclosure", "no civil liability to the customer for the sender", "does not breach confidence"]),
+        "the disclosure must not be a privileged disclosure", "no civil liability on the sender's part to the person the information relates to", "does not breach confidence"]),
     "eccta-request-warning-conditions.002": ((1,), ["request condition in eccta section 188(4)", "warning condition in section 188(5)",
         "has reason to believe the sender holds information about the customer"]),
     "eccta-relevant-actions.003": ((1,), ["eccta section 191 defines the relevant actions", "to a customer or proposed customer",
@@ -440,7 +440,8 @@ CLAIM_PLAN = {
     "ico-criminal-offence-conditions-table.021": ((9,), ["records that paragraphs 10, 14 and 15 all need an appropriate policy document, except for paragraph 10 disclosure to the relevant authorities or preparation for such disclosure"]),
     "ico-scams-sharing-controls.022": ((10,), ["supports a data protection impact assessment for routine sharing, a data sharing agreement where sharing is not ad hoc, and secure handling",
         "an impact assessment is a legal requirement where processing is likely to result in high risk, and good practice for routine sharing and major projects"]),
-    "poca-333a-tipping-off.023": ((11,), ["section 333a of poca is an offence where a person discloses that a disclosure under part 7 has been made",
+    "poca-333a-tipping-off.023": ((11,), ["section 333a(1) and (2) of poca is an offence where a person discloses that the person or another has made a disclosure under part 7",
+        "an authorised nca officer",
         "likely to prejudice any investigation that might follow"]),
     "poca-333b-333c-exceptions.024": ((11,), ["section 333c permits certain disclosures between credit institutions or between financial institutions only where",
         "for the purpose only of preventing an offence under part 7"]),

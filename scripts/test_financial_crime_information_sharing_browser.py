@@ -649,7 +649,7 @@ def check_r13_knowledge_hub(ctx: Context) -> None:
               read: card && card.querySelector('.kh-read').textContent, format: card && card.querySelector('.kh-format-label').textContent}};
     }})()""")
     require(state["found"] and state["visible"], f"Knowledge Hub card missing or hidden: {state}")
-    require(state["hero"] == state["stat"] and state["read"] == "52 MIN" and state["format"] == "Framework", f"Knowledge Hub card details: {state}")
+    require(state["hero"] == state["stat"] and state["read"] == "54 MIN" and state["format"] == "Framework", f"Knowledge Hub card details: {state}")
     navigate(ctx.cdp, f"{base}/knowledge.html?domain=aml-programme", 1440)
     time.sleep(0.5)
     filtered = ctx.cdp.evaluate(f"""(() => {{ const c = document.querySelector('a.kh-article-card[href="/{SLUG}.html"]');
