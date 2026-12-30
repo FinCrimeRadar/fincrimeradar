@@ -13,6 +13,8 @@ Prepared by Claude Code on 30 December 2026 from `main` at `9c1f4ec5114304b4d430
 
 A claim-level `verified` status in the ledger is Claude's own sourcing record. It is neither of the two columns above. Queue-gate decisions (for example a Codex PASS in a source pack that lets a topic proceed to drafting) are not independent reviews of a published page and are not counted below.
 
+Update, 30 December 2026: the working document is now `docs/FOUNDER_FINAL_DECISION_SHEET.md`. Review packages for rows 4 to 9 are in `docs/review-queue/`; outcomes are blank.
+
 ## Reading sheet
 
 Order is suggested reading order, easiest first. "Recorded independent review" lists only what exists in the repository. "Recorded founder approval" is blank except where the manifest already holds one.
