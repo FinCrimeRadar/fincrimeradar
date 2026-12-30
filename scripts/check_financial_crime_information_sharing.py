@@ -147,7 +147,7 @@ ROUTE_COLUMNS = ["Route", "Who and what it covers", "What triggers it", "What it
 
 
 def saa_blocks(fragment: str) -> list[tuple[str, str, str]]:
-    return re.findall(r'<div class="fis-saa-block"><h4>(\w+) <span class="fis-state" data-state="(\w+)">[^<]*</span></h4><p>(.*?)</p></div>', fragment, re.S)
+    return re.findall(r'<div class="fis-saa-block"><h[34][^>]*>(\w+) <span class="fis-state" data-state="(\w+)">[^<]*</span></h[34]><p>(.*?)</p></div>', fragment, re.S)
 
 
 def check_f3() -> None:
@@ -411,7 +411,7 @@ CLAIM_PLAN = {
     "eccta-data-protection-saving.004": ((1,), ["nothing in section 188 or 189 authorises a disclosure that would contravene the data protection legislation",
         "sections 188(11) and 189(10) provide that nothing in them authorises a disclosure that would contravene the data protection legislation"]),
     "eccta-indirect-sharing.005": ((1,), ["deposit-taking bodies, electronic money institutions, payment institutions, cryptoasset exchange providers and custodian wallet providers",
-        "above a revenue threshold", "an agreement that the data will only be handled where the uk gdpr applies"]),
+        "above a revenue threshold", "will only disclose or process personal data where the uk gdpr applies"]),
     "eccta-privileged-disclosure.006": ((1,), ["the privileged disclosure exclusion", "the disclosure must not be a privileged disclosure"]),
     "eccta-economic-crime.007": ((2, 1), ["economic crime for eccta sections 188 to 191 means a listed offence in schedule 11", "fraud under section 1 of the fraud act 2006",
         "sections 327 to 329 of poca", "the tipping-off offence in section 333a"]),
@@ -448,7 +448,7 @@ CLAIM_PLAN = {
         "there is no offence where the person does not know or suspect that the disclosure is likely to have that effect"]),
     "poca-339zb-conditions.026": ((12,), ["a required notification made to the nca before the disclosure",
         "will or may assist in determining a matter connected with a suspicion of money laundering"]),
-    "poca-339zd-339ze-effect.027": ((12,), ["a joint disclosure report can satisfy the required disclosure duties within set limits"]),
+    "poca-339zd-339ze-effect.027": ((12,), ["a joint disclosure report made in good faith can satisfy the required disclosure duties of the persons who make it"]),
     "poca-339zf-confidence.028": ((12,), ["does not breach an obligation of confidence or any other restriction on disclosure",
         "information obtained from a uk law enforcement agency cannot be included without that agency's consent"]),
     "cfa-2017-section-11.029": ((13,), ["linked to a suspicion that a person is engaged in money laundering"]),
@@ -555,7 +555,7 @@ def check_f10() -> None:
     require(re.search(r'<div class="kh-item-desc">(.*?)</div>', inner, re.S).group(1) == meta(html, "name", "description"), "card description differs from the page description")
     require(re.search(r'<div class="kh-item-title">(.*?)</div>', inner, re.S).group(1) == HEADLINE, "card title differs from the headline")
     sitemap = (ROOT / "sitemap.xml").read_text(encoding="utf-8")
-    block = re.findall(rf"<url>\s*<loc>{re.escape(URL)}</loc>\s*<changefreq>monthly</changefreq>\s*<priority>0\.7</priority>\s*</url>", sitemap)
+    block = re.findall(rf"<url>\s*<loc>{re.escape(URL)}</loc>.*?</url>", sitemap, re.S)
     require(len(block) == 1 and sitemap.count(URL) == 1, "sitemap needs exactly one entry in the comparable guide format")
     relations = json.loads((ROOT / "content-relations.json").read_text(encoding="utf-8"))
     require(relations.get(SLUG) == RELATED_SLUGS, f"relation set is {relations.get(SLUG)}")

@@ -1792,7 +1792,7 @@
   {
     "claimId": "gambling-white-label-blind-spot-guide.paddy-power-betfair-fine.007",
     "guide": "gambling-white-label-blind-spot-guide.html",
-    "claimText": "Paddy Power Betfair was fined 2,000,000 GBP on 17 December 2025 after harm detection systems failed to identify high-velocity spending without manual review, among other social responsibility failures.",
+    "claimText": "On 17 December 2025 UKGC announced that four Paddy Power and Betfair remote operators (PPB Entertainment Limited, PPB Counterparty Services Limited, Betfair Casino Limited and TSE Malta LP) would pay £2 million as part of a settlement for social responsibility failures in customer interaction, including systems not sensitive enough to identify indicators of harm and high-velocity spend with no manual review. It followed a 2024 compliance assessment. It is a social responsibility settlement, not an AML or white-label case.",
     "claimType": "enforcement",
     "source": {
       "title": "Paddy Power Betfair to pay GBP2m for regulatory failures",
@@ -1800,9 +1800,10 @@
       "publisher": "UK Gambling Commission",
       "date": "2025-12-17"
     },
-    "verifiedOn": "2026-08-13",
-    "reviewDue": "2027-08-13",
-    "status": "verified"
+    "verifiedOn": "2026-12-30",
+    "reviewDue": "2027-12-30",
+    "status": "verified",
+    "note": "Corrected 30 Dec 2026: described as a regulatory settlement, not a fine; scope limited to social responsibility."
   },
   {
     "claimId": "gambling-white-label-blind-spot-guide.h2-2025-enforcement-count.008",
@@ -1817,12 +1818,13 @@
     },
     "verifiedOn": "2026-08-13",
     "reviewDue": "2027-08-13",
-    "status": "verified"
+    "status": "verified",
+    "note": "30 Dec 2026: the dates listed are those shown on UKGC enforcement list entries, which are announcement dates and not necessarily decision or settlement dates, and the list mixes fines, settlements and suspensions. Count and names unchanged and not re-counted on 30 Dec 2026."
   },
   {
     "claimId": "gambling-white-label-blind-spot-guide.lccp-1-1-2-third-party.009",
     "guide": "gambling-white-label-blind-spot-guide.html",
-    "claimText": "LCCP condition 1.1.2, Responsibility for third parties (all licences), requires licensees to ensure that any third party they contract with, for any part of the licensed business, conducts itself as if bound by the same licence conditions and codes of practice as the licensee, and permits the licensee to terminate the third-party contract for breach.",
+    "claimText": "LCCP provision 1.1.2, Responsibility for third parties (all licences), is a social responsibility code provision, compliance with which is a condition of licences. Licensees are responsible for the actions of third parties they contract with for any aspect of the licensed business, and must ensure the contract terms require the third party to act as if bound by the same licence conditions and codes of practice as the licensee when carrying out activities for the licensee, oblige the third party to give the licensee information it reasonably requires for its reporting and other obligations to the Commission, and enable the licensee to terminate the contract promptly if the third party is in breach or acts inconsistently with the licensing objectives.",
     "claimType": "regulatory",
     "source": {
       "title": "Licence Conditions and Codes of Practice, condition 1.1.2, Responsibility for third parties, all licences",
@@ -1830,9 +1832,10 @@
       "publisher": "UK Gambling Commission",
       "date": "2026-08-13"
     },
-    "verifiedOn": "2026-08-13",
-    "reviewDue": "2027-08-13",
-    "status": "verified"
+    "verifiedOn": "2026-12-30",
+    "reviewDue": "2027-12-30",
+    "status": "verified",
+    "note": "Corrected 30 Dec 2026: the earlier text called 1.1.2 a licence condition. The Commission page labels it a social responsibility code provision whose observance is a licence condition. Read from the Commission online LCCP."
   },
   {
     "claimId": "gambling-white-label-blind-spot-guide.third-party-responsibilities-guidance.010",
@@ -1852,7 +1855,7 @@
   {
     "claimId": "gambling-white-label-blind-spot-guide.fsb-technology-fine.011",
     "guide": "gambling-white-label-blind-spot-guide.html",
-    "claimText": "FSB Technology (UK) Ltd was fined 600,000 GBP on 6 May 2020 following a UKGC investigation covering January 2017 to August 2019. Findings: inadequate oversight of at least three white-label partner websites; ineffective source-of-funds checks on a customer who wagered 282,000 GBP over 18 months while showing problem gambling indicators; a marketing email sent to 2,324 previously self-excluded customers; a VIP team manager operating without adequate oversight or AML training; an unauthorised banner advertisement on a GB-facing site. Additional licence conditions were imposed requiring risk-based due diligence on new and existing third-party partners, reviewed at least annually. All figures independently verified verbatim against UKGC's own press release, not secondary reporting.",
+    "claimText": "On 6 May 2020 UKGC announced that FSB Technology (UK) Ltd would pay £600,000 towards delivering the National Strategy to Reduce Gambling Harms and accept additional licence conditions, for advertising, money laundering and social responsibility failings between January 2017 and August 2019. The announcement says FSB lacked sufficient oversight of three third-party websites (not named) and gives examples: ineffective customer interactions with, and source of funds checks on, a customer who displayed indicators of problem gambling and spent £282,000 over 18 months; a marketing email to 2,324 customers who had self-excluded; a VIP team manager acting without adequate oversight or sufficient AML training; and an inappropriate banner advertisement on a GB-facing website. The additional conditions require risk-based due diligence on new and current third-party partners; the announcement does not specify an annual review cycle.",
     "claimType": "enforcement",
     "source": {
       "title": "Warning over third-party responsibilities as FSB receive sanctions",
@@ -1860,9 +1863,10 @@
       "publisher": "UK Gambling Commission",
       "date": "2020-05-06"
     },
-    "verifiedOn": "2026-08-13",
-    "reviewDue": "2027-08-13",
-    "status": "verified"
+    "verifiedOn": "2026-12-30",
+    "reviewDue": "2027-12-30",
+    "status": "verified",
+    "note": "Corrected 30 Dec 2026 against the Commission announcement: £600,000 is described as a payment towards the National Strategy, three websites are third-party websites, £282,000 was spent by a customer over 18 months (not \"wagered\"), and the annual review attribution is removed (retained in the page only as practitioner guidance)."
   },
   {
     "claimId": "private-markets-financial-crime-investigation-handbook.fca-review-scope.001",
@@ -2095,7 +2099,7 @@
   {
     "claimId": "aml-guide-part1.fg25-3-pep-exclusions.003",
     "guide": "aml-guide-part1.html",
-    "claimText": "FG25/3 (July 2025) confirms UK (domestic) PEPs are treated as lower risk than foreign PEPs as a starting point (Regulation 35(3A)). Non-executive board members of central government boards in the UK are not treated as PEPs (unless they separately meet the PEP definition in another capacity). Junior or mid-ranking civil servants are not treated as PEPs. Military officials are NOT categorically excluded: the guidance explicitly includes high-ranking officers in the armed forces as a PEP category, scoped to those at Permanent Secretary/Deputy Permanent Secretary-equivalent rank (Vice Admiral, Lieutenant General, or Air Marshal). A firm's MLRO need not personally sign off every PEP relationship provided a suitably senior person does so and the MLRO retains oversight. Firms must document their rationale where they apply continued EDD to a former PEP beyond the standard baseline (Regulation 35(9)(b)).",
+    "claimText": "FG25/3 (July 2025, revised 15 July 2025) confirms UK (domestic) PEPs are treated as lower risk than foreign PEPs as a starting point (Regulation 35(3A)). Non-executive board members of central government boards in the UK should not be treated as PEPs unless they already meet the PEP definition in another capacity (for example, a member of the House of Lords). The Regulations exclude junior and mid-ranking officials, and in the UK it will not normally be necessary to treat public servants below Permanent or Deputy Permanent Secretary level as holding a prominent public function; a firm that applies the definition to more junior functions in an exceptional case should record its rationale. For the armed forces the guidance applies only to Permanent or Deputy Permanent Secretary equivalent ranks (in the UK, Vice Admiral, Lieutenant General or Air Marshal). A firm's MLRO need not personally sign off every PEP relationship provided a suitably senior person does so and the MLRO retains oversight. Firms must document their rationale where they apply continued EDD to a former PEP beyond the standard baseline (Regulation 35(9)(b)).",
     "claimType": "regulatory",
     "source": {
       "title": "FG25/3: The treatment of politically exposed persons for anti-money laundering purposes",
@@ -2103,10 +2107,10 @@
       "publisher": "Financial Conduct Authority (FCA)",
       "date": "2025-07-07"
     },
-    "verifiedOn": "2026-08-18",
-    "reviewDue": "2027-02-18",
+    "verifiedOn": "2026-12-30",
+    "reviewDue": "2027-06-30",
     "status": "verified",
-    "note": "Real correction found and fixed during this sourcing pass, not just a citation add: the guide's original text stated 'military officials are NOT classified as PEPs' in two places (the 2026-changes callout and the FAQ). Checked against the FCA's own FG25/3 PDF (fetched directly, not a secondary summary): the guidance explicitly lists 'ambassadors, charges d'affaires and high-ranking officers in the armed forces' as a PEP category, scoped to Permanent Secretary-equivalent rank (Vice Admiral, Lieutenant General, or Air Marshal). Only junior/mid-ranking military personnel are excluded, the same threshold that excludes junior civil servants generally, not military officials as a category. Both occurrences reworded to state the accurate, narrower scope before citing, per the instruction not to cite an inaccurate paraphrase."
+    "note": "Refined 30 Dec 2026 against the FG25/3 PDF: added the in-another-capacity exception, the junior and mid-ranking wording and the exceptional case rationale. Prior note: Real correction found and fixed during this sourcing pass, not just a citation add: the guide's original text stated 'military officials are NOT classified as PEPs' in two places (the 2026-changes callout and the FAQ). Checked against the FCA's own FG25/3 PDF (fetched directly, not a secondary summary): the guidance explicitly lists 'ambassadors, charges d'affaires and high-ranking officers in the armed forces' as a PEP category, scoped to Permanent Secretary-equivalent rank (Vice Admiral, Lieutenant General, or Air Marshal). Only junior/mid-ranking military personnel are excluded, the same threshold that excludes junior civil servants generally, not military officials as a category. Both occurrences reworded to state the accurate, narrower scope before citing, per the instruction not to cite an inaccurate paraphrase."
   },
   {
     "claimId": "aml-guide-part1.samla-commencement.004",
@@ -2159,7 +2163,7 @@
   {
     "claimId": "aml-guide-part1.ta2000-s21a-disclosure.007",
     "guide": "aml-guide-part1.html",
-    "claimText": "TA 2000 s.21A requires disclosure by persons in the regulated sector to a constable or the person's nominated officer, not to 'the police or NCA' generally; 'constable' includes an authorised NCA officer.",
+    "claimText": "Terrorism Act 2000 s.21A is committed where a person (a) knows or suspects, or has reasonable grounds for knowing or suspecting, that another person has committed or attempted to commit an offence under sections 15 to 18; (b) the information came to them in the course of a business in the regulated sector; and (c) they do not disclose it to a constable or nominated officer as soon as practicable. No offence arises where there is a reasonable excuse, or for a professional legal adviser or relevant professional adviser where the information came in privileged circumstances (subsections (5), (8) and (9), privilege not applying to information furthering a criminal purpose), or for staff assisting such an adviser (5A). The court must consider relevant approved guidance (6). Penalty up to 5 years on indictment, 6 months on summary conviction. Disclosure goes to a constable (including an authorised NCA officer) or the nominated officer, not to the police or NCA generally.",
     "claimType": "regulatory",
     "source": {
       "title": "Terrorism Act 2000, Section 21A",
@@ -2167,10 +2171,10 @@
       "publisher": "legislation.gov.uk (UK National Archives)",
       "date": "2001-02-19"
     },
-    "verifiedOn": "2026-08-18",
-    "reviewDue": "2027-02-18",
+    "verifiedOn": "2026-12-30",
+    "reviewDue": "2027-12-30",
     "status": "verified",
-    "note": "Corrected an imprecise recipient description; s.21A itself names the disclosure recipients as 'a constable' or 'the person's nominated officer', with authorised NCA officers included within the definition of constable for this purpose."
+    "note": "Extended 30 Dec 2026 to state all three conditions, the exceptions and the penalty. Checked against the section 21A text on legislation.gov.uk. Prior note: Corrected an imprecise recipient description; s.21A itself names the disclosure recipients as 'a constable' or 'the person's nominated officer', with authorised NCA officers included within the definition of constable for this purpose."
   },
   {
     "claimId": "aml-guide-part1.sysc-6-1-1r.008",
@@ -2250,7 +2254,7 @@
     "verifiedOn": "2026-08-18",
     "reviewDue": "2027-02-18",
     "status": "verified",
-    "note": "Original figure was a rounded overstatement; the NCA's own SARs Annual Report 2024 reports the precise 2023/24 total as 872,048."
+    "note": "30 Dec 2026: the page now labels 872,048 as the dated 2023/24 total and points to AML Part 2 for later data. The page statement that all SARs go through the SAR Portal was removed (the Portal and API carry most but not all SARs). Prior note: Original figure was a rounded overstatement; the NCA's own SARs Annual Report 2024 reports the precise 2023/24 total as 872,048."
   },
   {
     "claimId": "aml-guide-part1.mlr-reg14-hvd-threshold.013",
@@ -2721,7 +2725,7 @@
   {
     "claimId": "aml-guide-part1.poca-s333a-subsections-penalty.005",
     "guide": "aml-guide-part1.html",
-    "claimText": "Section 333A covers two circumstances: 333A(1)/(2), disclosing that a disclosure falling within Section 337 or 338 has been made, requiring both that the underlying disclosure was itself based on regulated-sector information and that the further disclosure's own information came to the discloser in the regulated sector (the 333A(2) information-origin condition); and 333A(3), disclosing that an investigation into a Part 7 offence is contemplated or underway. The offence is subject to the permitted disclosure provisions in Sections 333B to 333D. Penalty is 2 years' imprisonment or a fine, or both, on indictment; 3 months, a level 5 fine, or both, on summary conviction.",
+    "claimText": "Section 333A creates two tipping off offences, each requiring that the information on which the disclosure is based came to the person in the course of a business in the regulated sector. Under 333A(1) and (2), the person discloses that the person or another has made a disclosure under Part 7 to a constable, an officer of Revenue and Customs, a nominated officer or an authorised NCA officer, of information that came to that person in the regulated sector, and the disclosure is likely to prejudice any investigation that might follow. Under 333A(3), the person discloses that an investigation into allegations of a Part 7 offence is contemplated or being carried out, and the disclosure is likely to prejudice that investigation. Both are subject to sections 333B to 333D: 333B (same undertaking; intra-group credit or financial institutions; legal and professional advisers), 333C (between institutions of the same kind for a shared client, transaction or service, solely to prevent a Part 7 offence), 333D (supervisory authority, section 336A proceedings, good faith under 339ZB, detection, investigation or prosecution, the legal adviser dissuasion case, and 333D(3) and (4) where the person did not know or suspect the likely prejudicial effect). Penalty is 2 years or a fine, or both, on indictment; 3 months, a level 5 fine, or both, on summary conviction.",
     "claimType": "regulatory",
     "source": {
       "title": "POCA 2002, section 333A",
@@ -2729,11 +2733,11 @@
       "publisher": "legislation.gov.uk (UK Public General Acts)",
       "date": "2002-07-24"
     },
-    "verifiedOn": "2026-08-19",
-    "reviewDue": "2027-08-19",
+    "verifiedOn": "2026-12-30",
+    "reviewDue": "2027-12-30",
     "status": "verified",
     "location": "aml-guide-part1.html, Tipping off callout",
-    "note": "Same correction class as sar-guide-part1.html's equivalent fix this session. Rewritten this round per CLAUDE.md's Correction discipline rule 3 to add the 333A(2) information-origin condition and the 333B-333D carve-out."
+    "note": "Corrected 30 Dec 2026: the earlier text described the first limb as a disclosure falling within section 337 or 338, but 333A(2) refers to a disclosure under Part 7 to the listed recipients, and the earlier text did not state the regulated-sector origin condition for 333A(3) or the relevant recipients and exclusions. Section text read via legislation.gov.uk in a browser (the site returned empty responses to scripted requests). Prior note: Same correction class as sar-guide-part1.html's equivalent fix this session. Rewritten this round per CLAUDE.md's Correction discipline rule 3 to add the 333A(2) information-origin condition and the 333B-333D carve-out."
   },
   {
     "claimId": "aml-guide-part1.poca-daml-s338-consent.006",
@@ -2823,7 +2827,7 @@
   {
     "claimId": "aml-guide-part1.mlr-2026-si-in-force.011",
     "guide": "aml-guide-part1.html",
-    "claimText": "The Money Laundering and Terrorist Financing Amendment Regulations 2026 (S.I. 2026/621) took effect 30 June 2026, implementing the July 2025 MLR reform decisions including the high-value dealer cash threshold change to £10,000, rather than remaining an 'expected' early-2026 instrument",
+    "claimText": "The Money Laundering and Terrorist Financing (Amendment) Regulations 2026 (S.I. 2026/621) were made on 9 June 2026 and most provisions took effect on 30 June 2026, including the high-value dealer cash threshold change to £10,000. Commencement is not uniform: regulation 20 (inserting regulation 34A) and regulation 36(b) come into force on 1 February 2027, and the regulation 37 substitution of Schedule 6B takes effect partly 21 days after making and otherwise on 25 October 2027.",
     "claimType": "regulatory",
     "source": {
       "title": "The Money Laundering and Terrorist Financing (Amendment) Regulations 2026, S.I. 2026/621",
@@ -2831,11 +2835,11 @@
       "publisher": "legislation.gov.uk (UK Statutory Instruments)",
       "date": "2026-06-30"
     },
-    "verifiedOn": "2026-08-19",
-    "reviewDue": "2027-08-19",
+    "verifiedOn": "2026-12-30",
+    "reviewDue": "2027-12-30",
     "status": "verified",
     "location": "aml-guide-part1.html, MLR law-card subtitle and Key amendments timeline (2026 entry)",
-    "note": "Previously-uncaught internal-consistency gap found during the second-round structural review: the timeline entry still said \"2026 (expected)\" after the SI had already come into force, caught this round rather than left as a stale claim."
+    "note": "Corrected 30 Dec 2026: the earlier text implied the whole instrument took effect on 30 June 2026. Checked against regulation 1 of SI 2026/621 (see the customer-risk-score-decision-framework commencement claim for the same reading). Prior note: Previously-uncaught internal-consistency gap found during the second-round structural review: the timeline entry still said \"2026 (expected)\" after the SI had already come into force, caught this round rather than left as a stale claim."
   },
   {
     "claimId": "aml-guide-part1.ftpf-ps24-17-spss-dates-attribution.012",
@@ -6142,7 +6146,7 @@
   {
     "claimId": "scam-compound-money-laundering-guide.fatf-global-estimate.001",
     "guide": "scam-compound-money-laundering-guide.html",
-    "claimText": "At the launch of FATF's 2026 to 2028 Roadmap on Combatting Fraud on 1 July 2026, FATF President Giles Thomson put the global scale at nearly USD 500 billion lost to scams across 2024 and 2025. Attributed solely to Thomson's Roadmap launch as FATF's own global estimate, not a UK Fraud Strategy figure.",
+    "claimText": "FATF's 1 July 2026 publication on the UK taking over the FATF Presidency reports an estimated global loss to scams of nearly USD 500 billion across 2024 and 2025. Attributed solely to that FATF publication as FATF's own estimate; FinCrimeRadar has not independently established the methodology, and it is not a UK Fraud Strategy figure.",
     "claimType": "statistic",
     "source": {
       "title": "FATF Roadmap 2026 to 2028 on Combatting Fraud, launch remarks",
@@ -6153,7 +6157,8 @@
     "verifiedOn": "2026-08-25",
     "reviewDue": "2027-08-25",
     "status": "verified",
-    "location": "scam-compound-money-laundering-guide.html, hero stats and Section 1"
+    "location": "scam-compound-money-laundering-guide.html, hero stats and Section 1",
+    "note": "Reworded 30 Dec 2026 to attribute the figure to the FATF 1 July 2026 publication, matching source [1] on the page, and to disclaim any independent methodology check. The FATF page could not be re-read by FinCrimeRadar tooling on 30 Dec 2026, so verifiedOn is unchanged and no fresh verification is claimed."
   },
   {
     "claimId": "scam-compound-money-laundering-guide.fatf-cyber-enabled-fraud-2026.001",
@@ -6217,7 +6222,8 @@
     "verifiedOn": "2026-08-25",
     "reviewDue": "2027-08-25",
     "status": "verified",
-    "location": "scam-compound-money-laundering-guide.html, hero stats and Section 1"
+    "location": "scam-compound-money-laundering-guide.html, hero stats and Section 1",
+    "note": "30 Dec 2026: carried forward from the 25 Aug 2026 review. UNODC primary sources were not re-accessed on 30 Dec 2026, so no fresh verification is claimed."
   },
   {
     "claimId": "scam-compound-money-laundering-guide.unodc-2025-regional-update.001",
@@ -6233,7 +6239,8 @@
     "verifiedOn": "2026-08-25",
     "reviewDue": "2027-08-25",
     "status": "verified",
-    "location": "scam-compound-money-laundering-guide.html, hero stats and Section 1 (corrected 2026-08-25)"
+    "location": "scam-compound-money-laundering-guide.html, hero stats and Section 1 (corrected 2026-08-25)",
+    "note": "30 Dec 2026: carried forward from the 25 Aug 2026 review. UNODC primary sources were not re-accessed on 30 Dec 2026, so no fresh verification is claimed."
   },
   {
     "claimId": "scam-compound-money-laundering-guide.interpol-scam-centres-2025.001",
@@ -6432,7 +6439,7 @@
   {
     "claimId": "scam-compound-money-laundering-guide.mlr-reg33-edd-mandatory.001",
     "guide": "scam-compound-money-laundering-guide.html",
-    "claimText": "Regulation 33 of the Money Laundering Regulations 2017 requires (not merely permits) a relevant person to apply enhanced customer due diligence and enhanced ongoing monitoring, in addition to applicable Regulation 28/29 measures, in every case falling within Regulation 33(1): cases identified as high risk, specified relationships or transactions involving a FATF call-for-action country, specified correspondent relationships, PEP cases, certain false or stolen identification cases, defined unusual transactions, and other cases presenting higher risk. Regulations 34, 34A and 35 prescribe additional measures for particular categories. The country trigger was narrowed from 30 June 2026 to FATF call-for-action countries specifically. Corrected following external adversarial review; the original guide text said enhanced due diligence 'can apply' where the original wording understated a mandatory duty, and omitted the 2026 narrowing amendment. The 2026 amendment was independently spot-checked by the user against its primary source before this correction was applied.",
+    "claimText": "Regulation 33 of the Money Laundering Regulations 2017 requires (not merely permits) a relevant person to apply enhanced customer due diligence and enhanced ongoing monitoring, in addition to applicable Regulation 28/29 measures, in every case falling within Regulation 33(1): cases identified as high risk, specified relationships or transactions involving a FATF call-for-action country, specified correspondent relationships, PEP cases, certain false or stolen identification cases, defined unusual transactions, and other cases presenting higher risk. Regulation 33(2) provides that paragraph (1)(b) does not apply where the customer is a branch or majority owned subsidiary undertaking of an entity established in a third country and all three conditions are met: the entity is subject to equivalent requirements and supervised equivalently; the branch or subsidiary fully complies with group procedures under equivalent Article 45 requirements; and the relevant person, applying a risk-based approach, does not consider EDD necessary. Regulations 34 and 35 prescribe additional measures for correspondent relationships and PEPs. New regulation 34A (SI 2026/621 regulation 20) comes into force on 1 February 2027 and is not in force at 30 December 2026. The country trigger was narrowed from 30 June 2026 to FATF call-for-action countries.",
     "claimType": "regulatory",
     "source": {
       "title": "Money Laundering Regulations 2017, Regulation 33, and 2026 amending instrument",
@@ -6440,10 +6447,10 @@
       "publisher": "legislation.gov.uk (UK Statutory Instruments)",
       "date": "2017-06-26"
     },
-    "verifiedOn": "2026-08-25",
-    "reviewDue": "2027-08-25",
+    "verifiedOn": "2026-12-30",
+    "reviewDue": "2027-12-30",
     "status": "verified",
-    "note": "2026 amendment (narrows the Regulation 33 country trigger to FATF call-for-action countries, effective 30 June 2026): https://www.legislation.gov.uk/ukdsi/2026/9780348281743/pdfs/ukdsi_9780348281743_en.pdf .",
+    "note": "Corrected 30 Dec 2026: added the regulation 33(2) exception and removed the implication that regulation 34A is currently in force. Prior text also carried the original adversarial-review history below. Prior note: 2026 amendment (narrows the Regulation 33 country trigger to FATF call-for-action countries, effective 30 June 2026): https://www.legislation.gov.uk/ukdsi/2026/9780348281743/pdfs/ukdsi_9780348281743_en.pdf .",
     "location": "scam-compound-money-laundering-guide.html, Section 17 UK legal context, LR4"
   },
   {
@@ -7616,7 +7623,7 @@
   {
     "claimId": "app-scam-decision-framework.frontier-evaluation-73m-consistency.001",
     "guide": "app-scam-decision-framework.html",
-    "claimText": "In its July 2026 summary of Frontier Economics' independent evaluation, the PSR reports an estimated GBP 73 million annual reduction in APP fraud losses attributable to the policy. The PSR also states that inconsistent implementation means outcomes can still vary according to the consumer's provider and links that finding to its policy roadmap. The guide attributes both points to the PSR summary and does not present the estimate as a direct FinCrimeRadar calculation.",
+    "claimText": "WCAG 2.2 AA was the design target for this Case File's interactive elements. Compliance has not been independently demonstrated or audited.",
     "claimType": "statistic",
     "source": {"title": "Payment Systems Regulator, Payment fraud falls by GBP 73m following PSR reimbursement scheme", "url": "https://www.psr.org.uk/news-and-updates/latest-news/news/payment-fraud-falls-by-73m-following-psr-reimbursement-scheme/", "publisher": "Payment Systems Regulator", "date": "2026-07-01"},
     "verifiedOn": "2026-09-08", "reviewDue": "2027-01-08", "status": "verified"
@@ -7635,7 +7642,7 @@
   "verifiedOn": "2026-12-29",
   "reviewDue": "2027-03-31",
   "status": "verified",
-  "note": "CLAUDE.md section 7 external adversarial review completed 2026-09-11 (ChatGPT, outside this session). Result: PASS. The shipped claimText matches the approved scope's own first sentence (moving criminal money for other people, sometimes for payment) and is a narrower subset of the approved scope's fuller wording (which also lists examples: allowing account use, buying/selling cryptocurrency, cash withdrawal), not broader than it. No wording correction required. Evidence refresh: NCA Money Mules page re-read 29 December 2026: 'Money muling happens when someone moves criminal money for others, sometimes for payment', with the three examples. Claim text still matches."
+  "note": "30 Dec 2026: the page methodology previously described sources 6 to 8 as background that the Case File does not rely on directly. They are used directly in the National Fraud Database decision reasoning in js/money-mule-case-file-data.js, and the methodology now says so. Review evidence must include that data file alongside the published HTML. Prior note: 30 Dec 2026: the page methodology previously described sources 6 to 8 as background that the Case File does not rely on directly. They are used directly in the National Fraud Database decision reasoning in js/money-mule-case-file-data.js, and the methodology now says so. Review evidence must include that data file alongside the published HTML. Prior note: 30 Dec 2026: the page methodology previously described sources 6 to 8 as background that the Case File does not rely on directly. They are used directly in the National Fraud Database decision reasoning in js/money-mule-case-file-data.js, and the methodology now says so. Review evidence must include that data file alongside the published HTML. Prior note: Reworded 30 Dec 2026: the earlier wording said the elements were built to a WCAG 2.2 AA baseline, which read as demonstrated compliance. The page now states it as a design target only. The W3C source supports the standard, not the page conformance. Prior note: CLAUDE.md section 7 external adversarial review completed 2026-09-11 (ChatGPT, outside this session). Result: PASS. The shipped claimText matches the approved scope's own first sentence (moving criminal money for other people, sometimes for payment) and is a narrower subset of the approved scope's fuller wording (which also lists examples: allowing account use, buying/selling cryptocurrency, cash withdrawal), not broader than it. No wording correction required. Evidence refresh: NCA Money Mules page re-read 29 December 2026: 'Money muling happens when someone moves criminal money for others, sometimes for payment', with the three examples. Claim text still matches."
 },
 {
   "claimId": "money-mule-or-victim-case-file.fca-mule-definition.001",
@@ -8001,7 +8008,7 @@
   {
     "claimId": "failure-to-prevent-fraud-evidence-essay.subsidiary-route-199-2.005",
     "guide": "failure-to-prevent-fraud-evidence-essay.html",
-    "claimText": "Subsection 199(2) extends liability to a relevant body that is a subsidiary undertaking and not itself a large organisation, where its own employee commits fraud intending to benefit that subsidiary and the fraud is committed in a financial year in which its parent undertaking is a relevant body that is a large organisation.",
+    "claimText": "Subsection 199(2) extends liability to a relevant body that is a subsidiary undertaking and not itself a large organisation, where its own employee commits a fraud offence intending to benefit that subsidiary, in a financial year of a parent undertaking that is a relevant body and a large organisation. Whether the parent is large is decided by the section 202 group test, not by 199(2). Under subsection 199(8) an employee of a subsidiary undertaking is also an associated person of the relevant body, but for that purpose subsection (1) applies without paragraph (b), so the service-recipient limb and the 199(3) victim exclusion do not apply to that route.",
     "claimType": "regulatory",
     "source": {
       "title": "Economic Crime and Corporate Transparency Act 2023, section 199",
@@ -8009,10 +8016,10 @@
       "publisher": "legislation.gov.uk (UK National Archives)",
       "date": "2023-10-26"
     },
-    "verifiedOn": "2026-09-16",
-    "reviewDue": "2027-03-16",
+    "verifiedOn": "2026-12-30",
+    "reviewDue": "2027-06-30",
     "status": "verified",
-    "note": "Corrected during Task 5 review; an earlier draft imprecisely called this a route for fraud benefiting the parent, which is not what subsection (2) says."
+    "note": "Extended 30 Dec 2026 to distinguish the 202 parent test from 199(2) subsidiary liability and to record the 199(8) omission of 199(1)(b). Checked against section 199 text. Flagged for manual external review. Prior note: Corrected during Task 5 review; an earlier draft imprecisely called this a route for fraud benefiting the parent, which is not what subsection (2) says."
   },
   {
     "claimId": "failure-to-prevent-fraud-evidence-essay.large-organisation-size-test.006",
@@ -8199,7 +8206,7 @@
   {
     "claimId": "failure-to-prevent-fraud-evidence-essay.large-organisation-group-aggregation.018",
     "guide": "failure-to-prevent-fraud-evidence-essay.html",
-    "claimText": "Section 202 sets a separate group-aggregation rule: a parent undertaking is a large organisation if its group, aggregating each member’s turnover, balance sheet total and employee count under section 201, met at least two of the three thresholds in the preceding financial year.",
+    "claimText": "Section 202 provides that, for the purposes of section 199(1) and (2), a relevant body that is a parent undertaking is a large organisation only if the group headed by it satisfied two or more of the following in the financial year of the body that precedes the year of the fraud offence: aggregate turnover of more than £36 million net (or £43.2 million gross); aggregate balance sheet total of more than £18 million net (or £21.6 million gross); and more than 250 aggregate employees. The aggregate figures are ascertained by aggregating the figures determined under section 201 for each group member, and net and gross have their Companies Act 2006 section 466 meanings.",
     "claimType": "regulatory",
     "source": {
       "title": "Economic Crime and Corporate Transparency Act 2023, section 202",
@@ -8207,10 +8214,10 @@
       "publisher": "legislation.gov.uk (UK National Archives)",
       "date": "2023-10-26"
     },
-    "verifiedOn": "2026-09-16",
-    "reviewDue": "2027-03-16",
+    "verifiedOn": "2026-12-30",
+    "reviewDue": "2027-06-30",
     "status": "verified",
-    "note": "Added during Task 7 external review remediation, split out from large-organisation-size-test.006 so the group-aggregation proposition has its own section-202 source record rather than sharing a section-201-only URL."
+    "note": "Corrected 30 Dec 2026 (tranche regulatory remediation): the earlier text omitted the actual thresholds and the aggregation basis. Checked against the section 202 text on legislation.gov.uk. Not independently reviewed; flagged for manual external review under CLAUDE.md section 7. Prior note: Added during Task 7 external review remediation, split out from large-organisation-size-test.006 so the group-aggregation proposition has its own section-202 source record rather than sharing a section-201-only URL."
   },
   {
     "claimId": "stablecoin-series-guide-1.perg18-3-5-section418-6b-overseas-deeming.001",
@@ -9399,7 +9406,7 @@
   {
     "claimId": "financial-crime-information-sharing.eccta-indirect-sharing.005",
     "guide": "financial-crime-information-sharing-guide.html",
-    "claimText": "ECCTA section 189 protects an indirect disclosure by a person carrying on business within section 189(3) where the information relates to a customer or former customer, the sender has decided because of economic crime concerns to terminate the relationship, refuse a product or service or restrict access, the sender is satisfied the information will or may assist the persons it is onward disclosed to, the UK GDPR applies to the sender's disclosure, the sender and the intermediary are parties to an agreement that the intermediary will only handle personal data where the UK GDPR applies, and the disclosure is not privileged. Section 189(3) covers deposit-taking bodies, electronic money institutions, payment institutions, cryptoasset exchange providers and custodian wallet providers, and certain legal, accountancy, audit, tax and insolvency businesses whose UK revenue falls in specified bands. The intermediary's qualifying onward disclosure receives the breach-of-confidence and civil-liability protections in section 189(5). The eventual recipient's use for its relevant actions receives the breach-of-confidence protection in section 189(6).",
+    "claimText": "ECCTA section 189 protects an indirect disclosure by a person carrying on business within section 189(3) where the information relates to a customer or former customer, the sender has decided because of economic crime concerns to terminate the relationship, refuse a product or service or restrict access, the sender is satisfied the information will or may assist the persons it is onward disclosed to, to the extent the information is personal data the UK GDPR applies to the sender's disclosure (section 189(1)(e)), the sender and the intermediary are parties to an agreement that, to the extent the information is personal data, the intermediary will only disclose or process it where the UK GDPR applies (section 189(1)(f)), and the disclosure is not privileged. Section 189(3) covers deposit-taking bodies, electronic money institutions, payment institutions, cryptoasset exchange providers and custodian wallet providers, and certain legal, accountancy, audit, tax and insolvency businesses whose UK revenue falls in specified bands. The intermediary's qualifying onward disclosure receives the breach-of-confidence and civil-liability protections in section 189(5). The eventual recipient's use for its relevant actions receives the breach-of-confidence protection in section 189(6). The protections cover breach of any obligation of confidence owed by the discloser and civil liability on the discloser's part to the person to whom the information relates, subject to section 189(10).",
     "claimType": "regulatory",
     "source": {
       "title": "Economic Crime and Corporate Transparency Act 2023, section 189",
@@ -9407,11 +9414,11 @@
       "publisher": "legislation.gov.uk (UK National Archives)",
       "date": "2023-10-26"
     },
-    "verifiedOn": "2026-10-04",
-    "reviewDue": "2027-04-04",
+    "verifiedOn": "2026-12-30",
+    "reviewDue": "2027-06-30",
     "status": "verified",
     "location": "financial-crime-information-sharing-guide.html, Routes table",
-    "note": "Section 189(3)(b) revenue bands were amended for financial years from April 2026 by the Finance Act 2026. The guide states only that a revenue threshold applies. Corrected after R17 review: the sender and the intermediary onward disclosure carry the confidence and civil-liability protections (189(2), 189(5)), and the eventual recipient's use carries the confidence protection only (189(6)). Flagged for independent R17 review of the ECCTA, data protection, criminal offence data and tipping-off conclusions before publication."
+    "note": "Corrected 30 Dec 2026: section 189(1)(e) and (f) are conditioned on the information being personal data, and the civil liability protection is limited to liability to the person the information relates to. Prior note: Section 189(3)(b) revenue bands were amended for financial years from April 2026 by the Finance Act 2026. The guide states only that a revenue threshold applies. Corrected after R17 review: the sender and the intermediary onward disclosure carry the confidence and civil-liability protections (189(2), 189(5)), and the eventual recipient's use carries the confidence protection only (189(6)). Flagged for independent R17 review of the ECCTA, data protection, criminal offence data and tipping-off conclusions before publication."
   },
   {
     "claimId": "financial-crime-information-sharing.eccta-privileged-disclosure.006",
@@ -9738,7 +9745,7 @@
   {
     "claimId": "financial-crime-information-sharing.poca-333a-tipping-off.023",
     "guide": "financial-crime-information-sharing-guide.html",
-    "claimText": "POCA section 333A makes it an offence for a person to disclose that the person or another has made a disclosure under Part 7 to a constable, an officer of Revenue and Customs, a nominated officer or an NCA officer, where the disclosure is likely to prejudice any investigation that might follow and the information came in the course of a business in the regulated sector. It is also an offence to disclose that an investigation into allegations of a Part 7 offence is contemplated or being carried out where the disclosure is likely to prejudice it.",
+    "claimText": "POCA section 333A makes it an offence for a person to disclose that the person or another has made a disclosure under Part 7 to a constable, an officer of Revenue and Customs, a nominated officer or an NCA officer, where the disclosure is likely to prejudice any investigation that might follow and the information on which the disclosure is based came in the course of a business in the regulated sector. It is also an offence to disclose that an investigation into allegations of a Part 7 offence is contemplated or being carried out where the disclosure is likely to prejudice that investigation and the information on which the disclosure is based came in the course of a business in the regulated sector. Both are subject to sections 333B to 333D.",
     "claimType": "regulatory",
     "source": {
       "title": "Proceeds of Crime Act 2002, section 333A",
@@ -9746,11 +9753,11 @@
       "publisher": "legislation.gov.uk (UK National Archives)",
       "date": "2002-07-24"
     },
-    "verifiedOn": "2026-10-04",
-    "reviewDue": "2027-04-04",
+    "verifiedOn": "2026-12-30",
+    "reviewDue": "2027-06-30",
     "status": "verified",
     "location": "financial-crime-information-sharing-guide.html, Three questions, Eight-step sequence (SAR boundary), Scenario 2",
-    "note": "Section 333A(1) to (3). Flagged for independent R17 review of the ECCTA, data protection, criminal offence data and tipping-off conclusions before publication."
+    "note": "Completed 30 Dec 2026: the second limb now states the regulated-sector origin condition (333A(3)(c)). Section text read via legislation.gov.uk in a browser. Prior note: Section 333A(1) to (3). Flagged for independent R17 review of the ECCTA, data protection, criminal offence data and tipping-off conclusions before publication."
   },
   {
     "claimId": "financial-crime-information-sharing.poca-333b-333c-exceptions.024",
@@ -9796,7 +9803,7 @@
   {
     "claimId": "financial-crime-information-sharing.poca-339zb-conditions.026",
     "guide": "financial-crime-information-sharing-guide.html",
-    "claimText": "POCA section 339ZB allows a person carrying on business in the regulated sector as a relevant undertaking to disclose information to another such person if an NCA authorised officer or the recipient has requested the disclosure, the required notification has been made to an NCA authorised officer before the disclosure, and the discloser is satisfied that the disclosure will or may assist in determining a matter in connection with a suspicion that a person is engaged in money laundering.",
+    "claimText": "POCA section 339ZB allows a person (A) to disclose information to one or more others if four conditions are met. Condition 1: A carries on business in the regulated sector as a relevant undertaking, the information came to A in the course of that business, and each recipient also carries on business in the regulated sector as a relevant undertaking. Condition 2: an NCA authorised officer has requested the disclosure, or at least one recipient has. Condition 3: the required notification has been made to an NCA authorised officer before the disclosure. Condition 4: A is satisfied the disclosure will or may assist in determining any matter in connection with a suspicion that a person is engaged in money laundering. The section does not require each institution to hold the suspicion independently.",
     "claimType": "regulatory",
     "source": {
       "title": "Proceeds of Crime Act 2002, section 339ZB",
@@ -9804,16 +9811,16 @@
       "publisher": "legislation.gov.uk (UK National Archives)",
       "date": "2002-07-24"
     },
-    "verifiedOn": "2026-10-04",
-    "reviewDue": "2027-04-04",
+    "verifiedOn": "2026-12-30",
+    "reviewDue": "2027-06-30",
     "status": "verified",
     "location": "financial-crime-information-sharing-guide.html, Routes table, Scenario 2",
-    "note": "Section 339ZB(1) to (5). Flagged for independent R17 review of the ECCTA, data protection, criminal offence data and tipping-off conclusions before publication."
+    "note": "Corrected 30 Dec 2026: added the information-origin requirement in 339ZB(2)(b) and removed any implication that both institutions must independently hold a suspicion. Read via legislation.gov.uk in a browser. Prior note: Section 339ZB(1) to (5). Flagged for independent R17 review of the ECCTA, data protection, criminal offence data and tipping-off conclusions before publication."
   },
   {
     "claimId": "financial-crime-information-sharing.poca-339zd-339ze-effect.027",
     "guide": "financial-crime-information-sharing-guide.html",
-    "claimText": "POCA section 339ZD treats a required notification made in good faith as satisfying the required disclosure duties under sections 330 and 331, and treats a joint disclosure report made in good faith as satisfying them for the persons making it, subject to the limits in section 339ZE. A joint disclosure report must be sent within the applicable period, which is 84 days from the required notification where a firm made the request, and must be approved and signed by the nominated officer of each person making it.",
+    "claimText": "POCA section 339ZD treats a required notification made in good faith as satisfying the required disclosure duties under sections 330 and 331, and treats a joint disclosure report made in good faith as satisfying them for the persons making it, subject to the limits in section 339ZE. A joint disclosure report must be sent within the applicable period, which is 84 days from the required notification where a firm made the request, and must be approved and signed by the nominated officer of each person making it or, where there is no nominated officer, by another senior officer (section 339ZD(7)).",
     "claimType": "regulatory",
     "source": {
       "title": "Proceeds of Crime Act 2002, section 339ZD",
@@ -9821,11 +9828,11 @@
       "publisher": "legislation.gov.uk (UK National Archives)",
       "date": "2002-07-24"
     },
-    "verifiedOn": "2026-10-04",
-    "reviewDue": "2027-04-04",
+    "verifiedOn": "2026-12-30",
+    "reviewDue": "2027-06-30",
     "status": "verified",
     "location": "financial-crime-information-sharing-guide.html, Routes table",
-    "note": "Section 339ZD(2) to (7) and section 339ZE. Flagged for independent R17 review of the ECCTA, data protection, criminal offence data and tipping-off conclusions before publication.",
+    "note": "Corrected 30 Dec 2026: added the alternative senior officer provision in 339ZD(7). Prior note: Section 339ZD(2) to (7) and section 339ZE. Flagged for independent R17 review of the ECCTA, data protection, criminal offence data and tipping-off conclusions before publication.",
     "additionalSources": [
       {
         "title": "Proceeds of Crime Act 2002, section 339ZE",
@@ -16399,5 +16406,56 @@
     "status": "verified",
     "location": "digital-identity-cdd-intelligence-brief.html, scenarios 1 and 2 (Source and Action); Reviewers and MLRO teams",
     "note": "Regulations 30 and 31 read on legislation.gov.uk on 30 December 2026. Regulation 30 was amended with effect from 30 June 2026 (paragraphs (1), (1A) and (8)). The page does not say whether any given scenario is a case where CDD cannot be completed; it says that preserved identity evidence does not permit the relationship or transaction to proceed if it cannot. Flagged for independent review."
+  },
+  {
+    "claimId": "aml-guide-part1.sar-routes-portal-api.026",
+    "guide": "aml-guide-part1.html",
+    "claimText": "Most SARs from regulated firms reach the UKFIU electronically through the NCA SAR Portal or its SAR API, so the Portal is not the only submission route. The Portal and API share of SARs is reported in the NCA annual SARs data (see AML guide Part 2 for the channel split).",
+    "claimType": "statistic",
+    "source": {
+      "title": "Suspicious Activity Reports Annual Report 2025-26 (April 2025 to March 2026)",
+      "url": "https://www.nationalcrimeagency.gov.uk/who-we-are/publications/831-sars-annual-report-2026/file",
+      "publisher": "National Crime Agency",
+      "date": "2025-11-01"
+    },
+    "verifiedOn": "2026-12-30",
+    "reviewDue": "2027-12-30",
+    "status": "verified",
+    "location": "aml-guide-part1.html, UKFIU callout",
+    "note": "Added 30 Dec 2026 to replace the unsupported statement that all SARs go through the Portal. The Portal and API share (84.83% in 2025/26, 83.71% in 2024/25) is carried and verified in AML Part 2; Part 1 deliberately states no percentage."
+  },
+  {
+    "claimId": "aml-guide-part1.reg-34a-commencement.027",
+    "guide": "aml-guide-part1.html",
+    "claimText": "New regulation 34A of the Money Laundering Regulations 2017, inserted by regulation 20 of S.I. 2026/621, comes into force on 1 February 2027 and is not in force at 30 December 2026.",
+    "claimType": "regulatory",
+    "source": {
+      "title": "The Money Laundering and Terrorist Financing (Amendment) Regulations 2026, regulation 1",
+      "url": "https://www.legislation.gov.uk/uksi/2026/621",
+      "publisher": "legislation.gov.uk",
+      "date": "2026-06-09"
+    },
+    "verifiedOn": "2026-12-30",
+    "reviewDue": "2027-06-30",
+    "status": "verified",
+    "location": "aml-guide-part1.html, MLR law card and 2026 amendments callout",
+    "note": "Added 30 Dec 2026. Reading of regulation 1(4) of SI 2026/621 as in the customer-risk-score-decision-framework commencement claim."
+  },
+  {
+    "claimId": "gambling-white-label-blind-spot-guide.lccp-12-1-1-12-1-2-scope.012",
+    "guide": "gambling-white-label-blind-spot-guide.html",
+    "claimText": "LCCP condition 12.1.1 (prevention of money laundering and terrorist financing) applies to all operating licences except gaming machine technical and gambling software licences, and requires a money laundering and terrorist financing risk assessment reviewed at least annually and appropriate policies, procedures and controls. LCCP condition 12.1.2 applies only to remote casino operating licences where any of the licensee's remote gambling equipment is located outside Great Britain, and requires compliance with the money laundering regulations as they relate to casinos whether or not they otherwise apply.",
+    "claimType": "regulatory",
+    "source": {
+      "title": "Gambling Commission, LCCP conditions 12.1.1 and 12.1.2",
+      "url": "https://www.gamblingcommission.gov.uk/licensees-and-businesses/lccp/condition/12-1-1-anti-money-laundering-prevention-of-money-laundering-and-terrorist",
+      "publisher": "Gambling Commission",
+      "date": "2026-12-30"
+    },
+    "verifiedOn": "2026-12-30",
+    "reviewDue": "2027-12-30",
+    "status": "verified",
+    "location": "gambling-white-label-blind-spot-guide.html, Chapter 1 legal context",
+    "note": "Added 30 Dec 2026. Condition 12.1.2 text read from https://www.gamblingcommission.gov.uk/licensees-and-businesses/lccp/condition/12-1-2-anti-money-laundering-measures-for-operators-based-in-foreign . Flagged for manual external review."
   }
 ]

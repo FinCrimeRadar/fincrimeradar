@@ -79,13 +79,22 @@
       limit: 'A commencement instrument fixing the date the offence took effect, not the substantive offence itself.'
     },
     '8': {
-      claim: 'A parent undertaking is a large organisation if its group, aggregating each member’s turnover, balance sheet total and employee count under section 201, met at least two of the three thresholds.',
+      claim: 'For the purposes of section 199(1) and (2), a parent undertaking that is a relevant body is a large organisation only if its group satisfied two or more of: aggregate turnover above £36 million net (£43.2 million gross), aggregate balance sheet total above £18 million net (£21.6 million gross), and more than 250 aggregate employees, in the financial year preceding the year of the fraud offence, with the figures aggregated under section 201 for each group member.',
       title: 'Economic Crime and Corporate Transparency Act 2023, section 202',
       publisher: 'legislation.gov.uk (UK National Archives)',
       date: 'Current text as enacted',
-      verified: '16 September 2026',
+      verified: '30 December 2026',
       url: 'https://www.legislation.gov.uk/ukpga/2023/56/section/202',
       limit: 'A specific group structure needs checking against section 202 directly.'
+    },
+    '9': {
+      claim: 'The SFO announced on 16 December 2026 an investigation into alleged fraud at Evri, including whether the company failed to prevent that fraud under section 199, described as believed to be the first public example of an investigation under the offence. It reports no charge or finding.',
+      title: 'Investigation into fraud at courier company Evri',
+      publisher: 'Serious Fraud Office (gov.uk)',
+      date: 'Published 16 December 2026',
+      verified: '29 December 2026',
+      url: 'https://www.gov.uk/government/news/investigation-into-fraud-at-courier-company-evri',
+      limit: 'An announced investigation only; it establishes no finding against the company.'
     }
   };
 
