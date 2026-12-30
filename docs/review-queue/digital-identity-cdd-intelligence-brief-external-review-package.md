@@ -2,6 +2,8 @@
 
 Status: **PREPARED, NOT REVIEWED. No external review outcome exists for this page and none is recorded here.** The outcome section at the end is blank. Only the founder records a reviewer name, date and verdict, after a human has run the review outside Claude Code (CLAUDE.md sections 7 and 15). The `PASS` in the source pack (section 8, Codex, 6 October 2026) is a queue-gate decision that the topic may proceed to drafting. It is not an independent review of the published page and must not be described as one.
 
+Update, 30 December 2026: an independent ChatGPT review of main `a8c01f4` (reported by the founder) held this page pending bounded corrections. The corrections are listed in `docs/review-queue/remediation-2026-12-30-crs-di.md`. The claim, scenario and quiz sections below describe main `a8c01f4` and are superseded where that record says so. No PASS is recorded and the outcome table remains blank.
+
 Page: `digital-identity-cdd-intelligence-brief.html` (public URL `https://fincrimeradar.org/digital-identity-cdd-intelligence-brief.html`). Prepared on 30 December 2026 against `main` at `9c1f4ec5114304b4d430203094e323bf154a7668`. Source pack: `docs/review-queue/digital-identity-cdd-source-pack.md`. Evidence date of the page: 6 October 2026. The page text has not changed in substance since publication on 6 October 2026; later commits changed navigation, consent, byline and accessibility markup only (`git log` for the file lists them). Review batch: `docs/review-queue/external-review-batch-2026-12-30.md`.
 
 ## 1. What the reviewer is being asked to decide
@@ -317,11 +319,11 @@ You are an independent legal and regulatory reviewer. Review the page `digital-i
 
 | Field | Value |
 | --- | --- |
-| Reviewer and tool | |
-| Review date | |
-| Head SHA reviewed | |
-| Verdict (PASS or HOLD) | |
-| Unresolved findings | |
-| Corrections required before approval | |
+| Reviewer and tool | ChatGPT (independent of the Claude Code session), as reported by the founder |
+| Review date | 30 December 2026 |
+| Head SHA reviewed | `3460663c540c871f45451d1ea1cbc2c2b4416bf3` (PR #74) |
+| Verdict (PASS or HOLD) | PASS (remediation review). Earlier verdict on main `a8c01f4`, same date: HOLD pending bounded corrections, preserved above |
+| Unresolved findings | None reported |
+| Corrections required before approval | None |
 
-Until this table is completed by the founder, the Digital Identity brief has no recorded external review outcome and must not be described as externally reviewed.
+This PASS is an independent regulatory review outcome. It is not founder editorial approval, and none is recorded.

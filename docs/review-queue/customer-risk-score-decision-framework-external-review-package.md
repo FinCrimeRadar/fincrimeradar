@@ -2,6 +2,8 @@
 
 Status: **PREPARED, NOT REVIEWED. No review outcome exists and none is recorded here.** The outcome section at the end is deliberately blank. Only the founder records a reviewer name, date and verdict, after a human has run the review outside Claude Code (CLAUDE.md sections 7 and 15).
 
+Update, 30 December 2026: an independent ChatGPT review of main `a8c01f4` (reported by the founder) held this page pending bounded corrections. The corrections are listed in `docs/review-queue/remediation-2026-12-30-crs-di.md`. The claim, scenario and quiz sections below describe main `a8c01f4` and are superseded where that record says so. No PASS is recorded and the outcome table remains blank.
+
 Page: `customer-risk-score-decision-framework.html`. Prepared on 29 December 2026 against `main` at `ca9376998ead2614122b389f86d20dc62c02a0b8`. Extended on 30 December 2026 against `main` at `9c1f4ec5114304b4d430203094e323bf154a7668` with the exact ledger claims, primary sources, scenarios and quiz answers (sections 6 to 9), so the reviewer does not need the repository. This package belongs to review batch `docs/review-queue/external-review-batch-2026-12-30.md`.
 
 ## 1. What this package adds to the existing brief
@@ -353,15 +355,15 @@ Graded options as coded in the page (grade values are what the page awards):
 - a) The numerical score that the firm's customer risk model produces.
 - b) The firm's regulation 18(1) risk assessment and its assessment of the risk in the particular case.  **[page marks this correct]**
 - c) The customer's position in a three-band rating scale.
-## 10. Outcome record (blank, to be completed by the founder after a human review)
+## 10. Outcome record (completed 30 December 2026 from the founder-reported review; earlier HOLD preserved in the update note at the top)
 
 | Field | Value |
 | --- | --- |
-| Reviewer and tool | |
-| Review date | |
-| Head SHA reviewed | |
-| Verdict (PASS or HOLD) | |
-| Unresolved findings | |
-| Corrections required before approval | |
+| Reviewer and tool | ChatGPT (independent of the Claude Code session), as reported by the founder |
+| Review date | 30 December 2026 |
+| Head SHA reviewed | `3460663c540c871f45451d1ea1cbc2c2b4416bf3` (PR #74) |
+| Verdict (PASS or HOLD) | PASS (remediation review). Earlier verdict on main `a8c01f4`, same date: HOLD pending bounded corrections, preserved above |
+| Unresolved findings | None reported |
+| Corrections required before approval | None outstanding. One clarification requested with the PASS (a low score alone does not establish incorrect treatment, only an omitted mandatory EDD does), applied after the reviewed SHA and recorded in `docs/review-queue/remediation-2026-12-30-crs-di.md` |
 
-Until this table is completed by the founder, the Customer Risk Score framework has no recorded external review outcome and must not be described as externally reviewed.
+This PASS is an independent regulatory review outcome. It is not founder editorial approval, and none is recorded.

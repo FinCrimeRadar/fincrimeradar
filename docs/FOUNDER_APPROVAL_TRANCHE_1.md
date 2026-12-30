@@ -28,13 +28,13 @@ Order is suggested reading order, easiest first. "Recorded independent review" l
 | 7 | /scam-compound-money-laundering-guide.html | 7462 | Recorded in a ledger note: two-round Codex review with four material corrections; no final verdict line | None | Long page with composite scenarios; confirm each is labelled illustrative. Designations age quickly |
 | 8 | /financial-crime-information-sharing-guide.html | 9494 | Not recorded | None | Recheck the two ICO pages marked under review; confirm gateway wording |
 | 9 | /gambling-white-label-blind-spot-guide.html | 4621 | Not recorded | None | Confirm each named UKGC investigation against its notice |
-| 10 | /customer-risk-score-decision-framework.html | 10637 | **Not recorded.** Review package prepared (`docs/review-queue/customer-risk-score-decision-framework-external-review-package.md`), outcome blank | None | Hold approval until the independent review exists |
+| 10 | /customer-risk-score-decision-framework.html | 10637 | **Independent regulatory review: PASS.** ChatGPT (reported by the founder), 30 December 2026, on PR #74 head `3460663`, after an earlier HOLD the same day on `a8c01f4` that is preserved. Corrections CR01 to CR08 applied, plus one clarification requested with the PASS (`docs/review-queue/remediation-2026-12-30-crs-di.md`). Package: `docs/review-queue/customer-risk-score-decision-framework-external-review-package.md` | None | Hold approval until the independent review exists |
 
 Counts: three pages (rows 1 to 3) have a page-level independent review on record; four (rows 4 to 7) have only claim-level or partial notes; three (rows 8 to 10) have none recorded. Only row 1 has a founder approval.
 
 ## Where the digital identity brief sits
 
-`/digital-identity-cdd-intelligence-brief.html` is in tranche 2, not this tranche. It has no recorded independent review. Its package is prepared in the same review batch as the Customer Risk Score framework (`docs/review-queue/external-review-batch-2026-12-30.md`). Its source pack contains a Codex queue-gate PASS of 6 October 2026, which approved drafting, not the published page.
+`/digital-identity-cdd-intelligence-brief.html` is in tranche 2, not this tranche. An independent ChatGPT review dated 30 December 2026 (reported by the founder) held it pending bounded corrections, DI01 to DI06, and a remediation review of the same date on PR #74 head `3460663` returned PASS, as reported by the founder (`docs/review-queue/remediation-2026-12-30-crs-di.md`). That is independent regulatory review, not founder editorial approval. Its package is prepared in the same review batch as the Customer Risk Score framework (`docs/review-queue/external-review-batch-2026-12-30.md`). Its source pack contains a Codex queue-gate PASS of 6 October 2026, which approved drafting, not the published page.
 
 ## What you decide, per page (blank)
 
