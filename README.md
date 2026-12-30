@@ -90,6 +90,10 @@ FinCrimeRadar is an **educational tool** only. Results are for learning purposes
 
 ---
 
-## License
+## Licence and what it covers
 
-MIT License — free to use, modify, and distribute.
+**Source code: MIT.** The source code in this repository is licensed under the [MIT Licence](LICENSE), copyright FinCrimeRadar Ltd. That means the JavaScript, stylesheets, serverless functions (`api/`), build, validation and test tooling (`scripts/`, `tests/`), and configuration files, and the page markup, scripts and styles inside the HTML files. You may use, copy, modify and distribute that code under the licence terms.
+
+**Not covered by the MIT Licence: all rights reserved.** Copyright in the original articles, guides, scenarios, tables, figures and illustrations, editorial assets (including drafts, the verification ledger, images, diagrams, social cards and photographs), and the FinCrimeRadar name, logo and branding remains with FinCrimeRadar Ltd. This includes the text and other editorial content inside the HTML pages. Copying or republishing that material needs prior written consent (see the [Terms of Service](https://fincrimeradar.org/terms.html)). The licence gives no right to use the FinCrimeRadar name or branding.
+
+**Third-party data and assets.** Data, fonts, images and other material from third parties keep their own licences and terms, including OpenSanctions and other public data sources. Nothing here relicenses them. The screening API lives in a separate repository, [fincrimeradar-api](https://github.com/FinCrimeRadar/fincrimeradar-api), which carries its own licence terms.
