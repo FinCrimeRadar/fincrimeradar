@@ -37,6 +37,16 @@ class DigestTests(unittest.TestCase):
         bad = d.build_digest_html().replace("</body>", '<a href="https://fincrimeradar.org/screen.html">Try the screening tool</a></body>')
         self.assertTrue(any("screening" in p for p in d.check_digest_html(bad)))
 
+    def test_tracking_safeguards_in_the_check(self):
+        good = d.build_digest_html()
+        for bad, word in (
+            (good.replace("</body>", '<img src="https://x.example/p.gif"></body>'), "image tag"),
+            (good.replace("</body>", '<a href="https://fincrimeradar.org/a?utm_source=x">a</a></body>'), "utm_"),
+            (good.replace("</body>", '<a href="https://tracker.example/x">a</a></body>'), "outside"),
+        ):
+            self.assertTrue(any(word in p for p in d.check_digest_html(bad)), word)
+        self.assertNotIn("<img", good.lower())
+
     def test_send_campaign_refuses_a_bad_digest_before_any_network_call(self):
         env = {"BREVO_API_KEY": "k", "BREVO_LIST_ID": "1", "BREVO_SENDER_EMAIL": "a@b.co"}
         with mock.patch.dict(os.environ, env), mock.patch.object(d.requests, "post", no_network):

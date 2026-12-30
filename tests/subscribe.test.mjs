@@ -1,20 +1,30 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import handler, { NOTICE_VERSION, SOURCES, LIMITS, parseContact } from '../api/subscribe.js';
+import { createHash } from 'node:crypto';
+import handler, { NOTICE_VERSION, SOURCES, LIMITS, parseContact, DECIDE_SCRIPT } from '../api/subscribe.js';
 
-const ENV = { BREVO_API_KEY: 'k', BREVO_LIST_ID: '7', BREVO_DOI_TEMPLATE_ID: '12', UPSTASH_REDIS_REST_URL: 'https://redis.test', UPSTASH_REDIS_REST_TOKEN: 't' };
+const ENV = { BREVO_API_KEY: 'k', BREVO_LIST_ID: '7', BREVO_DOI_TEMPLATE_ID: '12', KV_REST_API_URL: 'https://redis.test', KV_REST_API_TOKEN: 'token-for-tests' };
 
-// In-memory stand-in for the Upstash REST pipeline endpoint (INCR, EXPIRE NX, SET NX EX, DEL).
+// In-memory stand-in for the Upstash REST pipeline endpoint. EVAL runs a JS port of DECIDE_SCRIPT (Redis executes
+// the real Lua atomically; this port mirrors it line for line). The tests check the commands we send, not Lua itself.
 function makeStore() {
   const kv = new Map();
-  const exec = ([cmd, key, ...a]) => {
-    if (cmd === 'INCR') { const n = (kv.get(key) || 0) + 1; kv.set(key, n); return n; }
-    if (cmd === 'EXPIRE') return 1;
-    if (cmd === 'SET') { if (a.includes('NX') && kv.has(key)) return null; kv.set(key, a[0]); return 'OK'; }
-    if (cmd === 'DEL') { const had = kv.delete(key); return had ? 1 : 0; }
+  const log = [];
+  const exec = ([cmd, ...a]) => {
+    log.push([cmd, ...a]);
+    if (cmd === 'EVAL') {
+      assert.equal(a[0], DECIDE_SCRIPT);
+      const [, , k1, k2, k3, ipMax, allMax, win, cool] = a;
+      const inc = (k) => { const n = (kv.get(k) || 0) + 1; kv.set(k, n); return n; };
+      const ip = inc(k1); const all = inc(k2);
+      if (ip > Number(ipMax) || all > Number(allMax)) return 1;
+      if (!kv.has(k3)) { kv.set(k3, '1'); return 0; }
+      return 2;
+    }
+    if (cmd === 'DEL') { const had = kv.delete(a[0]); return had ? 1 : 0; }
     throw new Error('unexpected redis command ' + cmd);
   };
-  return { kv, pipeline: (cmds) => cmds.map((x) => ({ result: exec(x) })) };
+  return { kv, log, pipeline: (cmds) => cmds.map((x) => ({ result: exec(x) })) };
 }
 let STORE = makeStore();
 const IP = { 'x-real-ip': '203.0.113.9' };
@@ -29,11 +39,11 @@ function res() {
 }
 
 // lookup: { status, body } for GET /contacts/{email}; doi: { status, body } for the confirmation call.
-async function run(body, { lookup = { status: 404, body: {} }, doi = { status: 204, body: {} }, env = ENV, method = 'POST', headers = IP, store = STORE, redisDown = false } = {}) {
+async function run(body, { lookup = { status: 404, body: {} }, doi = { status: 204, body: {} }, env = ENV, method = 'POST', headers = IP, store = STORE, redisDown = false, doiThrow = false, lookupThrow = false } = {}) {
   const calls = [];
   const realFetch = globalThis.fetch;
   const saved = {};
-  for (const k of ['BREVO_API_KEY', 'BREVO_LIST_ID', 'BREVO_DOI_TEMPLATE_ID', 'BREVO_DOI_REDIRECT_URL', 'UPSTASH_REDIS_REST_URL', 'UPSTASH_REDIS_REST_TOKEN', 'KV_REST_API_URL', 'KV_REST_API_TOKEN']) { saved[k] = process.env[k]; delete process.env[k]; }
+  for (const k of ['SIGNUP_HASH_KEY', 'BREVO_API_KEY', 'BREVO_LIST_ID', 'BREVO_DOI_TEMPLATE_ID', 'BREVO_DOI_REDIRECT_URL', 'UPSTASH_REDIS_REST_URL', 'UPSTASH_REDIS_REST_TOKEN', 'KV_REST_API_URL', 'KV_REST_API_TOKEN']) { saved[k] = process.env[k]; delete process.env[k]; }
   Object.assign(process.env, env);
   globalThis.fetch = async (url, init = {}) => {
     if (String(url).startsWith('https://redis.test')) {
@@ -43,6 +53,8 @@ async function run(body, { lookup = { status: 404, body: {} }, doi = { status: 2
     }
     calls.push({ url: String(url), method: init.method || 'GET', body: init.body ? JSON.parse(init.body) : null });
     const isLookup = !String(url).endsWith('doubleOptinConfirmation');
+    if (isLookup && lookupThrow) throw new Error('lookup network down');
+    if (!isLookup && doiThrow) throw new Error('timeout');
     const r = isLookup ? lookup : doi;
     return { status: r.status, ok: r.status >= 200 && r.status < 300, json: async () => r.body };
   };
@@ -240,10 +252,89 @@ test('rate limit state holds hashes, not raw addresses or IPs', async () => {
 });
 
 test('no rate limit store, a store outage or an unknown client address fails closed', async () => {
-  const env = { ...ENV }; delete env.UPSTASH_REDIS_REST_URL; delete env.UPSTASH_REDIS_REST_TOKEN;
+  const env = { ...ENV }; delete env.KV_REST_API_URL; delete env.KV_REST_API_TOKEN;
   for (const opts of [{ env }, { redisDown: true }, { headers: {} }]) {
     const { out, calls } = await run({ email: 'a@b.co', source: 'footer' }, opts);
     assert.equal(out.code, 503);
     assert.equal(calls.length, 0);
   }
+});
+
+// ---- atomic counters, uncertain delivery, keyed hashing ----
+
+const decisionCommands = (store) => store.log.filter((c) => c[0] !== 'DEL');
+
+test('the limit and cooldown decision is one atomic EVAL, never separate INCR or SET calls', async () => {
+  await run({ email: 'a@b.co', source: 'footer' });
+  const cmds = decisionCommands(STORE);
+  assert.equal(cmds.length, 1);
+  assert.equal(cmds[0][0], 'EVAL');
+  assert.match(DECIDE_SCRIPT, /INCR[\s\S]*INCR[\s\S]*SET[\s\S]*NX/);
+});
+
+test('simultaneous requests for one address produce exactly one confirmation email', async () => {
+  const runs = await Promise.all(Array.from({ length: 8 }, (_, i) => run({ email: 'same@b.co', source: 'footer' }, { headers: { 'x-real-ip': `192.0.2.${i + 1}` } })));
+  assert.equal(runs.flatMap((r) => doiCalls(r.calls)).length, 1);
+  assert.ok(runs.every((r) => r.out.code === 200));
+});
+
+test('a request refused by a limit does not consume the per-address cooldown', async () => {
+  for (let i = 1; i <= LIMITS.ipPerHour; i++) await run({ email: `fill${i}@b.co`, source: 'footer' });
+  const refused = await run({ email: 'victim@b.co', source: 'footer' });
+  assert.equal(refused.out.code, 429);
+  const later = await run({ email: 'victim@b.co', source: 'footer' }, { headers: { 'x-real-ip': '198.51.100.77' } });
+  assert.equal(doiCalls(later.calls).length, 1);
+});
+
+test('uncertain delivery keeps the cooldown: a timeout on the confirmation request is not retried into a second email', async () => {
+  const first = await run({ email: 'u@b.co', source: 'footer' }, { doiThrow: true });
+  assert.equal(first.out.code, 503);
+  assert.match(first.out.body.error, /Check your inbox/);
+  const retry = await run({ email: 'u@b.co', source: 'footer' }, { headers: { 'x-real-ip': '198.51.100.20' } });
+  assert.equal(retry.calls.length, 0, 'no lookup and no second confirmation request');
+  assert.equal(retry.out.code, 200);
+});
+
+test('a Brevo 5xx on the confirmation request is also treated as uncertain', async () => {
+  const first = await run({ email: 'u5@b.co', source: 'footer' }, { doi: { status: 502, body: {} } });
+  assert.equal(first.out.code, 503);
+  const retry = await run({ email: 'u5@b.co', source: 'footer' }, { headers: { 'x-real-ip': '198.51.100.21' } });
+  assert.equal(doiCalls(retry.calls).length, 0);
+});
+
+test('certain non-delivery releases the cooldown: Brevo 4xx, Brevo 429 and a failed lookup', async () => {
+  for (const [i, opts] of [[0, { doi: { status: 400, body: {} } }], [1, { doi: { status: 429, body: {} } }], [2, { lookupThrow: true }], [3, { lookup: { status: 503, body: {} } }]]) {
+    const email = `cert${i}@b.co`;
+    const first = await run({ email, source: 'footer' }, opts);
+    assert.ok([400, 500, 503].includes(first.out.code), `case ${i}`);
+    const retry = await run({ email, source: 'footer' }, { headers: { 'x-real-ip': `198.51.100.${30 + i}` } });
+    assert.equal(doiCalls(retry.calls).length, 1, `case ${i} can retry`);
+  }
+});
+
+test('a confirmation request that Brevo accepted keeps the cooldown', async () => {
+  await run({ email: 'ok@b.co', source: 'footer' });
+  assert.equal(STORE.log.filter((c) => c[0] === 'DEL').length, 0);
+});
+
+test('keys are keyed HMACs: not plain SHA-256 of the address or IP, and they depend on the key', async () => {
+  await run({ email: 'private.person@example.org', source: 'footer' });
+  const keys = [...STORE.kv.keys()];
+  for (const raw of ['private.person@example.org', '203.0.113.9']) {
+    const plain = createHash('sha256').update(raw).digest('hex').slice(0, 32);
+    assert.ok(!keys.some((k) => k.includes(plain) || k.includes(raw)), 'no unkeyed hash for ' + raw);
+  }
+  const other = makeStore();
+  await run({ email: 'private.person@example.org', source: 'footer' }, { env: { ...ENV, SIGNUP_HASH_KEY: 'k'.repeat(40) }, store: other });
+  const again = makeStore();
+  await run({ email: 'private.person@example.org', source: 'footer' }, { store: again });
+  const emailKey = (st) => [...st.kv.keys()].find((k) => k.startsWith('fcr:sub:email:'));
+  assert.notEqual(emailKey(other), emailKey(again), 'a different key gives different hashes');
+  assert.equal(emailKey(again), emailKey(STORE), 'same key and input give the same hash');
+});
+
+test('a SIGNUP_HASH_KEY shorter than 32 characters fails closed', async () => {
+  const { out, calls } = await run({ email: 'a@b.co', source: 'footer' }, { env: { ...ENV, SIGNUP_HASH_KEY: 'short' } });
+  assert.equal(out.code, 503);
+  assert.equal(calls.length, 0);
 });

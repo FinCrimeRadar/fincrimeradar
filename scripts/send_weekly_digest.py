@@ -430,6 +430,15 @@ def check_digest_html(html_content):
     problems = []
     if UNSUBSCRIBE_TAG not in html_content:
         problems.append("missing the Brevo unsubscribe placeholder {{ unsubscribe }}")
+    # Email tracking safeguard: our own content adds no tracking pixel, no campaign tags and no third-party links.
+    # (Brevo's own open and click tracking is an account setting that this script cannot see or change.)
+    if re.search(r"<img\b", html_content, re.I):
+        problems.append("contains an image tag, which could act as a tracking pixel")
+    if re.search(r"utm_[a-z]+=", html_content, re.I):
+        problems.append("contains utm_ campaign tracking parameters")
+    for href in re.findall(r'href="([^"]*)"', html_content, re.I):
+        if href != UNSUBSCRIBE_TAG and not re.match(r"https://(www\.)?fincrimeradar\.org(/|$)", href):
+            problems.append(f"links outside fincrimeradar.org ({href[:60]})")
     for pattern in FORBIDDEN_DIGEST_PATTERNS:
         if re.search(pattern, html_content, re.I):
             problems.append(f"promotes or links the paused screening tool (matched {pattern!r})")

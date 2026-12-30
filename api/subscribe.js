@@ -16,21 +16,32 @@
 // ask by email so a human can decide.
 //
 // Abuse protection. State must be shared across serverless instances, so counters live in an Upstash Redis REST
-// store (Vercel Marketplace). With no store configured, or if it errors, signup fails closed (503) and nothing is
-// sent to Brevo. Keys hold SHA-256 hashes only, never raw email addresses or IPs.
+// store (Vercel Marketplace). With no store, no hash key, or any store error, signup fails closed (503) and nothing
+// is sent to Brevo.
 //   per IP:    5 signup requests per hour (429 with Retry-After)
 //   global:    100 signup requests per hour (429), protects the Brevo quota
 //   per email: one confirmation request per hour. A repeat inside the hour gets the normal neutral response and
 //              Brevo is not called again, so nobody can use the form to mail-bomb an address.
+// All three decisions are made by ONE Lua script, so they are atomic: two simultaneous requests cannot both pass
+// the cooldown, and a request refused by a limit never consumes the per-email cooldown.
+// Keys hold keyed HMAC-SHA256 values, never raw addresses and never plain hashes (an unkeyed hash of an email or IPv4
+// address can be reversed by guessing). The key is SIGNUP_HASH_KEY (32 characters or more); if that is not set it is
+// derived from the Redis REST token, so rotating the token resets the counters and nothing else.
+//
+// Uncertain delivery. If the confirmation request fails in a way that leaves it unknown whether Brevo sent the email
+// (timeout, network error, 5xx), the cooldown is KEPT and the person is told to check their inbox and retry after an
+// hour. Releasing it would let a retry send a second email. Only failures where Brevo certainly did not send (lookup
+// failures, 4xx from Brevo) release the cooldown.
 //
 // Required environment variables, set in Vercel project settings:
 //   BREVO_API_KEY               Brevo account API key
 //   BREVO_LIST_ID               numeric id of the list contacts join after confirming
 //   BREVO_DOI_TEMPLATE_ID       numeric id of the Brevo double opt-in email template
 //   BREVO_DOI_REDIRECT_URL      optional, where the confirmation link lands (default below)
-//   UPSTASH_REDIS_REST_URL / UPSTASH_REDIS_REST_TOKEN   (or KV_REST_API_URL / KV_REST_API_TOKEN) rate limit store
+//   KV_REST_API_URL / KV_REST_API_TOKEN   (or UPSTASH_REDIS_REST_URL / UPSTASH_REDIS_REST_TOKEN) rate limit store
+//   SIGNUP_HASH_KEY             optional, 32+ character secret for the keyed hashes (derived from the token if unset)
 
-import { createHash } from 'node:crypto';
+import { createHmac } from 'node:crypto';
 
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 export const NOTICE_VERSION = '2026-12-30';
@@ -39,7 +50,26 @@ const DEFAULT_REDIRECT = 'https://fincrimeradar.org/knowledge.html?subscribed=1'
 const BREVO = 'https://api.brevo.com/v3';
 export const LIMITS = { ipPerHour: 5, globalPerHour: 100, emailCooldownSeconds: 3600, windowSeconds: 3600 };
 
-const sha = (v) => createHash('sha256').update(String(v)).digest('hex').slice(0, 32);
+const BREVO_TIMEOUT_MS = 8000;
+const STORE_TIMEOUT_MS = 3000;
+
+// One atomic decision. Returns 1 when over a limit, 2 when the address is inside its cooldown, 0 to proceed.
+export const DECIDE_SCRIPT = `
+local ip = redis.call('INCR', KEYS[1])
+if ip == 1 then redis.call('EXPIRE', KEYS[1], ARGV[3]) end
+local all = redis.call('INCR', KEYS[2])
+if all == 1 then redis.call('EXPIRE', KEYS[2], ARGV[3]) end
+if ip > tonumber(ARGV[1]) or all > tonumber(ARGV[2]) then return 1 end
+if redis.call('SET', KEYS[3], '1', 'NX', 'EX', ARGV[4]) then return 0 end
+return 2`;
+
+function hashKey() {
+  const explicit = process.env.SIGNUP_HASH_KEY;
+  if (explicit) return explicit.length >= 32 ? explicit : null;
+  const token = process.env.UPSTASH_REDIS_REST_TOKEN || process.env.KV_REST_API_TOKEN;
+  return token ? createHmac('sha256', token).update('fcr-signup-hash-key-v1').digest('hex') : null;
+}
+const mac = (key, purpose, value) => createHmac('sha256', key).update(`${purpose}:${value}`).digest('hex').slice(0, 40);
 const isIdList = (v) => Array.isArray(v) && v.every((n) => Number.isInteger(n) && n > 0);
 
 // Fail closed on any lookup body that is not exactly the documented shape. Brevo may send listUnsubscribed as
@@ -68,19 +98,13 @@ function store() {
       method: 'POST',
       headers: { Authorization: `Bearer ${token}`, 'Content-Type': 'application/json' },
       body: JSON.stringify(commands),
+      signal: AbortSignal.timeout(STORE_TIMEOUT_MS),
     });
     if (!r.ok) throw new Error(`rate limit store ${r.status}`);
     const out = await r.json();
     if (!Array.isArray(out) || out.length !== commands.length || out.some((x) => x && x.error)) throw new Error('rate limit store bad reply');
     return out.map((x) => x.result);
   };
-}
-
-// Fixed window counter. Returns the count after this request.
-async function hit(redis, key, windowSeconds) {
-  const [n] = await redis([['INCR', key], ['EXPIRE', key, windowSeconds, 'NX']]);
-  if (!Number.isInteger(n)) throw new Error('rate limit store bad count');
-  return n;
 }
 
 export default async function handler(req, res) {
@@ -112,22 +136,23 @@ export default async function handler(req, res) {
   // Abuse protection, before anything is sent to Brevo.
   const redis = store();
   const ip = clientIp(req);
-  if (!redis || !ip) {
-    console.error('subscribe: rate limit store or client address unavailable, failing closed');
+  const key = hashKey();
+  if (!redis || !ip || !key) {
+    console.error('subscribe: rate limit store, hash key or client address unavailable, failing closed');
     return res.status(503).json({ error: 'Signup is temporarily unavailable' });
   }
-  const emailKey = `fcr:sub:email:${sha(email)}`;
+  const emailKey = `fcr:sub:email:${mac(key, 'email', email)}`;
   try {
     const bucket = Math.floor(Date.now() / (LIMITS.windowSeconds * 1000));
-    const ipCount = await hit(redis, `fcr:sub:ip:${sha(ip)}:${bucket}`, LIMITS.windowSeconds * 2);
-    const globalCount = await hit(redis, `fcr:sub:all:${bucket}`, LIMITS.windowSeconds * 2);
-    if (ipCount > LIMITS.ipPerHour || globalCount > LIMITS.globalPerHour) {
+    const [decision] = await redis([['EVAL', DECIDE_SCRIPT, 3,
+      `fcr:sub:ip:${mac(key, 'ip', ip)}:${bucket}`, `fcr:sub:all:${bucket}`, emailKey,
+      LIMITS.ipPerHour, LIMITS.globalPerHour, LIMITS.windowSeconds * 2, LIMITS.emailCooldownSeconds]]);
+    if (decision === 1) {
       res.setHeader('Retry-After', String(LIMITS.windowSeconds));
       return res.status(429).json({ error: 'Too many signup attempts. Try again later.' });
     }
-    // Duplicate confirmation protection: claim the per-email cooldown atomically.
-    const [claimed] = await redis([['SET', emailKey, '1', 'NX', 'EX', LIMITS.emailCooldownSeconds]]);
-    if (claimed !== 'OK') return res.status(200).json({ success: true, pending: true });
+    if (decision === 2) return res.status(200).json({ success: true, pending: true });
+    if (decision !== 0) throw new Error('unexpected decision ' + decision);
   } catch (err) {
     console.error('subscribe: rate limit store error, failing closed', err);
     return res.status(503).json({ error: 'Signup is temporarily unavailable' });
@@ -137,9 +162,10 @@ export default async function handler(req, res) {
   const headers = { Accept: 'application/json', 'Content-Type': 'application/json', 'api-key': apiKey };
   const pending = () => res.status(200).json({ success: true, pending: true });
 
+  // 1. Look the contact up first. Never reactivate a suppressed contact. Nothing has been sent yet, so any failure
+  //    here is certain not to have emailed anyone and releases the cooldown.
   try {
-    // 1. Look the contact up first. Never reactivate a suppressed contact.
-    const look = await fetch(`${BREVO}/contacts/${encodeURIComponent(email)}`, { method: 'GET', headers });
+    const look = await fetch(`${BREVO}/contacts/${encodeURIComponent(email)}`, { method: 'GET', headers, signal: AbortSignal.timeout(BREVO_TIMEOUT_MS) });
     if (look.status === 200) {
       const c = parseContact(await look.json().catch(() => null));
       if (!c) {
@@ -153,11 +179,19 @@ export default async function handler(req, res) {
       await release();
       return res.status(500).json({ error: 'Server error' });
     }
+  } catch (err) {
+    console.error('subscribe: Brevo lookup network error', err);
+    await release();
+    return res.status(500).json({ error: 'Server error' });
+  }
 
-    // 2. Ask Brevo to send the confirmation email. The contact joins the list only after confirming.
-    const response = await fetch(`${BREVO}/contacts/doubleOptinConfirmation`, {
+  // 2. Ask Brevo to send the confirmation email. The contact joins the list only after confirming.
+  let response;
+  try {
+    response = await fetch(`${BREVO}/contacts/doubleOptinConfirmation`, {
       method: 'POST',
       headers,
+      signal: AbortSignal.timeout(BREVO_TIMEOUT_MS),
       body: JSON.stringify({
         email,
         includeListIds: [listId],
@@ -170,15 +204,20 @@ export default async function handler(req, res) {
         },
       }),
     });
-    if (response.ok || response.status === 204) return pending();
-
-    const data = await response.json().catch(() => ({}));
-    console.error('subscribe: Brevo error', response.status, JSON.stringify(data));
-    await release();
-    return res.status(400).json({ error: 'Signup failed' });
   } catch (err) {
-    console.error('subscribe: network or unexpected error', err);
-    await release();
-    return res.status(500).json({ error: 'Server error' });
+    // Timeout or network error: Brevo may or may not have sent it. Keep the cooldown.
+    console.error('subscribe: confirmation request outcome unknown, cooldown kept', err);
+    return res.status(503).json({ error: 'We could not confirm that the email was sent. Check your inbox, and if nothing arrives within an hour, try again.' });
   }
+  if (response.ok) return pending();
+  const data = await response.json().catch(() => ({}));
+  console.error('subscribe: Brevo error', response.status, JSON.stringify(data));
+  if (response.status >= 500) {
+    // Server-side failure: delivery is uncertain. Keep the cooldown.
+    return res.status(503).json({ error: 'We could not confirm that the email was sent. Check your inbox, and if nothing arrives within an hour, try again.' });
+  }
+  // 4xx: Brevo refused, nothing was sent.
+  await release();
+  if (response.status === 429) return res.status(503).json({ error: 'Signup is busy. Try again in a few minutes.' });
+  return res.status(400).json({ error: 'Signup failed' });
 }
