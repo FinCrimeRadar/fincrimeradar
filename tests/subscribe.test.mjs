@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { createHash } from 'node:crypto';
-import handler, { NOTICE_VERSION, SOURCES, LIMITS, parseContact, DECIDE_SCRIPT } from '../api/subscribe.js';
+import handler, { brevoCode, NOTICE_VERSION, SOURCES, LIMITS, parseContact, DECIDE_SCRIPT } from '../api/subscribe.js';
 
 const ENV = { BREVO_API_KEY: 'k', BREVO_LIST_ID: '7', BREVO_DOI_TEMPLATE_ID: '12', KV_REST_API_URL: 'https://redis.test', KV_REST_API_TOKEN: 'token-for-tests' };
 
@@ -58,11 +58,11 @@ async function run(body, { lookup = { status: 404, body: {} }, doi = { status: 2
     const r = isLookup ? lookup : doi;
     return { status: r.status, ok: r.status >= 200 && r.status < 300, json: async () => r.body };
   };
-  const quiet = console.error; console.error = () => {};
+  const quiet = console.error; const logged = []; console.error = (...a) => { logged.push(a.map((x) => (typeof x === 'string' ? x : JSON.stringify(x))).join(' ')); };
   try {
     const out = res();
     await handler({ method, body, headers }, out);
-    return { out, calls };
+    return { out, calls, logged };
   } finally {
     console.error = quiet;
     globalThis.fetch = realFetch;
@@ -337,4 +337,31 @@ test('a SIGNUP_HASH_KEY shorter than 32 characters fails closed', async () => {
   const { out, calls } = await run({ email: 'a@b.co', source: 'footer' }, { env: { ...ENV, SIGNUP_HASH_KEY: 'short' } });
   assert.equal(out.code, 503);
   assert.equal(calls.length, 0);
+});
+
+// ---- final closure: tracking consent field and sanitised logs ----
+
+test('the confirmation request sets contactPixelTrackingConsent to false', async () => {
+  const { calls } = await run({ email: 'a@b.co', source: 'footer' });
+  assert.strictEqual(doiCalls(calls)[0].body.contactPixelTrackingConsent, false);
+});
+
+test('Brevo response bodies, messages and addresses are never logged, only status and a sanitised code', async () => {
+  const body = { code: 'invalid_parameter', message: 'Contact secret.person@example.org is not valid, phone +447700900123', extra: { email: 'secret.person@example.org' } };
+  const r = await run({ email: 'secret.person@example.org', source: 'footer' }, { doi: { status: 400, body } });
+  const text = r.logged.join('\n');
+  assert.match(text, /400 invalid_parameter/);
+  assert.ok(!/secret\.person|example\.org|7700900123|is not valid/.test(text), text);
+});
+
+test('network and store errors log only an error name, never the message', async () => {
+  const r = await run({ email: 'secret.person@example.org', source: 'footer' }, { doiThrow: true });
+  assert.ok(!/secret\.person|timeout/.test(r.logged.join(' ')), r.logged.join(' '));
+  const lk = await run({ email: 'secret.person@example.org', source: 'footer' }, { lookupThrow: true, headers: { 'x-real-ip': '198.51.100.99' } });
+  assert.ok(!/secret\.person|lookup network down/.test(lk.logged.join(' ')), lk.logged.join(' '));
+});
+
+test('brevoCode accepts only a short machine code', () => {
+  assert.equal(brevoCode({ code: 'duplicate_parameter' }), 'duplicate_parameter');
+  for (const bad of [null, {}, { code: 'has space' }, { code: 'a@b.co' }, { code: 'x'.repeat(41) }, { code: 5 }]) assert.equal(brevoCode(bad), 'none');
 });

@@ -10,6 +10,9 @@
 // These three attributes must exist in Brevo (Contacts > Settings > Contact attributes, type Text) or Brevo
 // rejects the request and signup fails loudly. Brevo records the confirmation itself.
 //
+// Logging. Brevo response bodies can echo the address or contact details, so they are never logged. Only the HTTP
+// status and Brevo's short machine error code (letters, digits and underscores, 40 characters at most) are kept.
+//
 // Suppressed contacts are never silently reactivated. If the address is blocklisted, or has unsubscribed from this
 // list, no confirmation email is sent and the contact is not touched. The response is identical to a normal pending
 // signup so the endpoint does not reveal who is on or off the list. A person who unsubscribed and wants back in must
@@ -51,6 +54,10 @@ const BREVO = 'https://api.brevo.com/v3';
 export const LIMITS = { ipPerHour: 5, globalPerHour: 100, emailCooldownSeconds: 3600, windowSeconds: 3600 };
 
 const BREVO_TIMEOUT_MS = 8000;
+
+// Sanitised diagnostics: never the body, never the message text, never the address.
+export const brevoCode = (data) => (data && typeof data.code === 'string' && /^[A-Za-z0-9_]{1,40}$/.test(data.code) ? data.code : 'none');
+const errName = (err) => (err && typeof err.name === 'string' && /^[A-Za-z0-9_]{1,40}$/.test(err.name) ? err.name : 'Error');
 const STORE_TIMEOUT_MS = 3000;
 
 // One atomic decision. Returns 1 when over a limit, 2 when the address is inside its cooldown, 0 to proceed.
@@ -154,7 +161,7 @@ export default async function handler(req, res) {
     if (decision === 2) return res.status(200).json({ success: true, pending: true });
     if (decision !== 0) throw new Error('unexpected decision ' + decision);
   } catch (err) {
-    console.error('subscribe: rate limit store error, failing closed', err);
+    console.error('subscribe: rate limit store error, failing closed', errName(err));
     return res.status(503).json({ error: 'Signup is temporarily unavailable' });
   }
   const release = () => redis([['DEL', emailKey]]).catch(() => {});
@@ -180,7 +187,7 @@ export default async function handler(req, res) {
       return res.status(500).json({ error: 'Server error' });
     }
   } catch (err) {
-    console.error('subscribe: Brevo lookup network error', err);
+    console.error('subscribe: Brevo lookup network error', errName(err));
     await release();
     return res.status(500).json({ error: 'Server error' });
   }
@@ -202,16 +209,18 @@ export default async function handler(req, res) {
           CONSENT_SUBMITTED_AT: new Date().toISOString(),
           NOTICE_VERSION,
         },
+        // Opens in the confirmation email are counted anonymously in aggregate, not tied to the person.
+        contactPixelTrackingConsent: false,
       }),
     });
   } catch (err) {
     // Timeout or network error: Brevo may or may not have sent it. Keep the cooldown.
-    console.error('subscribe: confirmation request outcome unknown, cooldown kept', err);
+    console.error('subscribe: confirmation request outcome unknown, cooldown kept', errName(err));
     return res.status(503).json({ error: 'We could not confirm that the email was sent. Check your inbox, and if nothing arrives within an hour, try again.' });
   }
   if (response.ok) return pending();
   const data = await response.json().catch(() => ({}));
-  console.error('subscribe: Brevo error', response.status, JSON.stringify(data));
+  console.error('subscribe: Brevo error', response.status, brevoCode(data));
   if (response.status >= 500) {
     // Server-side failure: delivery is uncertain. Keep the cooldown.
     return res.status(503).json({ error: 'We could not confirm that the email was sent. Check your inbox, and if nothing arrives within an hour, try again.' });
