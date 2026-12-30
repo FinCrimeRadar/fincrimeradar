@@ -319,11 +319,11 @@ You are an independent legal and regulatory reviewer. Review the page `digital-i
 
 | Field | Value |
 | --- | --- |
-| Reviewer and tool | |
-| Review date | |
-| Head SHA reviewed | |
-| Verdict (PASS or HOLD) | |
-| Unresolved findings | |
-| Corrections required before approval | |
+| Reviewer and tool | ChatGPT (independent of the Claude Code session), as reported by the founder |
+| Review date | 30 December 2026 |
+| Head SHA reviewed | `3460663c540c871f45451d1ea1cbc2c2b4416bf3` (PR #74) |
+| Verdict (PASS or HOLD) | PASS (remediation review). Earlier verdict on main `a8c01f4`, same date: HOLD pending bounded corrections, preserved above |
+| Unresolved findings | None reported |
+| Corrections required before approval | None |
 
-Until this table is completed by the founder, the Digital Identity brief has no recorded external review outcome and must not be described as externally reviewed.
+This PASS is an independent regulatory review outcome. It is not founder editorial approval, and none is recorded.

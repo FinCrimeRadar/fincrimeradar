@@ -355,15 +355,15 @@ Graded options as coded in the page (grade values are what the page awards):
 - a) The numerical score that the firm's customer risk model produces.
 - b) The firm's regulation 18(1) risk assessment and its assessment of the risk in the particular case.  **[page marks this correct]**
 - c) The customer's position in a three-band rating scale.
-## 10. Outcome record (blank, to be completed by the founder after a human review)
+## 10. Outcome record (completed 30 December 2026 from the founder-reported review; earlier HOLD preserved in the update note at the top)
 
 | Field | Value |
 | --- | --- |
-| Reviewer and tool | |
-| Review date | |
-| Head SHA reviewed | |
-| Verdict (PASS or HOLD) | |
-| Unresolved findings | |
-| Corrections required before approval | |
+| Reviewer and tool | ChatGPT (independent of the Claude Code session), as reported by the founder |
+| Review date | 30 December 2026 |
+| Head SHA reviewed | `3460663c540c871f45451d1ea1cbc2c2b4416bf3` (PR #74) |
+| Verdict (PASS or HOLD) | PASS (remediation review). Earlier verdict on main `a8c01f4`, same date: HOLD pending bounded corrections, preserved above |
+| Unresolved findings | None reported |
+| Corrections required before approval | None outstanding. One clarification requested with the PASS (a low score alone does not establish incorrect treatment, only an omitted mandatory EDD does), applied after the reviewed SHA and recorded in `docs/review-queue/remediation-2026-12-30-crs-di.md` |
 
-Until this table is completed by the founder, the Customer Risk Score framework has no recorded external review outcome and must not be described as externally reviewed.
+This PASS is an independent regulatory review outcome. It is not founder editorial approval, and none is recorded.

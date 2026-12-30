@@ -44,6 +44,16 @@ Both best scenario answers and all five correct quiz answers are unchanged. The 
 
 1,030 entries: 955 verified, 54 retained as estimates, 21 removed, 0 needing review. Two new entries were added (CRS commencement, DI regulations 30 and 31). All 1,028 earlier claim IDs are preserved. The methodology page counts are updated to match.
 
+## Independent remediation review outcome
+
+Reviewer and tool: ChatGPT, as reported by the founder. Date: 30 December 2026. Commit reviewed: `3460663c540c871f45451d1ea1cbc2c2b4416bf3` (PR #74). Customer Risk Score framework: PASS. Digital Identity CDD brief: PASS. This follows, and does not replace, the HOLD of the same date on main `a8c01f4`, which is preserved above.
+
+One clarification was requested with the Customer Risk Score PASS and applied in the next commit: a low numerical score produces incorrect treatment if it causes mandatory enhanced due diligence to be omitted, and a low score alone does not establish incorrect treatment. The reviewer saw `3460663`, not the commit carrying that clarification, so the PASS applies to the reviewed SHA plus that one sentence.
+
+These are independent regulatory review outcomes. They are not founder editorial approval.
+
+Deferred to the next maintenance batch: the Customer Risk Score 320px legend clip and the stale per-page sitemap assertions.
+
 ## Approvals
 
 No founder approval is recorded. Both pages remain advertising-ineligible. No final PASS is recorded for either page.
