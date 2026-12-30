@@ -5869,19 +5869,19 @@
   {
     "claimId": "shadow-fleet-guide-part2.g13-deyna-interception.001",
     "guide": "shadow-fleet-guide-part2.html",
-    "claimText": "The Deyna, flying the Mozambican flag and among the vessels reported to have used Seaguard certificates, was seized by French maritime authorities in March 2026 under Article 110 of the UN Convention on the Law of the Sea, on suspicion of sailing under a false flag while carrying Russian oil out of Murmansk.",
+    "claimText": "On 20 March 2026 the French maritime prefecture for the Mediterranean reports that Navy units acted on the high seas in the western Mediterranean, on the basis of Article 110 of the UN Convention on the Law of the Sea, to verify the nationality of the tanker-cargo ship Deyna, flying a Mozambican flag and arriving from Murmansk, which was suspected of flying a false flag; that after a visiting team boarded, examination of the documents confirmed the doubts about the regularity of the flag; that the matter was reported to the Marseille public prosecutor; and that at the prosecutor's request the ship was diverted on 20 March and escorted to an anchorage for further checks.",
     "claimType": "enforcement",
     "source": {
-      "title": "France seizes tanker Deyna over false-flag suspicion",
-      "publisher": "United24 Media",
-      "date": "2026-04-16",
-      "url": "https://united24media.com/latest-news/france-detains-russian-linked-shadow-fleet-tanker-deyna-in-mediterranean-17091"
+      "title": "Contrôle de pavillon sur un pétrolier en mer Méditerranée (French maritime prefecture communiqué)",
+      "publisher": "Préfecture maritime de la Méditerranée (French Navy)",
+      "date": "2026-03-20",
+      "url": "https://www.premar-mediterranee.gouv.fr/communiques-presse/controle-de-pavillon-sur-un-petrolier-en-mer-mediterranee-69bd49b34368d"
     },
     "status": "verified",
-    "verifiedOn": "2026-08-24",
-    "reviewDue": "2027-08-24",
-    "location": "Part 2, Case study: Seaguard P&I (Deyna paragraph)",
-    "note": "UNCLOS Article 110 (right of visit) is the cited legal basis for the boarding/seizure; approved wording states 'on suspicion of', not as an adjudicated finding."
+    "verifiedOn": "2026-12-30",
+    "reviewDue": "2027-06-30",
+    "location": "Part 2, Case study: Seaguard P&I (Deyna paragraph), src-12 and quiz question 4",
+    "note": "Corrected 30 December 2026. The earlier wording (seized under Article 110, sourced to United24 Media) is replaced by the French maritime prefecture's own communiqué, read directly (HTTP 200, in French, dated 20 March 2026). The communiqué says Article 110 was the basis for an operation to verify nationality, that the document examination after boarding confirmed doubts about the regularity of the flag, that a report was made to the Marseille prosecutor and that the ship was diverted at the prosecutor's request and escorted to an anchorage. It does not use the word seized, does not mention Seaguard or insurance, and does not state a legal finding that the flag was fraudulent; it says the UK took part in tracking the vessel. The Seaguard link rests on press and Ukrainian intelligence reporting (src-8, src-6, src-7) and is not established by the French source. The page quiz question 4 option C was reworded to match. Flagged for external regulatory review."
   },
   {
     "claimId": "shadow-fleet-guide-part2.g14-cameroon-registry-suspension.001",
@@ -16462,7 +16462,7 @@
   {
     "claimId": "adverse-media-intelligence-guide.mlr-reg28-no-adverse-media-step.001",
     "guide": "adverse-media-intelligence-guide.html",
-    "claimText": "Regulation 28 of the Money Laundering Regulations 2017 sets out the standard customer due diligence measures (identifying and verifying the customer and beneficial owner, and assessing the purpose and intended nature of the relationship), does not name adverse media screening among them, and requires the extent of the measures to reflect the firm's own risk assessment.",
+    "claimText": "Regulation 28 of the Money Laundering Regulations 2017 sets out the standard customer due diligence measures and does not expressly prescribe an adverse media screening step; it requires the extent of the measures to reflect the firm's risk assessment and requires ongoing monitoring, and regulation 33(1) requires enhanced due diligence and enhanced ongoing monitoring in high-risk cases identified by the firm's risk assessment and where the customer is a PEP, so the absence of an express adverse media step does not displace risk-based CDD, enhanced due diligence or ongoing monitoring.",
     "claimType": "regulatory",
     "source": {
       "title": "Money Laundering, Terrorist Financing and Transfer of Funds (Information on the Payer) Regulations 2017, regulation 28",
@@ -16474,7 +16474,7 @@
     "reviewDue": "2027-06-30",
     "status": "verified",
     "location": "adverse-media-intelligence-guide.html, introduction and source-3",
-    "note": "Added 30 December 2026. Read the regulation text on legislation.gov.uk: paragraphs (2) to (4) set the identification and verification measures, (11) ongoing monitoring (scrutiny of transactions, keeping CDD information up to date), (12) extent reflects the regulation 18(1) risk assessment. No paragraph of regulation 28 uses the words adverse, media or negative. The absence is an observation about regulation 28 only; other provisions (for example regulation 33 enhanced due diligence and regulation 35 PEPs) were not part of this claim. Flagged for external regulatory review."
+    "note": "Added 30 December 2026; reworded the same day to say the regulation does not expressly prescribe an adverse media step and that this does not displace risk-based CDD, EDD, ongoing monitoring or applicable supervisory guidance. Read regulations 28 and 33 on legislation.gov.uk: regulation 28(2) to (4) identification and verification, (11) ongoing monitoring, (12) extent reflects the regulation 18(1) risk assessment; regulation 33(1)(a) high risk identified under regulation 18(1) and 33(1)(d) PEPs. No paragraph of regulation 28 uses the words adverse, media or negative. The absence is an observation about regulation 28 only. The reference to applicable supervisory guidance is a general statement and is not tied to a named document, so it carries no source. Flagged for external regulatory review."
   },
   {
     "claimId": "crypto-guide-part6.ofac-faq562-listings-not-exhaustive.001",
@@ -16525,12 +16525,12 @@
     "reviewDue": "2027-06-30",
     "status": "verified",
     "location": "why-stablecoins-compliance-priority-guide.html, thesis section and source-11",
-    "note": "Added 30 December 2026. Read the full-text XML of document 2026-25361: Background section II states 'The GENIUS Act was enacted on July 18, 2025, and will become effective on January 18, 2027'; DATES states the final rule is effective on January 18, 2027; Federal Register API effective_on 2027-01-18. Same document as the freezing-a-stablecoin-guide entry."
+    "note": "Added 30 December 2026; page wording changed the same day from the US regime is not yet operative to the new federal GENIUS Act framework is not yet effective. Read the full-text XML of document 2026-25361: Background section II states 'The GENIUS Act was enacted on July 18, 2025, and will become effective on January 18, 2027'; DATES states the final rule is effective on January 18, 2027; Federal Register API effective_on 2027-01-18. Same document as the freezing-a-stablecoin-guide entry."
   },
   {
     "claimId": "fraud-red-flags-guide.psr2017-reg86-fraud-delay.001",
     "guide": "fraud-red-flags-guide.html",
-    "claimText": "Since 30 October 2024, regulation 86(2A) to (2D) of the Payment Services Regulations 2017 lets a payer's payment service provider that has established, by the end of the business day following receipt, reasonable grounds to suspect fraud or dishonesty by a person other than the payer delay crediting the payment to make enquiries, for no longer than necessary and in any event no later than the end of the fourth business day following receipt, and requires it to notify the payer of the delay and the reasons by the end of the business day following receipt.",
+    "claimText": "Since 30 October 2024, regulation 85(1A) of the Payment Services Regulations 2017 applies regulation 86(2A) to (2D) only to a payment transaction that is authorised in accordance with regulation 67, executed wholly within the United Kingdom in sterling and not initiated by or through a payee (all three conditions). Where they apply, regulation 86(2A) to (2D) lets a payer's payment service provider that has established, by the end of the business day following receipt, reasonable grounds to suspect fraud or dishonesty by a person other than the payer delay crediting the payment to contact the payer or another relevant third party to make enquiries, for no longer than necessary and in any event no later than the end of the fourth business day following receipt, and requires it to notify the payer of the delay, the reasons and any information or action required of the payer, in an agreed manner as soon as possible and no later than the end of the business day following receipt, save to the extent that complying would otherwise be unlawful.",
     "claimType": "regulatory",
     "source": {
       "title": "Payment Services (Amendment) Regulations 2024 (SI 2024/1013)",
@@ -16542,7 +16542,7 @@
     "reviewDue": "2027-06-30",
     "status": "verified",
     "location": "fraud-red-flags-guide.html, Scenario 02 hold paragraph and src-5",
-    "note": "Added 30 December 2026. Read the regulations as made: in force 30 October 2024 (reg 1(2)); inserted 86(2A) to (2D) and 94A. Read as made, not as the current consolidated PSRs 2017, so later amendments to regulation 86 were not checked. The page sentence describes the delay power in general terms and does not claim that every hold in the scenario meets the conditions. Flagged for external regulatory review."
+    "note": "Added 30 December 2026; completed the same day with the regulation 85(1A) cumulative conditions, the notification content and the unlawfulness exception (regulation 86(2D)(c)). Read the regulations as made (SI 2024/1013, in force 30 October 2024, regulation 1(2)); inserted regulations 85(1A), 86(2A) to (2D) and 94A. Read as made, not as the current consolidated PSRs 2017, so later amendments were not checked. The page sentence describes the delay power and its conditions in general terms and does not claim that every hold in the scenario meets them. Flagged for external regulatory review."
   },
   {
     "claimId": "shadow-fleet-guide-part2.unclos-art110-right-of-visit.001",
@@ -16558,8 +16558,8 @@
     "verifiedOn": "2026-12-30",
     "reviewDue": "2027-06-30",
     "status": "verified",
-    "location": "shadow-fleet-guide-part2.html, Seaguard case study and src-11",
-    "note": "Added 30 December 2026. Read the treaty PDF text on un.org. Article 110 is a right of visit and verification and not a seizure power; the page's existing statement that the Deyna was seized under Article 110 rests on press reporting (src-8) and is not confirmed by the treaty text. Whether the Deyna was boarded or seized is an operational fact not established here. Flagged for external regulatory review."
+    "location": "shadow-fleet-guide-part2.html, Seaguard case study and src-11 (single treaty source)",
+    "note": "Added 30 December 2026; scope clarified the same day. Read the treaty PDF text on un.org. Article 110 is a right of visit and verification, not a power to seize, and it does not address sanctions or insurance. This claim and the Article 92 claim come from one treaty publication, cited once at src-11 and counted as one source. The page's earlier statement that the Deyna was seized under Article 110 has been replaced (see g13). Flagged for external regulatory review."
   },
   {
     "claimId": "shadow-fleet-guide-part2.unclos-art92-flag-convenience.001",
@@ -16575,8 +16575,8 @@
     "verifiedOn": "2026-12-30",
     "reviewDue": "2027-06-30",
     "status": "verified",
-    "location": "shadow-fleet-guide-part2.html, Seaguard case study and src-12",
-    "note": "Added 30 December 2026. Read the treaty PDF text on un.org. The provision concerns a ship using two or more flags; it does not by itself address a single forged or fraudulently obtained registration, and the page does not claim that it does."
+    "location": "shadow-fleet-guide-part2.html, Seaguard case study and src-11 (single treaty source)",
+    "note": "Added 30 December 2026; scope clarified the same day. Read the treaty PDF text on un.org. The provision concerns a ship using two or more flags according to convenience; it does not address a single false or irregular registration, sanctions or insurance, and the page says so. Same treaty publication as the Article 110 claim, cited once at src-11 and counted as one source."
   },
   {
     "claimId": "false-positive-playbook.ofac-faq248-minimum-name-score.001",
