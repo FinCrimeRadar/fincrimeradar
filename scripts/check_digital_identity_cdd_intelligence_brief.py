@@ -310,7 +310,7 @@ def main() -> None:
         if node.findtext("s:loc", namespaces=namespace) == CANONICAL
     ]
     require(len(records) == 1, "sitemap canonical must appear once")
-    require(records[0].findtext("s:priority", namespaces=namespace) == "0.7", "sitemap priority differs")
+    # The sitemap no longer carries changefreq or priority; presence and uniqueness are asserted above.
 
     require(set(relations.get(SLUG, [])) == RELATED, "content relation set differs")
     for target in RELATED:

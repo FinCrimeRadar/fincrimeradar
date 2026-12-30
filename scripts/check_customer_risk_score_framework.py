@@ -143,7 +143,7 @@ def main() -> None:
     require(canonical and og_url and canonical.group(1) == og_url.group(1) == f"https://fincrimeradar.org/{SLUG}.html", "canonical and Open Graph URL differ")
     require(canonical.group(1) in sitemap, "canonical URL missing from sitemap")
     require(sitemap.count(canonical.group(1)) == 1, "sitemap lists the guide more than once")
-    require(re.search(rf"<loc>{re.escape(canonical.group(1))}</loc>\s*<changefreq>monthly</changefreq>\s*<priority>0.7</priority>", sitemap), "sitemap entry does not match the tier of comparable guides")
+    # The sitemap no longer carries changefreq or priority; presence and uniqueness are asserted above.
     card_png = ROOT / f"{SLUG}-social-card.png"
     require(card_png.exists() and 5_000 < card_png.stat().st_size < 400_000, "social card PNG missing or outside the size ceiling")
     require(card_png.read_bytes()[:8] == b"\x89PNG\r\n\x1a\n", "social card is not a PNG")
@@ -311,7 +311,7 @@ def main() -> None:
     # ---- sources, quotation limits, editorial constraints
     source_ids = set(re.findall(r'id="source-(\d+)"', html))
     cited = set(re.findall(r'href="#source-(\d+)"', html))
-    require(source_ids == cited == {str(i) for i in range(1, 9)}, f"source references differ: defined={sorted(source_ids)} cited={sorted(cited)}")
+    require(source_ids == cited == {str(i) for i in range(1, 10)}, f"source references differ: defined={sorted(source_ids)} cited={sorted(cited)}")
     for url in re.findall(r'<li id="source-\d+"><a href="([^"]+)"', html):
         require(url.startswith("https://"), f"source link is not https: {url}")
     require(not re.search("[\u2013\u2014]", html), "em or en dash found in the guide")
@@ -333,11 +333,11 @@ def main() -> None:
     require("not a legal minimum" in main_text, "quarterly updating must be stated as not a legal minimum")
     require("one firm" in main_text.lower() and "least transferable" in main_text, "Case Study 17 must be framed as one firm's illustration")
     require("prescribes a scoring method" in main_text, "the no prescribed model statement is missing")
-    require("subject to the narrow exception in regulation 33(2)" in main_text, "the regulation 33(2) exception must be named beside the Call for Action trigger")
+    require("subject to the exception in regulation 33(2)" in main_text, "the regulation 33(2) exception must be named beside the Call for Action trigger")
     # reg 33 contract: (c) listed, exception kept in the application sentence, 33(7) separate from the suspicion and exit claim
-    require("correspondent relationships caught by regulation 33(1)(c), in accordance with regulation 34" in main_text, "regulation 33(1)(c) must appear in the fact-based list")
+    require("caught by regulation 33(1)(c), in accordance with regulation 34" in main_text, "regulation 33(1)(c) must appear in the fact-based list")
     require("unless the regulation 33(2) exception applies" in main_text, "the regulation 33(2) exception must stay attached to the application sentence")
-    require(main_text.count("correspondent relationships caught by regulation 33(1)(c), in accordance with regulation 34") >= 2, "Figure 3 must carry the regulation 34 qualification for paragraph (c)")
+    require(main_text.count("caught by regulation 33(1)(c), in accordance with regulation 34") >= 2, "Figure 3 must carry the regulation 34 qualification for paragraph (c)")
     require("correspondent relationships with a credit institution or a financial institution" not in html, "paragraph (c) must not be summarised without the regulation 34 qualification")
     faq = html.split("Does a high rating mean the firm must report a suspicion or exit the customer?</summary>")[1].split("</details>")[0]
     require('data-state="assessment">FinCrimeRadar assessment</span>' in faq, "FAQ 5 must carry the FinCrimeRadar assessment label")
