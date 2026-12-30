@@ -1,6 +1,6 @@
 # Founder review pack: AdSense approval workstream
 
-Prepared by Claude Code on 29 December 2026 from `main` at `ca9376998ead2614122b389f86d20dc62c02a0b8`. **Nothing in this document is an approval.** No approval, review date or reviewer name is recorded for any page by this pack. Every page stays advertising-ineligible and AdSense resubmission stays on HOLD. The founder decision columns are blank on purpose.
+Prepared by Claude Code on 29 December 2026 from `main` at `ca9376998ead2614122b389f86d20dc62c02a0b8`, refreshed on 30 December 2026. The ten page reading sheet that separates independent regulatory review from founder editorial approval is `docs/FOUNDER_APPROVAL_TRANCHE_1.md`. **Nothing in this document is an approval.** No approval, review date or reviewer name is recorded for any page by this pack. Every page stays advertising-ineligible and AdSense resubmission stays on HOLD. The founder decision columns are blank on purpose.
 
 How to read it: substantive concerns are accuracy, currency or framing issues a reader could be misled by. Source-count warnings are validator counts only; none of them were closed by adding citations. Review evidence is reported exactly as recorded, and where only claim-level or second-hand notes exist that is said.
 
@@ -76,7 +76,7 @@ Recording an approval means setting, per page in `data/content_manifest.json`: `
 - **Source evidence:** 8 authoritative, 0 secondary by the validator. Authoritative hosts in the Sources section: legislation.gov.uk (5), gov.uk (2), cps.gov.uk (1). Other hosts: none.
 - **Ledger assessment:** 18 verified. `no-reported-judgment-search.017` refreshed 29 December 2026: the SFO announced its first public section 199 investigation (Evri) on 16 December 2026, and the essay and claim now say so. No charge or judgment found.
 - **Independent review outcome:** PARTIAL. Ledger notes refer to Task 7 external review remediation. No result line located.
-- **Substantive concerns:** Ledger claim no-reported-judgment-search.017 (a negative search statement dated 16 September 2026) passed its review due date of 2026-12-16 and has not been repeated. No section 199 prosecution or judgment is claimed on the page, but the statement is now 3.5 months old.
+- **Substantive concerns:** None open. The negative search statement `no-reported-judgment-search.017` was repeated on 29 December 2026 and the essay now records the SFO's 16 December 2026 investigation into Evri, with the allegation and investigation qualifiers kept. The search result can age again; next review due 29 March 2027.
 - **Source-count warnings (not defects):** None. The page clears the 3 authoritative source gate with margin.
 
 ### /financial-crime-control-testing-framework.html
@@ -85,7 +85,7 @@ Recording an approval means setting, per page in `data/content_manifest.json`: `
 - **Source evidence:** 9 authoritative, 0 secondary by the validator. Authoritative hosts in the Sources section: handbook.fca.org.uk (3), fca.org.uk (3), legislation.gov.uk (2), gov.uk (1). Other hosts: none.
 - **Ledger assessment:** 46 verified.
 - **Independent review outcome:** RECORDED, page level. `docs/review-queue/financial-crime-control-testing-external-review-brief.md` section 7: independent Codex review, 1 November 2026, final verdict PASS (states it does not authorise publication). Page text unchanged since the implementation commit except two navigation labels.
-- **Substantive concerns:** None identified. Three entries cite sources read in the implementation session and flagged for the reviewer; the recorded PASS covers them.
+- **Substantive concerns:** None identified. Three entries cite sources read in the implementation session and flagged for the reviewer; the recorded review says it reopened all nine primary sources from their publishers.
 - **Source-count warnings (not defects):** None. The page clears the 3 authoritative source gate with margin.
 
 ### /financial-crime-information-sharing-guide.html
@@ -112,7 +112,7 @@ Recording an approval means setting, per page in `data/content_manifest.json`: `
 - **Source evidence:** 6 authoritative, 3 secondary by the validator. Authoritative hosts in the Sources section: gov.uk (3), fca.org.uk (2), nationalcrimeagency.gov.uk (1). Other hosts: cifas.org.uk (1), financial-ombudsman.org.uk (1), w3.org (1).
 - **Ledger assessment:** 12 verified. The five previously overdue claims (`nca-mule-definition.001`, `fca-mule-definition.001`, `fca-nfd-evidence-standard.001`, `cifas-nfd-principles.001`, `fos-fraud-markers-framing.001`) were re-read against the live NCA, FCA, Cifas and FOS pages on 29 December 2026 and still match. Next review due 31 March 2027.
 - **Independent review outcome:** RECORDED in ledger notes, claim level. ChatGPT external adversarial review 2026-09-11: seven entries PASS, one PASS WITH PRECISION REFINEMENT. No page-level summary file located.
-- **Substantive concerns:** Five ledger entries (NCA, FCA, Cifas, FOS definitions) passed their review due date of 2026-12-11 and have not been rechecked. Case File format is labelled experimental on the Methodology page.
+- **Substantive concerns:** None open on the claims. The five definition claims were rechecked against live sources on 29 December 2026 (next due 31 March 2027). Case File format is labelled experimental on the Methodology page.
 - **Source-count warnings (not defects):** None. The page clears the 3 authoritative source gate with margin.
 
 ### /scam-compound-money-laundering-guide.html
