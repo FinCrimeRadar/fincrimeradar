@@ -182,7 +182,8 @@
     .nl-form input { flex:1; padding:9px 13px; border:1.5px solid var(--border); border-radius:7px; font-size:13px; color:var(--text); outline:none; font-family:'Inter',sans-serif; }
     .nl-form input:focus { border-color:var(--accent); }
     .nl-form button { padding:9px 18px; background:#047857; color:#fff; border:none; border-radius:7px; font-size:13px; font-weight:600; cursor:pointer; font-family:'Inter',sans-serif; white-space:nowrap; }
-    .nl-hint { font-size:12px; color:var(--light); margin-top:8px; }
+    .nl-hint { font-size:12px; color:var(--muted); margin-top:8px; }
+    .nl-hint a { color:inherit; text-decoration:underline; }
     .nl-success { display:none; font-size:13px; color:var(--success); margin-top:8px; }
 
     /* ===== MOBILE RESPONSIVE ===== */
@@ -703,7 +704,7 @@
     <input type="email" id="nlEmail" aria-label="Email address" placeholder="your@email.com" />
     <button onclick="nlSignup()">Notify me</button>
   </div>
-  <div class="nl-hint">No spam. Unsubscribe any time.</div>
+  <div class="nl-hint">By subscribing you ask us to email you new guides and regulatory updates. We use your email address only for this. Unsubscribe any time. See our <a href="/privacy.html">Privacy Policy</a>.</div>
   <div class="nl-success" id="nlSuccess">✓ You're in! We'll notify you when new guides are published.</div>
 </div>
 
@@ -753,7 +754,7 @@
       <!-- Newsletter column -->
       <div style="background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.08);border-radius:10px;padding:1.5rem;">
         <div style="font-size:14px;font-weight:600;color:#fff;margin-bottom:4px;">Weekly compliance digest</div>
-        <div style="font-size:12px;color:#94a3b8;margin-bottom:1rem;line-height:1.5;">Regulatory updates and new guides. No spam. Unsubscribe anytime.</div>
+        <div style="font-size:12px;color:#94a3b8;margin-bottom:1rem;line-height:1.5;">Subscribe to receive regulatory updates and new guides by email. We use your email address only to send you these updates. Unsubscribe at any time. See our <a href="/privacy.html" style="color:#cbd5e1;text-decoration:underline;">Privacy Policy</a>.</div>
         <div style="display:flex;gap:8px;">
           <input type="email" id="footerEmail" aria-label="Email address" placeholder="your@email.com"
             class="footer-email-input" />

@@ -164,7 +164,7 @@
         '<p class="fcr-consent-title" id="fcrConsentTitle">Analytics cookies</p>' +
         '<p class="fcr-consent-text">We use Google Analytics to understand how visitors use FinCrimeRadar. ' +
         'Nothing is sent to Google Analytics unless you allow it. This choice covers analytics only. Where Google shows its own consent ' +
-        'message for advertising, that is separate. Its \u201CPrivacy and cookie settings\u201D link appears in the footer when that message is available. ' +
+        'message for advertising, that is separate. Its \u201CPrivacy and cookie settings\u201D link appears in the footer once Google\u2019s consent tool has loaded. ' +
         'See our <a href="/privacy.html">Privacy Policy</a>.</p>' +
         '<p class="fcr-consent-state" id="fcrConsentState" hidden></p>' +
       '</div>' +

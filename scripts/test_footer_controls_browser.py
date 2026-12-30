@@ -11,7 +11,7 @@ sys.path.insert(0, str(HERE))
 import test_cookie_consent_browser as T  # noqa: E402
 
 GF = "window.googlefc={callbackQueue:[],showRevocationMessage:function(){window.__fcRevoked=true;}};window.__tcfapi=function(c,v,cb){if(c==='ping')cb({gdprApplies:true,cmpLoaded:true,cmpStatus:'loaded',displayStatus:'hidden'});};"
-GF_LATE = "setTimeout(function(){" + GF + "},1500);"
+GF_LATE = "setTimeout(function(){" + GF + "},4000);"
 INLINE = "tm-guide.html"          # rich inline footer
 PARTIAL = "aml-guide-part1.html"  # shared partial footer
 LINK = "document.querySelector('[data-fcr-ad-prefs]')"
@@ -43,9 +43,22 @@ def main() -> None:
             t = h.tab(cmp="absent", pre=GF_LATE)
             t.goto(h.base + "/" + page, settle=0.5)
             req(not vis(t), f"{page}: hidden while Google's tool is still loading")
-            t.pump(2.5)
+            t.pump(5.0)
             req(vis(t), f"{page}: appears once Google's tool loads late")
             h.close(t)
+
+        # Race: Google's tool is ready first, the shared footer arrives 3 s later (slow partial fetch).
+        slow = "var _f=window.fetch;window.fetch=function(u){var a=arguments;if(String(u).indexOf('partials/footer.html')>=0){return new Promise(function(r){setTimeout(function(){r(_f.apply(window,a));},3000);});}return _f.apply(window,a);};"
+        t = h.tab(cmp="absent", pre=GF + slow)
+        t.goto(h.base + "/" + PARTIAL, settle=0.5)
+        req(t.js("document.querySelectorAll('[data-fcr-ad-prefs]').length") == 0, "race: footer has not arrived yet")
+        t.pump(4.5)
+        req(vis(t), "race: link is shown when the footer arrives after Google's tool was already ready")
+        h.close(t)
+        t = h.tab(cmp="absent", pre=slow)
+        t.goto(h.base + "/" + PARTIAL, settle=0.5); t.pump(4.5)
+        req(t.js("document.querySelectorAll('[data-fcr-ad-prefs]').length") == 1 and not vis(t), "race: late footer without Google's tool keeps the link hidden")
+        h.close(t)
 
         for width in (1280, 390):
             t = h.tab(cmp="absent", pre=GF, width=width)
@@ -69,6 +82,11 @@ def main() -> None:
         req(t.js("document.querySelectorAll('form,input,textarea,select').length") == 0, "contact page has no form controls")
         req(t.js("!!document.querySelector('a[href=\"mailto:hello@fincrimeradar.org\"]')"), "contact page offers a direct email link")
         req(not [r for r in t.requests if "/api/subscribe" in r["url"]], "contact page makes no request to /api/subscribe")
+        for p in ("tm-guide.html", "index.html", "knowledge.html"):
+            t2 = h.tab(cmp="absent", pre="")
+            t2.goto(h.base + "/" + p, settle=1.0)
+            req(t2.js("(function(){var t=document.body.innerText;return /Subscribe to receive|By subscribing you ask us/.test(t)&&!!document.querySelector('a[href=\"/privacy.html\"]')&&[...document.querySelectorAll('a[href=\"/privacy.html\"]')].some(a=>/Privacy Policy/.test(a.textContent)&&a.closest('div[style*=\"border-radius:10px\"],.newsletter'));})()"), f"{p}: signup control has subscription wording and a Privacy Policy link beside it")
+            h.close(t2)
         req("Send message" not in t.js("document.body.innerText"), "contact page no longer offers a send message form")
         h.close(t)
     finally:
