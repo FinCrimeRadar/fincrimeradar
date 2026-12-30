@@ -27,9 +27,7 @@
   <meta name="robots" content="index, follow" />
   <link rel="icon" type="image/x-icon" href="/favicon.ico" />
   <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/fonts/fonts.css">
   <style>
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
     :root {
@@ -311,9 +309,6 @@
   </style>
 
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","name":"AML Knowledge Hub","url":"https://fincrimeradar.org/knowledge.html","description":"Free practitioner-grade AML and financial crime compliance guides. KYC, KYB, PEP screening, SAR writing, transaction monitoring.","publisher":{"@type":"Organization","name":"FinCrimeRadar","url":"https://fincrimeradar.org"}}</script>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800;900&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/brand.css">
 </head>
 <body>
@@ -705,7 +700,7 @@
     <button onclick="nlSignup()">Notify me</button>
   </div>
   <div class="nl-hint">By subscribing you ask us to email you new guides and regulatory updates. We use your email address only for this. Unsubscribe any time. See our <a href="/privacy.html">Privacy Policy</a>.</div>
-  <div class="nl-success" id="nlSuccess">✓ You're in! We'll notify you when new guides are published.</div>
+  <div class="nl-success" id="nlSuccess"></div>
 </div>
 
 <section class="tool-context">
@@ -761,7 +756,7 @@
           <button onclick="footerSignup()"
             class="footer-subscribe-btn">Subscribe</button>
         </div>
-        <div id="footerNlSuccess" style="display:none;font-size:12px;color:#4ade80;margin-top:8px;">You are in. Weekly digest coming your way.</div>
+        <div id="footerNlSuccess" style="display:none;font-size:12px;color:#4ade80;margin-top:8px;">Almost done. Check your inbox and click the confirmation link to finish subscribing.</div>
         <div id="footerNlError" style="display:none;font-size:12px;color:#f87171;margin-top:8px;"></div>
       </div>
     </div>
@@ -852,7 +847,7 @@ async function footerSignup() {
     const res = await fetch('/api/subscribe', {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ email }),
+      body: JSON.stringify({ email, source: 'footer' }),
     });
     const data = await res.json().catch(() => ({}));
 
@@ -1068,6 +1063,15 @@ async function footerSignup() {
 </script>
 
 <script>
+  if (/[?&]subscribed=1/.test(location.search)) {
+    document.addEventListener('DOMContentLoaded', function () {
+      const ok = document.getElementById('nlSuccess');
+      ok.textContent = '✓ Subscription confirmed. Thank you.';
+      ok.style.display = 'block';
+      ok.scrollIntoView({block: 'center'});
+    });
+  }
+
   async function nlSignup() {
     const email = document.getElementById('nlEmail').value;
     if (!email || !email.includes('@')) return;
@@ -1075,15 +1079,25 @@ async function footerSignup() {
       const r = await fetch('/api/subscribe', {
         method: 'POST',
         headers: {'Content-Type': 'application/json'},
-        body: JSON.stringify({email})
+        body: JSON.stringify({email, source: 'knowledge'})
       });
-      const d = await r.json();
-      if (d.success) {
-        document.getElementById('nlSuccess').style.display = 'block';
+      const d = await r.json().catch(() => ({}));
+      const ok = document.getElementById('nlSuccess');
+      if (r.ok && d.success) {
+        ok.style.color = '';
+        ok.textContent = '✓ Almost done. Check your inbox and click the confirmation link to subscribe.';
+        ok.style.display = 'block';
         document.getElementById('nlEmail').value = '';
+      } else {
+        ok.style.color = '#b91c1c';
+        ok.textContent = (d && d.error) || 'Signup could not be completed, try again shortly.';
+        ok.style.display = 'block';
       }
     } catch(e) {
-      document.getElementById('nlSuccess').style.display = 'block';
+      const ok = document.getElementById('nlSuccess');
+      ok.style.color = '#b91c1c';
+      ok.textContent = 'Signup could not be completed, check your connection and try again.';
+      ok.style.display = 'block';
     }
   }
 </script>

@@ -5,10 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>FinCrimeRadar | Open Financial Crime Intelligence</title>
 <meta name="description" content="Free, open financial crime intelligence: practitioner-grade AML guides, a weekly regulatory digest and learning tools. Live name screening is currently paused.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800;900&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" onload="this.onload=null;this.rel='stylesheet'">
-<noscript><link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800;900&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet"></noscript>
+<link rel="stylesheet" href="/fonts/fonts.css">
+<noscript></noscript>
 <link rel="stylesheet" href="/brand.css">
 <style>
 :root{
@@ -402,7 +400,7 @@ a.news-item{cursor:pointer}
       <input type="email" id="heroCtaEmail" placeholder="you@firm.com" aria-label="Email address" data-hover>
       <button class="btn btn-primary" id="heroCtaBtn" data-hover onclick="heroCtaSignup()">Join the briefing <span class="arr">&rarr;</span></button>
     </div>
-    <p class="cta-note" id="heroCtaNote">NO SPAM &middot; UNSUBSCRIBE ANYTIME &middot; GDPR RESPECTED</p>
+    <p class="cta-note" id="heroCtaNote">Subscribe to receive regulatory updates and new guides by email. We use your email address only for this. Unsubscribe at any time. See our <a href="/privacy.html" style="color:inherit;text-decoration:underline;">Privacy Policy</a>.</p>
   </section>
 
 <script>
@@ -424,12 +422,12 @@ async function heroCtaSignup(){
     var res = await fetch('/api/subscribe', {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ email: email }),
+      body: JSON.stringify({ email: email, source: 'home' }),
     });
     var data = await res.json().catch(function(){ return {}; });
 
     if(res.ok && data.success){
-      note.innerHTML = 'You are in. Weekly briefing coming your way.';
+      note.innerHTML = 'Almost done. Check your inbox and click the confirmation link to finish subscribing.';
       note.style.color = '#7CEBC4';
       emailInput.value = '';
     } else {
@@ -486,7 +484,7 @@ async function heroCtaSignup(){
             <button onclick="footerSignup()"
               class="footer-subscribe-btn">Subscribe</button>
           </div>
-          <div id="footerNlSuccess" style="display:none;font-size:12px;color:#4ade80;margin-top:8px;">You are in. Weekly digest coming your way.</div>
+          <div id="footerNlSuccess" style="display:none;font-size:12px;color:#4ade80;margin-top:8px;">Almost done. Check your inbox and click the confirmation link to finish subscribing.</div>
           <div id="footerNlError" style="display:none;font-size:12px;color:#f87171;margin-top:8px;"></div>
         </div>
       </div>
@@ -577,7 +575,7 @@ async function heroCtaSignup(){
       const res = await fetch('/api/subscribe', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ email }),
+        body: JSON.stringify({ email, source: 'footer' }),
       });
       const data = await res.json().catch(() => ({}));
 

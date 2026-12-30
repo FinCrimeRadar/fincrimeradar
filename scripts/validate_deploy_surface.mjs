@@ -115,6 +115,10 @@ export function classify(path) {
   if (/\.css$/.test(path) && root) return 'css';
   if (/\.js$/.test(path) && (root || /^js\/[^/]+$/.test(path))) return 'js';
   if (IMAGE_EXT.test(path) && root) return 'image';
+  // Self-hosted fonts (OFL), their stylesheet and licence texts. Nothing else under fonts/.
+  if (/^fonts\/[a-z0-9-]+\.woff2$/.test(path)) return 'font';
+  if (path === 'fonts/fonts.css') return 'css';
+  if (path === 'fonts/LICENSES.txt' || /^fonts\/licenses\/[a-z0-9-]+-OFL\.txt$/.test(path)) return 'notice';
   if (PERMITTED_DATA.includes(path)) return 'data';
   return null;
 }

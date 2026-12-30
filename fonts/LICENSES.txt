@@ -1,0 +1,15 @@
+Self-hosted fonts used by FinCrimeRadar
+=======================================
+
+All font files in this folder are unmodified woff2 files (latin and latin-ext subsets) of fonts that are licensed
+under the SIL Open Font License, Version 1.1. The full licence text and copyright notice for each family is in
+the licenses/ folder. The fonts are served from this site instead of Google Fonts.
+
+Playfair Display   licenses/playfair-display-OFL.txt
+DM Sans            licenses/dm-sans-OFL.txt
+IBM Plex Mono      licenses/ibm-plex-mono-OFL.txt
+DM Serif Display   licenses/dm-serif-display-OFL.txt
+Inter              licenses/inter-OFL.txt
+
+Source of the files: Google Fonts distribution of these open source fonts, obtained 30 December 2026. Licence texts:
+the google/fonts repository on GitHub (ofl/ folder for each family).
