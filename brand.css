@@ -407,7 +407,7 @@ html body button.dtree-option,html body button.apv-predict-btn,html body button.
 html body #saveCardsImgBtn,html body #saveTableImgBtn,html body #savePatterns,html body .footer-subscribe-btn{min-height:44px}
 html body .nav-hamburger{min-width:44px}
 /* Standalone text links in footer, breadcrumbs and contents lists: at least 24px tall. */
-html body .site-footer-links .footer-link{display:inline-flex;align-items:center;min-height:32px}
+html body .site-footer-links .footer-link{display:inline-flex;align-items:center;min-height:32px;margin:0}
 html body [class*="breadcrumb"] a{display:inline-flex;align-items:center;min-height:24px}
 html body a.fcr-solo-link{display:inline-block;padding-block:4px;min-width:24px}
 html body ul.fcw-supporting-list a,html body a.ticker-item,html body a.fcw-cta,html body a.fcw-archive-link,html body a.cc-link,html body a.fcw-pager-link{display:inline-block;padding-block:4px}
