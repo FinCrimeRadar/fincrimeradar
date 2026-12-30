@@ -16,8 +16,10 @@ function makeStore() {
       assert.equal(a[0], DECIDE_SCRIPT);
       const [, , k1, k2, k3, ipMax, allMax, win, cool] = a;
       const inc = (k) => { const n = (kv.get(k) || 0) + 1; kv.set(k, n); return n; };
-      const ip = inc(k1); const all = inc(k2);
-      if (ip > Number(ipMax) || all > Number(allMax)) return 1;
+      const ip = inc(k1);
+      if (ip > Number(ipMax)) return 1;
+      const all = inc(k2);
+      if (all > Number(allMax)) return 1;
       if (!kv.has(k3)) { kv.set(k3, '1'); return 0; }
       return 2;
     }
@@ -364,4 +366,23 @@ test('network and store errors log only an error name, never the message', async
 test('brevoCode accepts only a short machine code', () => {
   assert.equal(brevoCode({ code: 'duplicate_parameter' }), 'duplicate_parameter');
   for (const bad of [null, {}, { code: 'has space' }, { code: 'a@b.co' }, { code: 'x'.repeat(41) }, { code: 5 }]) assert.equal(brevoCode(bad), 'none');
+});
+
+test('one abusive IP cannot exhaust the global allowance', async () => {
+  for (let i = 0; i < 60; i++) await run({ email: `flood${i}@b.co`, source: 'footer' });
+  const globalKey = [...STORE.kv.keys()].find((k) => k.startsWith('fcr:sub:all:'));
+  assert.equal(STORE.kv.get(globalKey), LIMITS.ipPerHour, 'only the requests the IP was allowed to make count globally');
+  // The rest of the global allowance is still available to other visitors.
+  let ok = 0;
+  for (let i = 0; i < LIMITS.globalPerHour - LIMITS.ipPerHour; i++) {
+    const { out } = await run({ email: `real${i}@b.co`, source: 'footer' }, { headers: { 'x-real-ip': `10.1.${Math.floor(i / 250)}.${i % 250}` } });
+    if (out.code === 200) ok++;
+  }
+  assert.equal(ok, LIMITS.globalPerHour - LIMITS.ipPerHour);
+});
+
+test('the Lua script checks the IP limit before it touches the global counter', () => {
+  const ipCheck = DECIDE_SCRIPT.indexOf('if ip > tonumber(ARGV[1])');
+  const globalIncr = DECIDE_SCRIPT.indexOf("INCR', KEYS[2]");
+  assert.ok(ipCheck > 0 && globalIncr > ipCheck);
 });

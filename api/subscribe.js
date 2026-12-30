@@ -60,13 +60,15 @@ export const brevoCode = (data) => (data && typeof data.code === 'string' && /^[
 const errName = (err) => (err && typeof err.name === 'string' && /^[A-Za-z0-9_]{1,40}$/.test(err.name) ? err.name : 'Error');
 const STORE_TIMEOUT_MS = 3000;
 
-// One atomic decision. Returns 1 when over a limit, 2 when the address is inside its cooldown, 0 to proceed.
+// One atomic decision. A request over the IP limit returns before the global counter is touched, so one abusive IP
+// cannot use up the global allowance. Returns 1 when over a limit, 2 when the address is inside its cooldown, 0 to proceed.
 export const DECIDE_SCRIPT = `
 local ip = redis.call('INCR', KEYS[1])
 if ip == 1 then redis.call('EXPIRE', KEYS[1], ARGV[3]) end
+if ip > tonumber(ARGV[1]) then return 1 end
 local all = redis.call('INCR', KEYS[2])
 if all == 1 then redis.call('EXPIRE', KEYS[2], ARGV[3]) end
-if ip > tonumber(ARGV[1]) or all > tonumber(ARGV[2]) then return 1 end
+if all > tonumber(ARGV[2]) then return 1 end
 if redis.call('SET', KEYS[3], '1', 'NX', 'EX', ARGV[4]) then return 0 end
 return 2`;
 
