@@ -1,0 +1,20 @@
+{
+  "enabled": false,
+  "auto_ads": false,
+  "publisher": "ca-pub-1158691611711023",
+  "slot_id": "",
+  "loader_source": "scripts/ad_activation/fcr-ads.js",
+  "loader_target": "js/fcr-ads.js",
+  "pages": {
+    "/the-invisible-bank-guide.html": "#sources",
+    "/e-commerce-fraud-system-guide.html": "section.ecf-sources",
+    "/financial-crime-control-testing-framework.html": "#sources",
+    "/failure-to-prevent-fraud-evidence-essay.html": "#sources",
+    "/money-mule-or-victim-case-file.html": "#sources",
+    "/aml-guide-part1.html": "#sources",
+    "/scam-compound-money-laundering-guide.html": "#sources",
+    "/financial-crime-information-sharing-guide.html": "#sources",
+    "/gambling-white-label-blind-spot-guide.html": "#sources",
+    "/customer-risk-score-decision-framework.html": "#sources"
+  }
+}
