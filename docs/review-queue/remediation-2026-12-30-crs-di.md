@@ -34,6 +34,12 @@ All five correct quiz answers and both best scenario answers are unchanged. The 
 
 Both best scenario answers and all five correct quiz answers are unchanged. The quiz has no per question explanation text; the scenario Source, Application and Action blocks carry the explanations. The page schema `dateModified` and `article:modified_time` are 2026-12-30. "Last reviewed" stays 6 October 2026, with a Last updated line.
 
+## Superseded or stale wording outside the two pages
+
+- `docs/review-queue/customer-risk-score-decision-framework-external-review-package.md`, the sections quoting the page (including the override pattern scenario source text that treated relationship manager proximity as poor practice), describe main `a8c01f4` and are superseded by this record.
+- `docs/review-queue/digital-identity-cdd-source-pack.md` line 47 (regulation 28(18) wording) predates the DI01 correction and is superseded by ledger claim `reg28-risk-monitoring-electronic-id.004`.
+- Ledger claim `reg33-1b-wording-changed-30-june-2026.001` was qualified so it no longer contradicts the outstanding regulation 34A insertion.
+
 ## Ledger and site totals
 
 1,030 entries: 955 verified, 54 retained as estimates, 21 removed, 0 needing review. Two new entries were added (CRS commencement, DI regulations 30 and 31). All 1,028 earlier claim IDs are preserved. The methodology page counts are updated to match.

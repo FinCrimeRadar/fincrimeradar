@@ -10511,7 +10511,7 @@
   {
     "claimId": "customer-risk-score-decision-framework.reg33-1b-wording-changed-30-june-2026.001",
     "guide": "customer-risk-score-decision-framework.html",
-    "claimText": "The wording of regulation 33(1)(b) changed with effect from 30 June 2026 (words substituted by SI 2026/621 regulation 19). The page for regulation 33 shows no further changes to its text yet to be applied.",
+    "claimText": "The wording of regulation 33(1)(b) changed with effect from 30 June 2026 (words substituted by SI 2026/621 regulation 19). As at 30 December 2026 the page for regulation 33 shows no further change to the text of regulation 33 itself yet to be applied; it lists the insertion of regulation 34A (SI 2026/621 regulation 20) and of Schedule 6 paragraph 7(ga) (regulation 36(b)), scheduled for 1 February 2027, as outstanding.",
     "claimType": "regulatory",
     "source": {
       "title": "Money Laundering, Terrorist Financing and Transfer of Funds (Information on the Payer) Regulations 2017, regulation 33, as revised",
@@ -10519,8 +10519,8 @@
       "publisher": "UK Government (legislation.gov.uk)",
       "date": "2026-06-30"
     },
-    "verifiedOn": "2026-10-24",
-    "reviewDue": "2027-04-24",
+    "verifiedOn": "2026-12-30",
+    "reviewDue": "2027-06-30",
     "status": "verified",
     "location": "customer-risk-score-decision-framework.html, #outside",
     "note": "The pre-amendment wording is not reproduced in the guide. The De-Risking Judgement Call sets out the change."
