@@ -395,7 +395,7 @@ def build_digest_html(entries=None):
         <div style="color:#0B7A57;font-size:12px;letter-spacing:1.5px;text-transform:uppercase;font-weight:700;">This week's training</div>
         <div style="border:1px solid #E3E8E3;border-radius:8px;padding:16px 18px;margin-top:12px;">
           <div style="font-size:15px;font-weight:700;color:#0B7A57;">Scenario Lab</div>
-          <p style="font-size:13px;line-height:1.6;color:#3D4E5C;margin:6px 0 10px 0;">Build the ownership tree, review the screening results for each entity in the case file, then make the call, approve, reject, or escalate. Two modules live now, KYC/KYB and Fraud Detection, 11 cases combined. Free, no signup.</p>
+          <p style="font-size:13px;line-height:1.6;color:#3D4E5C;margin:6px 0 10px 0;">Build the ownership tree, review the screening results for each entity in the case file, then make the call, approve, reject, or escalate. Three modules, KYC/KYB, Fraud Detection and Risk Scoring, 19 cases combined. Free, no signup.</p>
           <a href="{SITE}/scenario-lab.html" style="color:#0B7A57;text-decoration:none;font-weight:600;font-size:13px;">Try Scenario Lab &rarr;</a>
         </div>
       </div>
