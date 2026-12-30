@@ -85,7 +85,7 @@ Recording an approval means setting, per page in `data/content_manifest.json`: `
 - **Source evidence:** 9 authoritative, 0 secondary by the validator. Authoritative hosts in the Sources section: handbook.fca.org.uk (3), fca.org.uk (3), legislation.gov.uk (2), gov.uk (1). Other hosts: none.
 - **Ledger assessment:** 46 verified.
 - **Independent review outcome:** RECORDED, page level. `docs/review-queue/financial-crime-control-testing-external-review-brief.md` section 7: independent Codex review, 1 November 2026, final verdict PASS (states it does not authorise publication). Page text unchanged since the implementation commit except two navigation labels.
-- **Substantive concerns:** None identified. Three entries cite sources read in the implementation session and flagged for the reviewer; the recorded PASS covers them.
+- **Substantive concerns:** None identified. Three entries cite sources read in the implementation session and flagged for the reviewer; the recorded review says it reopened all nine primary sources from their publishers.
 - **Source-count warnings (not defects):** None. The page clears the 3 authoritative source gate with margin.
 
 ### /financial-crime-information-sharing-guide.html
