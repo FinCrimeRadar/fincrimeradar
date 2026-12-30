@@ -35,6 +35,7 @@ BACKLOG.md
 # Internal operational root Markdown, by exact filename (no broad *.md pattern)
 GUIDE_STANDARD.md
 README.md
+LICENSE
 SESSION_HANDOFF.md
 
 # Root data directory excluded as a whole (manifest, snapshots, inventories, weekly FinCrime Week JSON). Anchored with a leading slash: a bare data/ would also match scenario-lab/data/, whose cases.json is the one deployable data file.
