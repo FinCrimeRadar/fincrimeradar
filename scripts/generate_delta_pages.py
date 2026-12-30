@@ -316,9 +316,7 @@ def render_page(changes):
 <meta name="description" content="Daily record of global sanctions watchlist changes for {TODAY}: {total} designations, delistings and amendments, with MLRO action guidance.">
 <link rel="canonical" href="{SITE}/delta/{TODAY}.html">
 {meta_comment}
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800;900&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/fonts/fonts.css">
 <link rel="stylesheet" href="/brand.css">
 <link rel="stylesheet" href="/delta.css">
 </head>

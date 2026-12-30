@@ -4,12 +4,22 @@ name: Weekly Compliance Digest
 # has had time to accumulate, and a day after FinCrime Week's Monday
 # manual publication, so load_latest_published_fincrime_week() reads a
 # genuinely finished issue rather than racing a same-day publish and
-# silently falling back to the prior week's issue. Can also be
-# triggered manually for testing.
+# silently falling back to the prior week's issue.
+#
+# SCHEDULE DISABLED (30 December 2026). The Tuesday cron ("0 8 * * 2") was removed
+# until the Brevo double opt-in confirmation and unsubscribe flows pass a live test
+# with the founder test account. To restore it, add back
+#   schedule:
+#     - cron: "0 8 * * 2"
+# under "on:" once that test is recorded in BACKLOG.md. Manual runs are a dry run
+# (build and check only, nothing sent) unless send_live is ticked.
 on:
-  schedule:
-    - cron: "0 8 * * 2"
   workflow_dispatch:
+    inputs:
+      send_live:
+        description: "Send a real campaign to the list (leave unticked for a dry run)"
+        type: boolean
+        default: false
 
 permissions:
   contents: read
@@ -35,4 +45,5 @@ jobs:
           BREVO_LIST_ID: ${{ secrets.BREVO_LIST_ID }}
           BREVO_SENDER_EMAIL: ${{ secrets.BREVO_SENDER_EMAIL }}
           BREVO_SENDER_NAME: FinCrimeRadar
+          DIGEST_DRY_RUN: ${{ inputs.send_live == true && '0' || '1' }}
         run: python scripts/send_weekly_digest.py

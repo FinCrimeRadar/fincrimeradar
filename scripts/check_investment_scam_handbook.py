@@ -478,7 +478,7 @@ def check_r12() -> None:
     scripts = re.findall(r'<script[^>]*\ssrc="([^"]+)"', html)
     require(set(scripts) == ALLOWED_SCRIPT_SOURCES, f"unexpected script sources: {sorted(set(scripts) ^ ALLOWED_SCRIPT_SOURCES)}")
     require(len(re.findall(r"<script(?![^>]*\ssrc=)(?![^>]*ld\+json)", html)) == 2, "only the standard consent bootstrap and Funding Choices inline scripts are allowed")
-    require(not re.search(r"@import|<link[^>]+rel=\"stylesheet\"[^>]+href=\"(?!/brand\.css|https://fonts\.googleapis\.com)", html), "unexpected stylesheet")
+    require(not re.search(r"@import|<link[^>]+rel=\"stylesheet\"[^>]+href=\"(?!/brand\.css|/fonts/fonts\.css)", html), "unexpected stylesheet")
     script = SCRIPT.read_text(encoding="utf-8")
     found = [token for token in FORBIDDEN_JS if token in script]
     require(not found, f"page script uses forbidden capabilities: {found}")

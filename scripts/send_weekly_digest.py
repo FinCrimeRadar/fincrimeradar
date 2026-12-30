@@ -90,7 +90,7 @@ GUIDE_LIBRARY = [
     },
     {
         "title": "What is Financial Crime Screening? The Complete Guide",
-        "hook": "A comprehensive, interactive introduction to sanctions screening, PEP checks, and adverse media monitoring, with quizzes, real examples, and live tool access.",
+        "hook": "A comprehensive, interactive introduction to sanctions screening, PEP checks, and adverse media monitoring, with quizzes and real examples.",
         "url": "https://www.fincrimeradar.org/learn.html",
     },
     {
@@ -100,7 +100,7 @@ GUIDE_LIBRARY = [
     },
     {
         "title": "Fraud Red Flags: Reading the Patterns, Not Just the Rules",
-        "hook": "Four live cases from Scenario Lab's Fraud Detection module, worked through properly. Account takeover, APP scams, transaction laundering, and structuring, decision scenarios with full reasoning and a knowledge check.",
+        "hook": "Four cases from Scenario Lab's Fraud Detection module, worked through properly. Account takeover, APP scams, transaction laundering, and structuring, decision scenarios with full reasoning and a knowledge check.",
         "url": "https://www.fincrimeradar.org/fraud-red-flags-guide.html",
     },
     {
@@ -155,7 +155,7 @@ GUIDE_LIBRARY = [
     },
     {
         "title": "Sanctions Compliance: OFAC, OFSI and Beyond",
-        "hook": "Sanctions explained in plain English, a real OFAC case that generates false positives against ordinary people, flip flashcards, and a live comparison against a globally known designation.",
+        "hook": "Sanctions explained in plain English, a real OFAC case that generates false positives against ordinary people, and flip flashcards.",
         "url": "https://www.fincrimeradar.org/sanctions-compliance-guide.html",
     },
     {
@@ -392,21 +392,20 @@ def build_digest_html(entries=None):
       </div>
       {fincrime_week_html}
       <div style="margin-top:28px;">
-        <div style="color:#0B7A57;font-size:12px;letter-spacing:1.5px;text-transform:uppercase;font-weight:700;">This week's tools</div>
+        <div style="color:#0B7A57;font-size:12px;letter-spacing:1.5px;text-transform:uppercase;font-weight:700;">This week's training</div>
         <div style="border:1px solid #E3E8E3;border-radius:8px;padding:16px 18px;margin-top:12px;">
           <div style="font-size:15px;font-weight:700;color:#0B7A57;">Scenario Lab</div>
-          <p style="font-size:13px;line-height:1.6;color:#3D4E5C;margin:6px 0 10px 0;">Build the ownership tree, screen every entity, then make the call, approve, reject, or escalate. Two modules live now, KYC/KYB and Fraud Detection, 11 cases combined. Free, no signup.</p>
+          <p style="font-size:13px;line-height:1.6;color:#3D4E5C;margin:6px 0 10px 0;">Build the ownership tree, review the screening results for each entity in the case file, then make the call, approve, reject, or escalate. Two modules live now, KYC/KYB and Fraud Detection, 11 cases combined. Free, no signup.</p>
           <a href="{SITE}/scenario-lab.html" style="color:#0B7A57;text-decoration:none;font-weight:600;font-size:13px;">Try Scenario Lab &rarr;</a>
-        </div>
-        <div style="border:1px solid #E3E8E3;border-radius:8px;padding:16px 18px;margin-top:12px;">
-          <div style="font-size:15px;font-weight:700;color:#0B7A57;">Sanctions &amp; PEP Screening</div>
-          <p style="font-size:13px;line-height:1.6;color:#3D4E5C;margin:6px 0 10px 0;">Free real-time sanctions screening against OFAC, UN, EU, OFSI and 40+ global lists. PEP screening and adverse media search. No sign-up required.</p>
-          <a href="https://www.fincrimeradar.org/screen.html" style="color:#0B7A57;text-decoration:none;font-weight:600;font-size:13px;">Try the screening tool &rarr;</a>
         </div>
       </div>
       <p style="font-size:12px;color:#66757F;margin-top:28px;">
-        You are receiving this because you subscribed at fincrimeradar.org.
+        You are receiving this because you subscribed at fincrimeradar.org and confirmed your subscription.
         Decision support, not legal advice.
+      </p>
+      <p style="font-size:12px;color:#66757F;margin-top:8px;">
+        <a href="{UNSUBSCRIBE_TAG}" style="color:#0B7A57;">Unsubscribe</a> at any time.
+        <a href="https://fincrimeradar.org/privacy.html" style="color:#0B7A57;">Privacy Policy</a>.
       </p>
     </div>
   </div>
@@ -414,7 +413,42 @@ def build_digest_html(entries=None):
 </html>"""
 
 
+# The digest must never promote the paused screening tool and must carry Brevo's unsubscribe placeholder.
+FORBIDDEN_DIGEST_PATTERNS = [
+    r"screen\.html",
+    r"try the screening tool",
+    r"real[- ]time",
+    r"live (?:tool|screening|comparison)",
+    r"free .{0,20}screening",
+    r"screening tool",
+]
+UNSUBSCRIBE_TAG = "{{ unsubscribe }}"
+
+
+def check_digest_html(html_content):
+    """Return a list of problems; empty means the digest may be sent."""
+    problems = []
+    if UNSUBSCRIBE_TAG not in html_content:
+        problems.append("missing the Brevo unsubscribe placeholder {{ unsubscribe }}")
+    # Email tracking safeguard: our own content adds no tracking pixel, no campaign tags and no third-party links.
+    # (Brevo's own open and click tracking is an account setting that this script cannot see or change.)
+    if re.search(r"<img\b", html_content, re.I):
+        problems.append("contains an image tag, which could act as a tracking pixel")
+    if re.search(r"utm_[a-z]+=", html_content, re.I):
+        problems.append("contains utm_ campaign tracking parameters")
+    for href in re.findall(r'href="([^"]*)"', html_content, re.I):
+        if href != UNSUBSCRIBE_TAG and not re.match(r"https://(www\.)?fincrimeradar\.org(/|$)", href):
+            problems.append(f"links outside fincrimeradar.org ({href[:60]})")
+    for pattern in FORBIDDEN_DIGEST_PATTERNS:
+        if re.search(pattern, html_content, re.I):
+            problems.append(f"promotes or links the paused screening tool (matched {pattern!r})")
+    return problems
+
+
 def send_campaign(subject, html_content):
+    problems = check_digest_html(html_content)
+    if problems:
+        sys.exit("ABORT: digest failed its pre-send check: " + "; ".join(problems))
     api_key = os.environ.get("BREVO_API_KEY")
     list_id = os.environ.get("BREVO_LIST_ID")
     sender_email = os.environ.get("BREVO_SENDER_EMAIL")
@@ -477,6 +511,14 @@ def main():
     # in build_digest_html(). Sends every run regardless of sanctions
     # activity.
     digest_html = build_digest_html()
+
+    # Dry run: build and check the digest, touch no network and need no credentials. Used for testing.
+    if "--dry-run" in sys.argv or os.environ.get("DIGEST_DRY_RUN") == "1":
+        problems = check_digest_html(digest_html)
+        if problems:
+            sys.exit("DRY RUN FAILED: " + "; ".join(problems))
+        print(f"Dry run OK: digest built ({len(digest_html)} characters), unsubscribe placeholder present, no screening promotion. Nothing was sent.")
+        return
 
     period_end = date.today().strftime("%d %b %Y")
     subject = f"FinCrimeRadar weekly digest, week ending {period_end}"

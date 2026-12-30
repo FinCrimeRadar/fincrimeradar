@@ -26,9 +26,7 @@
   <meta name="robots" content="noindex, follow" />
   <link rel="icon" type="image/x-icon" href="/favicon.ico" />
   <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=DM+Serif+Display&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/fonts/fonts.css">
   <style>
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
     :root {
@@ -361,9 +359,6 @@
   </style>
 
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Screening paused","url":"https://fincrimeradar.org/screen.html","description":"FinCrimeRadar's name screening tool is currently paused. The practitioner guides, weekly digest and learning tools remain available."}</script>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800;900&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/brand.css">
 </head>
 <body>
@@ -490,7 +485,7 @@
           <button onclick="footerSignup()"
             class="footer-subscribe-btn">Subscribe</button>
         </div>
-        <div id="footerNlSuccess" style="display:none;font-size:12px;color:#4ade80;margin-top:8px;">You are in. Weekly digest coming your way.</div>
+        <div id="footerNlSuccess" style="display:none;font-size:12px;color:#4ade80;margin-top:8px;">Almost done. Check your inbox and click the confirmation link to finish subscribing.</div>
         <div id="footerNlError" style="display:none;font-size:12px;color:#f87171;margin-top:8px;"></div>
       </div>
     </div>
@@ -581,7 +576,7 @@ async function footerSignup() {
     const res = await fetch('/api/subscribe', {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ email }),
+      body: JSON.stringify({ email, source: 'footer' }),
     });
     const data = await res.json().catch(() => ({}));
 
