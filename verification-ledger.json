@@ -5869,19 +5869,19 @@
   {
     "claimId": "shadow-fleet-guide-part2.g13-deyna-interception.001",
     "guide": "shadow-fleet-guide-part2.html",
-    "claimText": "The Deyna, flying the Mozambican flag and among the vessels reported to have used Seaguard certificates, was seized by French maritime authorities in March 2026 under Article 110 of the UN Convention on the Law of the Sea, on suspicion of sailing under a false flag while carrying Russian oil out of Murmansk.",
+    "claimText": "On 20 March 2026 the French maritime prefecture for the Mediterranean reports that Navy units acted on the high seas in the western Mediterranean, on the basis of Article 110 of the UN Convention on the Law of the Sea, to verify the nationality of the tanker-cargo ship Deyna, flying a Mozambican flag and arriving from Murmansk, which was suspected of flying a false flag; that after a visiting team boarded, examination of the documents confirmed the doubts about the regularity of the flag; that the matter was reported to the Marseille public prosecutor; and that at the prosecutor's request the ship was diverted on 20 March and escorted to an anchorage for further checks.",
     "claimType": "enforcement",
     "source": {
-      "title": "France seizes tanker Deyna over false-flag suspicion",
-      "publisher": "United24 Media",
-      "date": "2026-04-16",
-      "url": "https://united24media.com/latest-news/france-detains-russian-linked-shadow-fleet-tanker-deyna-in-mediterranean-17091"
+      "title": "Contrôle de pavillon sur un pétrolier en mer Méditerranée (French maritime prefecture communiqué)",
+      "publisher": "Préfecture maritime de la Méditerranée (French Navy)",
+      "date": "2026-03-20",
+      "url": "https://www.premar-mediterranee.gouv.fr/communiques-presse/controle-de-pavillon-sur-un-petrolier-en-mer-mediterranee-69bd49b34368d"
     },
     "status": "verified",
-    "verifiedOn": "2026-08-24",
-    "reviewDue": "2027-08-24",
-    "location": "Part 2, Case study: Seaguard P&I (Deyna paragraph)",
-    "note": "UNCLOS Article 110 (right of visit) is the cited legal basis for the boarding/seizure; approved wording states 'on suspicion of', not as an adjudicated finding."
+    "verifiedOn": "2026-12-30",
+    "reviewDue": "2027-06-30",
+    "location": "Part 2, Case study: Seaguard P&I (Deyna paragraph), src-12 and quiz question 4",
+    "note": "Corrected 30 December 2026. The earlier wording (seized under Article 110, sourced to United24 Media) is replaced by the French maritime prefecture's own communiqué, read directly (HTTP 200, in French, dated 20 March 2026). The communiqué says Article 110 was the basis for an operation to verify nationality, that the document examination after boarding confirmed doubts about the regularity of the flag, that a report was made to the Marseille prosecutor and that the ship was diverted at the prosecutor's request and escorted to an anchorage. It does not use the word seized, does not mention Seaguard or insurance, and does not state a legal finding that the flag was fraudulent; it says the UK took part in tracking the vessel. The Seaguard link rests on press and Ukrainian intelligence reporting (src-8, src-6, src-7) and is not established by the French source. The page quiz question 4 option C was reworded to match. Flagged for external regulatory review."
   },
   {
     "claimId": "shadow-fleet-guide-part2.g14-cameroon-registry-suspension.001",
@@ -16458,5 +16458,141 @@
     "status": "verified",
     "location": "gambling-white-label-blind-spot-guide.html, Chapter 1 legal context",
     "note": "Added 30 Dec 2026. Condition 12.1.2 text read from https://www.gamblingcommission.gov.uk/licensees-and-businesses/lccp/condition/12-1-2-anti-money-laundering-measures-for-operators-based-in-foreign . Flagged for manual external review."
+  },
+  {
+    "claimId": "adverse-media-intelligence-guide.mlr-reg28-no-adverse-media-step.001",
+    "guide": "adverse-media-intelligence-guide.html",
+    "claimText": "Regulation 28 of the Money Laundering Regulations 2017 sets out the standard customer due diligence measures and does not expressly prescribe an adverse media screening step; it requires the extent of the measures to reflect the firm's risk assessment and requires ongoing monitoring, and regulation 33(1) requires enhanced due diligence and enhanced ongoing monitoring in high-risk cases identified by the firm's risk assessment and where the customer is a PEP, so the absence of an express adverse media step does not displace risk-based CDD, enhanced due diligence or ongoing monitoring.",
+    "claimType": "regulatory",
+    "source": {
+      "title": "Money Laundering, Terrorist Financing and Transfer of Funds (Information on the Payer) Regulations 2017, regulation 28",
+      "url": "https://www.legislation.gov.uk/uksi/2017/692/regulation/28",
+      "publisher": "legislation.gov.uk",
+      "date": "2017-06-26"
+    },
+    "verifiedOn": "2026-12-30",
+    "reviewDue": "2027-06-30",
+    "status": "verified",
+    "location": "adverse-media-intelligence-guide.html, introduction and source-3",
+    "note": "Added 30 December 2026; reworded the same day to say the regulation does not expressly prescribe an adverse media step and that this does not displace risk-based CDD, EDD, ongoing monitoring or applicable supervisory guidance. Read regulations 28 and 33 on legislation.gov.uk: regulation 28(2) to (4) identification and verification, (11) ongoing monitoring, (12) extent reflects the regulation 18(1) risk assessment; regulation 33(1)(a) high risk identified under regulation 18(1) and 33(1)(d) PEPs. No paragraph of regulation 28 uses the words adverse, media or negative. The absence is an observation about regulation 28 only. The reference to applicable supervisory guidance is a general statement and is not tied to a named document, so it carries no source. Flagged for external regulatory review."
+  },
+  {
+    "claimId": "crypto-guide-part6.ofac-faq562-listings-not-exhaustive.001",
+    "guide": "crypto-guide-part6.html",
+    "claimText": "OFAC states that its digital currency address listings are not likely to be exhaustive, and that parties who identify wallets they believe are owned by or associated with an SDN and hold such property should take the necessary steps to block it and report to OFAC.",
+    "claimType": "regulatory",
+    "source": {
+      "title": "OFAC FAQ 562, How will OFAC identify digital currency-related information on the SDN List?",
+      "url": "https://ofac.treasury.gov/faqs/562",
+      "publisher": "Office of Foreign Assets Control (OFAC), US Department of the Treasury",
+      "date": "2018-03-19"
+    },
+    "verifiedOn": "2026-12-30",
+    "reviewDue": "2027-06-30",
+    "status": "verified",
+    "location": "crypto-guide-part6.html, section 01 and src-4",
+    "note": "Added 30 December 2026. Page read through the web-fetch helper (direct curl to this URL timed out): answer text confirms the exhaustiveness sentence and the block-and-report sentence; release date 19 March 2018, no later update date shown. The existing part 4 entry for the same proposition remains separate."
+  },
+  {
+    "claimId": "screening-alerts-guide.ofsi-role-statement.001",
+    "guide": "screening-alerts-guide.html",
+    "claimText": "OFSI helps ensure financial sanctions are properly understood, implemented and enforced in the United Kingdom, and is part of HM Treasury.",
+    "claimType": "regulatory",
+    "source": {
+      "title": "HM Treasury, Office of Financial Sanctions Implementation, organisation page (What we do)",
+      "url": "https://www.gov.uk/government/organisations/office-of-financial-sanctions-implementation",
+      "publisher": "HM Treasury (OFSI), GOV.UK",
+      "date": "2026-12-30"
+    },
+    "verifiedOn": "2026-12-30",
+    "reviewDue": "2027-06-30",
+    "status": "verified",
+    "location": "screening-alerts-guide.html, screening sources paragraph and src-3",
+    "note": "Added 30 December 2026. The page text was reworded from OFSI implements and enforces to the source wording in the first mention; a second mention (FCDO publishes the list while OFSI implements and enforces) keeps the shorter form and is a paraphrase of the same statement. Source page date is the read date; the page shows no publication date."
+  },
+  {
+    "claimId": "why-stablecoins-compliance-priority-guide.genius-act-effective-date-fdic.001",
+    "guide": "why-stablecoins-compliance-priority-guide.html",
+    "claimText": "The FDIC's final rule of 14 December 2026 (91 FR 82356, document 2026-25361) states that the GENIUS Act was enacted on 18 July 2025 and will become effective on 18 January 2027, and the final rule is itself effective on 18 January 2027.",
+    "claimType": "regulatory",
+    "source": {
+      "title": "FDIC, Approval Requirements for Issuance of Payment Stablecoins by Subsidiaries of FDIC-Supervised Insured Depository Institutions and GENIUS Act Requirements and Standards for FDIC-Supervised Permitted Payment Stablecoin Issuers and Insured Depository Institutions (Final Rule), 91 FR 82356",
+      "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25361/approval-requirements-for-issuance-of-payment-stablecoins-by-subsidiaries-of-fdic-supervised-insured",
+      "publisher": "Federal Register",
+      "date": "2026-12-14"
+    },
+    "verifiedOn": "2026-12-30",
+    "reviewDue": "2027-06-30",
+    "status": "verified",
+    "location": "why-stablecoins-compliance-priority-guide.html, thesis section and source-11",
+    "note": "Added 30 December 2026; page wording changed the same day from the US regime is not yet operative to the new federal GENIUS Act framework is not yet effective. Read the full-text XML of document 2026-25361: Background section II states 'The GENIUS Act was enacted on July 18, 2025, and will become effective on January 18, 2027'; DATES states the final rule is effective on January 18, 2027; Federal Register API effective_on 2027-01-18. Same document as the freezing-a-stablecoin-guide entry."
+  },
+  {
+    "claimId": "fraud-red-flags-guide.psr2017-reg86-fraud-delay.001",
+    "guide": "fraud-red-flags-guide.html",
+    "claimText": "Since 30 October 2024, regulation 85(1A) of the Payment Services Regulations 2017 applies regulation 86(2A) to (2D) only to a payment transaction that is authorised in accordance with regulation 67, executed wholly within the United Kingdom in sterling and not initiated by or through a payee (all three conditions). Where they apply, regulation 86(2A) to (2D) lets a payer's payment service provider that has established, by the end of the business day following receipt, reasonable grounds to suspect that the payer's payment order was placed subsequent to fraud or dishonesty perpetrated by a person other than the payer delay crediting the payment to contact the payer or another relevant third party to make enquiries, for no longer than necessary and in any event no later than the end of the fourth business day following receipt, and requires it to notify the payer of the delay, the reasons and any information or action required of the payer, in an agreed manner as soon as possible and no later than the end of the business day following receipt, save to the extent that complying would otherwise be unlawful.",
+    "claimType": "regulatory",
+    "source": {
+      "title": "Payment Services (Amendment) Regulations 2024 (SI 2024/1013)",
+      "url": "https://www.legislation.gov.uk/uksi/2024/1013/made",
+      "publisher": "legislation.gov.uk",
+      "date": "2024-10-08"
+    },
+    "verifiedOn": "2026-12-30",
+    "reviewDue": "2027-06-30",
+    "status": "verified",
+    "location": "fraud-red-flags-guide.html, Scenario 02 hold paragraph and src-5",
+    "note": "Added 30 December 2026; completed the same day with the regulation 85(1A) cumulative conditions, the notification content and the unlawfulness exception (regulation 86(2D)(c)). Read the regulations as made (SI 2024/1013, in force 30 October 2024, regulation 1(2)); inserted regulations 85(1A), 86(2A) to (2D) and 94A. Read as made, not as the current consolidated PSRs 2017, so later amendments were not checked. The page sentence describes the delay power and its conditions in general terms and does not claim that every hold in the scenario meets them. Flagged for external regulatory review. Corrected 30 December 2026 after the independent review: regulation 86(2A)(a) requires reasonable grounds to suspect that the payer's payment order was placed subsequent to fraud or dishonesty perpetrated by a person other than the payer, not merely suspicion of fraud or dishonesty; page, src-5 and this claim now restore the connection to the payment order. Cross-checked against the consolidated regulation 86 on legislation.gov.uk (SI 2017/752), whose paragraphs (2A) to (2D) carry the same wording; eligibility and notification conditions unchanged."
+  },
+  {
+    "claimId": "shadow-fleet-guide-part2.unclos-art110-right-of-visit.001",
+    "guide": "shadow-fleet-guide-part2.html",
+    "claimText": "Article 110(1)(d) of the UN Convention on the Law of the Sea allows a warship to board a foreign ship on the high seas, other than a ship entitled to complete immunity in accordance with Articles 95 and 96 (warships, and ships owned or operated by a State and used only on government non-commercial service), where there is reasonable ground for suspecting that the ship is without nationality, and Article 110(2) allows it to verify the ship's right to fly its flag and, if suspicion remains after the documents are checked, to examine the ship on board.",
+    "claimType": "regulatory",
+    "source": {
+      "title": "United Nations Convention on the Law of the Sea (1982), Article 110",
+      "url": "https://www.un.org/depts/los/convention_agreements/texts/unclos/unclos_e.pdf",
+      "publisher": "United Nations",
+      "date": "1982-12-10"
+    },
+    "verifiedOn": "2026-12-30",
+    "reviewDue": "2027-06-30",
+    "status": "verified",
+    "location": "shadow-fleet-guide-part2.html, Seaguard case study and src-11 (single treaty source)",
+    "note": "Added 30 December 2026; scope clarified the same day. Read the treaty PDF text on un.org. Article 110 is a right of visit and verification, not a power to seize, and it does not address sanctions or insurance. This claim and the Article 92 claim come from one treaty publication, cited once at src-11 and counted as one source. The page's earlier statement that the Deyna was seized under Article 110 has been replaced (see g13). Flagged for external regulatory review. Qualified 30 December 2026 after the independent review: Article 110(1) excludes ships entitled to complete immunity under Articles 95 and 96, confirmed against the treaty text on un.org (Article 95: warships on the high seas; Article 96: ships owned or operated by a State and used only on government non-commercial service)."
+  },
+  {
+    "claimId": "shadow-fleet-guide-part2.unclos-art92-flag-convenience.001",
+    "guide": "shadow-fleet-guide-part2.html",
+    "claimText": "Article 92(2) of the UN Convention on the Law of the Sea provides that a ship which sails under the flags of two or more States, using them according to convenience, may not claim any of the nationalities in question with respect to any other State, and may be assimilated to a ship without nationality.",
+    "claimType": "regulatory",
+    "source": {
+      "title": "United Nations Convention on the Law of the Sea (1982), Article 92",
+      "url": "https://www.un.org/depts/los/convention_agreements/texts/unclos/unclos_e.pdf",
+      "publisher": "United Nations",
+      "date": "1982-12-10"
+    },
+    "verifiedOn": "2026-12-30",
+    "reviewDue": "2027-06-30",
+    "status": "verified",
+    "location": "shadow-fleet-guide-part2.html, Seaguard case study and src-11 (single treaty source)",
+    "note": "Added 30 December 2026; scope clarified the same day. Read the treaty PDF text on un.org. The provision concerns a ship using two or more flags according to convenience; it does not address a single false or irregular registration, sanctions or insurance, and the page says so. Same treaty publication as the Article 110 claim, cited once at src-11 and counted as one source."
+  },
+  {
+    "claimId": "false-positive-playbook.ofac-faq248-minimum-name-score.001",
+    "guide": "false-positive-playbook.html",
+    "claimText": "OFAC FAQ 248 states that in its Sanctions List Search tool a minimum name score of 100 returns only names that exactly match the characters entered, a value of 50 returns names deemed 50% similar by the tool's matching logic, and lowering the match threshold returns a broader result set.",
+    "claimType": "regulatory",
+    "source": {
+      "title": "OFAC FAQ 248, How do I use the Minimum Name Score field and score slider bar?",
+      "url": "https://ofac.treasury.gov/faqs/248",
+      "publisher": "Office of Foreign Assets Control (OFAC), US Department of the Treasury",
+      "date": "2013-02-05"
+    },
+    "verifiedOn": "2026-12-30",
+    "reviewDue": "2027-06-30",
+    "status": "verified",
+    "location": "false-positive-playbook.html, guidance paragraph and src-3",
+    "note": "Added 30 December 2026. Page text read directly by curl (HTTP 200). Describes the US OFAC search tool only; the page says this is US guidance and does not set out the UK position."
   }
 ]

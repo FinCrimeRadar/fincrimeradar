@@ -6,6 +6,15 @@ The reading pack for the 28 candidates, with source evidence, ledger assessment,
 
 Founder decision recorded in the PR 69 brief of 29 December 2026: the ten-page tranche below is accepted **for founder reading only**. That is not an approval of any page. `supporters.html` stays indexable and permanently advertising-ineligible.
 
+## Update, 30 December 2026 (status notes only, no row or approval evidence changed)
+
+The header above and the rows below record the position on 29 December 2026 and are preserved as written. Changes since then, each recorded elsewhere with its evidence:
+
+- Named founder approvals: ten pages now carry a named, dated founder approval in `data/content_manifest.json` (`approved_by`, `date_reviewed`, `review_evidence`): The Invisible Bank (20 December 2026, post-publication confirmation 30 December) and nine tranche pages on 30 December 2026. 53 of the 63 indexable articles have none. The approval evidence is held in the manifest, `docs/FOUNDER_FINAL_DECISION_SHEET.md`, `docs/review-queue/hold-closure-batch-2026-12-30.md` and BACKLOG, and is not reproduced or altered here. An approval is not eligibility: every `adsense_eligible` flag remains false and AdSense stays on HOLD.
+- Source gate: the seven pages that had fewer than three authoritative sources (adverse media, crypto part 6, false positive playbook, fraud red flags, screening alerts, shadow fleet part 2, why stablecoins) each gained verified primary sources with ledger entries on 30 December 2026. The validator now reports three `editorial.sources` warnings (certifications-dilemma, screening-algorithm-tuning-guide, synthetic-identity-device-network-guide), all attributable to the validator's host classification rule, which does not recognise the certification bodies, OpenSanctions, arXiv or the Federal Reserve hosts as authoritative (see BACKLOG).
+- The five `changes_required` pages (A7A5, Annex 1 firms, Freezing a Stablecoin, Transaction Monitoring guide, Why Stablecoins) each have a prepared external review package in `docs/review-queue/<page>-external-review-package.md`. None has been reviewed; the outcome tables are blank and only the founder records a reviewer and verdict. Annex 1 carries organisational authorship (FinCrimeRadar) by design; no personal byline is required or added.
+- Why Stablecoins now counts three authoritative sources (the Bank of England policy statement, the joint approach and the FDIC final rule); its `changes_required` status is unchanged.
+
 ## What this assessment did and did not do
 
 The brief asked for a full editorial read of all 73 indexable pages. That was not achieved to word-for-word depth, and this register does not claim it. What was done:
