@@ -30,6 +30,10 @@ A gap is closed only when an independent reviewer returns a verdict. That cannot
 
 Tranche 2 (not in these ten): the Digital Identity CDD brief has a page level PASS from the same 30 December remediation review, after the earlier HOLD.
 
+## Corrections applied to rows 4 to 9 on 30 December 2026
+
+Before any of the six packages is run, regulatory corrections were applied to all six pages in one change (record: `docs/review-queue/remediation-2026-12-30-tranche.md`). They are Claude Code's own corrections and have **not** been independently reviewed. The six packages are unchanged and embed the earlier page text, so run the batch review against the corrected pages at the merge SHA. Rows 4 to 9 stay at "do not approve yet". Row 5 now also needs the interactive data file reviewed (`docs/review-queue/money-mule-or-victim-case-file-interactive-data-evidence.md`).
+
 ## What the table means in practice
 
 - Four pages are in a position where approval is a reasonable decision once you have read them: rows 2, 3 and 10 (independent PASS on record), with row 1 already done.
@@ -57,3 +61,7 @@ Tranche 2 (not in these ten): the Digital Identity CDD brief has a page level PA
 | 10 | /customer-risk-score-decision-framework.html | | | |
 
 Recording an approval later means setting the page's `approved_by` fields in the content manifest in a separate, explicit step. Approval does not by itself make a page advertising-eligible.
+
+### Final bounded correction round
+
+The founder reported an independent review of PR 76 head cad926f: PASS for the essay and the money mule case file, bounded corrections for the other pages. Those corrections are applied in the same PR (see `docs/review-queue/remediation-2026-12-30-tranche.md`). Reviewer name and time were not supplied and are not recorded. This sheet still records no approvals.

@@ -335,7 +335,7 @@
     }
   </style>
 
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"PEP Screening Handbook Part 1: Who is a PEP?","url":"https://fincrimeradar.org/pep-guide-part1.html","author":{"@type":"Person","name":"Pratik Zanke","url":"https://fincrimeradar.org/about.html"},"publisher":{"@type":"Organization","name":"FinCrimeRadar","url":"https://fincrimeradar.org"},"datePublished":"2026-05-15","dateModified":"2026-12-29","image":"https://fincrimeradar.org/og-image.png","mainEntityOfPage":{"@type":"WebPage","@id":"https://fincrimeradar.org/pep-guide-part1.html"}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"PEP Screening Handbook Part 1: Who is a PEP?","url":"https://fincrimeradar.org/pep-guide-part1.html","author":{"@type":"Person","name":"Pratik Zanke","url":"https://fincrimeradar.org/about.html"},"publisher":{"@type":"Organization","name":"FinCrimeRadar","url":"https://fincrimeradar.org"},"datePublished":"2026-05-15","dateModified":"2026-12-30","image":"https://fincrimeradar.org/og-image.png","mainEntityOfPage":{"@type":"WebPage","@id":"https://fincrimeradar.org/pep-guide-part1.html"}}</script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Knowledge Hub","item":"https://fincrimeradar.org/knowledge.html"},{"@type":"ListItem","position":2,"name":"Sanctions & PEP","item":"https://fincrimeradar.org/knowledge.html?domain=screening-pep"},{"@type":"ListItem","position":3,"name":"Who is a Politically Exposed Person? The Complete PEP Guide","item":"https://fincrimeradar.org/pep-guide-part1.html"}]}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -669,9 +669,9 @@
       <table class="data-table">
         <thead><tr><th>Role</th><th>PEP?</th><th>Reason</th></tr></thead>
         <tbody>
-          <tr><td>Non-executive board members of UK government departments</td><td class="no">❌ No</td><td>No executive power over public funds</td></tr>
-          <tr><td>Junior civil servants (below senior grade)</td><td class="no">❌ No</td><td>Insufficient prominence/power</td></tr>
-          <tr><td>Junior military officers</td><td class="no">❌ No</td><td>Not "senior" under MLR 2017</td></tr>
+          <tr><td>Non-executive board members of UK central government boards</td><td class="no">❌ No, unless they qualify in another capacity</td><td>FG25/3 says they should not be treated as PEPs unless they already meet the definition in another capacity (for example a member of the House of Lords)</td></tr>
+          <tr><td>Junior and mid-ranking UK officials (below Permanent or Deputy Permanent Secretary level)</td><td class="no">❌ Not normally</td><td>The Regulations exclude junior and mid-ranking officials; a firm that goes further in an exceptional case should record its rationale</td></tr>
+          <tr><td>UK armed forces officers below Vice Admiral, Lieutenant General or Air Marshal equivalent rank</td><td class="no">❌ Not normally</td><td>For UK positions, FG25/3 treats only Permanent or Deputy Permanent Secretary equivalent ranks as in scope</td></tr>
           <tr><td>Local councillors</td><td class="no">❌ No</td><td>FG25/3 says the PEP definition should not be applied to local government in the UK, so a UK councillor does not qualify solely through that role</td></tr>
           <tr><td>MPs (UK)</td><td class="yes">✅ Yes</td><td>Legislators: senior political function</td></tr>
           <tr><td>Cabinet ministers</td><td class="yes">✅ Yes</td><td>Senior government function</td></tr>
@@ -687,7 +687,7 @@
         <div class="quiz-q">Under FG25/3, a customer reveals they are a non-executive board member of the Department for Transport. Should they be treated as a PEP?</div>
         <div class="quiz-opts">
           <button class="quiz-opt" onclick="doQuiz('q2',this,false)">A) Yes, all government board members are PEPs</button>
-          <button class="quiz-opt" onclick="doQuiz('q2',this,true)">B) No: non-executive board members of UK government departments are not PEPs under FG25/3</button>
+          <button class="quiz-opt" onclick="doQuiz('q2',this,true)">B) No: FG25/3 says non-executive board members of central government boards in the UK should not be treated as PEPs unless they already meet the definition in another capacity</button>
           <button class="quiz-opt" onclick="doQuiz('q2',this,false)">C) Yes, any government connection creates PEP status</button>
           <button class="quiz-opt" onclick="doQuiz('q2',this,false)">D) Only if they have access to public funds</button>
         </div>
@@ -782,7 +782,7 @@
     btn.classList.add(correct ? 'correct' : 'wrong');
     fb.classList.add('show', correct ? 'correct' : 'wrong');
     if (id==='q1') fb.textContent = correct ? '✅ Correct! EDD is mandatory for ALL foreign PEPs under FATF Recommendation 12 and MLR 2017: there are no exceptions based on risk level or jurisdiction.' : '❌ Not quite. EDD for foreign PEPs is mandatory without exception: it applies to all foreign PEPs regardless of specific risk indicators or jurisdiction.';
-    if (id==='q2') fb.textContent = correct ? '✅ Correct! Under FG25/3 (July 2025), non-executive board members of UK government departments are explicitly NOT PEPs: they have no executive power over public funds.' : '❌ Not quite. FG25/3 specifically confirms that non-executive board members of UK government departments are not PEPs: they lack the executive public function that triggers PEP status.';
+    if (id==='q2') fb.textContent = correct ? '✅ Correct! Under FG25/3 (July 2025), firms should not treat non-executive board members of central government boards in the UK as PEPs unless they already meet the definition in another capacity, for example as a member of the House of Lords.' : '❌ Not quite. FG25/3 says firms should not treat non-executive board members of central government boards in the UK as PEPs unless they already qualify in another capacity.';
   }
   function toggleFaq(el) {
     el.nextElementSibling.classList.toggle('open');

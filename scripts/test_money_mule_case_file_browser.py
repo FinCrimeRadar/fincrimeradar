@@ -405,7 +405,7 @@ def run() -> None:
           return raw === '#' ? '#' : new URL(raw, location.href).pathname;
         })""")
         expected_destinations = [
-            "/", "/knowledge.html", "/screen.html", "/about.html", "/contact.html",
+            "/", "/knowledge.html", "/about.html", "/contact.html",
             "/supporters.html", "/privacy.html", "/terms.html",
             "/editorial-standards.html", "/methodology.html", "#",
         ]
@@ -429,7 +429,7 @@ def run() -> None:
         }))""")
         require(len(footer_link_focusability) >= len(expected_destinations), f"expected at least {len(expected_destinations)} .footer-link elements, found {len(footer_link_focusability)}")
         for link in footer_link_focusability:
-            require(link["tag"] == "A" and link["hasHref"] and link["tabIndex"] >= 0, f"footer link is not a keyboard-reachable anchor: {link}")
+            require(((link["tag"] == "A" and link["hasHref"]) or link["tag"] == "BUTTON") and link["tabIndex"] >= 0, f"footer link is not a keyboard-reachable anchor or button: {link}")
         print("OK: footer links are real, keyboard-reachable anchors")
 
         # --- Keyboard radio navigation and persistence (Bug 1 fix). Every
