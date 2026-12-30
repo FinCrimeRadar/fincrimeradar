@@ -1,6 +1,7 @@
 {
   "name": "fincrimeradar",
   "private": true,
+  "license": "MIT",
   "type": "module",
   "description": "Build and validation tooling for the FinCrimeRadar static site. No runtime dependencies.",
   "engines": { "node": "24.x" },
