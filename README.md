@@ -1,8 +1,8 @@
 # FinCrimeRadar 🛡️
 
-**Free, open-source AML, sanctions, and PEP screening tool.**
+**Free, open-source financial crime education platform.**
 
-FinCrimeRadar is a free educational platform for compliance students and professionals who want to understand how real-world financial crime screening works, sanctions checks, PEP screening, adverse media monitoring, and hands-on investigation practice, all powered by live public data.
+FinCrimeRadar is a free educational platform for compliance students and professionals who want to understand how real-world financial crime controls work: practitioner-written guides, interactive investigation training, and the thinking behind sanctions, PEP and adverse media screening.
 
 🌐 **Live at:** [fincrimeradar.org](https://fincrimeradar.org)
 
@@ -12,16 +12,16 @@ FinCrimeRadar is a free educational platform for compliance students and profess
 
 | Feature | Status |
 |---|---|
-| 🛡️ Sanctions screening (OFAC, UN, EU, OFSI, 40+ lists) | ✅ Live |
-| 🔍 PEP screening | ✅ Live |
-| 📰 Adverse media monitoring | ✅ Live |
+| 🛡️ Sanctions screening tool | ⏸ Currently paused |
+| 🔍 PEP screening tool | ⏸ Currently paused |
+| 📰 Adverse media monitoring tool | ⏸ Currently paused |
 | 📚 AML Knowledge Hub (practitioner-written guide series) | ✅ Live |
 | 🧪 Scenario Lab (interactive investigation trainer) | ✅ Live |
 | ⚙️ Public API with docs | 🔜 Planned |
 
-### Screening tool
+### Screening tool (currently paused)
 
-Free, real-time name screening against sanctions lists, PEP databases, and adverse media, no sign-up required. Powered by [OpenSanctions](https://www.opensanctions.org) (OFAC, UN, EU, OFSI, and 40+ global lists) plus adverse media coverage sourced via GDELT, including BBC and OCCRP reporting. The dataset currently spans over 131,000 combined sanctions and PEP records (72,000+ sanctions records, 59,000+ PEP profiles), checked daily against the live OpenSanctions feed. Matching uses adjustable fuzzy-match thresholds so results reflect real screening tradeoffs between missed hits and false positives.
+The name screening tool is paused and is not accepting searches. It was built on [OpenSanctions](https://www.opensanctions.org) data plus adverse media sourced via GDELT, with adjustable fuzzy-match thresholds. Nothing on the live site should be read as offering sanctions, PEP or adverse media screening while the tool is paused. See the [Terms of Service](https://fincrimeradar.org/terms.html) and the [Methodology](https://fincrimeradar.org/methodology.html) page.
 
 ### Knowledge Hub
 
@@ -80,7 +80,7 @@ Open an issue or reach out at [hello@fincrimeradar.org](mailto:hello@fincrimerad
 
 ## Support this project
 
-FinCrimeRadar is free and ad-supported. If it's useful to you, consider [sponsoring on GitHub Sponsors](https://github.com/sponsors/FinCrimeRadar) to help keep it free and independent.
+FinCrimeRadar is free to read and does not currently serve advertising. It accepts voluntary sponsorship through [GitHub Sponsors](https://github.com/sponsors/FinCrimeRadar). Any future monetisation will be disclosed in the Editorial Standards and Privacy Policy before it begins.
 
 ---
 
@@ -94,6 +94,6 @@ FinCrimeRadar is an **educational tool** only. Results are for learning purposes
 
 **Source code: MIT.** The source code in this repository is licensed under the [MIT Licence](LICENSE), copyright FinCrimeRadar Ltd. That means the JavaScript, stylesheets, serverless functions (`api/`), build, validation and test tooling (`scripts/`, `tests/`), and configuration files, and the page markup, scripts and styles inside the HTML files. You may use, copy, modify and distribute that code under the licence terms.
 
-**Not covered by the MIT Licence: all rights reserved.** Copyright in the original articles, guides, scenarios, tables, figures and illustrations, editorial assets (including drafts, the verification ledger, images, diagrams, social cards and photographs), and the FinCrimeRadar name, logo and branding remains with FinCrimeRadar Ltd. This includes the text and other editorial content inside the HTML pages. Copying or republishing that material needs prior written consent (see the [Terms of Service](https://fincrimeradar.org/terms.html)). The licence gives no right to use the FinCrimeRadar name or branding.
+**Not covered by the MIT Licence: all rights reserved.** (Summary below; the full scope statement is in [NOTICE.md](NOTICE.md).) Copyright in the original articles, guides, scenarios, tables, figures and illustrations, editorial assets (including drafts, the verification ledger, images, diagrams, social cards and photographs), and the FinCrimeRadar name, logo and branding remains with FinCrimeRadar Ltd. This includes the text and other editorial content inside the HTML pages. Copying or republishing that material needs prior written consent (see the [Terms of Service](https://fincrimeradar.org/terms.html)). The licence gives no right to use the FinCrimeRadar name or branding.
 
 **Third-party data and assets.** Data, fonts, images and other material from third parties keep their own licences and terms, including OpenSanctions and other public data sources. Nothing here relicenses them. The screening API lives in a separate repository, [fincrimeradar-api](https://github.com/FinCrimeRadar/fincrimeradar-api), which carries its own licence terms.
