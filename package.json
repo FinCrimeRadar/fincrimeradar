@@ -10,6 +10,7 @@
     "sitemap:generate": "node scripts/generate_sitemap.mjs",
     "sitemap:check": "node scripts/generate_sitemap.mjs --check",
     "ads:strip-ineligible": "node scripts/strip_ineligible_ads.mjs",
+    "ads:check": "node scripts/ad_activation.mjs check",
     "verify:production": "node scripts/verify_production.mjs",
     "test": "node --test \"tests/*.test.mjs\"",
     "validate:deploy": "node scripts/validate_deploy_surface.mjs",

@@ -51,8 +51,8 @@
       --danger:#dc2626; --success:#16a34a; --warning:#d97706;
       --c-mech:#2563eb; --c-mech-light:#eff6ff;
       --c-ghost:#7c3aed; --c-ghost-light:#f5f3ff;
-      --c-cascade:#dc2626; --c-cascade-light:#fef2f2;
-      --c-wander:#d97706; --c-wander-light:#fffbeb;
+      --c-cascade:#b91c1c; --c-cascade-light:#fef2f2;
+      --c-wander:#b45309; --c-wander-light:#fffbeb;
     }
     html { scroll-behavior: smooth; }
     body { font-family:'Inter',system-ui,sans-serif; background:var(--off); color:var(--text); line-height:1.7; }
@@ -254,7 +254,7 @@
     .faq-item { border:1px solid var(--border); border-radius:10px; margin-bottom:7px; overflow:hidden; background:#fff; }
     .faq-q { padding:0.9rem 1.1rem; cursor:pointer; display:flex; justify-content:space-between; align-items:center; font-size:14px; font-weight:500; user-select:none; gap:1rem; list-style:none; }
     .faq-q::-webkit-details-marker { display:none; }
-    .faq-icon { transition:transform 0.2s; font-weight:700; color:var(--accent); flex-shrink:0; }
+    .faq-icon { transition:transform 0.2s; font-weight:700; color:#047857; flex-shrink:0; }
     .faq-item[open] .faq-icon { transform:rotate(45deg); }
     .faq-a { font-size:13.5px; color:#374151; padding:0 1.1rem 1rem; line-height:1.6; }
 
@@ -268,7 +268,7 @@
     .sources-list li { position:relative; padding-left:2.2rem; font-size:13.5px; color:#374151; margin-bottom:0.9rem; line-height:1.6; }
     .sources-list .src-num { position:absolute; left:0; top:0; color:var(--c-mech); font-weight:700; font-size:12.5px; }
     .sources-list a { color:var(--c-mech); word-break:break-word; }
-    .sources-list .src-jur { display:inline-block; font-size:12px; font-weight:700; text-transform:uppercase; letter-spacing:0.4px; color:var(--muted); background:#f3f4f6; border-radius:4px; padding:1px 6px; margin-right:6px; }
+    .sources-list .src-jur { display:inline-block; font-size:12px; font-weight:700; text-transform:uppercase; letter-spacing:0.4px; color:#4b5563; background:#f3f4f6; border-radius:4px; padding:1px 6px; margin-right:6px; }
     .sources-list li:target { background:#fef9e7; outline:2px solid var(--c-mech); outline-offset:4px; border-radius:4px; }
     .sources-list .src-meta { display:block; font-size:12px; color:var(--muted); margin-top:3px; line-height:1.5; }
     .sources-list .src-meta b { color:#374151; font-weight:600; }
@@ -804,7 +804,7 @@
       <div class="ladder">
         <div class="ladder-rung" style="background:#f8fafc;border-color:var(--muted);"><div class="ladder-label" style="color:var(--muted);">Lower signal</div><p>One unusual payment.</p></div>
         <div class="ladder-rung" style="background:var(--c-wander-light);border-color:var(--c-wander);"><div class="ladder-label" style="color:var(--c-wander);">Medium signal</div><p>Unusual payment plus profile mismatch plus rapid onward transfer.</p></div>
-        <div class="ladder-rung" style="background:#fff7ed;border-color:#ea580c;"><div class="ladder-label" style="color:#ea580c;">Higher signal</div><p>Multiple unrelated originators plus rapid onward transfers plus common beneficiaries plus fraud recalls.</p></div>
+        <div class="ladder-rung" style="background:#fff7ed;border-color:#ea580c;"><div class="ladder-label" style="color:#c2410c;">Higher signal</div><p>Multiple unrelated originators plus rapid onward transfers plus common beneficiaries plus fraud recalls.</p></div>
         <div class="ladder-rung" style="background:var(--c-cascade-light);border-color:var(--c-cascade);"><div class="ladder-label" style="color:var(--c-cascade);">Strong network signal</div><p>Multiple suspected victim or mule accounts converge on an entity that rapidly moves funds into another financial sector or asset type, with weak economic explanation and additional counterparty intelligence.</p></div>
       </div>
       <p style="font-size:13px;color:var(--muted);">The key principle is convergence of independent indicators, not a count against any threshold.</p>
