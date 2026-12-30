@@ -49,18 +49,21 @@ Tranche 2 (not in these ten): the Digital Identity CDD brief has a page level PA
 - Three pages cite the dated 2023/24 SAR total of 872,048 (AML guide part 1, SAR guide parts 1 and 3). The NCA has published 2025/26 figures.
 - Ten articles remain under the three authoritative source gate. This change adds no citations to close them.
 
-## Decision record (blank, completed only by the founder)
+## Decision record (completed by the founder, Pratik Zanke, 30 December 2026)
 
-| # | Page | Decision (Approve, Approve with changes, Defer, Reject) | Changes required | Date | Consent recorded in manifest |
+Decisions are recorded from the founder instruction in chat. Consent is recorded in the content manifest (`approved_by`, `editorial_review_status`, `date_reviewed`, `review_evidence`). `regulatory_review_status`, `review_state` and `unverified_claim_count` are left unchanged, because founder editorial approval does not substitute for independent regulatory review.
+
+| # | Page | Founder decision | Changes required | Date | Consent recorded in manifest |
 | --- | --- | --- | --- | --- | --- |
-| 2 | /e-commerce-fraud-system-guide.html | | | | |
-| 3 | /financial-crime-control-testing-framework.html | | | | |
-| 4 | /failure-to-prevent-fraud-evidence-essay.html | | | | |
-| 5 | /money-mule-or-victim-case-file.html | | | | |
-| 6 | /aml-guide-part1.html | | | | |
-| 7 | /scam-compound-money-laundering-guide.html | | | | |
-| 8 | /financial-crime-information-sharing-guide.html | | | | |
-| 9 | /gambling-white-label-blind-spot-guide.html | | | | |
-| 10 | /customer-risk-score-decision-framework.html | | | | |
+| 1 | /the-invisible-bank-guide.html | Approved (existing record, preserved) | None | 2026-12-20 | Yes, unchanged |
+| 2 | /e-commerce-fraud-system-guide.html | Approved | None | 2026-12-30 | Yes |
+| 3 | /financial-crime-control-testing-framework.html | Approved | None | 2026-12-30 | Yes |
+| 4 | /failure-to-prevent-fraud-evidence-essay.html | Approved | None | 2026-12-30 | Yes |
+| 5 | /money-mule-or-victim-case-file.html | Approved | None | 2026-12-30 | Yes |
+| 6 | /aml-guide-part1.html | Approved | None | 2026-12-30 | Yes |
+| 7 | /scam-compound-money-laundering-guide.html | Approved | None | 2026-12-30 | Yes |
+| 8 | /financial-crime-information-sharing-guide.html | Approved subject to correction | Civil liability protection concerns liability to the person the information concerns, subject to the statutory exclusions. Applied | 2026-12-30 | Yes |
+| 9 | /gambling-white-label-blind-spot-guide.html | Approved subject to correction | Removed the assertion that identical statutory due diligence obligations apply to every partner; enhanced checks framed as risk-based practitioner controls. Applied | 2026-12-30 | Yes |
+| 10 | /customer-risk-score-decision-framework.html | Approved | None | 2026-12-30 | Yes |
 
-Recording an approval means setting the page's `approved_by` fields in the content manifest in a separate step after you decide. Approval does not make a page advertising-eligible. Screening stays paused, every page stays advertising-ineligible, and AdSense is not resubmitted.
+Approval does not make any page advertising-eligible. Every page stays advertising-ineligible, screening stays paused, and AdSense is not resubmitted.
