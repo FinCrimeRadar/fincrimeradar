@@ -143,3 +143,11 @@ gambling-white-label-blind-spot-guide.html cad926f changed visible lines: 20
 +The corrected H2 2025 figure. An earlier count of enforcement actions in the second half of 2025 was checked directly against UKGC's own full enforcement list rather than accepted from a secondary report, and against an index summary that itself first appeare
 
 ```
+
+## Resolution recorded on 30 December 2026
+
+The founder accepted the documented scoped ChatGPT outcomes as sufficient for regulatory approval, alongside the ledger evidence. Recorded accordingly:
+
+- Rows 4 to 9: `regulatory_review_status = approved`. The scope of each review is unchanged: ChatGPT, 30 December 2026, reviewed SHA `cad926f`, remediation scope. Rows 6 to 9 changed afterwards in the reviewer's bounded round and that delta had no separate reviewer verdict. This is a founder acceptance of scoped outcomes. It is not a whole-page verification, and no whole-page claim is made for any page.
+- The Invisible Bank: `date_reviewed = 2026-12-30`, recording the founder's post-publication confirmation of the published page, given after the text was verified unchanged since the reviewed head `0951cba`. The 20 December review history is preserved in the evidence and was not re-dated. The confirmation is the founder's, not a new independent AI review.
+- Unchanged validators now report PASS for all ten pages. No eligibility flag was changed: `adsense_eligible` remains false for every page, and nothing is resubmitted to AdSense.
