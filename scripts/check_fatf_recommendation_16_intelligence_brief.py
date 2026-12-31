@@ -5,6 +5,7 @@ from __future__ import annotations
 
 import json
 import re
+from datetime import datetime
 import xml.etree.ElementTree as ET
 from html.parser import HTMLParser
 from pathlib import Path
@@ -213,9 +214,11 @@ def main() -> None:
         article.get("mainEntityOfPage", {}).get("@id") == CANONICAL,
         "Article canonical differs",
     )
+    manifest = json.loads((ROOT / "data" / "content_manifest.json").read_text(encoding="utf-8"))
+    record = next(item for item in manifest["pages"] if item["url"] == "/fatf-recommendation-16-intelligence-brief.html")
     require(
-        article.get("datePublished") == "2026-09-13"
-        and article.get("dateModified") == "2026-09-14",
+        article.get("datePublished") == "2026-09-13" == record["date_published"]
+        and article.get("dateModified") == record["date_modified"],
         "Article dates differ",
     )
     require(
@@ -327,12 +330,12 @@ def main() -> None:
 
     source_ids = set(re.findall(r'id="source-(\d+)"', html))
     cited_ids = set(re.findall(r'href="#source-(\d+)"', html))
-    require(source_ids == set(map(str, range(1, 9))), "expected sources 1 to 8")
+    require(source_ids == set(map(str, range(1, 10))), "expected sources 1 to 9")
     require(cited_ids == source_ids, "every source must be cited and resolved")
     source_urls = set(
         re.findall(r'<li id="source-\d+"><a href="([^"]+)"', html)
     )
-    require(len(source_urls) == 8, "expected eight unique source URLs")
+    require(len(source_urls) == 9, "expected nine unique source URLs")
     require(not any("%0B" in item for item in source_urls), "malformed source URL remains")
     require("footnote 49" not in html, "stale sanctions footnote remains")
     require("footnote 60" not in html, "stale alignment footnote remains")
@@ -346,11 +349,13 @@ def main() -> None:
         "all guide ledger entries must be verified",
     )
     require(
-        all(item.get("verifiedOn") == "2026-09-14" for item in claims),
+        all(item.get("verifiedOn", "") >= "2026-09-14" for item in claims),  # later corrections re-date their claims
         "all guide ledger entries must record the final review date",
     )
+    # Swift's earlier address FAQ stays listed as history: the 29 December 2026 correction moved its claim to the roadmap.
+    superseded = {"https://www.swift.com/standards/iso-20022/iso-20022-faqs/iso-20022-removal-unstructured-address"}
     require(
-        {item["source"]["url"] for item in claims} == source_urls,
+        {item["source"]["url"] for item in claims} == source_urls - superseded,
         "ledger and public source URLs differ",
     )
 
@@ -386,8 +391,8 @@ def main() -> None:
     ]
     require(len(sitemap_records) == 1, "sitemap canonical must appear once")
     require(
-        sitemap_records[0].findtext("s:priority", namespaces=namespace) == "0.7",
-        "sitemap priority differs",
+        [child.tag.rsplit("}", 1)[-1] for child in sitemap_records[0]] == ["loc"],
+        "sitemap entry must be location only, like the rest",
     )
 
     require(set(relations.get(SLUG, [])) == RELATED, "content relation set differs")
@@ -404,7 +409,8 @@ def main() -> None:
     )
     require("### Intelligence Brief contract" in standard, "GUIDE_STANDARD.md is missing the Intelligence Brief contract heading")
     require(
-        "Last updated: 13 September 2026" in methodology
+        any(datetime.strptime(day, "%d %B %Y") >= datetime(2026, 9, 13)  # the page is updated after this guide shipped
+            for day in re.findall(r"Last updated: (\d{1,2} [A-Z][a-z]+ \d{4})", methodology))
         and f'href="/{GUIDE_NAME}"' in methodology,
         "methodology entry differs",
     )

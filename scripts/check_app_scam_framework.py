@@ -5,6 +5,7 @@ from __future__ import annotations
 
 import json
 import re
+from datetime import datetime
 import sys
 from html.parser import HTMLParser
 from pathlib import Path
@@ -121,9 +122,11 @@ def main() -> None:
         f"hero={hero_count}, stat={stat_count}, declared={declared_count}"
     ))
 
-    expected_update = f"Last updated: {METHODOLOGY_UPDATE_DATE}"
-    require(methodology.count(expected_update) == 1, "methodology Experiment 01 update date is missing or duplicated")
-    require("Last updated: 12 July 2026" not in methodology, "stale methodology update date remains")
+    # The page is updated after this experiment shipped, so require one update date no earlier than ours.
+    updates = re.findall(r"Last updated: (\d{1,2} [A-Z][a-z]+ \d{4})", methodology)
+    require(len(updates) == 1, "methodology Experiment 01 update date is missing or duplicated")
+    require(datetime.strptime(updates[0], "%d %B %Y") >= datetime.strptime(METHODOLOGY_UPDATE_DATE, "%d %B %Y"),
+            "stale methodology update date remains")
     metadata_dates = re.findall(r'"dateModified"\s*:\s*"([^"]+)"', methodology)
     require(not metadata_dates or metadata_dates == ["2026-09-13"], "methodology dateModified metadata is out of sync")
     require(re.search(r'<span class="fcr-format">\s*Framework\s*</span>', html) is not None,

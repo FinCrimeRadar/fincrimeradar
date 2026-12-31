@@ -198,7 +198,7 @@ def main() -> None:
     require(article["mainEntityOfPage"]["@id"] == canonical.group(1), "structured data page id differs from canonical")
     require(crumbs["itemListElement"][2]["item"] == canonical.group(1) and crumbs["itemListElement"][2]["name"] == TITLE, "breadcrumb target differs")
     require(canonical.group(1) in sitemap and sitemap.count(canonical.group(1)) == 1, "sitemap must list the guide exactly once")
-    require(re.search(rf"<loc>{re.escape(canonical.group(1))}</loc>\s*<changefreq>monthly</changefreq>\s*<priority>0.7</priority>", sitemap), "sitemap entry does not match the tier of comparable guides")
+    require(re.search(rf"<url>\s*<loc>{re.escape(canonical.group(1))}</loc>\s*</url>", sitemap), "sitemap entry does not match the tier of comparable guides")
     card_png = ROOT / f"{SLUG}-social-card.png"
     require(card_png.exists() and 5_000 < card_png.stat().st_size < 400_000, "social card PNG missing or outside the size ceiling")
     require(card_png.read_bytes()[:8] == b"\x89PNG\r\n\x1a\n", "social card is not a PNG")

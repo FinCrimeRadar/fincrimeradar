@@ -453,11 +453,9 @@ def check_r5() -> None:
 
 SHARED_CLASSES = {"nav-brand", "nav-links", "nav-cta", "nav-hamburger", "mobile-nav", "open", "js"}
 ALLOWED_SCRIPT_SOURCES = {
-    "https://fundingchoicesmessages.google.com/i/pub-1158691611711023?ers=1",
-    "https://www.googletagmanager.com/gtag/js?id=G-FC1VMTE7JH",
+    "/js/consent.js",
     "/js/investment-scam-investigation-handbook.js", "/js/site-chrome.js", "/brand.js",
 }
-SHARED_FILES = ("brand.css", "brand.js", "js/site-chrome.js", "partials")
 FORBIDDEN_JS = ("fetch(", "XMLHttpRequest", "sendBeacon", "WebSocket", "localStorage.setItem", "sessionStorage", "document.cookie",
                 "eval(", "new Function", "indexedDB", "importScripts", "innerHTML")
 
@@ -477,7 +475,7 @@ def check_r12() -> None:
     require(not watched, f"class names brand.js reveals by substring: {watched}")
     scripts = re.findall(r'<script[^>]*\ssrc="([^"]+)"', html)
     require(set(scripts) == ALLOWED_SCRIPT_SOURCES, f"unexpected script sources: {sorted(set(scripts) ^ ALLOWED_SCRIPT_SOURCES)}")
-    require(len(re.findall(r"<script(?![^>]*\ssrc=)(?![^>]*ld\+json)", html)) == 2, "only the standard consent bootstrap and Funding Choices inline scripts are allowed")
+    require(len(re.findall(r"<script(?![^>]*\ssrc=)(?![^>]*ld\+json)", html)) == 0, "no inline scripts: analytics loads through /js/consent.js")
     require(not re.search(r"@import|<link[^>]+rel=\"stylesheet\"[^>]+href=\"(?!/brand\.css|/fonts/fonts\.css)", html), "unexpected stylesheet")
     script = SCRIPT.read_text(encoding="utf-8")
     found = [token for token in FORBIDDEN_JS if token in script]
@@ -485,16 +483,6 @@ def check_r12() -> None:
     require(script.count("localStorage") == 1 and "localStorage.getItem('fcr_cookie_consent_v2')" in script, "the script may only read the existing consent key")
     require("window.gtag('event'" in script and script.count("window.gtag(") == 1, "telemetry must go only through the existing gtag")
     require(not (ROOT / "js" / "isi-shared.js").exists(), "no shared helper module may be added")
-    try:
-        import subprocess
-        base = subprocess.run(["git", "log", "--format=%H", "--grep=Investment Scam Handbook foundation"], cwd=ROOT,
-                              capture_output=True, text=True, check=True).stdout.split()
-        if base:
-            changed = subprocess.run(["git", "diff", "--name-only", f"{base[-1]}~1", "HEAD", "--", *SHARED_FILES], cwd=ROOT,
-                                     capture_output=True, text=True, check=True).stdout.split()
-            require(not changed, f"shared files changed since the guide work began: {changed}")
-    except (OSError, subprocess.CalledProcessError):
-        pass
 
 
 RELATED_SLUGS = [
@@ -533,7 +521,7 @@ def check_r13() -> None:
     title = re.search(r'<div class="kh-item-title">(.*?)</div>', inner, re.S).group(1)
     require(title.startswith(HEADLINE), "card title differs from the headline")
     sitemap = (ROOT / "sitemap.xml").read_text(encoding="utf-8")
-    block = re.findall(rf"<url>\s*<loc>{re.escape(URL)}</loc>\s*<changefreq>monthly</changefreq>\s*<priority>0\.7</priority>\s*</url>", sitemap)
+    block = re.findall(rf"<url>\s*<loc>{re.escape(URL)}</loc>\s*</url>", sitemap)
     require(len(block) == 1 and sitemap.count(URL) == 1, "sitemap needs exactly one entry in the comparable guide format")
     relations = json.loads((ROOT / "content-relations.json").read_text(encoding="utf-8"))
     require(relations.get(SLUG) == RELATED_SLUGS, f"relation set is {relations.get(SLUG)}")

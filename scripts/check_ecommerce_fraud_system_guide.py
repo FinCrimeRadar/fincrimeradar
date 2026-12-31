@@ -100,7 +100,7 @@ EVENT_FIELDS = {
 # Shared site chrome IDs and classes that every guide inherits from the common nav and footer mounts.
 SHARED_IDS = {"main-content", "navHamburger", "mobileNav", "site-footer"}
 SHARED_CLASSES = {"nav-brand", "nav-links", "nav-cta", "nav-hamburger", "mobile-nav", "open"}
-SHARED_SCRIPTS = {"/js/site-chrome.js", "/brand.js"}
+SHARED_SCRIPTS = {"/js/consent.js", "/js/site-chrome.js", "/brand.js"}
 # Facts that belong to existing Scenario Lab cases session-hijack-002 and device-network-006.
 CASE_STRINGS = (
     "lagos", "impossible travel", "micro-token", "gift voucher", "empty box", "empty-box", "android",
@@ -196,10 +196,16 @@ def text_only(fragment: str) -> str:
 
 
 def section(html: str, section_id: str) -> str:
-    match = re.search(rf'<section\b[^>]*\bid="{section_id}".*?</section>', html, re.S)
+    """The whole section with this id, including any sections nested inside it."""
+    match = re.search(rf'<section\b[^>]*\bid="{section_id}"', html)
     if match is None:
         fail(f"section missing: {section_id}")
-    return match.group(0)
+    depth = 0
+    for tag in re.finditer(r"<(/?)section\b[^>]*>", html[match.start():]):
+        depth += -1 if tag.group(1) else 1
+        if depth == 0:
+            return html[match.start():match.start() + tag.end()]
+    fail(f"section never closes: {section_id}")
 
 
 def list_by_id(html: str, list_id: str) -> str:
@@ -566,8 +572,7 @@ def main() -> None:
     records = [node for node in sitemap.getroot().findall("s:url", namespace)
                if node.findtext("s:loc", namespaces=namespace) == CANONICAL]
     req("D03", len(records) == 1, "sitemap canonical must appear once")
-    req("D03", records[0].findtext("s:priority", namespaces=namespace) == "0.7"
-        and records[0].findtext("s:changefreq", namespaces=namespace) == "monthly", "sitemap priority or frequency differs")
+    req("D03", [child.tag.rsplit("}", 1)[-1] for child in records[0]] == ["loc"], "sitemap entry must be location only, like the rest")
     req("D04", set(relations.get(SLUG, [])) == RELATED and len(relations[SLUG]) == 2, "content relation set differs")
     req("D06", "synthetic-identity-device-network-guide" not in relations[SLUG], "synthetic identity relation must not be added")
     req("D06", SLUG not in relations.get("synthetic-identity-device-network-guide", []), "synthetic identity guide must not reciprocate")
