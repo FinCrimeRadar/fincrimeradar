@@ -166,3 +166,38 @@ Checked and found accurate, no change: the Deepfake onboarding guide ABN AMRO fa
 - External adversarial review (CLAUDE.md section 7) is not recorded for any page except The Invisible Bank, the E-commerce Fraud guide and the Control Testing framework. Priority pages: systemic stablecoins, crypto parts 3 and 5, de-risking, the corrected PSR statements on the app scam and money mule pages.
 - Two ledger quality items remain from the backlog: about 35 non-stablecoin claim texts still carry drafting language, and the Taylor Wessing commentary stays retained-as-estimate.
 - 62 pages have no recorded review date. None was invented.
+
+## Update, 31 December 2026: PR 88 review outcome and next tranche (no row or earlier note changed)
+
+### Scoped external review behind PR 88
+
+ChatGPT's independent review of 30 December 2026, run by the founder outside Claude Code, was scoped and conditional. It did not reproduce every historical data snapshot or download every sanctions list. Verdicts below are on the pages **as they stood before the corrections**.
+
+| Page | Verdict recorded | Since then | Manifest status |
+| --- | --- | --- | --- |
+| A7A5 | HOLD, Critical | Corrected in PR 88 | changes_required |
+| Transaction Monitoring | HOLD, High | Corrected in PR 88 | changes_required |
+| Freezing a Stablecoin | HOLD, High | Corrected in PR 88 | changes_required |
+| Annex 1 firms | HOLD, minor corrections | Corrected in PR 88 | changes_required |
+| Why Stablecoins | CONDITIONAL PASS, minor refinements | Refined in PR 88 | changes_required |
+
+A second scoped review the same day produced the follow-up corrections in commit `ce1981c`. No verdict on the merged head (`6b65c06`) is recorded in this repository, and BACKLOG records the follow-up claims as awaiting manual external review. A verified ledger entry confirms one claim against its source. It is not a page verdict, a regulatory approval or a founder approval. The 30 December note above saying none of the five packages had been reviewed described the position before this review; the packages' own outcome tables remain blank for the founder to complete.
+
+Manifest `review_evidence` wording was clarified on 31 December: statements written before the founder's later authorisation now read in the past tense. No status, date, name or verdict changed.
+
+Position: 63 indexable articles, 10 founder approvals, 53 without, five `changes_required`, zero regulatory blockers, every page advertising ineligible.
+
+### Next founder reading tranche (8 pages, a reading order, not approvals)
+
+Only the first has a page level review on record. For the others, the founder needs a review outcome, or must expressly accept narrower evidence, before regulatory approval.
+
+| Order | Page | Review on record | Before a decision |
+| --- | --- | --- | --- |
+| 1 | /digital-identity-cdd-intelligence-brief.html | Page level PASS, ChatGPT, 30 December 2026, head `3460663`. Only change since is the font stylesheet link | Founder read; 7 ledger entries fall due for review before 31 March 2027 |
+| 2 | /mlro-handbook-part2.html | None at page level | External review; 6 authoritative sources, 6 verified entries |
+| 3 | /learn.html | None at page level | External review; founder judgement on overlap with the screening guides |
+| 4 | /app-scam-decision-framework.html | None at page level | External review of the PSR reimbursement statements |
+| 5 | /money-mule-financial-crime-networks-handbook.html | None at page level | External review of the corrected PSR and APP statements |
+| 6 | /shadow-fleet-guide-part1.html | None at page level | External review; check consistency with A7A5 and Part 2 |
+| 7 | /investment-scam-investigation-handbook.html | None at page level | External review; clear the unconfirmed flags recorded above |
+| 8 | /aml-guide-part2.html | Remediation scope only (`cad926f`); record retention changed 31 December 2026 | External review of regulation 40 wording, including 40(2)(c) and (d) |

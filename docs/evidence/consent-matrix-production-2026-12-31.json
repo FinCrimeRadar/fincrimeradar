@@ -1,0 +1,451 @@
+{
+ "run": "2026-12-31T08:57:14Z",
+ "page": "https://fincrimeradar.org/aml-guide-part1.html",
+ "mocked": false,
+ "1 first visit desktop": {
+  "state": {
+   "banner": true,
+   "analytics": null,
+   "gaDisabled": true,
+   "cookieNames": [
+    "FCCDCF"
+   ],
+   "adPrefsLinkShown": true,
+   "googleDialog": false,
+   "adTag": false,
+   "tcfapi": "function",
+   "overflowX": false,
+   "cmp": {
+    "cmpId": 300,
+    "cmpStatus": "loaded",
+    "displayStatus": "hidden",
+    "gdprApplies": true,
+    "eventStatus": null,
+    "tcStringLength": 0
+   }
+  },
+  "thirdPartyRequests": {
+   "fundingchoicesmessages.google.com": 4
+  },
+  "adRequests": [],
+  "analyticsRequested": false
+ },
+ "2 forced Google message desktop": {
+  "state": {
+   "banner": true,
+   "analytics": null,
+   "gaDisabled": true,
+   "cookieNames": [
+    "FCCDCF"
+   ],
+   "adPrefsLinkShown": true,
+   "googleDialog": false,
+   "adTag": false,
+   "tcfapi": "function",
+   "overflowX": false,
+   "cmp": {
+    "cmpId": 300,
+    "cmpStatus": "loaded",
+    "displayStatus": "hidden",
+    "gdprApplies": true,
+    "eventStatus": null,
+    "tcStringLength": 0
+   }
+  },
+  "thirdPartyRequests": {
+   "fundingchoicesmessages.google.com": 3
+  },
+  "adRequests": [],
+  "analyticsRequested": false
+ },
+ "3 footer Google link clicked desktop": {
+  "state": {
+   "banner": true,
+   "analytics": null,
+   "gaDisabled": true,
+   "cookieNames": [
+    "FCCDCF"
+   ],
+   "adPrefsLinkShown": true,
+   "googleDialog": false,
+   "adTag": false,
+   "tcfapi": "function",
+   "overflowX": false,
+   "cmp": {
+    "cmpId": 300,
+    "cmpStatus": "loaded",
+    "displayStatus": "hidden",
+    "gdprApplies": true,
+    "eventStatus": null,
+    "tcStringLength": 0
+   }
+  },
+  "thirdPartyRequests": {
+   "fundingchoicesmessages.google.com": 4
+  },
+  "adRequests": [],
+  "analyticsRequested": false
+ },
+ "1 first visit mobile": {
+  "state": {
+   "banner": true,
+   "analytics": null,
+   "gaDisabled": true,
+   "cookieNames": [
+    "FCCDCF"
+   ],
+   "adPrefsLinkShown": true,
+   "googleDialog": false,
+   "adTag": false,
+   "tcfapi": "function",
+   "overflowX": false,
+   "cmp": {
+    "cmpId": 300,
+    "cmpStatus": "loaded",
+    "displayStatus": "hidden",
+    "gdprApplies": true,
+    "eventStatus": null,
+    "tcStringLength": 0
+   }
+  },
+  "thirdPartyRequests": {
+   "fundingchoicesmessages.google.com": 4
+  },
+  "adRequests": [],
+  "analyticsRequested": false
+ },
+ "2 forced Google message mobile": {
+  "state": {
+   "banner": true,
+   "analytics": null,
+   "gaDisabled": true,
+   "cookieNames": [
+    "FCCDCF"
+   ],
+   "adPrefsLinkShown": true,
+   "googleDialog": false,
+   "adTag": false,
+   "tcfapi": "function",
+   "overflowX": false,
+   "cmp": {
+    "cmpId": 300,
+    "cmpStatus": "loaded",
+    "displayStatus": "hidden",
+    "gdprApplies": true,
+    "eventStatus": null,
+    "tcStringLength": 0
+   }
+  },
+  "thirdPartyRequests": {
+   "fundingchoicesmessages.google.com": 3
+  },
+  "adRequests": [],
+  "analyticsRequested": false
+ },
+ "3 footer Google link clicked mobile": {
+  "state": {
+   "banner": true,
+   "analytics": null,
+   "gaDisabled": true,
+   "cookieNames": [
+    "FCCDCF"
+   ],
+   "adPrefsLinkShown": true,
+   "googleDialog": false,
+   "adTag": false,
+   "tcfapi": "function",
+   "overflowX": false,
+   "cmp": {
+    "cmpId": 300,
+    "cmpStatus": "loaded",
+    "displayStatus": "hidden",
+    "gdprApplies": true,
+    "eventStatus": null,
+    "tcStringLength": 0
+   }
+  },
+  "thirdPartyRequests": {
+   "fundingchoicesmessages.google.com": 4
+  },
+  "adRequests": [],
+  "analyticsRequested": false
+ },
+ "4 analytics rejected then navigate": {
+  "state": {
+   "banner": false,
+   "analytics": "rejected",
+   "gaDisabled": true,
+   "cookieNames": [
+    "FCCDCF"
+   ],
+   "adPrefsLinkShown": true,
+   "googleDialog": false,
+   "adTag": false,
+   "tcfapi": "function",
+   "overflowX": false,
+   "cmp": {
+    "cmpId": 300,
+    "cmpStatus": "loaded",
+    "displayStatus": "hidden",
+    "gdprApplies": true,
+    "eventStatus": null,
+    "tcStringLength": 0
+   }
+  },
+  "thirdPartyRequests": {
+   "fundingchoicesmessages.google.com": 3
+  },
+  "adRequests": [],
+  "analyticsRequested": false
+ },
+ "5 accepted through Analytics preferences": {
+  "state": {
+   "banner": false,
+   "analytics": "accepted",
+   "gaDisabled": false,
+   "cookieNames": [
+    "FCCDCF",
+    "_ga",
+    "_ga_FC1VMTE7JH"
+   ],
+   "adPrefsLinkShown": true,
+   "googleDialog": false,
+   "adTag": false,
+   "tcfapi": "function",
+   "overflowX": false,
+   "cmp": {
+    "cmpId": 300,
+    "cmpStatus": "loaded",
+    "displayStatus": "hidden",
+    "gdprApplies": true,
+    "eventStatus": null,
+    "tcStringLength": 0
+   }
+  },
+  "thirdPartyRequests": {
+   "www.googletagmanager.com": 1,
+   "region1.google-analytics.com": 1
+  },
+  "adRequests": [],
+  "analyticsRequested": true
+ },
+ "6 accepted persists on navigation": {
+  "state": {
+   "banner": false,
+   "analytics": "accepted",
+   "gaDisabled": false,
+   "cookieNames": [
+    "FCCDCF",
+    "_ga",
+    "_ga_FC1VMTE7JH"
+   ],
+   "adPrefsLinkShown": true,
+   "googleDialog": false,
+   "adTag": false,
+   "tcfapi": "function",
+   "overflowX": false,
+   "cmp": {
+    "cmpId": 300,
+    "cmpStatus": "loaded",
+    "displayStatus": "hidden",
+    "gdprApplies": true,
+    "eventStatus": null,
+    "tcStringLength": 0
+   }
+  },
+  "thirdPartyRequests": {
+   "fundingchoicesmessages.google.com": 3,
+   "www.googletagmanager.com": 1
+  },
+  "adRequests": [],
+  "analyticsRequested": true
+ },
+ "7 withdrawn in tab A": {
+  "state": {
+   "banner": false,
+   "analytics": "rejected",
+   "gaDisabled": true,
+   "cookieNames": [
+    "FCCDCF"
+   ],
+   "adPrefsLinkShown": true,
+   "googleDialog": false,
+   "adTag": false,
+   "tcfapi": "function",
+   "overflowX": false,
+   "cmp": {
+    "cmpId": 300,
+    "cmpStatus": "loaded",
+    "displayStatus": "hidden",
+    "gdprApplies": true,
+    "eventStatus": null,
+    "tcStringLength": 0
+   }
+  },
+  "thirdPartyRequests": {
+   "region1.google-analytics.com": 1
+  },
+  "adRequests": [],
+  "analyticsRequested": true
+ },
+ "8 withdrawal seen in tab B without reload": {
+  "state": {
+   "banner": false,
+   "analytics": "rejected",
+   "gaDisabled": true,
+   "cookieNames": [
+    "FCCDCF"
+   ],
+   "adPrefsLinkShown": true,
+   "googleDialog": false,
+   "adTag": false,
+   "tcfapi": "function",
+   "overflowX": false,
+   "cmp": {
+    "cmpId": 300,
+    "cmpStatus": "loaded",
+    "displayStatus": "hidden",
+    "gdprApplies": true,
+    "eventStatus": null,
+    "tcStringLength": 0
+   }
+  },
+  "thirdPartyRequests": {
+   "region1.google-analytics.com": 1
+  },
+  "adRequests": [],
+  "analyticsRequested": true
+ },
+ "9 reload after withdrawal": {
+  "state": {
+   "banner": false,
+   "analytics": "rejected",
+   "gaDisabled": true,
+   "cookieNames": [
+    "FCCDCF"
+   ],
+   "adPrefsLinkShown": true,
+   "googleDialog": false,
+   "adTag": false,
+   "tcfapi": "function",
+   "overflowX": false,
+   "cmp": {
+    "cmpId": 300,
+    "cmpStatus": "loaded",
+    "displayStatus": "hidden",
+    "gdprApplies": true,
+    "eventStatus": null,
+    "tcStringLength": 0
+   }
+  },
+  "thirdPartyRequests": {
+   "fundingchoicesmessages.google.com": 3
+  },
+  "adRequests": [],
+  "analyticsRequested": false
+ },
+ "10 localStorage blocked first visit": {
+  "state": {
+   "banner": true,
+   "analytics": null,
+   "gaDisabled": true,
+   "cookieNames": [
+    "FCCDCF"
+   ],
+   "adPrefsLinkShown": true,
+   "googleDialog": false,
+   "adTag": false,
+   "tcfapi": "function",
+   "overflowX": false,
+   "cmp": {
+    "cmpId": 300,
+    "cmpStatus": "loaded",
+    "displayStatus": "hidden",
+    "gdprApplies": true,
+    "eventStatus": null,
+    "tcStringLength": 0
+   }
+  },
+  "thirdPartyRequests": {
+   "fundingchoicesmessages.google.com": 4
+  },
+  "adRequests": [],
+  "analyticsRequested": false
+ },
+ "11 localStorage blocked reload after reject": {
+  "state": {
+   "banner": false,
+   "analytics": "rejected",
+   "gaDisabled": true,
+   "cookieNames": [
+    "FCCDCF",
+    "fcr_consent_fallback"
+   ],
+   "adPrefsLinkShown": true,
+   "googleDialog": false,
+   "adTag": false,
+   "tcfapi": "function",
+   "overflowX": false,
+   "cmp": {
+    "cmpId": 300,
+    "cmpStatus": "loaded",
+    "displayStatus": "hidden",
+    "gdprApplies": true,
+    "eventStatus": null,
+    "tcStringLength": 0
+   }
+  },
+  "thirdPartyRequests": {
+   "fundingchoicesmessages.google.com": 3
+  },
+  "adRequests": [],
+  "analyticsRequested": false
+ },
+ "12 third party cookies restricted": {
+  "state": {
+   "banner": true,
+   "analytics": null,
+   "gaDisabled": true,
+   "cookieNames": [
+    "FCCDCF"
+   ],
+   "adPrefsLinkShown": true,
+   "googleDialog": false,
+   "adTag": false,
+   "tcfapi": "function",
+   "overflowX": false,
+   "cmp": {
+    "cmpId": 300,
+    "cmpStatus": "loaded",
+    "displayStatus": "hidden",
+    "gdprApplies": true,
+    "eventStatus": null,
+    "tcStringLength": 0
+   }
+  },
+  "thirdPartyRequests": {
+   "fundingchoicesmessages.google.com": 4
+  },
+  "adRequests": [],
+  "analyticsRequested": false
+ },
+ "13 Google CMP blocked": {
+  "state": {
+   "banner": true,
+   "analytics": null,
+   "gaDisabled": true,
+   "cookieNames": [],
+   "adPrefsLinkShown": false,
+   "googleDialog": false,
+   "adTag": false,
+   "tcfapi": "undefined",
+   "overflowX": false
+  },
+  "thirdPartyRequests": {
+   "fundingchoicesmessages.google.com": 1
+  },
+  "adRequests": [],
+  "analyticsRequested": false,
+  "bannerAfterSeconds": 2.263249600015115
+ }
+}

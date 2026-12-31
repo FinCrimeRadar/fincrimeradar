@@ -6116,7 +6116,7 @@
     "reviewDue": "2027-08-20",
     "status": "verified",
     "location": "aml-guide-part2.html, Obligation 04 Record keeping, intro paragraph and 'The deletion obligation' callout",
-    "note": "6 December 2026: cited on the page at src-4. Regulation 40(3), (4) and (5) read; five years from the end of the relationship or completion of an occasional transaction, 10 year cap on the (3)(b)(i) records, and the three deletion exceptions all match the page. || 30 December 2026 (PR 88 follow-up): page wording changed from 'up to 10 years in some cases' to the reg 40(4) ceiling. Reg 40 re-read from legislation.gov.uk."
+    "note": "6 December 2026: cited on the page at src-4. Regulation 40(3), (4) and (5) read; five years from the end of the relationship or completion of an occasional transaction, 10 year cap on the (3)(b)(i) records, and the three deletion exceptions all match the page. || 31 December 2026: page now names the regulation 40(2)(c) and (d) cryptoasset records (separate entry); 40(3) to (5) wording unchanged on re-read. || 30 December 2026 (PR 88 follow-up): page wording changed from 'up to 10 years in some cases' to the reg 40(4) ceiling. Reg 40 re-read from legislation.gov.uk."
   },
   {
     "claimId": "aml-guide-part2.mlr-reg39-2-immediate-not-2-days.001",
@@ -16727,7 +16727,7 @@
   {
     "claimId": "aml-guide-part2.mlr-reg40-sar-and-other-records-not-listed.001",
     "guide": "aml-guide-part2.html",
-    "claimText": "Regulation 40(2) of the Money Laundering, Terrorist Financing and Transfer of Funds (Information on the Payer) Regulations 2017 lists the records a relevant person must keep: copies of documents and information obtained to satisfy the CDD requirements (regulations 28, 29, 33 to 37, 30A, 64C and 64G(1)), supporting records enabling transactions subject to CDD or ongoing monitoring to be reconstructed, and the cryptoasset transfer records in 40(2)(c) and (d). SAR files, internal investigation notes, risk assessments, policies and alert rationale are not listed in regulation 40(2), so that regulation sets no statutory retention period for them. Any retention period for those records is a matter of firm policy, supervisory expectation or another enactment (for example, regulation 40(5)(a) allows retention required by another enactment or for court proceedings). The page does not state a period for SAR records.",
+    "claimText": "Regulation 40(2) of the Money Laundering, Terrorist Financing and Transfer of Funds (Information on the Payer) Regulations 2017 lists the records a relevant person must keep: copies of documents and information obtained to satisfy the CDD requirements (regulations 28, 29, 33 to 37, 30A, 64C and 64G(1)), supporting records enabling transactions subject to CDD or ongoing monitoring to be reconstructed, and the cryptoasset transfer records in 40(2)(c) and (d). SAR files, internal investigation notes, risk assessments, policies and alert rationale are not listed in regulation 40(2), so that regulation sets no statutory retention period for them. Any retention period for those records is a matter of firm policy, supervisory expectation or another enactment (for example, regulation 40(5)(a) allows retention required by another enactment or for court proceedings). The page does not state a period for SAR records. The 40(2)(c) and (d) records are set out in claim aml-guide-part2.mlr-reg40-2cd-cryptoasset-transfer-records.001.",
     "claimType": "regulatory",
     "source": {
       "title": "MLR 2017 Regulation 40 (Record-keeping)",
@@ -16740,5 +16740,22 @@
     "status": "verified",
     "location": "aml-guide-part2.html: record keeping step, retention table (SAR, risk assessment, policies, transaction monitoring rows), FAQ on retention periods",
     "note": "Regulation 40(1) to (7) read on legislation.gov.uk on 30 December 2026 (source copy saved from the live page). Structural check: paragraph (2) records list, (3) period limbs, (4) ten year ceiling for (3)(b)(i), (5) deletion exceptions. Earlier table rows giving 5 years for SAR records, risk assessments and policies had no basis in regulation 40 and were replaced. Whether another enactment sets a SAR file retention period was not researched; the page makes no claim either way. Regulatory scope claim: flagged for manual external review."
+  },
+  {
+    "claimId": "aml-guide-part2.mlr-reg40-2cd-cryptoasset-transfer-records.001",
+    "guide": "aml-guide-part2.html",
+    "claimText": "Regulation 40(2)(c) of the Money Laundering, Terrorist Financing and Transfer of Funds (Information on the Payer) Regulations 2017 requires, for an inter-cryptoasset business transfer and in addition to the records in 40(2)(a) and (b), any documents and information received by an intermediary cryptoasset business and the cryptoasset business of a beneficiary by virtue of the obligations under regulations 64C(1), (2) and (7), or received by them pursuant to a request under regulation 64D(2)(a) or 64E(2)(a). Regulation 40(2)(d) requires, for an unhosted wallet transfer and in addition to (a) and (b), any documents and information received by a cryptoasset business pursuant to a request under regulation 64G(1). The regulation 40(3) period and the regulation 40(4) ceiling apply to them as to the other regulation 40(2) records.",
+    "claimType": "regulatory",
+    "source": {
+      "title": "MLR 2017 Regulation 40 (Record-keeping)",
+      "url": "https://www.legislation.gov.uk/uksi/2017/692/regulation/40",
+      "publisher": "legislation.gov.uk (UK Statutory Instruments)",
+      "date": "2017-06-26"
+    },
+    "verifiedOn": "2026-12-31",
+    "reviewDue": "2027-02-01",
+    "status": "verified",
+    "location": "aml-guide-part2.html: record keeping step, record keeping intro, paragraph below the retention table, FAQ on retention periods",
+    "note": "Regulation 40(1) to (9) read from legislation.gov.uk XML on 31 December 2026. (c) and (d) inserted 1 September 2023 by SI 2022/860 reg 5(4)(b); terms take their regulation 64B meanings (40(9)(e)). The two unapplied SI 2026/621 effects on the XML concern reg 34A and Sch 6, not regulation 40, and commence 1 February 2027. Regulatory scope claim: flagged for manual external review."
   }
 ]
