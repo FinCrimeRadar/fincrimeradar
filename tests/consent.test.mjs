@@ -699,8 +699,10 @@ test('privacy policy, banner copy and footer say what is true of the deployment'
   const adsense = pages.filter((f) => /adsbygoogle|pagead2|googlesyndication/.test(read(f)));
   assert.deepEqual(adsense, [], 'no page loads AdSense');
   assert.match(privacy, /switched off Google's consent message tool/);
-  assert.match(privacy, /FCCDCF, lasting about 13 months, with a randomly generated identifier/);
-  assert.match(privacy, /without reading the cookie/);
+  assert.match(privacy, /FCCDCF, lasting about 13 months, containing an identifier in UUID format/);
+  assert.match(privacy, /does not read the cookie, and does not deliberately send or record its value/);
+  assert.match(privacy, /may still include an existing copy in its ordinary requests/);
+  assert.ok(!/random(ly generated)? identifier|never (sent|transmitted)/i.test(privacy), 'no claim beyond what was observed');
   assert.ok(!/FCCDCF[^.]*(used to|in order to|strictly necessary|remembers)/i.test(privacy), 'no claim about the purpose of FCCDCF');
   assert.match(privacy, /do not currently load Google AdSense advertising code on any page/);
   assert.ok(!/carry advertising served by Google AdSense|load Google's advertising and consent scripts/.test(privacy));

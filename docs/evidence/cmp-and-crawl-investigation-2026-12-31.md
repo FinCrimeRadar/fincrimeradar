@@ -96,7 +96,7 @@ Measured on production in clean profiles (`consentToolCookies` in the JSON):
 | Domain and path | `.fincrimeradar.org`, `/` |
 | Lifetime | 390 days, persistent |
 | Flags | Not `Secure`, not `HttpOnly`, no `SameSite` attribute set |
-| Value | A UUID, different in each clean profile, and a timestamp |
+| Value | An identifier in UUID format, different in each of the clean profiles tested, and a timestamp |
 | Analytics reject | Cookie stays |
 
 **Purpose: not established.** The Google pages read (cookie policy, AdSense and Ad Manager help, Funding Choices API reference) do not name FCCDCF or FCNEC. Third party cookie databases disagree on its category and are not relied on. It is therefore not classified as strictly necessary. The privacy policy now states the observed facts.

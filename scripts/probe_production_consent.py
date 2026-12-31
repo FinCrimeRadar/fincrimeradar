@@ -45,9 +45,9 @@ STATE = """new Promise(function(res){
 
 
 class LiveTab(t.Tab):
-    def __init__(self, *args):
+    def __init__(self, *args, **kwargs):
         self.ga = {}  # requestId -> sanitised GA request; never cleared, unlike self.requests
-        super().__init__(*args)
+        super().__init__(*args, **kwargs)
 
     def call(self, method, params=None):
         return {} if method == "Fetch.enable" else super().call(method, params)
@@ -131,7 +131,7 @@ def withdrawal_run(h, pre_wait, results):
 
 
 def cookie_evidence(tab):
-    """Attributes of Google's consent cookie, with the random identifier redacted."""
+    """Attributes of Google's consent cookie, with the UUID redacted."""
     found = []
     for c in tab.call("Network.getAllCookies")["cookies"]:
         if c["name"].startswith("FC"):

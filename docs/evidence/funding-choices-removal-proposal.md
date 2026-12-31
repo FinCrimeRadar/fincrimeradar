@@ -6,9 +6,9 @@ Status: **implemented in this branch, not merged, not deployed.** Founder direct
 
 - No page loads Funding Choices or signals `googlefcPresent`.
 - `js/site-chrome.js` declares `ADS_CONSENT_ENABLED = false`: the analytics banner shows at DOM ready, with no CMP wait. The CMP waiting and watching code is kept.
-- While disabled, the same script expires `FCCDCF` by overwriting it, for the host and for `.fincrimeradar.org`. The cookie is never read, sent or logged. The daily digest archive does not carry the script.
+- While disabled, the same script expires `FCCDCF` by overwriting it, for the host and for `.fincrimeradar.org`. The cleanup code does not read the cookie, or deliberately transmit or log its value. A browser may still attach an existing copy to requests made before the code runs, including the page request itself. The daily digest archive does not carry the script.
 - The footer "Privacy and cookie settings" link and `js/ad-prefs.js` are removed. "Analytics preferences" stays.
-- The privacy policy says the tool is off, describes the observed cookie (about 13 months, randomly generated identifier) without stating a purpose, and says how it is expired.
+- The privacy policy says the tool is off, describes the observed cookie (about 13 months, an identifier in UUID format) without stating a purpose, and says how it is expired.
 
 `ads.txt`, AdSense eligibility (false everywhere), Search Console and the verification ledger are unchanged.
 

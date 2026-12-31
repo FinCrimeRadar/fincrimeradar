@@ -95,8 +95,9 @@
   // same change that restores the tool; the CMP handling below is kept for that.
   var ADS_CONSENT_ENABLED = false;
 
-  // Google's consent tool left an FCCDCF cookie behind. Expire it by overwriting it. It is never read,
-  // and nothing about it is sent or logged.
+  // Google's consent tool left an FCCDCF cookie behind. Expire it by overwriting it. This code does not
+  // read it, or deliberately send or log its value. The browser may still attach an existing copy to
+  // requests made before this runs.
   if (!ADS_CONSENT_ENABLED) {
     try {
       var expired = 'FCCDCF=; Max-Age=0; Path=/';
