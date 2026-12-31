@@ -197,6 +197,8 @@ Position: 63 indexable articles, 10 founder approvals, 53 without, five `changes
 
 **Final consolidation, 31 December 2026:** PR 90 targets `main` and carries all of PR 89. PR 89 is not merged separately and is to be recorded as incorporated after production verification. No page approval or eligibility changed.
 
+**Analytics withdrawal defect, 31 December 2026:** found during consent verification, treated as a release blocker, fixed in PR 90 and still present on production until it is deployed. Evidence: `docs/evidence/analytics-withdrawal-2026-12-31.md`. It affects the earlier withdrawal evidence pass, which covered only pages open longer than about five seconds.
+
 ### Next founder reading tranche (8 pages, a reading order, not approvals)
 
 Only the first has a page level review on record. For the others, the founder needs a review outcome, or must expressly accept narrower evidence, before regulatory approval.

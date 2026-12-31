@@ -40,6 +40,12 @@
  * stops collecting at expiry without any user action.
  * Every storage and cookie access is guarded: none can stop a withdrawal.
  *
+ * Queued sends. gtag.js holds some events for a few seconds and sends them later without checking
+ * ga-disable or consent again, so neither can stop them. On withdrawal, a page that had loaded the
+ * tag gets a Content-Security-Policy that makes the browser refuse to send anywhere but this site
+ * and its API. A policy cannot be removed, so that page stays blocked: a later acceptance takes
+ * effect from the next page load. Every origin the site's scripts connect to must be listed here.
+ *
  * fcr_cookie_consent_v2 is kept only as a derived mirror ('accepted' while the record says so,
  * removed otherwise) for page scripts that gate their own telemetry on it. It is never an input.
  *
@@ -200,8 +206,20 @@
     return rec;
   }
 
+  var API_ORIGIN = 'https://fincrimeradar-api.onrender.com';
+  var blocked = false;
+
+  function blockSending() {
+    if (blocked || !loaded) return;
+    var meta = document.createElement('meta');
+    meta.httpEquiv = 'Content-Security-Policy';
+    meta.content = "connect-src 'self' data: blob: " + API_ORIGIN + "; img-src 'self' data: blob:";
+    document.head.appendChild(meta);
+    blocked = true;
+  }
+
   function loadAnalytics() {
-    if (!COLLECTS) return;
+    if (!COLLECTS || blocked) return;
     granted = true;
     window['ga-disable-' + GA_ID] = false;
     window.gtag('consent', 'update', { analytics_storage: 'granted' });
@@ -235,6 +253,7 @@
   }
 
   function stopAnalytics() {
+    try { blockSending(); } catch (error) { /* keep going: ga-disable below still stops new events */ }
     granted = false;
     if (GA_ID) window['ga-disable-' + GA_ID] = true; // GA's documented opt-out switch, stops further hits
     try { window.gtag('consent', 'update', { analytics_storage: 'denied' }); } catch (error) { /* keep going */ }

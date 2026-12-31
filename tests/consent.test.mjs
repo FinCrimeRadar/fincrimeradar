@@ -197,7 +197,24 @@ test('withdrawal stops collection, drops later events, removes analytics cookies
   env.window.fcrConsent.accept();
   assert.equal(tagLoads(env).length, 1, 're-acceptance does not add a second tag');
   env.window.gtag('event', 'after_reaccept');
-  assert.equal(events(env), 2);
+  assert.equal(events(env), 1, 'the withdrawn page stays blocked, so nothing more is queued on it');
+  assert.equal(env.window['ga-disable-G-TEST1'], true);
+  const next = load({ profile: env.p });
+  assert.equal(tagLoads(next).length, 1, 'the new acceptance applies from the next page load');
+  next.window.gtag('event', 'next_page');
+  assert.equal(events(next), 1);
+});
+
+test('withdrawal restricts where a page that loaded the tag can send, and only such a page', () => {
+  const policies = (env) => env.appended.filter((e) => e.httpEquiv === 'Content-Security-Policy').map((e) => e.content);
+  const accepted = load({ stored: 'accepted' });
+  assert.deepEqual(policies(accepted), []);
+  accepted.window.fcrConsent.reject();
+  accepted.window.fcrConsent.reject();
+  assert.deepEqual(policies(accepted), ["connect-src 'self' data: blob: https://fincrimeradar-api.onrender.com; img-src 'self' data: blob:"]);
+  const never = load();
+  never.window.fcrConsent.reject();
+  assert.deepEqual(policies(never), []);
 });
 
 test('a page marked data-analytics="off" never loads the tag even when accepted', () => {

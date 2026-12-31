@@ -288,7 +288,7 @@ class Tab:
 
 
 class Harness:
-    def __init__(self) -> None:
+    def __init__(self, flags: tuple[str, ...] = ()) -> None:
         self.ads = False  # True: tabs are served the activation build, where the CMP mocks take effect
         configured = os.environ.get("CONSENT_CHROME_PATH")
         chrome = Path(configured) if configured else next((p for p in CHROME_CANDIDATES if p.exists()), None)
@@ -301,7 +301,7 @@ class Harness:
         self.profile = Path(tempfile.mkdtemp(prefix="fcr-consent-chrome-"))
         self.process = subprocess.Popen([
             str(chrome), "--headless=new", "--disable-gpu", "--no-sandbox", "--disable-background-networking",
-            f"--remote-debugging-port={self.port}", "--remote-allow-origins=*", f"--user-data-dir={self.profile}", "about:blank",
+            f"--remote-debugging-port={self.port}", "--remote-allow-origins=*", f"--user-data-dir={self.profile}", *flags, "about:blank",
         ], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
         for _ in range(80):
             try:
