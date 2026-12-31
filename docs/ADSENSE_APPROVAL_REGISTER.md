@@ -193,6 +193,8 @@ Position: 63 indexable articles, 10 founder approvals, 53 without, five `changes
 
 **PR 89 at `bdf4e4b`: CONDITIONAL PASS**, reported by the founder on 31 December 2026 (reviewer and time not supplied). The regulation 40 wording and its ledger claim pass external review, as does the timed GA withdrawal evidence. This is not a whole page approval of AML Part 2 and not founder approval.
 
+**PR 89 at `c791ad9`: scoped PASS for the completed diagnostic work**, reported by the founder on 31 December 2026 (reviewer and time not supplied). Not a whole page or founder approval. The live CMP investigation is deferred until advertising activation; Funding Choices removal proceeds in a separate PR.
+
 ### Next founder reading tranche (8 pages, a reading order, not approvals)
 
 Only the first has a page level review on record. For the others, the founder needs a review outcome, or must expressly accept narrower evidence, before regulatory approval.

@@ -37,6 +37,10 @@ The missing AdSense tag is the whole reason no message is served. Not excluded:
 
 Content Security Policy (no header), Referrer Policy (none set, so the browser default applies, which Google says is sufficient), region (`gdprApplies: true` in the test), homepage suppression (the privacy URL is `/privacy.html`), a second TCF CMP (the FinCrimeRadar banner is analytics only).
 
+## Outcome: investigation closed, deferred until advertising activation
+
+Founder decision, 31 December 2026, following a scoped PASS for the diagnostic work at `c791ad9`: the live CMP investigation is closed and deferred until advertising activation. The experiment has not been run and must not be run under this decision. The script and its limitations below are preserved for that later work.
+
 ## 2. Isolated tag experiment (prepared, not run, not authorised)
 
 `scripts/experiment_cmp_tag.py` injects the AdSense tag into the live page inside a throwaway headless browser. Nothing is deployed. The live mode does **one render test**: one visit with `?fc=alwaysshow&fctype=gdpr`, a screenshot, and no clicks. Consent, rejection and option tests are deliberately not in the script.
