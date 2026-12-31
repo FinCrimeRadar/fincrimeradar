@@ -1,0 +1,1076 @@
+diff --git a/a7a5-sanctions-evasion-guide.html b/a7a5-sanctions-evasion-guide.html
+index 8b136e0..69b3719 100644
+--- a/a7a5-sanctions-evasion-guide.html
++++ b/a7a5-sanctions-evasion-guide.html
+@@ -36,8 +36,6 @@
+ 
+   <!-- Google Analytics -->
+ <script src="/js/consent.js" data-ga-id="G-FC1VMTE7JH"></script>
+-<script async src="https://fundingchoicesmessages.google.com/i/pub-1158691611711023?ers=1"></script>
+-<script>(function(){function signalGooglefcPresent(){if(!window.frames.googlefcPresent){if(document.body){var iframe=document.createElement("iframe");iframe.style.cssText="width:0;height:0;border:none;position:absolute;top:-9999px;left:-9999px;display:none;";iframe.style.display="none";iframe.name="googlefcPresent";document.body.appendChild(iframe);}else{setTimeout(signalGooglefcPresent,0);}}}signalGooglefcPresent();})();</script>
+   <!-- AdSense -->
+ 
+   <style>
+diff --git a/about.html b/about.html
+index 55baade..2030b1b 100644
+--- a/about.html
++++ b/about.html
+@@ -2,8 +2,6 @@
+ <html lang="en">
+ <head>
+ <script src="/js/consent.js" data-ga-id="G-FC1VMTE7JH"></script>
+-<script async src="https://fundingchoicesmessages.google.com/i/pub-1158691611711023?ers=1"></script>
+-<script>(function(){function signalGooglefcPresent(){if(!window.frames.googlefcPresent){if(document.body){var iframe=document.createElement("iframe");iframe.style.cssText="width:0;height:0;border:none;position:absolute;top:-9999px;left:-9999px;display:none;";iframe.style.display="none";iframe.name="googlefcPresent";document.body.appendChild(iframe);}else{setTimeout(signalGooglefcPresent,0);}}}signalGooglefcPresent();})();</script>
+   <meta charset="UTF-8" />
+   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+     <title>About FinCrimeRadar: Built by a Financial Crime Specialist | FinCrimeRadar</title>
+@@ -467,7 +465,6 @@
+           <a href="/editorial-standards.html" class="footer-link">Editorial Standards</a>
+           <a href="/methodology.html" class="footer-link">Methodology</a>
+           <a href="/privacy.html" class="footer-link">Privacy Policy</a>
+-          <a href="#" onclick="window.googlefc && window.googlefc.callbackQueue && typeof window.googlefc.showRevocationMessage === 'function' && window.googlefc.callbackQueue.push(window.googlefc.showRevocationMessage); return false;" class="footer-link" hidden data-fcr-ad-prefs>Privacy and cookie settings</a>
+           <button type="button" class="footer-link" data-fcr-consent-open hidden>Analytics preferences</button>
+           <a href="/terms.html" class="footer-link">Terms of Service</a>
+           <a href="https://github.com/FinCrimeRadar/fincrimeradar" target="_blank" rel="noopener" class="footer-link">Source code</a>
+diff --git a/adverse-media-intelligence-guide.html b/adverse-media-intelligence-guide.html
+index 417752a..4c48073 100644
+--- a/adverse-media-intelligence-guide.html
++++ b/adverse-media-intelligence-guide.html
+@@ -45,8 +45,6 @@
+ 
+   <!-- Google Analytics -->
+ <script src="/js/consent.js" data-ga-id="G-FC1VMTE7JH"></script>
+-<script async src="https://fundingchoicesmessages.google.com/i/pub-1158691611711023?ers=1"></script>
+-<script>(function(){function signalGooglefcPresent(){if(!window.frames.googlefcPresent){if(document.body){var iframe=document.createElement("iframe");iframe.style.cssText="width:0;height:0;border:none;position:absolute;top:-9999px;left:-9999px;display:none;";iframe.style.display="none";iframe.name="googlefcPresent";document.body.appendChild(iframe);}else{setTimeout(signalGooglefcPresent,0);}}}signalGooglefcPresent();})();</script>
+   <!-- AdSense -->
+ 
+   <style>
+diff --git a/ai-agent-transaction-guide.html b/ai-agent-transaction-guide.html
+index 3416672..56aea68 100644
+--- a/ai-agent-transaction-guide.html
++++ b/ai-agent-transaction-guide.html
+@@ -59,8 +59,6 @@
+ 
+   <!-- Google Analytics -->
+ <script src="/js/consent.js" data-ga-id="G-FC1VMTE7JH"></script>
+-<script async src="https://fundingchoicesmessages.google.com/i/pub-1158691611711023?ers=1"></script>
+-<script>(function(){function signalGooglefcPresent(){if(!window.frames.googlefcPresent){if(document.body){var iframe=document.createElement("iframe");iframe.style.cssText="width:0;height:0;border:none;position:absolute;top:-9999px;left:-9999px;display:none;";iframe.style.display="none";iframe.name="googlefcPresent";document.body.appendChild(iframe);}else{setTimeout(signalGooglefcPresent,0);}}}signalGooglefcPresent();})();</script>
+   <!-- AdSense -->
+ 
+   <style>
+diff --git a/aml-guide-part1.html b/aml-guide-part1.html
+index 8f4e2b2..3648f0c 100644
+--- a/aml-guide-part1.html
++++ b/aml-guide-part1.html
+@@ -2,8 +2,6 @@
+ <html lang="en">
+ <head>
+ <script src="/js/consent.js" data-ga-id="G-FC1VMTE7JH"></script>
+-<script async src="https://fundingchoicesmessages.google.com/i/pub-1158691611711023?ers=1"></script>
+-<script>(function(){function signalGooglefcPresent(){if(!window.frames.googlefcPresent){if(document.body){var iframe=document.createElement("iframe");iframe.style.cssText="width:0;height:0;border:none;position:absolute;top:-9999px;left:-9999px;display:none;";iframe.style.display="none";iframe.name="googlefcPresent";document.body.appendChild(iframe);}else{setTimeout(signalGooglefcPresent,0);}}}signalGooglefcPresent();})();</script>
+   <meta charset="UTF-8" />
+   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+     <title>UK AML Compliance Part 1: The Legal Framework - MLR 2017, POCA, Terrorism Act | FinCrimeRadar</title>
+diff --git a/aml-guide-part2.html b/aml-guide-part2.html
+index 605b993..829c9f5 100644
+--- a/aml-guide-part2.html
++++ b/aml-guide-part2.html
+@@ -2,8 +2,6 @@
+ <html lang="en">
+ <head>
+ <script src="/js/consent.js" data-ga-id="G-FC1VMTE7JH"></script>
+-<script async src="https://fundingchoicesmessages.google.com/i/pub-1158691611711023?ers=1"></script>
+-<script>(function(){function signalGooglefcPresent(){if(!window.frames.googlefcPresent){if(document.body){var iframe=document.createElement("iframe");iframe.style.cssText="width:0;height:0;border:none;position:absolute;top:-9999px;left:-9999px;display:none;";iframe.style.display="none";iframe.name="googlefcPresent";document.body.appendChild(iframe);}else{setTimeout(signalGooglefcPresent,0);}}}signalGooglefcPresent();})();</script>
+   <meta charset="UTF-8" />
+   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+     <title>UK AML Compliance Part 2: Risk Assessments, CDD, SARs & Record Keeping | FinCrimeRadar</title>
+diff --git a/aml-guide-part3.html b/aml-guide-part3.html
+index 26fb606..9f0341e 100644
+--- a/aml-guide-part3.html
++++ b/aml-guide-part3.html
+@@ -2,8 +2,6 @@
+ <html lang="en">
+ <head>
+ <script src="/js/consent.js" data-ga-id="G-FC1VMTE7JH"></script>
+-<script async src="https://fundingchoicesmessages.google.com/i/pub-1158691611711023?ers=1"></script>
+-<script>(function(){function signalGooglefcPresent(){if(!window.frames.googlefcPresent){if(document.body){var iframe=document.createElement("iframe");iframe.style.cssText="width:0;height:0;border:none;position:absolute;top:-9999px;left:-9999px;display:none;";iframe.style.display="none";iframe.name="googlefcPresent";document.body.appendChild(iframe);}else{setTimeout(signalGooglefcPresent,0);}}}signalGooglefcPresent();})();</script>
+   <meta charset="UTF-8" />
+   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+     <title>UK AML Compliance Part 3: Controls, Training & FCA Enforcement | FinCrimeRadar</title>
+diff --git a/annex-1-firms-aml-blind-spot-guide.html b/annex-1-firms-aml-blind-spot-guide.html
+index b197ba7..99ca82c 100644
+--- a/annex-1-firms-aml-blind-spot-guide.html
++++ b/annex-1-firms-aml-blind-spot-guide.html
+@@ -21,8 +21,6 @@
+   <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Annex 1 Firms and the AML Blind Spot","description":"A practical AML due diligence guide to Annex 1 firms, FCA registration versus authorisation, regulatory perimeter checks, SPVs and escalation decisions.","author":{"@type":"Organization","name":"FinCrimeRadar"},"publisher":{"@type":"Organization","name":"FinCrimeRadar","url":"https://fincrimeradar.org"},"url":"https://fincrimeradar.org/annex-1-firms-aml-blind-spot-guide.html","datePublished":"2026-08-26","dateModified":"2026-12-30","image":"https://fincrimeradar.org/og-image.png","mainEntityOfPage":{"@type":"WebPage","@id":"https://fincrimeradar.org/annex-1-firms-aml-blind-spot-guide.html"}}</script>
+   <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Knowledge Hub","item":"https://fincrimeradar.org/knowledge.html"},{"@type":"ListItem","position":2,"name":"Onboarding and KYC","item":"https://fincrimeradar.org/knowledge.html?domain=onboarding"},{"@type":"ListItem","position":3,"name":"Annex 1 Firms and the AML Blind Spot","item":"https://fincrimeradar.org/annex-1-firms-aml-blind-spot-guide.html"}]}</script>
+   <script src="/js/consent.js" data-ga-id="G-FC1VMTE7JH"></script>
+-  <script async src="https://fundingchoicesmessages.google.com/i/pub-1158691611711023?ers=1"></script>
+-  <script>(function(){function s(){if(!window.frames.googlefcPresent){if(document.body){var i=document.createElement('iframe');i.style.cssText='width:0;height:0;border:none;position:absolute;top:-9999px;left:-9999px;display:none';i.name='googlefcPresent';document.body.appendChild(i);}else{setTimeout(s,0);}}}s();})();</script>
+   <style>
+   *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}:root{--white:#fff;--off:#f6f8f7;--border:#dce4e0;--muted:#64716b;--text:#17221d;--navy:#102d24;--green:#13795b;--mint:#e9f7f1;--amber:#a15c07;--amber-bg:#fff8e8;--red:#b42318;--red-bg:#fff1f0;--blue:#2457a7;--blue-bg:#eef5ff;--purple:#6b4aa0;--purple-bg:#f5f0fc}html{scroll-behavior:smooth}body{font-family:'Inter',system-ui,sans-serif;background:var(--off);color:var(--text);line-height:1.7}.skip-link{position:absolute;left:-9999px;top:0;background:var(--green);color:#fff;padding:10px 16px;z-index:1000}.skip-link:focus{left:0}nav{position:sticky;top:0;z-index:200;display:flex;align-items:center;justify-content:space-between;padding:0 2rem;height:72px;background:rgba(255,255,255,.97);border-bottom:1px solid var(--border)}.nav-brand{display:flex;align-items:center;text-decoration:none}.nav-links{display:flex;align-items:center;gap:1.25rem}.nav-links a{font-size:13px;color:#374151;text-decoration:none}.nav-cta{padding:7px 16px;background:var(--green);color:#fff!important;border-radius:6px}.nav-hamburger{display:none;background:none;border:0;font-size:22px;color:var(--navy);padding:8px}.mobile-nav{display:none;position:fixed;top:72px;left:0;right:0;background:#fff;border-bottom:1px solid var(--border);z-index:199;flex-direction:column}.mobile-nav.open{display:flex}.mobile-nav a{padding:13px 1.5rem;color:#374151;text-decoration:none;border-bottom:1px solid #eee}
+   .a1-progress{position:fixed;top:72px;left:0;height:3px;width:0;background:#44c49a;z-index:201}.a1-hero{background:linear-gradient(135deg,#092a21,#164b3d);color:#fff;padding:4rem 2rem 3rem;position:relative;overflow:hidden}.a1-hero-inner{max-width:960px;margin:auto;position:relative;z-index:1}.a1-tag{display:inline-block;background:rgba(68,196,154,.15);border:1px solid rgba(111,226,187,.45);border-radius:99px;padding:5px 13px;font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.5px;color:#9ce4cc;margin-bottom:1.2rem}.a1-hero h1{font-family:'DM Serif Display',Georgia,serif;font-size:clamp(2rem,4.6vw,3.5rem);font-weight:400;line-height:1.12;max-width:850px}.a1-hero h1 em{color:#9ce4cc}.a1-sub{font-size:17px;color:#c5ddd5;max-width:720px;margin:1rem 0}.a1-meta{display:flex;gap:1.3rem;flex-wrap:wrap;font-size:13px;color:#b0cec4}.a1-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:1.7rem}.a1-stat{padding:1rem;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.15);border-radius:10px}.a1-stat strong{display:block;font-family:'DM Serif Display',Georgia,serif;font-size:1.8rem}.a1-stat span{display:block;color:#bfe8da;font-size:12px;line-height:1.45}.a1-layout{max-width:1160px;margin:auto;display:grid;grid-template-columns:minmax(0,1fr) 270px;gap:2rem;padding:2rem 1.5rem}.a1-body{min-width:0}.a1-side{position:sticky;top:92px;align-self:start}.a1-toc,.a1-side-note{background:#fff;border:1px solid var(--border);border-radius:12px;padding:1.2rem;margin-bottom:1rem}.a1-toc strong{font-size:12px;text-transform:uppercase;color:var(--muted)}.a1-toc a{display:block;font-size:12.5px;color:var(--muted);text-decoration:none;padding:4px 0 4px 10px;border-left:2px solid transparent}.a1-toc a:hover,.a1-toc a.active{color:var(--green);border-left-color:var(--green)}.a1-side-note p{font-size:12px;color:var(--muted);margin:0}
+diff --git a/app-scam-decision-framework.html b/app-scam-decision-framework.html
+index f7abc47..ba6d47a 100644
+--- a/app-scam-decision-framework.html
++++ b/app-scam-decision-framework.html
+@@ -2,8 +2,6 @@
+ <html lang="en-GB">
+ <head>
+ <script src="/js/consent.js" data-ga-id="G-FC1VMTE7JH"></script>
+-<script async src="https://fundingchoicesmessages.google.com/i/pub-1158691611711023?ers=1"></script>
+-<script>(function(){function signalGooglefcPresent(){if(!window.frames.googlefcPresent){if(document.body){var iframe=document.createElement('iframe');iframe.style.cssText='width:0;height:0;border:none;position:absolute;top:-9999px;left:-9999px;display:none;';iframe.name='googlefcPresent';document.body.appendChild(iframe);}else{setTimeout(signalGooglefcPresent,0);}}}signalGooglefcPresent();})();</script>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width,initial-scale=1">
+ <title>APP Scam Decision Framework | FinCrimeRadar</title>
+diff --git a/certifications-dilemma.html b/certifications-dilemma.html
+index eed643a..378a412 100644
+--- a/certifications-dilemma.html
++++ b/certifications-dilemma.html
+@@ -45,8 +45,6 @@
+ 
+   <!-- Google Analytics -->
+ <script src="/js/consent.js" data-ga-id="G-FC1VMTE7JH"></script>
+-<script async src="https://fundingchoicesmessages.google.com/i/pub-1158691611711023?ers=1"></script>
+-<script>(function(){function signalGooglefcPresent(){if(!window.frames.googlefcPresent){if(document.body){var iframe=document.createElement("iframe");iframe.style.cssText="width:0;height:0;border:none;position:absolute;top:-9999px;left:-9999px;display:none;";iframe.style.display="none";iframe.name="googlefcPresent";document.body.appendChild(iframe);}else{setTimeout(signalGooglefcPresent,0);}}}signalGooglefcPresent();})();</script>
+   <!-- AdSense -->
+ 
+   <style>
+diff --git a/classification-asymmetry-guide.html b/classification-asymmetry-guide.html
+index bd6921f..5182cc7 100644
+--- a/classification-asymmetry-guide.html
++++ b/classification-asymmetry-guide.html
+@@ -60,8 +60,6 @@
+ 
+   <!-- Google Analytics -->
+ <script src="/js/consent.js" data-ga-id="G-FC1VMTE7JH"></script>
+-<script async src="https://fundingchoicesmessages.google.com/i/pub-1158691611711023?ers=1"></script>
+-<script>(function(){function signalGooglefcPresent(){if(!window.frames.googlefcPresent){if(document.body){var iframe=document.createElement("iframe");iframe.style.cssText="width:0;height:0;border:none;position:absolute;top:-9999px;left:-9999px;display:none;";iframe.style.display="none";iframe.name="googlefcPresent";document.body.appendChild(iframe);}else{setTimeout(signalGooglefcPresent,0);}}}signalGooglefcPresent();})();</script>
+   <!-- AdSense -->
+ 
+   <style>
+diff --git a/contact.html b/contact.html
+index b899f29..c20a0bc 100644
+--- a/contact.html
++++ b/contact.html
+@@ -2,8 +2,6 @@
+ <html lang="en">
+ <head>
+ <script src="/js/consent.js" data-ga-id="G-FC1VMTE7JH"></script>
+-<script async src="https://fundingchoicesmessages.google.com/i/pub-1158691611711023?ers=1"></script>
+-<script>(function(){function signalGooglefcPresent(){if(!window.frames.googlefcPresent){if(document.body){var iframe=document.createElement("iframe");iframe.style.cssText="width:0;height:0;border:none;position:absolute;top:-9999px;left:-9999px;display:none;";iframe.style.display="none";iframe.name="googlefcPresent";document.body.appendChild(iframe);}else{setTimeout(signalGooglefcPresent,0);}}}signalGooglefcPresent();})();</script>
+   <meta charset="UTF-8" />
+   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+     <title>Contact FinCrimeRadar | Get in Touch</title>
+diff --git a/crypto-guide-part1.html b/crypto-guide-part1.html
+index 8b0d61a..33ef98e 100644
+--- a/crypto-guide-part1.html
++++ b/crypto-guide-part1.html
+@@ -2,8 +2,6 @@
+ <html lang="en">
+ <head>
+ <script src="/js/consent.js" data-ga-id="G-FC1VMTE7JH"></script>
+-<script async src="https://fundingchoicesmessages.google.com/i/pub-1158691611711023?ers=1"></script>
+-<script>(function(){function signalGooglefcPresent(){if(!window.frames.googlefcPresent){if(document.body){var iframe=document.createElement("iframe");iframe.style.cssText="width:0;height:0;border:none;position:absolute;top:-9999px;left:-9999px;display:none;";iframe.style.display="none";iframe.name="googlefcPresent";document.body.appendChild(iframe);}else{setTimeout(signalGooglefcPresent,0);}}}signalGooglefcPresent();})();</script>
+   <meta charset="UTF-8" />
+   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+     <title>Cryptoasset Compliance for AML Practitioners: What Changes for You This Week | FinCrimeRadar</title>
+diff --git a/crypto-guide-part2.html b/crypto-guide-part2.html
+index 5553839..09c114c 100644
+--- a/crypto-guide-part2.html
++++ b/crypto-guide-part2.html
+@@ -2,8 +2,6 @@
+ <html lang="en">
+ <head>
+ <script src="/js/consent.js" data-ga-id="G-FC1VMTE7JH"></script>
+-<script async src="https://fundingchoicesmessages.google.com/i/pub-1158691611711023?ers=1"></script>
+-<script>(function(){function signalGooglefcPresent(){if(!window.frames.googlefcPresent){if(document.body){var iframe=document.createElement("iframe");iframe.style.cssText="width:0;height:0;border:none;position:absolute;top:-9999px;left:-9999px;display:none;";iframe.style.display="none";iframe.name="googlefcPresent";document.body.appendChild(iframe);}else{setTimeout(signalGooglefcPresent,0);}}}signalGooglefcPresent();})();</script>
+   <meta charset="UTF-8" />
+   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+     <title>The Crypto Guide Part 2: What to Actually Do Before October 2027 | FinCrimeRadar</title>
+diff --git a/crypto-guide-part3.html b/crypto-guide-part3.html
+index bf0e554..41dd600 100644
+--- a/crypto-guide-part3.html
++++ b/crypto-guide-part3.html
+@@ -2,8 +2,6 @@
+ <html lang="en">
+ <head>
+ <script src="/js/consent.js" data-ga-id="G-FC1VMTE7JH"></script>
+-<script async src="https://fundingchoicesmessages.google.com/i/pub-1158691611711023?ers=1"></script>
+-<script>(function(){function signalGooglefcPresent(){if(!window.frames.googlefcPresent){if(document.body){var iframe=document.createElement("iframe");iframe.style.cssText="width:0;height:0;border:none;position:absolute;top:-9999px;left:-9999px;display:none;";iframe.style.display="none";iframe.name="googlefcPresent";document.body.appendChild(iframe);}else{setTimeout(signalGooglefcPresent,0);}}}signalGooglefcPresent();})();</script>
+   <meta charset="UTF-8" />
+   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+     <title>The Crypto Guide Part 3: Typologies, Mixers, Layering, and Rug Pulls Explained | FinCrimeRadar</title>
+diff --git a/crypto-guide-part4.html b/crypto-guide-part4.html
+index 1115452..700011d 100644
+--- a/crypto-guide-part4.html
++++ b/crypto-guide-part4.html
+@@ -2,8 +2,6 @@
+ <html lang="en">
+ <head>
+ <script src="/js/consent.js" data-ga-id="G-FC1VMTE7JH"></script>
+-<script async src="https://fundingchoicesmessages.google.com/i/pub-1158691611711023?ers=1"></script>
+-<script>(function(){function signalGooglefcPresent(){if(!window.frames.googlefcPresent){if(document.body){var iframe=document.createElement("iframe");iframe.style.cssText="width:0;height:0;border:none;position:absolute;top:-9999px;left:-9999px;display:none;";iframe.style.display="none";iframe.name="googlefcPresent";document.body.appendChild(iframe);}else{setTimeout(signalGooglefcPresent,0);}}}signalGooglefcPresent();})();</script>
+   <meta charset="UTF-8" />
+   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+     <title>The Crypto Guide Part 4: How Crypto Wallets Actually End Up Sanctioned | FinCrimeRadar</title>
+diff --git a/crypto-guide-part5.html b/crypto-guide-part5.html
+index 9106762..bfcaa9f 100644
+--- a/crypto-guide-part5.html
++++ b/crypto-guide-part5.html
+@@ -2,8 +2,6 @@
+ <html lang="en">
+ <head>
+ <script src="/js/consent.js" data-ga-id="G-FC1VMTE7JH"></script>
+-<script async src="https://fundingchoicesmessages.google.com/i/pub-1158691611711023?ers=1"></script>
+-<script>(function(){function signalGooglefcPresent(){if(!window.frames.googlefcPresent){if(document.body){var iframe=document.createElement("iframe");iframe.style.cssText="width:0;height:0;border:none;position:absolute;top:-9999px;left:-9999px;display:none;";iframe.style.display="none";iframe.name="googlefcPresent";document.body.appendChild(iframe);}else{setTimeout(signalGooglefcPresent,0);}}}signalGooglefcPresent();})();</script>
+   <meta charset="UTF-8" />
+   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+     <title>The Crypto Guide Part 5: The Gap Between AML Training and a Real Crypto Case | FinCrimeRadar</title>
+diff --git a/crypto-guide-part6.html b/crypto-guide-part6.html
+index 5a8f28e..989f930 100644
+--- a/crypto-guide-part6.html
++++ b/crypto-guide-part6.html
+@@ -2,8 +2,6 @@
+ <html lang="en">
+ <head>
+ <script src="/js/consent.js" data-ga-id="G-FC1VMTE7JH"></script>
+-<script async src="https://fundingchoicesmessages.google.com/i/pub-1158691611711023?ers=1"></script>
+-<script>(function(){function signalGooglefcPresent(){if(!window.frames.googlefcPresent){if(document.body){var iframe=document.createElement("iframe");iframe.style.cssText="width:0;height:0;border:none;position:absolute;top:-9999px;left:-9999px;display:none;";iframe.style.display="none";iframe.name="googlefcPresent";document.body.appendChild(iframe);}else{setTimeout(signalGooglefcPresent,0);}}}signalGooglefcPresent();})();</script>
+   <meta charset="UTF-8" />
+   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+     <title>The Crypto Guide Part 6: Screening Logic and Wallet Addresses, Where It Breaks Down | FinCrimeRadar</title>
+diff --git a/crypto-travel-rule-sunrise-guide.html b/crypto-travel-rule-sunrise-guide.html
+index 9a5bbc6..eac938f 100644
+--- a/crypto-travel-rule-sunrise-guide.html
++++ b/crypto-travel-rule-sunrise-guide.html
+@@ -59,8 +59,6 @@
+ 
+   <!-- Google Analytics -->
+ <script src="/js/consent.js" data-ga-id="G-FC1VMTE7JH"></script>
+-<script async src="https://fundingchoicesmessages.google.com/i/pub-1158691611711023?ers=1"></script>
+-<script>(function(){function signalGooglefcPresent(){if(!window.frames.googlefcPresent){if(document.body){var iframe=document.createElement("iframe");iframe.style.cssText="width:0;height:0;border:none;position:absolute;top:-9999px;left:-9999px;display:none;";iframe.style.display="none";iframe.name="googlefcPresent";document.body.appendChild(iframe);}else{setTimeout(signalGooglefcPresent,0);}}}signalGooglefcPresent();})();</script>
+   <!-- AdSense -->
+ 
+   <style>
+diff --git a/customer-risk-score-decision-framework.html b/customer-risk-score-decision-framework.html
+index ba8ac92..fc9c5f4 100644
+--- a/customer-risk-score-decision-framework.html
++++ b/customer-risk-score-decision-framework.html
+@@ -2,8 +2,6 @@
+ <html lang="en-GB">
+ <head>
+ <script src="/js/consent.js" data-ga-id="G-FC1VMTE7JH"></script>
+-<script async src="https://fundingchoicesmessages.google.com/i/pub-1158691611711023?ers=1"></script>
+-<script>(function(){function signalGooglefcPresent(){if(!window.frames.googlefcPresent){if(document.body){var iframe=document.createElement('iframe');iframe.style.cssText='width:0;height:0;border:none;position:absolute;top:-9999px;left:-9999px;display:none;';iframe.name='googlefcPresent';document.body.appendChild(iframe);}else{setTimeout(signalGooglefcPresent,0);}}}signalGooglefcPresent();})();</script>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width,initial-scale=1">
+ <title>Customer Risk Scores: What the Number Cannot Decide | FinCrimeRadar</title>
+diff --git a/de-risking-judgement-call.html b/de-risking-judgement-call.html
+index 071f774..1d4c457 100644
+--- a/de-risking-judgement-call.html
++++ b/de-risking-judgement-call.html
+@@ -2,8 +2,6 @@
+ <html lang="en-GB">
+ <head>
+ <script src="/js/consent.js" data-ga-id="G-FC1VMTE7JH"></script>
+-<script async src="https://fundingchoicesmessages.google.com/i/pub-1158691611711023?ers=1"></script>
+-<script>(function(){function signalGooglefcPresent(){if(!window.frames.googlefcPresent){if(document.body){var iframe=document.createElement('iframe');iframe.style.cssText='width:0;height:0;border:none;position:absolute;top:-9999px;left:-9999px;display:none;';iframe.name='googlefcPresent';document.body.appendChild(iframe);}else{setTimeout(signalGooglefcPresent,0);}}}signalGooglefcPresent();})();</script>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width,initial-scale=1">
+ <title>The De-Risking Judgement Call | FinCrimeRadar</title>
+diff --git a/deepfake-onboarding-guide.html b/deepfake-onboarding-guide.html
+index 96f081a..f8e10a5 100644
+--- a/deepfake-onboarding-guide.html
++++ b/deepfake-onboarding-guide.html
+@@ -59,8 +59,6 @@
+ 
+   <!-- Google Analytics -->
+ <script src="/js/consent.js" data-ga-id="G-FC1VMTE7JH"></script>
+-<script async src="https://fundingchoicesmessages.google.com/i/pub-1158691611711023?ers=1"></script>
+-<script>(function(){function signalGooglefcPresent(){if(!window.frames.googlefcPresent){if(document.body){var iframe=document.createElement("iframe");iframe.style.cssText="width:0;height:0;border:none;position:absolute;top:-9999px;left:-9999px;display:none;";iframe.style.display="none";iframe.name="googlefcPresent";document.body.appendChild(iframe);}else{setTimeout(signalGooglefcPresent,0);}}}signalGooglefcPresent();})();</script>
+   <!-- AdSense -->
+ 
+   <style>
+diff --git a/digital-identity-cdd-intelligence-brief.html b/digital-identity-cdd-intelligence-brief.html
+index e1c9b44..9ee3da5 100644
+--- a/digital-identity-cdd-intelligence-brief.html
++++ b/digital-identity-cdd-intelligence-brief.html
+@@ -2,8 +2,6 @@
+ <html lang="en-GB">
+ <head>
+ <script src="/js/consent.js" data-ga-id="G-FC1VMTE7JH"></script>
+-<script async src="https://fundingchoicesmessages.google.com/i/pub-1158691611711023?ers=1"></script>
+-<script>(function(){function signalGooglefcPresent(){if(!window.frames.googlefcPresent){if(document.body){var iframe=document.createElement('iframe');iframe.style.cssText='width:0;height:0;border:none;position:absolute;top:-9999px;left:-9999px;display:none;';iframe.name='googlefcPresent';document.body.appendChild(iframe);}else{setTimeout(signalGooglefcPresent,0);}}}signalGooglefcPresent();})();</script>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width,initial-scale=1">
+ <title>Digital Identity Is Not the Whole of CDD: What Verification Does and Does Not Prove | FinCrimeRadar</title>
+diff --git a/e-commerce-fraud-system-guide.html b/e-commerce-fraud-system-guide.html
+index d17bc42..17da880 100644
+--- a/e-commerce-fraud-system-guide.html
++++ b/e-commerce-fraud-system-guide.html
+@@ -2,8 +2,6 @@
+ <html lang="en-GB">
+ <head>
+ <script src="/js/consent.js" data-ga-id="G-FC1VMTE7JH"></script>
+-<script async src="https://fundingchoicesmessages.google.com/i/pub-1158691611711023?ers=1"></script>
+-<script>(function(){function signalGooglefcPresent(){if(!window.frames.googlefcPresent){if(document.body){var iframe=document.createElement('iframe');iframe.style.cssText='width:0;height:0;border:none;position:absolute;top:-9999px;left:-9999px;display:none;';iframe.name='googlefcPresent';document.body.appendChild(iframe);}else{setTimeout(signalGooglefcPresent,0);}}}signalGooglefcPresent();})();</script>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width,initial-scale=1">
+ <title>The E-commerce Fraud System: How Evidence Changes from Account Creation to Chargeback | FinCrimeRadar</title>
+diff --git a/editorial-standards.html b/editorial-standards.html
+index 124867f..9979ee6 100644
+--- a/editorial-standards.html
++++ b/editorial-standards.html
+@@ -2,8 +2,6 @@
+ <html lang="en">
+ <head>
+ <script src="/js/consent.js" data-ga-id="G-FC1VMTE7JH"></script>
+-<script async src="https://fundingchoicesmessages.google.com/i/pub-1158691611711023?ers=1"></script>
+-<script>(function(){function signalGooglefcPresent(){if(!window.frames.googlefcPresent){if(document.body){var iframe=document.createElement("iframe");iframe.style.cssText="width:0;height:0;border:none;position:absolute;top:-9999px;left:-9999px;display:none;";iframe.style.display="none";iframe.name="googlefcPresent";document.body.appendChild(iframe);}else{setTimeout(signalGooglefcPresent,0);}}}signalGooglefcPresent();})();</script>
+   <meta charset="UTF-8" />
+   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+     <title>Editorial Standards | FinCrimeRadar</title>
+diff --git a/failure-to-prevent-fraud-evidence-essay.html b/failure-to-prevent-fraud-evidence-essay.html
+index ca084c0..72efb8a 100644
+--- a/failure-to-prevent-fraud-evidence-essay.html
++++ b/failure-to-prevent-fraud-evidence-essay.html
+@@ -2,8 +2,6 @@
+ <html lang="en-GB">
+ <head>
+   <script src="/js/consent.js" data-ga-id="G-FC1VMTE7JH"></script>
+-  <script async src="https://fundingchoicesmessages.google.com/i/pub-1158691611711023?ers=1"></script>
+-  <script>(function(){function signalGooglefcPresent(){if(!window.frames.googlefcPresent){if(document.body){var iframe=document.createElement('iframe');iframe.style.cssText='width:0;height:0;border:none;position:absolute;top:-9999px;left:-9999px;display:none;';iframe.name='googlefcPresent';document.body.appendChild(iframe);}else{setTimeout(signalGooglefcPresent,0);}}}signalGooglefcPresent();})();</script>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width,initial-scale=1">
+   <title>Failure to Prevent Fraud, One Year On: Reasonable Procedures Are an Evidence Chain | FinCrimeRadar</title>
+diff --git a/false-positive-playbook.html b/false-positive-playbook.html
+index cfdab53..bf335be 100644
+--- a/false-positive-playbook.html
++++ b/false-positive-playbook.html
+@@ -45,8 +45,6 @@
+ 
+   <!-- Google Analytics -->
+ <script src="/js/consent.js" data-ga-id="G-FC1VMTE7JH"></script>
+-<script async src="https://fundingchoicesmessages.google.com/i/pub-1158691611711023?ers=1"></script>
+-<script>(function(){function signalGooglefcPresent(){if(!window.frames.googlefcPresent){if(document.body){var iframe=document.createElement("iframe");iframe.style.cssText="width:0;height:0;border:none;position:absolute;top:-9999px;left:-9999px;display:none;";iframe.style.display="none";iframe.name="googlefcPresent";document.body.appendChild(iframe);}else{setTimeout(signalGooglefcPresent,0);}}}signalGooglefcPresent();})();</script>
+   <!-- AdSense -->
+ 
+   <style>
+diff --git a/fatf-guide-part1.html b/fatf-guide-part1.html
+index cdd5fda..76e56a6 100644
+--- a/fatf-guide-part1.html
++++ b/fatf-guide-part1.html
+@@ -43,8 +43,6 @@
+   </script>
+   <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Knowledge Hub","item":"https://fincrimeradar.org/knowledge.html"},{"@type":"ListItem","position":2,"name":"Sanctions & PEP","item":"https://fincrimeradar.org/knowledge.html?domain=screening-pep"},{"@type":"ListItem","position":3,"name":"FATF 40 Recommendations: The Practitioner's Handbook","item":"https://fincrimeradar.org/fatf-guide-part1.html"}]}</script>
+ <script src="/js/consent.js" data-ga-id="G-FC1VMTE7JH"></script>
+-<script async src="https://fundingchoicesmessages.google.com/i/pub-1158691611711023?ers=1"></script>
+-<script>(function(){function signalGooglefcPresent(){if(!window.frames.googlefcPresent){if(document.body){var iframe=document.createElement("iframe");iframe.style.cssText="width:0;height:0;border:none;position:absolute;top:-9999px;left:-9999px;display:none;";iframe.style.display="none";iframe.name="googlefcPresent";document.body.appendChild(iframe);}else{setTimeout(signalGooglefcPresent,0);}}}signalGooglefcPresent();})();</script>
+ 
+   <style>
+     *,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+diff --git a/fatf-guide-part2.html b/fatf-guide-part2.html
+index 13fa889..8c98360 100644
+--- a/fatf-guide-part2.html
++++ b/fatf-guide-part2.html
+@@ -42,8 +42,6 @@
+   </script>
+   <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Knowledge Hub","item":"https://fincrimeradar.org/knowledge.html"},{"@type":"ListItem","position":2,"name":"Sanctions & PEP","item":"https://fincrimeradar.org/knowledge.html?domain=screening-pep"},{"@type":"ListItem","position":3,"name":"FATF Grey List, Black List & Country Risk: The Compliance Playbook","item":"https://fincrimeradar.org/fatf-guide-part2.html"}]}</script>
+ <script src="/js/consent.js" data-ga-id="G-FC1VMTE7JH"></script>
+-<script async src="https://fundingchoicesmessages.google.com/i/pub-1158691611711023?ers=1"></script>
+-<script>(function(){function signalGooglefcPresent(){if(!window.frames.googlefcPresent){if(document.body){var iframe=document.createElement("iframe");iframe.style.cssText="width:0;height:0;border:none;position:absolute;top:-9999px;left:-9999px;display:none;";iframe.style.display="none";iframe.name="googlefcPresent";document.body.appendChild(iframe);}else{setTimeout(signalGooglefcPresent,0);}}}signalGooglefcPresent();})();</script>
+ 
+   <style>
+     *,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+diff --git a/fatf-recommendation-16-intelligence-brief.html b/fatf-recommendation-16-intelligence-brief.html
+index 54d728a..4e06b90 100644
+--- a/fatf-recommendation-16-intelligence-brief.html
++++ b/fatf-recommendation-16-intelligence-brief.html
+@@ -2,8 +2,6 @@
+ <html lang="en-GB">
+ <head>
+ <script src="/js/consent.js" data-ga-id="G-FC1VMTE7JH"></script>
+-<script async src="https://fundingchoicesmessages.google.com/i/pub-1158691611711023?ers=1"></script>
+-<script>(function(){function signalGooglefcPresent(){if(!window.frames.googlefcPresent){if(document.body){var iframe=document.createElement('iframe');iframe.style.cssText='width:0;height:0;border:none;position:absolute;top:-9999px;left:-9999px;display:none;';iframe.name='googlefcPresent';document.body.appendChild(iframe);}else{setTimeout(signalGooglefcPresent,0);}}}signalGooglefcPresent();})();</script>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width,initial-scale=1">
+ <title>FATF Recommendation 16: The Payment Transparency Reset | FinCrimeRadar</title>
+diff --git a/financial-crime-control-testing-framework.html b/financial-crime-control-testing-framework.html
+index bbf8995..f1d8173 100644
+--- a/financial-crime-control-testing-framework.html
++++ b/financial-crime-control-testing-framework.html
+@@ -2,8 +2,6 @@
+ <html lang="en-GB">
+ <head>
+ <script src="/js/consent.js" data-ga-id="G-FC1VMTE7JH"></script>
+-<script async src="https://fundingchoicesmessages.google.com/i/pub-1158691611711023?ers=1"></script>
+-<script>(function(){function signalGooglefcPresent(){if(!window.frames.googlefcPresent){if(document.body){var iframe=document.createElement('iframe');iframe.style.cssText='width:0;height:0;border:none;position:absolute;top:-9999px;left:-9999px;display:none;';iframe.name='googlefcPresent';document.body.appendChild(iframe);}else{setTimeout(signalGooglefcPresent,0);}}}signalGooglefcPresent();})();</script>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width,initial-scale=1">
+ <title>Financial Crime Control Testing: A Control Exists, But Does It Work? | FinCrimeRadar</title>
+diff --git a/financial-crime-information-sharing-guide.html b/financial-crime-information-sharing-guide.html
+index 9601ac8..19ed4d5 100644
+--- a/financial-crime-information-sharing-guide.html
++++ b/financial-crime-information-sharing-guide.html
+@@ -2,8 +2,6 @@
+ <html lang="en-GB">
+ <head>
+ <script src="/js/consent.js" data-ga-id="G-FC1VMTE7JH"></script>
+-<script async src="https://fundingchoicesmessages.google.com/i/pub-1158691611711023?ers=1"></script>
+-<script>(function(){function signalGooglefcPresent(){if(!window.frames.googlefcPresent){if(document.body){var iframe=document.createElement('iframe');iframe.style.cssText='width:0;height:0;border:none;position:absolute;top:-9999px;left:-9999px;display:none;';iframe.name='googlefcPresent';document.body.appendChild(iframe);}else{setTimeout(signalGooglefcPresent,0);}}}signalGooglefcPresent();})();</script>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width,initial-scale=1">
+ <title>Financial Crime Information Sharing: Can I Tell Another Bank? | FinCrimeRadar</title>
+diff --git a/fraud-investigation-playbook.html b/fraud-investigation-playbook.html
+index 42a47d3..1cc43b2 100644
+--- a/fraud-investigation-playbook.html
++++ b/fraud-investigation-playbook.html
+@@ -59,8 +59,6 @@
+ 
+   <!-- Google Analytics -->
+ <script src="/js/consent.js" data-ga-id="G-FC1VMTE7JH"></script>
+-<script async src="https://fundingchoicesmessages.google.com/i/pub-1158691611711023?ers=1"></script>
+-<script>(function(){function signalGooglefcPresent(){if(!window.frames.googlefcPresent){if(document.body){var iframe=document.createElement("iframe");iframe.style.cssText="width:0;height:0;border:none;position:absolute;top:-9999px;left:-9999px;display:none;";iframe.style.display="none";iframe.name="googlefcPresent";document.body.appendChild(iframe);}else{setTimeout(signalGooglefcPresent,0);}}}signalGooglefcPresent();})();</script>
+   <!-- AdSense -->
+ 
+   <style>
+diff --git a/fraud-red-flags-guide.html b/fraud-red-flags-guide.html
+index 3daca1f..3815df5 100644
+--- a/fraud-red-flags-guide.html
++++ b/fraud-red-flags-guide.html
+@@ -59,8 +59,6 @@
+ 
+   <!-- Google Analytics -->
+ <script src="/js/consent.js" data-ga-id="G-FC1VMTE7JH"></script>
+-<script async src="https://fundingchoicesmessages.google.com/i/pub-1158691611711023?ers=1"></script>
+-<script>(function(){function signalGooglefcPresent(){if(!window.frames.googlefcPresent){if(document.body){var iframe=document.createElement("iframe");iframe.style.cssText="width:0;height:0;border:none;position:absolute;top:-9999px;left:-9999px;display:none;";iframe.style.display="none";iframe.name="googlefcPresent";document.body.appendChild(iframe);}else{setTimeout(signalGooglefcPresent,0);}}}signalGooglefcPresent();})();</script>
+   <!-- AdSense -->
+ 
+   <style>
+diff --git a/freezing-a-stablecoin-guide.html b/freezing-a-stablecoin-guide.html
+index 8dbac36..16f9ca0 100644
+--- a/freezing-a-stablecoin-guide.html
++++ b/freezing-a-stablecoin-guide.html
+@@ -36,8 +36,6 @@
+ 
+   <!-- Google Analytics -->
+ <script src="/js/consent.js" data-ga-id="G-FC1VMTE7JH"></script>
+-<script async src="https://fundingchoicesmessages.google.com/i/pub-1158691611711023?ers=1"></script>
+-<script>(function(){function signalGooglefcPresent(){if(!window.frames.googlefcPresent){if(document.body){var iframe=document.createElement("iframe");iframe.style.cssText="width:0;height:0;border:none;position:absolute;top:-9999px;left:-9999px;display:none;";iframe.style.display="none";iframe.name="googlefcPresent";document.body.appendChild(iframe);}else{setTimeout(signalGooglefcPresent,0);}}}signalGooglefcPresent();})();</script>
+   <!-- AdSense -->
+ 
+   <style>
+diff --git a/gambling-white-label-blind-spot-guide.html b/gambling-white-label-blind-spot-guide.html
+index d4e0b8b..f4bb73c 100644
+--- a/gambling-white-label-blind-spot-guide.html
++++ b/gambling-white-label-blind-spot-guide.html
+@@ -60,8 +60,6 @@
+ 
+   <!-- Google Analytics -->
+ <script src="/js/consent.js" data-ga-id="G-FC1VMTE7JH"></script>
+-<script async src="https://fundingchoicesmessages.google.com/i/pub-1158691611711023?ers=1"></script>
+-<script>(function(){function signalGooglefcPresent(){if(!window.frames.googlefcPresent){if(document.body){var iframe=document.createElement("iframe");iframe.style.cssText="width:0;height:0;border:none;position:absolute;top:-9999px;left:-9999px;display:none;";iframe.style.display="none";iframe.name="googlefcPresent";document.body.appendChild(iframe);}else{setTimeout(signalGooglefcPresent,0);}}}signalGooglefcPresent();})();</script>
+   <!-- AdSense -->
+ 
+   <style>
+diff --git a/index.html b/index.html
+index 9ff4605..7eadc29 100644
+--- a/index.html
++++ b/index.html
+@@ -213,8 +213,6 @@ a.news-item{cursor:pointer}
+ <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://fincrimeradar.org/#website","name":"FinCrimeRadar","url":"https://fincrimeradar.org","description":"Free financial crime knowledge platform: practitioner guides, a regulatory email digest and learning tools.","publisher":{"@id":"https://fincrimeradar.org/#organization"}},{"@type":"Organization","@id":"https://fincrimeradar.org/#organization","name":"FinCrimeRadar","url":"https://fincrimeradar.org","logo":"https://fincrimeradar.org/favicon-32.png","description":"Free, financial crime intelligence platform providing practitioner guides, a regulatory email digest and compliance learning tools.","founder":{"@id":"https://fincrimeradar.org/#founder"},"sameAs":["https://github.com/FinCrimeRadar/fincrimeradar"]},{"@type":"Person","@id":"https://fincrimeradar.org/#founder","name":"Pratik Zanke","jobTitle":"Financial Crime Specialist","worksFor":{"@id":"https://fincrimeradar.org/#organization"},"sameAs":["https://www.linkedin.com/in/pratik-zanke-749856126/","https://github.com/prats922"]}]}</script>
+ 
+ <script src="/js/consent.js" data-ga-id="G-FC1VMTE7JH"></script>
+-<script async src="https://fundingchoicesmessages.google.com/i/pub-1158691611711023?ers=1"></script>
+-<script>(function(){function signalGooglefcPresent(){if(!window.frames.googlefcPresent){if(document.body){var iframe=document.createElement("iframe");iframe.style.cssText="width:0;height:0;border:none;position:absolute;top:-9999px;left:-9999px;display:none;";iframe.style.display="none";iframe.name="googlefcPresent";document.body.appendChild(iframe);}else{setTimeout(signalGooglefcPresent,0);}}}signalGooglefcPresent();})();</script>
+ 
+ </head>
+ <body>
+@@ -531,7 +529,6 @@ async function heroCtaSignup(){
+               <a href="/editorial-standards.html" class="footer-link">Editorial Standards</a>
+             <a href="/methodology.html" class="footer-link">Methodology</a>
+             <a href="/privacy.html" class="footer-link">Privacy Policy</a>
+-          <a href="#" onclick="window.googlefc && window.googlefc.callbackQueue && typeof window.googlefc.showRevocationMessage === 'function' && window.googlefc.callbackQueue.push(window.googlefc.showRevocationMessage); return false;" class="footer-link" hidden data-fcr-ad-prefs>Privacy and cookie settings</a>
+             <button type="button" class="footer-link" data-fcr-consent-open hidden>Analytics preferences</button>
+             <a href="/terms.html" class="footer-link">Terms of Service</a>
+             <a href="https://github.com/FinCrimeRadar/fincrimeradar" target="_blank" rel="noopener" class="footer-link">Source code</a>
+diff --git a/investment-scam-investigation-handbook.html b/investment-scam-investigation-handbook.html
+index 2b3d8c3..5804328 100644
+--- a/investment-scam-investigation-handbook.html
++++ b/investment-scam-investigation-handbook.html
+@@ -2,8 +2,6 @@
+ <html lang="en-GB">
+ <head>
+ <script src="/js/consent.js" data-ga-id="G-FC1VMTE7JH"></script>
+-<script async src="https://fundingchoicesmessages.google.com/i/pub-1158691611711023?ers=1"></script>
+-<script>(function(){function signalGooglefcPresent(){if(!window.frames.googlefcPresent){if(document.body){var iframe=document.createElement('iframe');iframe.style.cssText='width:0;height:0;border:none;position:absolute;top:-9999px;left:-9999px;display:none;';iframe.name='googlefcPresent';document.body.appendChild(iframe);}else{setTimeout(signalGooglefcPresent,0);}}}signalGooglefcPresent();})();</script>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width,initial-scale=1">
+ <title>Investment Scam Investigation Handbook | FinCrimeRadar</title>
+diff --git a/js/site-chrome.js b/js/site-chrome.js
+index ddf65fd..2a021d0 100644
+--- a/js/site-chrome.js
++++ b/js/site-chrome.js
+@@ -163,8 +163,7 @@
+       '<div class="fcr-consent-copy">' +
+         '<p class="fcr-consent-title" id="fcrConsentTitle">Analytics cookies</p>' +
+         '<p class="fcr-consent-text">We use Google Analytics to understand how visitors use FinCrimeRadar. ' +
+-        'Nothing is sent to Google Analytics unless you allow it. This choice covers analytics only. Where Google shows its own consent ' +
+-        'message for advertising, that is separate. Its \u201CPrivacy and cookie settings\u201D link appears in the footer once Google\u2019s consent tool has loaded. ' +
++        'Nothing is sent to Google Analytics unless you allow it. This choice covers analytics only. ' +
+         'See our <a href="/privacy.html">Privacy Policy</a>.</p>' +
+         '<p class="fcr-consent-state" id="fcrConsentState" hidden></p>' +
+       '</div>' +
+diff --git a/knowledge.html b/knowledge.html
+index ea97a28..a7fe06b 100644
+--- a/knowledge.html
++++ b/knowledge.html
+@@ -2,8 +2,6 @@
+ <html lang="en">
+ <head>
+ <script src="/js/consent.js" data-ga-id="G-FC1VMTE7JH"></script>
+-<script async src="https://fundingchoicesmessages.google.com/i/pub-1158691611711023?ers=1"></script>
+-<script>(function(){function signalGooglefcPresent(){if(!window.frames.googlefcPresent){if(document.body){var iframe=document.createElement("iframe");iframe.style.cssText="width:0;height:0;border:none;position:absolute;top:-9999px;left:-9999px;display:none;";iframe.style.display="none";iframe.name="googlefcPresent";document.body.appendChild(iframe);}else{setTimeout(signalGooglefcPresent,0);}}}signalGooglefcPresent();})();</script>
+   <meta charset="UTF-8" />
+   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+     <title>AML Knowledge Hub: Free Financial Crime Compliance Guides | FinCrimeRadar</title>
+@@ -801,7 +799,6 @@
+           <a href="/editorial-standards.html" class="footer-link">Editorial Standards</a>
+           <a href="/methodology.html" class="footer-link">Methodology</a>
+           <a href="/privacy.html" class="footer-link">Privacy Policy</a>
+-          <a href="#" onclick="window.googlefc && window.googlefc.callbackQueue && typeof window.googlefc.showRevocationMessage === 'function' && window.googlefc.callbackQueue.push(window.googlefc.showRevocationMessage); return false;" class="footer-link" hidden data-fcr-ad-prefs>Privacy and cookie settings</a>
+           <button type="button" class="footer-link" data-fcr-consent-open hidden>Analytics preferences</button>
+           <a href="/terms.html" class="footer-link">Terms of Service</a>
+           <a href="https://github.com/FinCrimeRadar/fincrimeradar" target="_blank" rel="noopener" class="footer-link">Source code</a>
+diff --git a/kyb-lab.html b/kyb-lab.html
+index bc54da7..c69f955 100644
+--- a/kyb-lab.html
++++ b/kyb-lab.html
+@@ -2,8 +2,6 @@
+ <html lang="en-GB">
+ <head>
+ <script src="/js/consent.js" data-ga-id="G-FC1VMTE7JH"></script>
+-<script async src="https://fundingchoicesmessages.google.com/i/pub-1158691611711023?ers=1"></script>
+-<script>(function(){function signalGooglefcPresent(){if(!window.frames.googlefcPresent){if(document.body){var iframe=document.createElement('iframe');iframe.style.cssText='width:0;height:0;border:none;position:absolute;top:-9999px;left:-9999px;display:none;';iframe.name='googlefcPresent';document.body.appendChild(iframe);}else{setTimeout(signalGooglefcPresent,0);}}}signalGooglefcPresent();})();</script>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width,initial-scale=1">
+ <title>KYB Lab: Companies House Company Readout (Beta) | FinCrimeRadar</title>
+diff --git a/kyc-onboarding-dilemma.html b/kyc-onboarding-dilemma.html
+index 98fd1ca..15da94e 100644
+--- a/kyc-onboarding-dilemma.html
++++ b/kyc-onboarding-dilemma.html
+@@ -59,8 +59,6 @@
+ 
+   <!-- Google Analytics -->
+ <script src="/js/consent.js" data-ga-id="G-FC1VMTE7JH"></script>
+-<script async src="https://fundingchoicesmessages.google.com/i/pub-1158691611711023?ers=1"></script>
+-<script>(function(){function signalGooglefcPresent(){if(!window.frames.googlefcPresent){if(document.body){var iframe=document.createElement("iframe");iframe.style.cssText="width:0;height:0;border:none;position:absolute;top:-9999px;left:-9999px;display:none;";iframe.style.display="none";iframe.name="googlefcPresent";document.body.appendChild(iframe);}else{setTimeout(signalGooglefcPresent,0);}}}signalGooglefcPresent();})();</script>
+   <!-- AdSense -->
+ 
+   <style>
+diff --git a/learn.html b/learn.html
+index 50a966e..ff5e43b 100644
+--- a/learn.html
++++ b/learn.html
+@@ -2,8 +2,6 @@
+ <html lang="en">
+ <head>
+ <script src="/js/consent.js" data-ga-id="G-FC1VMTE7JH"></script>
+-<script async src="https://fundingchoicesmessages.google.com/i/pub-1158691611711023?ers=1"></script>
+-<script>(function(){function signalGooglefcPresent(){if(!window.frames.googlefcPresent){if(document.body){var iframe=document.createElement("iframe");iframe.style.cssText="width:0;height:0;border:none;position:absolute;top:-9999px;left:-9999px;display:none;";iframe.style.display="none";iframe.name="googlefcPresent";document.body.appendChild(iframe);}else{setTimeout(signalGooglefcPresent,0);}}}signalGooglefcPresent();})();</script>
+   <meta charset="UTF-8" />
+   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+     <title>What is Financial Crime Screening? An Introduction | FinCrimeRadar</title>
+diff --git a/methodology.html b/methodology.html
+index da11b9d..49c8b4e 100644
+--- a/methodology.html
++++ b/methodology.html
+@@ -2,8 +2,6 @@
+ <html lang="en">
+ <head>
+ <script src="/js/consent.js" data-ga-id="G-FC1VMTE7JH"></script>
+-<script async src="https://fundingchoicesmessages.google.com/i/pub-1158691611711023?ers=1"></script>
+-<script>(function(){function signalGooglefcPresent(){if(!window.frames.googlefcPresent){if(document.body){var iframe=document.createElement("iframe");iframe.style.cssText="width:0;height:0;border:none;position:absolute;top:-9999px;left:-9999px;display:none;";iframe.style.display="none";iframe.name="googlefcPresent";document.body.appendChild(iframe);}else{setTimeout(signalGooglefcPresent,0);}}}signalGooglefcPresent();})();</script>
+   <meta charset="UTF-8" />
+   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+     <title>Methodology | FinCrimeRadar</title>
+diff --git a/mlro-handbook-part1.html b/mlro-handbook-part1.html
+index be2d729..ede00c0 100644
+--- a/mlro-handbook-part1.html
++++ b/mlro-handbook-part1.html
+@@ -2,8 +2,6 @@
+ <html lang="en">
+ <head>
+ <script src="/js/consent.js" data-ga-id="G-FC1VMTE7JH"></script>
+-<script async src="https://fundingchoicesmessages.google.com/i/pub-1158691611711023?ers=1"></script>
+-<script>(function(){function signalGooglefcPresent(){if(!window.frames.googlefcPresent){if(document.body){var iframe=document.createElement("iframe");iframe.style.cssText="width:0;height:0;border:none;position:absolute;top:-9999px;left:-9999px;display:none;";iframe.style.display="none";iframe.name="googlefcPresent";document.body.appendChild(iframe);}else{setTimeout(signalGooglefcPresent,0);}}}signalGooglefcPresent();})();</script>
+   <meta charset="UTF-8" />
+   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+     <title>The MLRO Handbook Part 1: Becoming SMF16 or SMF17 | FinCrimeRadar</title>
+diff --git a/mlro-handbook-part2.html b/mlro-handbook-part2.html
+index 6e22dc5..2041cbf 100644
+--- a/mlro-handbook-part2.html
++++ b/mlro-handbook-part2.html
+@@ -2,8 +2,6 @@
+ <html lang="en">
+ <head>
+ <script src="/js/consent.js" data-ga-id="G-FC1VMTE7JH"></script>
+-<script async src="https://fundingchoicesmessages.google.com/i/pub-1158691611711023?ers=1"></script>
+-<script>(function(){function signalGooglefcPresent(){if(!window.frames.googlefcPresent){if(document.body){var iframe=document.createElement("iframe");iframe.style.cssText="width:0;height:0;border:none;position:absolute;top:-9999px;left:-9999px;display:none;";iframe.style.display="none";iframe.name="googlefcPresent";document.body.appendChild(iframe);}else{setTimeout(signalGooglefcPresent,0);}}}signalGooglefcPresent();})();</script>
+   <meta charset="UTF-8" />
+   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+     <title>The MLRO Handbook Part 2: Becoming SMF16 or SMF17 | FinCrimeRadar</title>
+diff --git a/money-mule-financial-crime-networks-handbook.html b/money-mule-financial-crime-networks-handbook.html
+index dce3da0..8eda6c5 100644
+--- a/money-mule-financial-crime-networks-handbook.html
++++ b/money-mule-financial-crime-networks-handbook.html
+@@ -59,8 +59,6 @@
+ 
+   <!-- Google Analytics -->
+ <script src="/js/consent.js" data-ga-id="G-FC1VMTE7JH"></script>
+-<script async src="https://fundingchoicesmessages.google.com/i/pub-1158691611711023?ers=1"></script>
+-<script>(function(){function signalGooglefcPresent(){if(!window.frames.googlefcPresent){if(document.body){var iframe=document.createElement("iframe");iframe.style.cssText="width:0;height:0;border:none;position:absolute;top:-9999px;left:-9999px;display:none;";iframe.style.display="none";iframe.name="googlefcPresent";document.body.appendChild(iframe);}else{setTimeout(signalGooglefcPresent,0);}}}signalGooglefcPresent();})();</script>
+   <!-- AdSense -->
+ 
+   <style>
+diff --git a/money-mule-or-victim-case-file.html b/money-mule-or-victim-case-file.html
+index fe04f3c..e1e2816 100644
+--- a/money-mule-or-victim-case-file.html
++++ b/money-mule-or-victim-case-file.html
+@@ -2,8 +2,6 @@
+ <html lang="en-GB">
+ <head>
+ <script src="/js/consent.js" data-ga-id="G-FC1VMTE7JH"></script>
+-<script async src="https://fundingchoicesmessages.google.com/i/pub-1158691611711023?ers=1"></script>
+-<script>(function(){function signalGooglefcPresent(){if(!window.frames.googlefcPresent){if(document.body){var iframe=document.createElement('iframe');iframe.style.cssText='width:0;height:0;border:none;position:absolute;top:-9999px;left:-9999px;display:none;';iframe.name='googlefcPresent';document.body.appendChild(iframe);}else{setTimeout(signalGooglefcPresent,0);}}}signalGooglefcPresent();})();</script>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width,initial-scale=1">
+ <title>Money Mule or Victim? Case File | FinCrimeRadar</title>
+diff --git a/partials/footer.html b/partials/footer.html
+index 6e5290e..c65e7d4 100644
+--- a/partials/footer.html
++++ b/partials/footer.html
+@@ -12,7 +12,6 @@
+       <a href="/methodology.html" class="footer-link">Methodology</a>
+       <a href="/terms.html" class="footer-link">Terms</a>
+       <a href="/privacy.html" class="footer-link">Privacy</a>
+-      <a href="#" class="footer-link" onclick="window.googlefc && window.googlefc.callbackQueue && typeof window.googlefc.showRevocationMessage === 'function' && window.googlefc.callbackQueue.push(window.googlefc.showRevocationMessage); return false;" hidden data-fcr-ad-prefs>Privacy and cookie settings</a>
+       <button type="button" class="footer-link" data-fcr-consent-open hidden>Analytics preferences</button>
+     </nav>
+     <div class="site-footer-bottom">
+diff --git a/pep-guide-part1.html b/pep-guide-part1.html
+index 99173d7..49794a2 100644
+--- a/pep-guide-part1.html
++++ b/pep-guide-part1.html
+@@ -2,8 +2,6 @@
+ <html lang="en">
+ <head>
+ <script src="/js/consent.js" data-ga-id="G-FC1VMTE7JH"></script>
+-<script async src="https://fundingchoicesmessages.google.com/i/pub-1158691611711023?ers=1"></script>
+-<script>(function(){function signalGooglefcPresent(){if(!window.frames.googlefcPresent){if(document.body){var iframe=document.createElement("iframe");iframe.style.cssText="width:0;height:0;border:none;position:absolute;top:-9999px;left:-9999px;display:none;";iframe.style.display="none";iframe.name="googlefcPresent";document.body.appendChild(iframe);}else{setTimeout(signalGooglefcPresent,0);}}}signalGooglefcPresent();})();</script>
+   <meta charset="UTF-8" />
+   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+     <title>Who is a Politically Exposed Person? The Complete PEP Guide | FinCrimeRadar</title>
+diff --git a/pep-guide-part2.html b/pep-guide-part2.html
+index 23cd0a4..5a6f604 100644
+--- a/pep-guide-part2.html
++++ b/pep-guide-part2.html
+@@ -2,8 +2,6 @@
+ <html lang="en">
+ <head>
+ <script src="/js/consent.js" data-ga-id="G-FC1VMTE7JH"></script>
+-<script async src="https://fundingchoicesmessages.google.com/i/pub-1158691611711023?ers=1"></script>
+-<script>(function(){function signalGooglefcPresent(){if(!window.frames.googlefcPresent){if(document.body){var iframe=document.createElement("iframe");iframe.style.cssText="width:0;height:0;border:none;position:absolute;top:-9999px;left:-9999px;display:none;";iframe.style.display="none";iframe.name="googlefcPresent";document.body.appendChild(iframe);}else{setTimeout(signalGooglefcPresent,0);}}}signalGooglefcPresent();})();</script>
+   <meta charset="UTF-8" />
+   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+     <title>PEP Due Diligence: Source of Funds, Source of Wealth & EDD | FinCrimeRadar</title>
+diff --git a/pep-guide-part3.html b/pep-guide-part3.html
+index 667f1a6..dddafb4 100644
+--- a/pep-guide-part3.html
++++ b/pep-guide-part3.html
+@@ -2,8 +2,6 @@
+ <html lang="en">
+ <head>
+ <script src="/js/consent.js" data-ga-id="G-FC1VMTE7JH"></script>
+-<script async src="https://fundingchoicesmessages.google.com/i/pub-1158691611711023?ers=1"></script>
+-<script>(function(){function signalGooglefcPresent(){if(!window.frames.googlefcPresent){if(document.body){var iframe=document.createElement("iframe");iframe.style.cssText="width:0;height:0;border:none;position:absolute;top:-9999px;left:-9999px;display:none;";iframe.style.display="none";iframe.name="googlefcPresent";document.body.appendChild(iframe);}else{setTimeout(signalGooglefcPresent,0);}}}signalGooglefcPresent();})();</script>
+   <meta charset="UTF-8" />
+   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+     <title>PEP Case Studies, FCA Enforcement & EDD Checklist | FinCrimeRadar</title>
+diff --git a/perpetual-kyc-framework-guide.html b/perpetual-kyc-framework-guide.html
+index b6ad985..3f17b3f 100644
+--- a/perpetual-kyc-framework-guide.html
++++ b/perpetual-kyc-framework-guide.html
+@@ -45,8 +45,6 @@
+ 
+   <!-- Google Analytics -->
+ <script src="/js/consent.js" data-ga-id="G-FC1VMTE7JH"></script>
+-<script async src="https://fundingchoicesmessages.google.com/i/pub-1158691611711023?ers=1"></script>
+-<script>(function(){function signalGooglefcPresent(){if(!window.frames.googlefcPresent){if(document.body){var iframe=document.createElement("iframe");iframe.style.cssText="width:0;height:0;border:none;position:absolute;top:-9999px;left:-9999px;display:none;";iframe.style.display="none";iframe.name="googlefcPresent";document.body.appendChild(iframe);}else{setTimeout(signalGooglefcPresent,0);}}}signalGooglefcPresent();})();</script>
+   <!-- AdSense -->
+ 
+   <style>
+diff --git a/privacy.html b/privacy.html
+index 709c637..96c7599 100644
+--- a/privacy.html
++++ b/privacy.html
+@@ -220,7 +220,6 @@
+       <li><strong>Signup abuse protection</strong>: to stop the signup form being used to send unwanted emails, we count signup requests per network address and per email address. These counters store keyed one-way hashes, not the address itself, and expire within two hours.</li>
+       <li><strong>Email open and click tracking</strong>: our email provider, Brevo, records whether the emails it sends for us are opened and whether links in them are clicked. This applies to newsletter campaigns and to transactional emails such as the signup confirmation. We use it only as anonymous aggregate counts, for example how many people opened an issue, and for the confirmation email we ask Brevo to count opens without identifying you. We do not use it to profile individual subscribers. Blocking remote images in your email application can stop open tracking, but it does not stop click tracking, because a click is recorded when a link is followed. To minimise both types of tracking, block remote images and avoid clicking tracked links. You can unsubscribe to stop receiving future newsletter emails.</li>
+       <li><strong>Emails you send us</strong>: if you email hello@fincrimeradar.org we receive the address you write from, any name that appears with it, and the content of your message. Cloudflare email routing delivers it to us. Contacting us by email does not add you to our early access mailing list.</li>
+-      <li><strong>Requests to Google's consent tool</strong>: on most pages your browser requests the Google consent message script (Funding Choices). Google receives your IP address and standard browser request information with that request, whether or not you have made an analytics choice. The Google Analytics tag loads only if you choose "Allow analytics" (see section 9). Fonts are hosted on our own servers and do not involve a request to Google.</li>
+       <li><strong>Search queries</strong>: names or entities you enter into the screening tool. Screening is currently paused, so no such queries are being received. When the tool runs, they are processed in real time and are not stored or logged by us. KYB Lab company name searches are the one exception, described below</li>
+       <li><strong>Technical data</strong>: standard server logs (IP address, browser type, pages visited, timestamps) collected automatically by our hosting providers for security and performance purposes</li>
+     </ul>
+@@ -231,7 +230,6 @@
+     <ul>
+       <li><strong>Email address</strong>: to send you updates about FinCrimeRadar features and launches. You can unsubscribe at any time.</li>
+       <li><strong>Emails you send us</strong>: to read and reply to your message.</li>
+-      <li><strong>Requests to Google's consent tool</strong>: to show Google's consent message where Google decides to show it.</li>
+       <li><strong>Search queries</strong>: processed solely to return screening results to you. Not stored, not analysed, not shared, except that a KYB Lab company name search is sent to Companies House and held briefly in a cache (see section 2).</li>
+       <li><strong>Technical logs</strong>: used to maintain security, diagnose issues, and monitor uptime. Retained for up to 30 days.</li>
+     </ul>
+@@ -251,7 +249,7 @@
+       <li><strong>Vercel</strong>: website hosting (US). <a href="https://vercel.com/legal/privacy-policy" target="_blank" rel="noopener">Privacy policy</a></li>
+       <li><strong>Cloudflare</strong>: DNS, security, and email routing (US). <a href="https://www.cloudflare.com/privacypolicy/" target="_blank" rel="noopener">Privacy policy</a></li>
+       <li><strong>Render</strong>: API hosting (US). <a href="https://render.com/privacy" target="_blank" rel="noopener">Privacy policy</a></li>
+-      <li><strong>Google</strong>: Google Funding Choices (consent message) on most pages; Google Analytics 4 only if you allow analytics. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Privacy policy</a></li>
++      <li><strong>Google</strong>: Google Analytics 4 only if you allow analytics. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Privacy policy</a></li>
+       <li><strong>Brevo (Sendinblue)</strong>: email list management for early access signups (EU). <a href="https://www.brevo.com/legal/privacypolicy/" target="_blank" rel="noopener">Privacy policy</a></li>
+       <li><strong>Upstash</strong>: stores the hashed signup rate limit counters described in section 2.</li>
+       <li><strong>OpenSanctions</strong>: sanctions and PEP data provider. No personal data is shared with them.</li>
+@@ -288,8 +286,8 @@
+     <p>FinCrimeRadar uses Google Analytics 4 (GA4) to understand how visitors use the site: page views, session duration and general navigation patterns. The Google Analytics tag is not loaded, and nothing is sent to Google Analytics, until you choose "Allow analytics" in the cookie banner. If you choose "Reject analytics", or make no choice, the tag is not loaded and no analytics cookies are set. You can change your choice at any time with the "Analytics preferences" control in the footer of every page. Withdrawing stops further analytics collection, removes the Google Analytics cookies set on this site, and reaches your other open tabs of this site when you return to them.</p>
+     <p>We keep your choice as a small dated record in your browser's local storage. It expires after 180 days, when the banner asks you again, and it is not carried over from any earlier version of this banner. If your browser blocks or ignores local storage, a withdrawal is also kept in a first-party cookie named fcr_consent_fallback (up to 180 days) and in session storage, so that it holds on the next page and across your open tabs. A later choice replaces an earlier one. An acceptance is kept only in local storage: if local storage cannot hold it, it applies to the current page view only. This protection has a limit. If your browser blocks local storage, cookies and session storage all together, a withdrawal can only be remembered for the current page view and for tabs that are already open, and in a later browsing session an earlier acceptance that is still within its 180 days could apply again until you withdraw again. You can withdraw at any time with "Analytics preferences".</p>
+     <p>The GA4 cookies (_ga and _ga_ followed by our measurement ID) have a default lifetime of two years under Google's documentation, and are removed when you withdraw. How long Google keeps the resulting analytics data is governed by the retention setting of our Google Analytics property and by Google's terms. Our cookie banner controls analytics only; it has no effect on advertising consent.</p>
+-    <p>Advertising and Google's consent message. Many of our pages load Google Funding Choices, Google's consent management tool, which supports the IAB Transparency and Consent Framework. Loading it sends a request to Google that includes your IP address, whether or not Google shows a message. We do not currently load Google AdSense advertising code on any page and we do not serve advertising. Where Google shows its consent message, Google, not FinCrimeRadar, collects and records those choices, and FinCrimeRadar's cookie banner does not set, change, infer or override them. Whether and where Google shows its message is decided by Google's configuration. The footer link "Privacy and cookie settings" appears once Google's tool has loaded on the page, and asks it to reopen its consent message. Whether Google then shows a message is decided by Google, so the link does not guarantee that a message appears. If the link is not shown, Google's tool has not loaded on that page, for example because a browser extension blocks it. It is separate from "Analytics preferences". If we begin serving advertising, we will update this policy.</p>
+-    <p>A cookie set by Google's consent message tool. In our test on 31 December 2026, the tool set a cookie named FCCDCF for fincrimeradar.org on the first page view, before any choice was made. It lasted about 13 months, could be read by scripts on the page, and held a randomly generated identifier and a time value. We found no Google documentation that states its purpose, so we do not describe it as strictly necessary. Choosing "Reject analytics" in our banner does not remove it. You can delete or block it in your browser settings; it may be set again on a later visit to a page that loads Google's tool.</p>
++    <p>Advertising. We do not currently load Google AdSense advertising code on any page and we do not serve advertising. We have switched off Google's consent message tool (Funding Choices) while no advertising runs. If we begin serving advertising, we will set up consent for it and update this policy first.</p>
++    <p>Google's consent message tool previously set a cookie named FCCDCF, lasting about 13 months, with a randomly generated identifier. We no longer load that tool. A copy already in your browser stays until it expires or you delete it in your browser settings.</p>
+     <p>We do not send names, search terms, or screening results entered into the screening tool to Google's advertising services.</p>
+     <p>You can control how Google personalises the ads you see elsewhere through Google Ads Settings at <a href="https://adssettings.google.com" target="_blank" rel="noopener">adssettings.google.com</a>. Further information about how Google processes data is available through Google's privacy documentation.</p>
+     <p>Fonts. The typefaces used on this site are hosted on our own servers, with their licences kept in the site's fonts folder, so your browser does not contact Google to load them.</p>
+diff --git a/private-markets-financial-crime-investigation-handbook.html b/private-markets-financial-crime-investigation-handbook.html
+index 483e2cc..6029528 100644
+--- a/private-markets-financial-crime-investigation-handbook.html
++++ b/private-markets-financial-crime-investigation-handbook.html
+@@ -46,8 +46,6 @@
+ 
+   <!-- Google Analytics -->
+ <script src="/js/consent.js" data-ga-id="G-FC1VMTE7JH"></script>
+-<script async src="https://fundingchoicesmessages.google.com/i/pub-1158691611711023?ers=1"></script>
+-<script>(function(){function signalGooglefcPresent(){if(!window.frames.googlefcPresent){if(document.body){var iframe=document.createElement("iframe");iframe.style.cssText="width:0;height:0;border:none;position:absolute;top:-9999px;left:-9999px;display:none;";iframe.style.display="none";iframe.name="googlefcPresent";document.body.appendChild(iframe);}else{setTimeout(signalGooglefcPresent,0);}}}signalGooglefcPresent();})();</script>
+   <!-- AdSense -->
+ 
+   <style>
+diff --git a/sanctions-compliance-guide.html b/sanctions-compliance-guide.html
+index 57e6e9d..101c34b 100644
+--- a/sanctions-compliance-guide.html
++++ b/sanctions-compliance-guide.html
+@@ -2,8 +2,6 @@
+ <html lang="en">
+ <head>
+ <script src="/js/consent.js" data-ga-id="G-FC1VMTE7JH"></script>
+-<script async src="https://fundingchoicesmessages.google.com/i/pub-1158691611711023?ers=1"></script>
+-<script>(function(){function signalGooglefcPresent(){if(!window.frames.googlefcPresent){if(document.body){var iframe=document.createElement("iframe");iframe.style.cssText="width:0;height:0;border:none;position:absolute;top:-9999px;left:-9999px;display:none;";iframe.style.display="none";iframe.name="googlefcPresent";document.body.appendChild(iframe);}else{setTimeout(signalGooglefcPresent,0);}}}signalGooglefcPresent();})();</script>
+   <meta charset="UTF-8" />
+   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+     <title>Sanctions Compliance: OFAC, OFSI and Beyond | FinCrimeRadar</title>
+@@ -586,7 +584,6 @@
+           <a href="/editorial-standards.html" class="footer-link">Editorial Standards</a>
+           <a href="/methodology.html" class="footer-link">Methodology</a>
+           <a href="/privacy.html" class="footer-link">Privacy Policy</a>
+-          <a href="#" onclick="window.googlefc && window.googlefc.callbackQueue && typeof window.googlefc.showRevocationMessage === 'function' && window.googlefc.callbackQueue.push(window.googlefc.showRevocationMessage); return false;" class="footer-link" hidden data-fcr-ad-prefs>Privacy and cookie settings</a>
+           <button type="button" class="footer-link" data-fcr-consent-open hidden>Analytics preferences</button>
+           <a href="/terms.html" class="footer-link">Terms of Service</a>
+           <a href="https://github.com/FinCrimeRadar/fincrimeradar" target="_blank" rel="noopener" class="footer-link">Source code</a>
+diff --git a/sar-guide-part1.html b/sar-guide-part1.html
+index 66a02e0..8307689 100644
+--- a/sar-guide-part1.html
++++ b/sar-guide-part1.html
+@@ -2,8 +2,6 @@
+ <html lang="en">
+ <head>
+ <script src="/js/consent.js" data-ga-id="G-FC1VMTE7JH"></script>
+-<script async src="https://fundingchoicesmessages.google.com/i/pub-1158691611711023?ers=1"></script>
+-<script>(function(){function signalGooglefcPresent(){if(!window.frames.googlefcPresent){if(document.body){var iframe=document.createElement("iframe");iframe.style.cssText="width:0;height:0;border:none;position:absolute;top:-9999px;left:-9999px;display:none;";iframe.style.display="none";iframe.name="googlefcPresent";document.body.appendChild(iframe);}else{setTimeout(signalGooglefcPresent,0);}}}signalGooglefcPresent();})();</script>
+   <meta charset="UTF-8" />
+   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+     <title>Suspicious Activity Reports: The Legal Regime - POCA, DAML, Tipping Off | FinCrimeRadar</title>
+diff --git a/sar-guide-part2.html b/sar-guide-part2.html
+index 0a79201..0430481 100644
+--- a/sar-guide-part2.html
++++ b/sar-guide-part2.html
+@@ -2,8 +2,6 @@
+ <html lang="en">
+ <head>
+ <script src="/js/consent.js" data-ga-id="G-FC1VMTE7JH"></script>
+-<script async src="https://fundingchoicesmessages.google.com/i/pub-1158691611711023?ers=1"></script>
+-<script>(function(){function signalGooglefcPresent(){if(!window.frames.googlefcPresent){if(document.body){var iframe=document.createElement("iframe");iframe.style.cssText="width:0;height:0;border:none;position:absolute;top:-9999px;left:-9999px;display:none;";iframe.style.display="none";iframe.name="googlefcPresent";document.body.appendChild(iframe);}else{setTimeout(signalGooglefcPresent,0);}}}signalGooglefcPresent();})();</script>
+   <meta charset="UTF-8" />
+   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+     <title>How to Write a Good SAR: The 5W Framework & Best Practice | FinCrimeRadar</title>
+diff --git a/sar-guide-part3.html b/sar-guide-part3.html
+index 233345e..b3336c8 100644
+--- a/sar-guide-part3.html
++++ b/sar-guide-part3.html
+@@ -2,8 +2,6 @@
+ <html lang="en">
+ <head>
+ <script src="/js/consent.js" data-ga-id="G-FC1VMTE7JH"></script>
+-<script async src="https://fundingchoicesmessages.google.com/i/pub-1158691611711023?ers=1"></script>
+-<script>(function(){function signalGooglefcPresent(){if(!window.frames.googlefcPresent){if(document.body){var iframe=document.createElement("iframe");iframe.style.cssText="width:0;height:0;border:none;position:absolute;top:-9999px;left:-9999px;display:none;";iframe.style.display="none";iframe.name="googlefcPresent";document.body.appendChild(iframe);}else{setTimeout(signalGooglefcPresent,0);}}}signalGooglefcPresent();})();</script>
+   <meta charset="UTF-8" />
+   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+     <title>SAR Quality, NCA Intelligence & Building a SAR Programme | FinCrimeRadar</title>
+diff --git a/scam-compound-money-laundering-guide.html b/scam-compound-money-laundering-guide.html
+index 37a0bd8..ef29fec 100644
+--- a/scam-compound-money-laundering-guide.html
++++ b/scam-compound-money-laundering-guide.html
+@@ -36,8 +36,6 @@
+ 
+   <!-- Google Analytics -->
+ <script src="/js/consent.js" data-ga-id="G-FC1VMTE7JH"></script>
+-<script async src="https://fundingchoicesmessages.google.com/i/pub-1158691611711023?ers=1"></script>
+-<script>(function(){function signalGooglefcPresent(){if(!window.frames.googlefcPresent){if(document.body){var iframe=document.createElement("iframe");iframe.style.cssText="width:0;height:0;border:none;position:absolute;top:-9999px;left:-9999px;display:none;";iframe.style.display="none";iframe.name="googlefcPresent";document.body.appendChild(iframe);}else{setTimeout(signalGooglefcPresent,0);}}}signalGooglefcPresent();})();</script>
+   <!-- AdSense -->
+ 
+   <style>
+diff --git a/scenario-lab.html b/scenario-lab.html
+index a548b37..a4a7454 100644
+--- a/scenario-lab.html
++++ b/scenario-lab.html
+@@ -123,8 +123,6 @@
+ 
+   <!-- Google Analytics, matches existing site tag G-FC1VMTE7JH -->
+ <script src="/js/consent.js" data-ga-id="G-FC1VMTE7JH"></script>
+-<script async src="https://fundingchoicesmessages.google.com/i/pub-1158691611711023?ers=1"></script>
+-<script>(function(){function signalGooglefcPresent(){if(!window.frames.googlefcPresent){if(document.body){var iframe=document.createElement("iframe");iframe.style.cssText="width:0;height:0;border:none;position:absolute;top:-9999px;left:-9999px;display:none;";iframe.style.display="none";iframe.name="googlefcPresent";document.body.appendChild(iframe);}else{setTimeout(signalGooglefcPresent,0);}}}signalGooglefcPresent();})();</script>
+ 
+ </head>
+ <body>
+diff --git a/screen.html b/screen.html
+index d1ab2fe..bf2dffa 100644
+--- a/screen.html
++++ b/screen.html
+@@ -2,8 +2,6 @@
+ <html lang="en">
+ <head>
+ <script src="/js/consent.js" data-ga-id="G-FC1VMTE7JH"></script>
+-<script async src="https://fundingchoicesmessages.google.com/i/pub-1158691611711023?ers=1"></script>
+-<script>(function(){function signalGooglefcPresent(){if(!window.frames.googlefcPresent){if(document.body){var iframe=document.createElement("iframe");iframe.style.cssText="width:0;height:0;border:none;position:absolute;top:-9999px;left:-9999px;display:none;";iframe.style.display="none";iframe.name="googlefcPresent";document.body.appendChild(iframe);}else{setTimeout(signalGooglefcPresent,0);}}}signalGooglefcPresent();})();</script>
+   <meta charset="UTF-8" />
+   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+     <title>Screening paused | FinCrimeRadar</title>
+@@ -532,7 +530,6 @@
+           <a href="/editorial-standards.html" class="footer-link">Editorial Standards</a>
+           <a href="/methodology.html" class="footer-link">Methodology</a>
+           <a href="/privacy.html" class="footer-link">Privacy Policy</a>
+-          <a href="#" onclick="window.googlefc && window.googlefc.callbackQueue && typeof window.googlefc.showRevocationMessage === 'function' && window.googlefc.callbackQueue.push(window.googlefc.showRevocationMessage); return false;" class="footer-link" hidden data-fcr-ad-prefs>Privacy and cookie settings</a>
+           <button type="button" class="footer-link" data-fcr-consent-open hidden>Analytics preferences</button>
+           <a href="/terms.html" class="footer-link">Terms of Service</a>
+           <a href="https://github.com/FinCrimeRadar/fincrimeradar" target="_blank" rel="noopener" class="footer-link">Source code</a>
+diff --git a/screening-alerts-guide.html b/screening-alerts-guide.html
+index 0b55839..a7bf983 100644
+--- a/screening-alerts-guide.html
++++ b/screening-alerts-guide.html
+@@ -15,8 +15,6 @@
+   <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
+ <link rel="stylesheet" href="/fonts/fonts.css">
+ <script src="/js/consent.js" data-ga-id="G-FC1VMTE7JH"></script>
+-<script async src="https://fundingchoicesmessages.google.com/i/pub-1158691611711023?ers=1"></script>
+-<script>(function(){function signalGooglefcPresent(){if(!window.frames.googlefcPresent){if(document.body){var iframe=document.createElement("iframe");iframe.style.cssText="width:0;height:0;border:none;position:absolute;top:-9999px;left:-9999px;display:none;";iframe.style.display="none";iframe.name="googlefcPresent";document.body.appendChild(iframe);}else{setTimeout(signalGooglefcPresent,0);}}}signalGooglefcPresent();})();</script>
+   <style>
+     *, *::before, *::after { box-sizing:border-box; margin:0; padding:0; }
+     :root {
+diff --git a/screening-algorithm-tuning-guide.html b/screening-algorithm-tuning-guide.html
+index 4b246a7..190c9a3 100644
+--- a/screening-algorithm-tuning-guide.html
++++ b/screening-algorithm-tuning-guide.html
+@@ -59,8 +59,6 @@
+ 
+   <!-- Google Analytics -->
+ <script src="/js/consent.js" data-ga-id="G-FC1VMTE7JH"></script>
+-<script async src="https://fundingchoicesmessages.google.com/i/pub-1158691611711023?ers=1"></script>
+-<script>(function(){function signalGooglefcPresent(){if(!window.frames.googlefcPresent){if(document.body){var iframe=document.createElement("iframe");iframe.style.cssText="width:0;height:0;border:none;position:absolute;top:-9999px;left:-9999px;display:none;";iframe.style.display="none";iframe.name="googlefcPresent";document.body.appendChild(iframe);}else{setTimeout(signalGooglefcPresent,0);}}}signalGooglefcPresent();})();</script>
+   <!-- AdSense -->
+ 
+   <style>
+diff --git a/shadow-fleet-guide-part1.html b/shadow-fleet-guide-part1.html
+index 0809049..445df6a 100644
+--- a/shadow-fleet-guide-part1.html
++++ b/shadow-fleet-guide-part1.html
+@@ -36,8 +36,6 @@
+ 
+   <!-- Google Analytics -->
+ <script src="/js/consent.js" data-ga-id="G-FC1VMTE7JH"></script>
+-<script async src="https://fundingchoicesmessages.google.com/i/pub-1158691611711023?ers=1"></script>
+-<script>(function(){function signalGooglefcPresent(){if(!window.frames.googlefcPresent){if(document.body){var iframe=document.createElement("iframe");iframe.style.cssText="width:0;height:0;border:none;position:absolute;top:-9999px;left:-9999px;display:none;";iframe.style.display="none";iframe.name="googlefcPresent";document.body.appendChild(iframe);}else{setTimeout(signalGooglefcPresent,0);}}}signalGooglefcPresent();})();</script>
+   <!-- AdSense -->
+ 
+   <style>
+diff --git a/shadow-fleet-guide-part2.html b/shadow-fleet-guide-part2.html
+index 45821f3..3d5e70e 100644
+--- a/shadow-fleet-guide-part2.html
++++ b/shadow-fleet-guide-part2.html
+@@ -36,8 +36,6 @@
+ 
+   <!-- Google Analytics -->
+ <script src="/js/consent.js" data-ga-id="G-FC1VMTE7JH"></script>
+-<script async src="https://fundingchoicesmessages.google.com/i/pub-1158691611711023?ers=1"></script>
+-<script>(function(){function signalGooglefcPresent(){if(!window.frames.googlefcPresent){if(document.body){var iframe=document.createElement("iframe");iframe.style.cssText="width:0;height:0;border:none;position:absolute;top:-9999px;left:-9999px;display:none;";iframe.style.display="none";iframe.name="googlefcPresent";document.body.appendChild(iframe);}else{setTimeout(signalGooglefcPresent,0);}}}signalGooglefcPresent();})();</script>
+   <!-- AdSense -->
+ 
+   <style>
+diff --git a/source-of-wealth-investigation-handbook.html b/source-of-wealth-investigation-handbook.html
+index 9f2ac7a..62decef 100644
+--- a/source-of-wealth-investigation-handbook.html
++++ b/source-of-wealth-investigation-handbook.html
+@@ -45,8 +45,6 @@
+ 
+   <!-- Google Analytics -->
+ <script src="/js/consent.js" data-ga-id="G-FC1VMTE7JH"></script>
+-<script async src="https://fundingchoicesmessages.google.com/i/pub-1158691611711023?ers=1"></script>
+-<script>(function(){function signalGooglefcPresent(){if(!window.frames.googlefcPresent){if(document.body){var iframe=document.createElement("iframe");iframe.style.cssText="width:0;height:0;border:none;position:absolute;top:-9999px;left:-9999px;display:none;";iframe.style.display="none";iframe.name="googlefcPresent";document.body.appendChild(iframe);}else{setTimeout(signalGooglefcPresent,0);}}}signalGooglefcPresent();})();</script>
+   <!-- AdSense -->
+ 
+   <style>
+diff --git a/stablecoin-financial-crime-guide.html b/stablecoin-financial-crime-guide.html
+index d9696c8..0babfde 100644
+--- a/stablecoin-financial-crime-guide.html
++++ b/stablecoin-financial-crime-guide.html
+@@ -47,8 +47,6 @@
+ 
+   <!-- Google Analytics -->
+ <script src="/js/consent.js" data-ga-id="G-FC1VMTE7JH"></script>
+-<script async src="https://fundingchoicesmessages.google.com/i/pub-1158691611711023?ers=1"></script>
+-<script>(function(){function signalGooglefcPresent(){if(!window.frames.googlefcPresent){if(document.body){var iframe=document.createElement("iframe");iframe.style.cssText="width:0;height:0;border:none;position:absolute;top:-9999px;left:-9999px;display:none;";iframe.style.display="none";iframe.name="googlefcPresent";document.body.appendChild(iframe);}else{setTimeout(signalGooglefcPresent,0);}}}signalGooglefcPresent();})();</script>
+   <!-- AdSense -->
+ 
+   <style>
+diff --git a/stablecoin-series-guide-1.html b/stablecoin-series-guide-1.html
+index 3932c3d..0fe1efc 100644
+--- a/stablecoin-series-guide-1.html
++++ b/stablecoin-series-guide-1.html
+@@ -35,8 +35,6 @@
+ 
+   <!-- Google Analytics -->
+ <script src="/js/consent.js" data-ga-id="G-FC1VMTE7JH"></script>
+-<script async src="https://fundingchoicesmessages.google.com/i/pub-1158691611711023?ers=1"></script>
+-<script>(function(){function signalGooglefcPresent(){if(!window.frames.googlefcPresent){if(document.body){var iframe=document.createElement("iframe");iframe.style.cssText="width:0;height:0;border:none;position:absolute;top:-9999px;left:-9999px;display:none;";iframe.style.display="none";iframe.name="googlefcPresent";document.body.appendChild(iframe);}else{setTimeout(signalGooglefcPresent,0);}}}signalGooglefcPresent();})();</script>
+   <!-- AdSense -->
+ 
+   <style>
+diff --git a/supporters.html b/supporters.html
+index 12d4a5e..629eb55 100644
+--- a/supporters.html
++++ b/supporters.html
+@@ -2,8 +2,6 @@
+ <html lang="en">
+ <head>
+ <script src="/js/consent.js" data-ga-id="G-FC1VMTE7JH"></script>
+-<script async src="https://fundingchoicesmessages.google.com/i/pub-1158691611711023?ers=1"></script>
+-<script>(function(){function signalGooglefcPresent(){if(!window.frames.googlefcPresent){if(document.body){var iframe=document.createElement("iframe");iframe.style.cssText="width:0;height:0;border:none;position:absolute;top:-9999px;left:-9999px;display:none;";iframe.style.display="none";iframe.name="googlefcPresent";document.body.appendChild(iframe);}else{setTimeout(signalGooglefcPresent,0);}}}signalGooglefcPresent();})();</script>
+   <meta charset="UTF-8" />
+   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+     <title>Supporters | FinCrimeRadar</title>
+diff --git a/synthetic-identity-device-network-guide.html b/synthetic-identity-device-network-guide.html
+index 39b00cf..db4bcc3 100644
+--- a/synthetic-identity-device-network-guide.html
++++ b/synthetic-identity-device-network-guide.html
+@@ -59,8 +59,6 @@
+ 
+   <!-- Google Analytics -->
+ <script src="/js/consent.js" data-ga-id="G-FC1VMTE7JH"></script>
+-<script async src="https://fundingchoicesmessages.google.com/i/pub-1158691611711023?ers=1"></script>
+-<script>(function(){function signalGooglefcPresent(){if(!window.frames.googlefcPresent){if(document.body){var iframe=document.createElement("iframe");iframe.style.cssText="width:0;height:0;border:none;position:absolute;top:-9999px;left:-9999px;display:none;";iframe.style.display="none";iframe.name="googlefcPresent";document.body.appendChild(iframe);}else{setTimeout(signalGooglefcPresent,0);}}}signalGooglefcPresent();})();</script>
+   <!-- AdSense -->
+ 
+   <style>
+diff --git a/systemic-stablecoins-guide.html b/systemic-stablecoins-guide.html
+index b947be1..cbfd002 100644
+--- a/systemic-stablecoins-guide.html
++++ b/systemic-stablecoins-guide.html
+@@ -36,8 +36,6 @@
+ 
+   <!-- Google Analytics -->
+ <script src="/js/consent.js" data-ga-id="G-FC1VMTE7JH"></script>
+-<script async src="https://fundingchoicesmessages.google.com/i/pub-1158691611711023?ers=1"></script>
+-<script>(function(){function signalGooglefcPresent(){if(!window.frames.googlefcPresent){if(document.body){var iframe=document.createElement("iframe");iframe.style.cssText="width:0;height:0;border:none;position:absolute;top:-9999px;left:-9999px;display:none;";iframe.style.display="none";iframe.name="googlefcPresent";document.body.appendChild(iframe);}else{setTimeout(signalGooglefcPresent,0);}}}signalGooglefcPresent();})();</script>
+   <!-- AdSense -->
+ 
+   <style>
+diff --git a/terms.html b/terms.html
+index 1c88870..d5c2f0a 100644
+--- a/terms.html
++++ b/terms.html
+@@ -2,8 +2,6 @@
+ <html lang="en">
+ <head>
+ <script src="/js/consent.js" data-ga-id="G-FC1VMTE7JH"></script>
+-<script async src="https://fundingchoicesmessages.google.com/i/pub-1158691611711023?ers=1"></script>
+-<script>(function(){function signalGooglefcPresent(){if(!window.frames.googlefcPresent){if(document.body){var iframe=document.createElement("iframe");iframe.style.cssText="width:0;height:0;border:none;position:absolute;top:-9999px;left:-9999px;display:none;";iframe.style.display="none";iframe.name="googlefcPresent";document.body.appendChild(iframe);}else{setTimeout(signalGooglefcPresent,0);}}}signalGooglefcPresent();})();</script>
+   <meta charset="UTF-8" />
+   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+     <title>Terms of Service | FinCrimeRadar</title>
+diff --git a/the-invisible-bank-guide.html b/the-invisible-bank-guide.html
+index 27747b5..e4e0932 100644
+--- a/the-invisible-bank-guide.html
++++ b/the-invisible-bank-guide.html
+@@ -2,8 +2,6 @@
+ <html lang="en-GB">
+ <head>
+ <script src="/js/consent.js" data-ga-id="G-FC1VMTE7JH"></script>
+-<script async src="https://fundingchoicesmessages.google.com/i/pub-1158691611711023?ers=1"></script>
+-<script>(function(){function signalGooglefcPresent(){if(!window.frames.googlefcPresent){if(document.body){var iframe=document.createElement('iframe');iframe.style.cssText='width:0;height:0;border:none;position:absolute;top:-9999px;left:-9999px;display:none;';iframe.name='googlefcPresent';document.body.appendChild(iframe);}else{setTimeout(signalGooglefcPresent,0);}}}signalGooglefcPresent();})();</script>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width,initial-scale=1">
+ <title>The Invisible Bank: Investigating Professional Money Laundering Networks | FinCrimeRadar</title>
+diff --git a/tm-guide.html b/tm-guide.html
+index 6710a8d..7af7d61 100644
+--- a/tm-guide.html
++++ b/tm-guide.html
+@@ -2,8 +2,6 @@
+ <html lang="en">
+ <head>
+ <script src="/js/consent.js" data-ga-id="G-FC1VMTE7JH"></script>
+-<script async src="https://fundingchoicesmessages.google.com/i/pub-1158691611711023?ers=1"></script>
+-<script>(function(){function signalGooglefcPresent(){if(!window.frames.googlefcPresent){if(document.body){var iframe=document.createElement("iframe");iframe.style.cssText="width:0;height:0;border:none;position:absolute;top:-9999px;left:-9999px;display:none;";iframe.style.display="none";iframe.name="googlefcPresent";document.body.appendChild(iframe);}else{setTimeout(signalGooglefcPresent,0);}}}signalGooglefcPresent();})();</script>
+   <meta charset="UTF-8" />
+   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+   <title>Transaction Monitoring: From Rules to AI - The Practitioner's Deep Dive | FinCrimeRadar</title>
+@@ -1118,7 +1116,6 @@
+           <a href="/editorial-standards.html" class="footer-link">Editorial Standards</a>
+           <a href="/methodology.html" class="footer-link">Methodology</a>
+           <a href="/privacy.html" class="footer-link">Privacy Policy</a>
+-          <a href="#" onclick="window.googlefc && window.googlefc.callbackQueue && typeof window.googlefc.showRevocationMessage === 'function' && window.googlefc.callbackQueue.push(window.googlefc.showRevocationMessage); return false;" class="footer-link" hidden data-fcr-ad-prefs>Privacy and cookie settings</a>
+           <button type="button" class="footer-link" data-fcr-consent-open hidden>Analytics preferences</button>
+           <a href="/terms.html" class="footer-link">Terms of Service</a>
+           <a href="https://github.com/FinCrimeRadar/fincrimeradar" target="_blank" rel="noopener" class="footer-link">Source code</a>
+diff --git a/ubo-investigation-handbook.html b/ubo-investigation-handbook.html
+index f180c6c..67333c3 100644
+--- a/ubo-investigation-handbook.html
++++ b/ubo-investigation-handbook.html
+@@ -59,8 +59,6 @@
+ 
+   <!-- Google Analytics -->
+ <script src="/js/consent.js" data-ga-id="G-FC1VMTE7JH"></script>
+-<script async src="https://fundingchoicesmessages.google.com/i/pub-1158691611711023?ers=1"></script>
+-<script>(function(){function signalGooglefcPresent(){if(!window.frames.googlefcPresent){if(document.body){var iframe=document.createElement("iframe");iframe.style.cssText="width:0;height:0;border:none;position:absolute;top:-9999px;left:-9999px;display:none;";iframe.style.display="none";iframe.name="googlefcPresent";document.body.appendChild(iframe);}else{setTimeout(signalGooglefcPresent,0);}}}signalGooglefcPresent();})();</script>
+   <!-- AdSense -->
+ 
+   <style>
+diff --git a/why-stablecoins-compliance-priority-guide.html b/why-stablecoins-compliance-priority-guide.html
+index 2974c57..5ff0e79 100644
+--- a/why-stablecoins-compliance-priority-guide.html
++++ b/why-stablecoins-compliance-priority-guide.html
+@@ -36,8 +36,6 @@
+ 
+   <!-- Google Analytics -->
+ <script src="/js/consent.js" data-ga-id="G-FC1VMTE7JH"></script>
+-<script async src="https://fundingchoicesmessages.google.com/i/pub-1158691611711023?ers=1"></script>
+-<script>(function(){function signalGooglefcPresent(){if(!window.frames.googlefcPresent){if(document.body){var iframe=document.createElement("iframe");iframe.style.cssText="width:0;height:0;border:none;position:absolute;top:-9999px;left:-9999px;display:none;";iframe.style.display="none";iframe.name="googlefcPresent";document.body.appendChild(iframe);}else{setTimeout(signalGooglefcPresent,0);}}}signalGooglefcPresent();})();</script>
+   <!-- AdSense -->
+ 
+   <style>

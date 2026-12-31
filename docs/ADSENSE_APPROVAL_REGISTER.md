@@ -191,6 +191,8 @@ Manifest `review_evidence` wording was clarified on 31 December: statements writ
 
 Position: 63 indexable articles, 10 founder approvals, 53 without, five `changes_required`, zero regulatory blockers, every page advertising ineligible.
 
+**PR 89 at `bdf4e4b`: CONDITIONAL PASS**, reported by the founder on 31 December 2026 (reviewer and time not supplied). The regulation 40 wording and its ledger claim pass external review, as does the timed GA withdrawal evidence. This is not a whole page approval of AML Part 2 and not founder approval.
+
 ### Next founder reading tranche (8 pages, a reading order, not approvals)
 
 Only the first has a page level review on record. For the others, the founder needs a review outcome, or must expressly accept narrower evidence, before regulatory approval.
@@ -204,4 +206,4 @@ Only the first has a page level review on record. For the others, the founder ne
 | 5 | /money-mule-financial-crime-networks-handbook.html | None at page level | External review of the corrected PSR and APP statements |
 | 6 | /shadow-fleet-guide-part1.html | None at page level | External review; check consistency with A7A5 and Part 2 |
 | 7 | /investment-scam-investigation-handbook.html | None at page level | External review; clear the unconfirmed flags recorded above |
-| 8 | /aml-guide-part2.html | Remediation scope only (`cad926f`); record retention changed 31 December 2026 | External review of the regulation 40(2)(c), (d) and 40(4) wording added in PR 89 |
+| 8 | /aml-guide-part2.html | Remediation scope only (`cad926f`); record retention changed 31 December 2026 | Regulation 40 wording passed scoped external review at `bdf4e4b`; no whole page review |

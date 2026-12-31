@@ -1,6 +1,6 @@
 # Google CMP, ads.txt and indexing investigation, 31 December 2026
 
-External review of this investigation at `5e00252`, reported by the founder on 31 December 2026: CONDITIONAL PASS; the refinements are applied here.
+External review of this investigation at `5e00252`, reported by the founder on 31 December 2026: CONDITIONAL PASS; the refinements are applied here. A second scoped review at `bdf4e4b`, also CONDITIONAL PASS, passed the regulation 40 wording and the timed withdrawal evidence and held the live experiment pending stronger isolation.
 
 Verdict: **HOLD**. No advertising code added, no consent control changed, nothing deployed, no AdSense resubmission.
 
@@ -37,29 +37,31 @@ The missing AdSense tag is the whole reason no message is served. Not excluded:
 
 Content Security Policy (no header), Referrer Policy (none set, so the browser default applies, which Google says is sufficient), region (`gdprApplies: true` in the test), homepage suppression (the privacy URL is `/privacy.html`), a second TCF CMP (the FinCrimeRadar banner is analytics only).
 
-## 2. Isolated tag experiment (prepared, not run, needs founder authorisation)
+## 2. Isolated tag experiment (prepared, not run, not authorised)
 
-`scripts/experiment_cmp_tag.py` injects the AdSense tag into the live page inside a throwaway headless browser. Nothing is deployed and no visitor is affected.
+`scripts/experiment_cmp_tag.py` injects the AdSense tag into the live page inside a throwaway headless browser. Nothing is deployed. The live mode does **one render test**: one visit with `?fc=alwaysshow&fctype=gdpr`, a screenshot, and no clicks. Consent, rejection and option tests are deliberately not in the script.
 
-| Safeguard | What it does |
-| --- | --- |
-| Name resolution | Only fincrimeradar.org, fundingchoicesmessages.google.com and pagead2.googlesyndication.com resolve. `doubleclick.net` and all other hosts do not exist in that browser, independently of the DevTools layer |
-| Request interception, default deny | From pagead2 only script files under `/pagead/js/` and `/pagead/managed/js/` pass, so ad requests, impression pings and click URLs on that host are refused |
-| `pauseAdRequests` | Pinned to 1 before any page script; attempts to reset it are ignored and counted ([7670312](https://support.google.com/adsense/answer/7670312) documents the flag) |
-| No slot, no push, no ad click | The script adds no ad unit, never calls `adsbygoogle.push`, and clicks only the named consent dialog buttons |
+Neither network layer is sufficient alone, and the set has not been shown to be complete.
 
-Offline self-test (31 December 2026): five attempted ad requests (fetch, beacon, image, frame, script) were stopped by interception; the pause flag held at 1 through two reset attempts, one after replacing the object; four ad hosts failed name resolution under the live rules with interception off. No Google ad tag was loaded. `python scripts/experiment_cmp_tag.py --selftest` repeats it.
+| Safeguard | Demonstrated offline | Not covered or not demonstrated |
+| --- | --- | --- |
+| Chrome sandbox and site isolation left on | No flag disables either; the cross-site frame ran as its own target | The sandbox itself is not probed |
+| DevTools endpoint ownership: port 0, read from the new profile, browser process id matched | Match on every run | The mismatch branch has not been exercised |
+| Request interception, default deny, browser session and every attached target | Requests from the page, a cross-site frame, a dedicated worker, a shared worker and a service worker were all seen and refused | WebSocket and WebRTC are not intercepted; other target types not tried |
+| Abort on a request to a Google advertising host | The browser process was killed while the request was still paused | Only a document navigation was used to trigger it |
+| Abort on an ad slot | Triggered in the top page | Frames not tried; closed shadow roots are not observed |
+| Name resolution limited to three hosts | With interception off, four ad hosts did not resolve | Cannot restrict paths on pagead2.googlesyndication.com, which serves both scripts and ad requests |
+| `pauseAdRequests` pinned | Held through two reset attempts in the top page | Not applied inside frames |
 
-The live mode refuses to run without `--authorised-by`. It visits with `?fc=alwaysshow&fctype=gdpr` in four clean profiles (no choice, consent, reject, manage options) and records the dialog, TC string length, cookie names and every allowed and refused request.
+The self-test passed three times running; no Google ad tag was loaded. `python scripts/experiment_cmp_tag.py --selftest` repeats it.
 
-| Item | Detail |
-| --- | --- |
-| Before running | Founder authorisation. Auto ads cannot be confirmed off; the safeguards above do not rely on it |
-| Pass | Dialog renders, and no refused or allowed request is an ad request |
-| Inconclusive | Dialog does not render: it may need a host or path that is refused. Read the refused list; widening the allowlist needs a fresh decision |
-| Residual risk | Google sees its tag and scripts load from an automated browser under the publisher id; the effect on the account is not documented. An ad request sent through an allowed script path would not be caught, and none is known |
+Because the abort covers every advertising host, a harmless telemetry ping from Google's script would also end the run. That would be recorded as aborted, and loosening it needs a fresh decision.
 
-Loading the tag for real visitors is a separate founder and legal decision: it would contradict the privacy policy's current statement and require `fcr-ads.js` to be reworked. Not proposed here.
+Before any live run: founder authorisation (the script refuses without `--authorised-by`). Auto ads cannot be confirmed off. Residual risk: Google sees its tag load from an automated browser under the publisher id, and an ad request sent through an allowed script path would not be caught; none is known.
+
+## Funding Choices
+
+Proposal to switch it off while no page carries advertising: `funding-choices-removal-proposal.md`, with the exact patch. Not applied.
 
 ## 3. Consent verification matrix
 
@@ -121,4 +123,4 @@ Search Console URL Inspection, supplied by the founder on 31 December 2026:
 
 Checked from our side: all three return 200, are in the sitemap, carry a self-referencing canonical, have no robots meta or `X-Robots-Tag`, and have internal links. No technical blocker was found.
 
-Reading, not established: the two crawled guides were last seen in August and may have changed since, so the exclusion reflects an older version. The freezing guide was added to the repository on 30 August 2026; "unknown" suggests Google has not processed a sitemap or link that lists it. Checking the sitemap's last read date in Search Console would test that. Requesting indexing is the founder's action. The sitemap is unchanged.
+**Sitemap, supplied by the founder:** successfully read on 30 December 2026, 73 URLs discovered. The sitemap has therefore been processed. Why the freezing guide is still "unknown to Google" is not explained by anything checked here. The two crawled guides were last seen in August and may have changed since; whether that bears on their exclusion is not established. Requesting indexing is the founder's action. The sitemap is unchanged.
