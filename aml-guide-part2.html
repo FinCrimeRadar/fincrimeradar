@@ -158,6 +158,16 @@
     .data-table th:last-child { border-radius:0 8px 0 0; }
     .data-table td { padding:9px 13px; border-bottom:1px solid var(--border); color:var(--text); vertical-align:top; }
     .data-table tr:last-child td { border-bottom:none; }
+    /* brand.css keeps wrapped tables on one line on small screens; these cells are sentences, so they must wrap. */
+    @media (max-width:760px) { .table-scroll .aml2-retention { white-space:normal; } }
+    /* Three columns do not fit a phone, so each record type becomes a labelled block. */
+    @media (max-width:800px) {
+      .table-scroll .aml2-retention, .aml2-retention tbody, .aml2-retention tr, .aml2-retention td { display:block; }
+      .aml2-retention thead { position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); }
+      .aml2-retention tr { border:1px solid var(--border); border-radius:8px; margin-bottom:0.75rem; overflow:hidden; }
+      .aml2-retention td:nth-child(2)::before { content:'Content: '; font-weight:600; }
+      .aml2-retention td:nth-child(3)::before { content:'Retention period: '; font-weight:600; }
+    }
     .data-table tr:nth-child(even) td { background:var(--off); }
 
     /* CALLOUTS */
@@ -354,7 +364,7 @@
     }
   </style>
 
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"UK AML Compliance Part 2: Core Obligations","url":"https://fincrimeradar.org/aml-guide-part2.html","author":{"@type":"Person","name":"Pratik Zanke","url":"https://fincrimeradar.org/about.html"},"publisher":{"@type":"Organization","name":"FinCrimeRadar","url":"https://fincrimeradar.org"},"datePublished":"2026-05-01","dateModified":"2026-12-30","image":"https://fincrimeradar.org/og-image.png","mainEntityOfPage":{"@type":"WebPage","@id":"https://fincrimeradar.org/aml-guide-part2.html"}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"UK AML Compliance Part 2: Core Obligations","url":"https://fincrimeradar.org/aml-guide-part2.html","author":{"@type":"Person","name":"Pratik Zanke","url":"https://fincrimeradar.org/about.html"},"publisher":{"@type":"Organization","name":"FinCrimeRadar","url":"https://fincrimeradar.org"},"datePublished":"2026-05-01","dateModified":"2026-12-31","image":"https://fincrimeradar.org/og-image.png","mainEntityOfPage":{"@type":"WebPage","@id":"https://fincrimeradar.org/aml-guide-part2.html"}}</script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Knowledge Hub","item":"https://fincrimeradar.org/knowledge.html"},{"@type":"ListItem","position":2,"name":"AML Programme","item":"https://fincrimeradar.org/knowledge.html?domain=aml-programme"},{"@type":"ListItem","position":3,"name":"UK AML Compliance Part 2: Risk Assessments, CDD, SARs & Record Keeping","item":"https://fincrimeradar.org/aml-guide-part2.html"}]}</script>
 <link rel="stylesheet" href="/brand.css">
 </head>
@@ -448,7 +458,7 @@
         <div class="step"><div class="step-n">1</div><div class="step-body"><h3 class="fcr-as-h4">Firm-wide risk assessment</h3><p>Identify and document your organisation's exposure to ML/TF risk across products, customers, geographies, and channels.</p></div></div>
         <div class="step"><div class="step-n">2</div><div class="step-body"><h3 class="fcr-as-h4">Customer Due Diligence (CDD)</h3><p>Identify and verify your customers and beneficial owners. Apply SDD, standard CDD, or EDD proportionate to risk.</p></div></div>
         <div class="step"><div class="step-n">3</div><div class="step-body"><h3 class="fcr-as-h4">Suspicious Activity Reports (SARs)</h3><p>Report suspected money laundering or terrorist financing to the NCA via UKFIU as soon as practicable.</p></div></div>
-        <div class="step"><div class="step-n">4</div><div class="step-body"><h3 class="fcr-as-h4">Record keeping</h3><p>Retain CDD documents and supporting transaction records for five years from the end of the relationship (or completion of an occasional transaction). Delete the personal data afterwards unless a regulation 40(5) exception applies.</p></div></div>
+        <div class="step"><div class="step-n">4</div><div class="step-body"><h3 class="fcr-as-h4">Record keeping</h3><p>Retain CDD documents and supporting transaction records, plus the extra records regulation 40(2) lists for certain cryptoasset transfers, for five years from the end of the relationship (or completion of an occasional transaction). Delete the personal data afterwards unless a regulation 40(5) exception applies.</p></div></div>
         <div class="step"><div class="step-n">5</div><div class="step-body"><h3 class="fcr-as-h4">Staff training</h3><p>Ensure all relevant employees understand AML law, the firm's risk assessment, CDD procedures, and how to report suspicions.</p></div></div>
       </div>
       <div class="pull-quote">MLR 2017 is not a compliance checklist, in our view. It is a risk-based framework, and the FCA assesses whether your controls are proportionate to the risks your firm actually faces, not whether you have ticked boxes.</div>
@@ -765,10 +775,10 @@
     <section class="article-section" id="record-keeping">
       <div class="section-num">Obligation 04</div>
       <h2>Record keeping</h2>
-      <p>Record keeping is the audit trail that proves compliance. Under Regulation 40(3) MLR 2017, firms must retain the records listed in regulation 40(2) (CDD documents and information, and supporting transaction records) for at least five years from the end of the business relationship or completion of an occasional transaction. Regulation 40(4) caps the period for transactions that occur within a business relationship at 10 years, it does not extend it. Other records, including SAR files, are not listed in regulation 40(2) and are covered further below. Critically, firms must also <em>delete</em> personal data obtained for the purposes of the Regulations once the period expires, subject to Regulation 40(5)'s own statutory exceptions <a href="#src-4">[4]</a>.</p>
+      <p>Record keeping is the audit trail that proves compliance. Under Regulation 40(3) MLR 2017, firms must retain the records listed in regulation 40(2) (CDD documents and information, supporting transaction records and, for certain cryptoasset transfers, the further records described below) for at least five years from the end of the business relationship or completion of an occasional transaction. Regulation 40(4) caps the period for transactions that occur within a business relationship at 10 years, it does not extend it. Other records, including SAR files, are not listed in regulation 40(2) and are covered further below. Critically, firms must also <em>delete</em> personal data obtained for the purposes of the Regulations once the period expires, subject to Regulation 40(5)'s own statutory exceptions <a href="#src-4">[4]</a>.</p>
 
       <h3>What records must be kept?</h3>
-      <table class="data-table">
+      <table class="data-table aml2-retention">
         <thead><tr><th>Record type</th><th>Content</th><th>Retention period</th></tr></thead>
         <tbody>
           <tr><td><strong>CDD documents</strong></td><td>Identity documents, verification data, beneficial ownership records</td><td><span class="badge-5yr">5 years</span> from end of relationship (reg 40(2)(a), 40(3)(b)(ii))</td></tr>
@@ -780,6 +790,7 @@
           <tr><td><strong>Transaction monitoring</strong></td><td>Alerts generated, investigations conducted, outcomes and rationale</td><td>Alert and investigation records are not themselves listed in regulation 40(2). Supporting records for monitored transactions fall within regulation 40(2)(b) (see above); how long to keep alert rationale is a firm policy decision</td></tr>
         </tbody>
       </table>
+      <p><strong>Cryptoasset transfers carry two further categories.</strong> They are kept in addition to the CDD and transaction records above, for the five year period in regulation 40(3). The 10 year ceiling in regulation 40(4) applies only where such a record relates to a transaction that occurs as part of a business relationship (regulation 40(3)(b)(i)). For an inter-cryptoasset business transfer, keep the documents and information an intermediary or beneficiary cryptoasset business receives under regulation 64C(1), (2) and (7), or on a request under regulation 64D(2)(a) or 64E(2)(a) (reg 40(2)(c)). For an unhosted wallet transfer, keep the documents and information a cryptoasset business receives on a request under regulation 64G(1) (reg 40(2)(d)) <a href="#src-4">[4]</a>.</p>
 
       <div class="callout warning">
         <div class="callout-icon">⚠️</div>
@@ -829,7 +840,7 @@
 
       <div class="faq-item">
         <div class="faq-q" onclick="toggleFaq(this)">Do the 5-year record retention periods run from the transaction date or the end of the relationship? <span class="faq-icon">+</span></div>
-        <div class="faq-a">For CDD documents and transaction records: the period runs from the date the firm knows, or has reasonable grounds to believe, that the business relationship has ended (or, for occasional transactions, that the transaction is complete). This means you retain CDD documents for the entire duration of the relationship PLUS 5 years after it ends. SAR records are different: regulation 40 does not list them, so it sets no statutory period for them. A firm should set the period for SAR files in its own policy, keep the underlying CDD and transaction records for their regulation 40 period, and retain anything required by another enactment or for court proceedings. For a long relationship, CDD documents are kept until five years after it ends; regulation 40(4) means relationship transaction records need not be kept for more than 10 years. Your data architecture must support this lifecycle management.</div>
+        <div class="faq-a">For CDD documents, transaction records and the cryptoasset transfer records listed in regulation 40(2)(c) and (d): the period runs from the date the firm knows, or has reasonable grounds to believe, that the business relationship has ended (or, for occasional transactions, that the transaction is complete). This means you retain CDD documents for the entire duration of the relationship PLUS 5 years after it ends. SAR records are different: regulation 40 does not list them, so it sets no statutory period for them. A firm should set the period for SAR files in its own policy, keep the underlying CDD and transaction records for their regulation 40 period, and retain anything required by another enactment or for court proceedings. For a long relationship, CDD documents are kept until five years after it ends; regulation 40(4) means relationship transaction records need not be kept for more than 10 years. Your data architecture must support this lifecycle management.</div>
       </div>
 
       <div class="part-footer">
@@ -853,7 +864,7 @@
         <li id="src-1">Money Laundering, Terrorist Financing and Transfer of Funds (Information on the Payer) Regulations 2017, regulation 18 (risk assessment by relevant persons). <a href="https://www.legislation.gov.uk/uksi/2017/692/regulation/18" target="_blank" rel="noopener">legislation.gov.uk/uksi/2017/692/regulation/18</a></li>
         <li id="src-2">The same Regulations, regulation 5(1) and (2) (meaning of beneficial owner: bodies corporate, including the Schedule 1A Companies Act 2006 conditions in 5(2)(a)) and regulation 28(6) to (8) (senior person treated as beneficial owner only if all possible means are exhausted and the person has not succeeded or is not satisfied, with written records of all actions taken to identify the beneficial owner, reasonable measures to verify the senior person's identity, and written records of those measures and any difficulties encountered). Read on 28 December 2026. <a href="https://www.legislation.gov.uk/uksi/2017/692/regulation/5" target="_blank" rel="noopener">legislation.gov.uk/uksi/2017/692/regulation/5</a> and <a href="https://www.legislation.gov.uk/uksi/2017/692/regulation/28" target="_blank" rel="noopener">legislation.gov.uk/uksi/2017/692/regulation/28</a></li>
         <li id="src-3">The same Regulations, regulation 33(3A) (enhanced due diligence measures for a high-risk third country). <a href="https://www.legislation.gov.uk/uksi/2017/692/regulation/33" target="_blank" rel="noopener">legislation.gov.uk/uksi/2017/692/regulation/33</a></li>
-        <li id="src-4">The same Regulations, regulation 40 (record-keeping), paragraphs 3 to 5. <a href="https://www.legislation.gov.uk/uksi/2017/692/regulation/40" target="_blank" rel="noopener">legislation.gov.uk/uksi/2017/692/regulation/40</a></li>
+        <li id="src-4">The same Regulations, regulation 40 (record-keeping), paragraphs 2 to 5. <a href="https://www.legislation.gov.uk/uksi/2017/692/regulation/40" target="_blank" rel="noopener">legislation.gov.uk/uksi/2017/692/regulation/40</a></li>
         <li id="src-5">The same Regulations, regulation 24 (training). <a href="https://www.legislation.gov.uk/uksi/2017/692/regulation/24" target="_blank" rel="noopener">legislation.gov.uk/uksi/2017/692/regulation/24</a></li>
         <li id="src-6">The same Regulations, regulation 39 (reliance). <a href="https://www.legislation.gov.uk/uksi/2017/692/regulation/39" target="_blank" rel="noopener">legislation.gov.uk/uksi/2017/692/regulation/39</a></li>
         <li id="src-7">Proceeds of Crime Act 2002, section 330 (failure to disclose: regulated sector). <a href="https://www.legislation.gov.uk/ukpga/2002/29/section/330" target="_blank" rel="noopener">legislation.gov.uk/ukpga/2002/29/section/330</a></li>
