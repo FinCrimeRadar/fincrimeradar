@@ -407,10 +407,11 @@ def run() -> None:
         expected_destinations = [
             "/", "/knowledge.html", "/about.html", "/contact.html",
             "/supporters.html", "/privacy.html", "/terms.html",
-            "/editorial-standards.html", "/methodology.html", "#",
+            "/editorial-standards.html", "/methodology.html",
         ]
         for destination in expected_destinations:
             require(destination in footer_link_hrefs, f"shared footer is missing expected destination {destination!r}: found {footer_link_hrefs}")
+        require("#" not in footer_link_hrefs, "the advertising privacy link is removed while advertising consent is off")
         has_sponsor_link = cdp.evaluate("!!document.querySelector('#site-footer a[href*=\"github.com/sponsors\"]')")
         require(has_sponsor_link, "shared footer is missing the Sponsor destination (github.com/sponsors)")
         print("OK: shared footer renders the structured .site-footer component with every required destination")
