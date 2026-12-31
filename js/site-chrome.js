@@ -85,10 +85,25 @@
   //
   // The decision itself lives in /js/consent.js (window.fcrConsent). This file only
   // draws the banner, decides when to show it, and wires the footer control.
-  // Analytics only: Google Funding Choices owns advertising and TCF consent. It is
+  // Analytics only: a Google consent tool, when enabled, owns advertising and TCF consent. It is
   // read (ping) so the two interfaces do not stack, and is never written to,
   // forced visible, or imitated. See CLAUDE.md's consent architecture note.
   // ---------------------------------------------------------------------------
+
+  // Google's consent tool is switched off while no page carries advertising: no page loads it,
+  // so there is nothing to wait for. Advertising activation must set this to true in the
+  // same change that restores the tool; the CMP handling below is kept for that.
+  var ADS_CONSENT_ENABLED = false;
+
+  // Google's consent tool left an FCCDCF cookie behind. Expire it by overwriting it. It is never read,
+  // and nothing about it is sent or logged.
+  if (!ADS_CONSENT_ENABLED) {
+    try {
+      var expired = 'FCCDCF=; Max-Age=0; Path=/';
+      document.cookie = expired;
+      if (/(^|\.)fincrimeradar\.org$/.test(window.location.hostname)) document.cookie = expired + '; Domain=.fincrimeradar.org';
+    } catch (error) { /* cookies blocked: nothing was stored to remove */ }
+  }
 
   // Bounds on waiting for Google's CMP. None of these waits can last forever: a
   // missing, blocked or silent CMP must not suppress the analytics choice.
@@ -120,7 +135,7 @@
     'min-height:44px;padding:0 8px;font-family:inherit}' +
     '.fcr-consent-live{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}' +
     '[data-fcr-consent-open]{background:none;border:0;padding:0;margin:0;font:inherit;color:inherit;cursor:pointer;text-decoration:inherit;text-align:left;justify-content:flex-start}' +
-    '[data-fcr-consent-open][hidden],[data-fcr-ad-prefs][hidden]{display:none!important}' +
+    '[data-fcr-consent-open][hidden]{display:none!important}' +
     '@media (max-width:600px){#cookieBanner{padding:1rem 1rem calc(1rem + env(safe-area-inset-bottom))}' +
     '#cookieBanner .fcr-consent-actions{flex:1 1 100%;flex-direction:column}#cookieBanner .fcr-consent-btn{width:100%}}';
 
@@ -163,8 +178,7 @@
       '<div class="fcr-consent-copy">' +
         '<p class="fcr-consent-title" id="fcrConsentTitle">Analytics cookies</p>' +
         '<p class="fcr-consent-text">We use Google Analytics to understand how visitors use FinCrimeRadar. ' +
-        'Nothing is sent to Google Analytics unless you allow it. This choice covers analytics only. Where Google shows its own consent ' +
-        'message for advertising, that is separate. Its \u201CPrivacy and cookie settings\u201D link appears in the footer once Google\u2019s consent tool has loaded. ' +
+        'Nothing is sent to Google Analytics unless you allow it. This choice covers analytics only. ' +
         'See our <a href="/privacy.html">Privacy Policy</a>.</p>' +
         '<p class="fcr-consent-state" id="fcrConsentState" hidden></p>' +
       '</div>' +
@@ -436,6 +450,7 @@
   // Only an explicit stored choice dismisses the first-visit prompt. Nothing else does.
   function promptFirstVisit(api) {
     if (!api.collects || api.decision()) return;
+    if (!ADS_CONSENT_ENABLED) return showBanner(false);
     whenCmpIsClear(function () {
       if (api.decision()) return;
       showBanner(false);
@@ -523,18 +538,8 @@
   // Exposed because the injected nav markup calls it via an inline onclick attribute.
   window.toggleMobileNav = toggleMobileNav;
 
-  // Shows the Google advertising preferences link only while Google's tool can answer it. Kept in its own file so
-  // this banner code never reads the CMP beyond ping (see tests/consent.test.mjs).
-  function loadAdPrefs() {
-    var el = document.createElement('script');
-    el.src = '/js/ad-prefs.js';
-    el.defer = true;
-    document.head.appendChild(el);
-  }
-
   function start() {
     initConsent();
-    loadAdPrefs();
     // The footer control appears as soon as the footer does, whatever the nav request is doing.
     var navReady = loadPartial(NAV_PARTIAL_URL, 'site-nav', FALLBACK_NAV);
     var footerReady = loadPartial(FOOTER_PARTIAL_URL, 'site-footer', FALLBACK_FOOTER).then(revealControls);

@@ -476,16 +476,15 @@ test('pages that load site-chrome.js also load consent.js, so the footer control
   }
 });
 
-test('the footer separates analytics preferences from Google advertising consent', () => {
+test('the footer offers analytics preferences and no advertising privacy link', () => {
   const footer = readFileSync(join(ROOT, 'partials', 'footer.html'), 'utf8');
   assert.ok(!/cookieBanner/.test(footer));
   assert.match(footer, /data-fcr-consent-open[^>]*hidden[^>]*>Analytics preferences<\/button>/);
-  assert.match(footer, /showRevocationMessage[^>]*>Privacy and cookie settings<\/a>/);
+  assert.doesNotMatch(footer, /showRevocationMessage|Privacy and cookie settings/);
   for (const f of ['index', 'about', 'knowledge', 'sanctions-compliance-guide', 'screen', 'tm-guide']) {
     const html = read(`${f}.html`);
     assert.equal((html.match(/data-fcr-consent-open/g) || []).length, 1, `${f} analytics control`);
-    assert.equal((html.match(/Privacy and cookie settings<\/a>/g) || []).length, 1, `${f} Google link kept`);
-    assert.ok(/showRevocationMessage/.test(html), `${f} Google link still calls showRevocationMessage`);
+    assert.doesNotMatch(html, /showRevocationMessage|Privacy and cookie settings/, `${f} has no advertising privacy link`);
   }
 });
 
@@ -690,18 +689,19 @@ test('the CMP watcher has no time limit while the prompt is pending', () => {
   assert.ok(!/if \(suppressed && !api\.decision\(\)\) showBanner/.test(watcher), 'and it does not force the banner over a visible CMP when it ends');
 });
 
-test('privacy policy, banner copy and footer use Google\'s label and say what is true of the deployment', () => {
+test('privacy policy, banner copy and footer say what is true of the deployment', () => {
   const privacy = read('privacy.html').replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ');
   const footer = read('partials/footer.html');
   const chrome = readFileSync(join(ROOT, 'js', 'site-chrome.js'), 'utf8');
-  assert.match(footer, />Privacy and cookie settings<\/a>/);
-  assert.match(privacy, /"Privacy and cookie settings"/);
-  assert.match(chrome, /Privacy and cookie settings/);
+  for (const text of [privacy, footer, chrome]) assert.ok(!/Privacy and cookie settings/.test(text), 'no label for a control that does not exist');
   for (const text of [privacy, footer, chrome]) assert.ok(!/Google consent settings|Advertising consent/.test(text));
-  // facts: no AdSense script anywhere, Funding Choices on the analytics pages
+  // facts: no AdSense script anywhere, Google's consent tool switched off
   const adsense = pages.filter((f) => /adsbygoogle|pagead2|googlesyndication/.test(read(f)));
   assert.deepEqual(adsense, [], 'no page loads AdSense');
-  assert.ok(pages.filter((f) => /fundingchoicesmessages\.google\.com/.test(read(f))).length >= 70);
+  assert.match(privacy, /switched off Google's consent message tool/);
+  assert.match(privacy, /FCCDCF, lasting about 13 months, with a randomly generated identifier/);
+  assert.match(privacy, /without reading the cookie/);
+  assert.ok(!/FCCDCF[^.]*(used to|in order to|strictly necessary|remembers)/i.test(privacy), 'no claim about the purpose of FCCDCF');
   assert.match(privacy, /do not currently load Google AdSense advertising code on any page/);
   assert.ok(!/carry advertising served by Google AdSense|load Google's advertising and consent scripts/.test(privacy));
   assert.ok(!/up to 14 months before automatic deletion/.test(privacy));
@@ -709,8 +709,14 @@ test('privacy policy, banner copy and footer use Google\'s label and say what is
   assert.match(privacy, /expires after 180 days/);
   assert.match(privacy, /fcr_consent_fallback/);
   assert.ok(!/fcr_analytics_off/.test(privacy + chrome + readFileSync(join(ROOT, 'js', 'consent.js'), 'utf8')));
-  assert.match(privacy, /does not set, change, infer or override/);
   assert.ok(!/never reappear|can never|cannot reappear|never be restored/i.test(privacy), 'no absolute claim about acceptances');
   assert.match(privacy, /blocks local storage, cookies and session storage all together/);
   assert.match(privacy, /An acceptance is kept only in local storage/);
+});
+
+test('advertising consent is off: no page or script loads a Google consent tool or advertising code', () => {
+  assert.match(readFileSync(join(ROOT, 'js', 'site-chrome.js'), 'utf8'), /var ADS_CONSENT_ENABLED = false;/);
+  for (const f of pages) {
+    assert.doesNotMatch(read(f), /fundingchoicesmessages|googlefcPresent|pagead2\.googlesyndication|adsbygoogle\.js/, f);
+  }
 });

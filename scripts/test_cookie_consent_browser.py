@@ -5,8 +5,12 @@ Covers js/consent.js (decision, Basic Consent Mode loader, withdrawal), the bann
 footer control in js/site-chrome.js, and the pages that carry them. Pages are served
 from a local server. Every request to another host is intercepted through the CDP Fetch
 domain: it is recorded, and answered with a stub, so nothing leaves the machine and the
-network evidence is exact. Google Funding Choices is replaced by one stub per scenario
-(clear, absent, silent, delayed, stub only, visible then clear).
+network evidence is exact.
+
+The scenarios run twice. "as shipped": advertising consent disabled, no Google consent tool.
+"activation": the same files served with ADS_CONSENT_ENABLED set to true and the Funding Choices
+tag restored in the HTML, answered by one mock per scenario (clear, absent, silent, delayed, stub
+only, visible then clear), so the CMP logic is exercised the way activation would run it.
 
 Set CONSENT_EVIDENCE_DIR to write the per scenario network logs and 1280px and 390px
 screenshots. CONSENT_CHROME_PATH and CONSENT_DEBUG_PORT override Chrome and the port.
@@ -16,6 +20,7 @@ from __future__ import annotations
 
 import base64
 import json
+import mimetypes
 import os
 import re
 import subprocess
@@ -26,6 +31,7 @@ from collections import deque
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 from typing import Any
+from urllib.parse import urlsplit
 
 import requests
 import websocket
@@ -77,6 +83,25 @@ class QuietServer(ThreadingHTTPServer):
         return
 
 
+FC_TAG = b'<script async src="https://fundingchoicesmessages.google.com/i/pub-1158691611711023?ers=1"></script>'
+ADS_OFF, ADS_ON = b"var ADS_CONSENT_ENABLED = false;", b"var ADS_CONSENT_ENABLED = true;"
+SITE_HOST = "fincrimeradar.org"  # served from local files by interception; never contacted
+
+
+def site_file(path: str, ads: bool = False) -> bytes | None:
+    """The bytes served for a site path; with ads=True, as an advertising activation build."""
+    file = (ROOT / (path.lstrip("/") or "index.html")).resolve()
+    if ROOT.resolve() not in file.parents or not file.is_file():
+        return None
+    body = file.read_bytes()
+    if ads and file.name == "site-chrome.js":
+        assert body.count(ADS_OFF) == 1, "site-chrome.js no longer declares the advertising consent switch"
+        body = body.replace(ADS_OFF, ADS_ON)
+    elif ads and file.suffix == ".html" and b"</head>" in body:
+        body = body.replace(b"</head>", FC_TAG + b"</head>", 1)
+    return body
+
+
 FAILURES: list[str] = []
 PASSES: list[str] = []
 
@@ -90,7 +115,8 @@ def require(condition: bool, message: str) -> None:
 class Tab:
     """One browser tab over CDP, with request interception and event collection."""
 
-    def __init__(self, ws_url: str, cmp: str, extra_scripts: list[str]) -> None:
+    def __init__(self, ws_url: str, cmp: str, extra_scripts: list[str], ads: bool = False) -> None:
+        self.ads = ads
         self.socket = websocket.create_connection(ws_url, timeout=30)
         self.socket.settimeout(0.05)
         self.mid = 0
@@ -133,7 +159,7 @@ class Tab:
         url = params["request"]["url"]
         rid = params["requestId"]
         host = re.sub(r"^https?://([^/:]+).*$", r"\1", url)
-        local = host in ("127.0.0.1", "localhost")
+        local = host in ("127.0.0.1", "localhost", SITE_HOST)
         self.requests.append({"t": round(time.monotonic() - self.t0, 3), "url": url, "local": local,
                               "analytics": bool(ANALYTICS.search(url))})
         if local and any(f in url for f in self.hang):
@@ -143,7 +169,14 @@ class Tab:
             self._send("Fetch.fulfillRequest", {"requestId": rid, "responseCode": 500, "body": ""})
             return
         if local:
-            self._send("Fetch.continueRequest", {"requestId": rid})
+            path = urlsplit(url).path
+            body = site_file(path, self.ads) if self.ads or host == SITE_HOST else None
+            if body is not None:
+                self._fulfil(rid, body, mimetypes.guess_type(path)[0] or "text/html")
+            elif host == SITE_HOST:
+                self._send("Fetch.fulfillRequest", {"requestId": rid, "responseCode": 404, "body": ""})
+            else:
+                self._send("Fetch.continueRequest", {"requestId": rid})
             return
         if "fundingchoicesmessages.google.com" in url:
             if self.cmp == "absent":
@@ -156,9 +189,12 @@ class Tab:
             body, ctype = "", "text/css"
         else:
             body, ctype = "", "text/plain"
+        self._fulfil(rid, body.encode(), ctype)
+
+    def _fulfil(self, rid: str, body: bytes, ctype: str) -> None:
         self._send("Fetch.fulfillRequest", {"requestId": rid, "responseCode": 200,
                    "responseHeaders": [{"name": "Content-Type", "value": ctype}, {"name": "Access-Control-Allow-Origin", "value": "*"}],
-                   "body": base64.b64encode(body.encode()).decode()})
+                   "body": base64.b64encode(body).decode()})
 
     def release(self) -> None:
         for rid in self.held:
@@ -253,6 +289,7 @@ class Tab:
 
 class Harness:
     def __init__(self) -> None:
+        self.ads = False  # True: tabs are served the activation build, where the CMP mocks take effect
         configured = os.environ.get("CONSENT_CHROME_PATH")
         chrome = Path(configured) if configured else next((p for p in CHROME_CANDIDATES if p.exists()), None)
         if not chrome or not chrome.exists():
@@ -287,7 +324,7 @@ class Harness:
             scripts.append(f"(function(){{var n=Date.now;Date.now=function(){{return n.call(Date)+{offset_days}*86400000;}};}})();")
         if pre:
             scripts.append(pre)  # after the seed, so a hostile storage stub cannot block the seeding itself
-        tab = Tab(info["webSocketDebuggerUrl"], cmp, scripts)
+        tab = Tab(info["webSocketDebuggerUrl"], cmp, scripts, ads=self.ads)
         tab.target_id = info["id"]
         tab.viewport(width)
         if fresh:
@@ -329,7 +366,11 @@ def seed(stored: str) -> str:
 def run() -> None:
     h = Harness()
     try:
-        scenarios(h)
+        for ads, label in ((False, "as shipped"), (True, "activation")):
+            h.ads = ads
+            before = len(PASSES), len(FAILURES)
+            scenarios(h)
+            print(f"{label}: {len(PASSES) - before[0]} passed, {len(FAILURES) - before[1]} failed")
     finally:
         h.stop()
     print(f"\n{len(PASSES)} checks passed, {len(FAILURES)} failed")
@@ -358,43 +399,51 @@ def scenarios(h: Harness) -> None:
     reject_style = t.js("(()=>{const s=n=>{const e=document.querySelector('[data-fcr-consent=\"'+n+'\"]');const c=getComputedStyle(e),r=e.getBoundingClientRect();return {bg:c.backgroundColor,color:c.color,fs:c.fontSize,fw:c.fontWeight,border:c.borderTopWidth+c.borderTopColor,h:Math.round(r.height),w:Math.round(r.width),ff:c.fontFamily}};return [s('reject'),s('accept')]})()")
     require(reject_style[0] == reject_style[1], f"equal prominence: accept and reject share every computed style and size ({reject_style})")
     require(reject_style[0]["h"] >= 44, f"tap target: buttons at least 44px tall ({reject_style[0]['h']})")
+    fc = [r for r in t.requests if "fundingchoices" in r["url"]]
+    if h.ads:
+        require(bool(fc) and t.js("typeof window.__tcfapi") == "function", "activation: the mock consent tool is requested and installed")
+    else:
+        require(not fc and t.js("typeof window.__tcfapi") == "undefined", "as shipped: no consent tool is requested or present")
+        wait = t.js("window.__bannerSeen[0]-performance.timing.domContentLoadedEventEnd")
+        require(wait is not None and wait < 250, f"as shipped: banner is shown at DOM ready, not after a CMP wait ({wait}ms)")
     t.shot("first-visit-1280.png")
     t.save_log("01-first-visit-cmp-clear")
     h.close(t)
 
-    # 2. CMP unavailable, blocked, silent, delayed, stub only, throwing -----------------------
-    for cmp, limit in (("absent", 4.5), ("silent", 4.5), ("delayed", 4.5), ("stub", 4.5), ("throws", 2.5)):
-        t = h.tab(cmp)
+    if h.ads:
+        # 2. CMP unavailable, blocked, silent, delayed, stub only, throwing -----------------------
+        for cmp, limit in (("absent", 4.5), ("silent", 4.5), ("delayed", 4.5), ("stub", 4.5), ("throws", 2.5)):
+            t = h.tab(cmp)
+            t.goto(url, settle=0)
+            shown = t.wait_banner(limit + 1)
+            require(shown is not None and shown <= limit, f"CMP {cmp}: banner appears within {limit}s ({shown})")
+            require(t.js("document.querySelectorAll('#cookieBanner').length") == 1, f"CMP {cmp}: exactly one banner")
+            require(t.analytics_requests() == [], f"CMP {cmp}: no analytics request")
+            t.save_log(f"02-cmp-{cmp}")
+            h.close(t)
+
+        # A CMP that exists from the first instruction but never answers (the case that used to hide the banner for good)
+        t = h.tab("absent", pre=CMP["silent"])  # the Funding Choices script itself is blocked, so only this stub exists
         t.goto(url, settle=0)
-        shown = t.wait_banner(limit + 1)
-        require(shown is not None and shown <= limit, f"CMP {cmp}: banner appears within {limit}s ({shown})")
-        require(t.js("document.querySelectorAll('#cookieBanner').length") == 1, f"CMP {cmp}: exactly one banner")
-        require(t.analytics_requests() == [], f"CMP {cmp}: no analytics request")
-        t.save_log(f"02-cmp-{cmp}")
+        shown = t.wait_banner(5.5)
+        require(shown is not None and shown <= 4.5, f"CMP present but silent from the start: banner appears within 4.5s ({shown})")
+        t.pump(2)
+        require(t.analytics_requests() == [], "CMP present but silent from the start: no analytics request")
+        h.close(t)
+        t = h.tab("absent", pre=CMP["throws"])
+        t.goto(url, settle=0)
+        require(t.wait_banner(3) is not None and t.exceptions == [], "CMP present but throwing from the start: banner appears, no uncaught exception")
         h.close(t)
 
-    # A CMP that exists from the first instruction but never answers (the case that used to hide the banner for good)
-    t = h.tab("absent", pre=CMP["silent"])  # the Funding Choices script itself is blocked, so only this stub exists
-    t.goto(url, settle=0)
-    shown = t.wait_banner(5.5)
-    require(shown is not None and shown <= 4.5, f"CMP present but silent from the start: banner appears within 4.5s ({shown})")
-    t.pump(2)
-    require(t.analytics_requests() == [], "CMP present but silent from the start: no analytics request")
-    h.close(t)
-    t = h.tab("absent", pre=CMP["throws"])
-    t.goto(url, settle=0)
-    require(t.wait_banner(3) is not None and t.exceptions == [], "CMP present but throwing from the start: banner appears, no uncaught exception")
-    h.close(t)
-
-    # 3. CMP shows its own interface first: no overlap, then ours ------------------------------
-    t = h.tab("visible")
-    t.goto(url, settle=0)
-    t.pump(1.2)
-    require(not t.banner_visible(), "CMP visible: analytics banner waits while Google's interface is displayed")
-    shown = t.wait_banner(6)
-    require(shown is not None, "CMP visible: analytics banner appears after the CMP interface clears")
-    t.save_log("03-cmp-visible-then-clear")
-    h.close(t)
+        # 3. CMP shows its own interface first: no overlap, then ours ------------------------------
+        t = h.tab("visible")
+        t.goto(url, settle=0)
+        t.pump(1.2)
+        require(not t.banner_visible(), "CMP visible: analytics banner waits while Google's interface is displayed")
+        shown = t.wait_banner(6)
+        require(shown is not None, "CMP visible: analytics banner appears after the CMP interface clears")
+        t.save_log("03-cmp-visible-then-clear")
+        h.close(t)
 
     # 4. Acceptance -----------------------------------------------------------------------------
     t = h.tab("clear")
@@ -486,8 +535,8 @@ def scenarios(h: Harness) -> None:
     require(any(c.startswith("_ga") for c in t.cookies()), "withdrawal setup: analytics cookies exist after acceptance")
     require(t.js("document.querySelectorAll('[data-fcr-consent-open]').length") == 1 and
             t.js("!document.querySelector('[data-fcr-consent-open]').hidden"), "footer: one visible analytics preferences control")
-    require(t.js("[...document.querySelectorAll('footer a')].some(a=>a.textContent.trim()==='Privacy and cookie settings'&&/showRevocationMessage/.test(a.getAttribute('onclick')))"),
-            "footer: Google's advertising consent link is separate and still wired to showRevocationMessage")
+    require(t.js("!document.querySelector('[data-fcr-ad-prefs]') && !/showRevocationMessage|Privacy and cookie settings/.test(document.querySelector('footer').innerHTML)"),
+            "footer: no advertising privacy link")
     t.js("document.querySelector('[data-fcr-consent-open]').click()")
     t.pump(0.4)
     require(t.banner_visible() and "currently on" in t.js("document.getElementById('fcrConsentState').textContent"), "preferences: opens showing the current state")
@@ -584,7 +633,7 @@ def scenarios(h: Harness) -> None:
             require(shown is not None, f"{name}: banner appears")
             require(t.js("document.querySelectorAll('#cookieBanner').length") == 1, f"{name}: exactly one banner (no inline duplicate)")
             require(t.js("document.querySelectorAll('[data-fcr-consent-open]').length") == 1, f"{name}: exactly one footer analytics control")
-            require(t.js("[...document.querySelectorAll('a')].some(a=>/showRevocationMessage/.test(a.getAttribute('onclick')||'')&&a.textContent.trim()==='Privacy and cookie settings')"), f"{name}: Google advertising consent link kept")
+            require(t.js("!document.querySelector('[data-fcr-ad-prefs]')"), f"{name}: no advertising privacy link")
             require(t.analytics_requests() == [], f"{name}: no analytics request on first visit")
         h.close(t)
 
@@ -750,27 +799,28 @@ def scenarios(h: Harness) -> None:
             "failed partials: one banner and the fallback footer control")
     h.close(t)
 
-    # 19. A CMP that arrives late and opens its own interface: no overlap, our prompt returns --------------------------------
-    t = h.tab("absent", pre=CMP["late"])
-    t.goto(url, settle=0)
-    shown = t.wait_banner(4.5)
-    require(shown is not None, "late CMP: our banner appears first, as the CMP had not arrived")
-    t.pump(2.4)
-    require(not t.banner_visible(), "late CMP: banner steps aside while Google's interface is displayed")
-    require(t.stored() is None, "late CMP: stepping aside is not a choice")
-    back = t.wait_banner(6)
-    require(back is not None, "late CMP: banner returns once Google's interface has cleared and there is still no choice")
-    require(t.js("window.__overlap") <= 8, f"late CMP: at most about 400ms overlap between the two interfaces ({t.js('window.__overlap')} samples of 50ms)")
-    require(t.js("document.querySelectorAll('#cookieBanner').length") == 1, "late CMP: still one banner")
-    require(t.analytics_requests() == [], "late CMP: no analytics request throughout")
-    t.save_log("19-late-cmp-overlap")
-    h.close(t)
-    t = h.tab("visible")
-    t.goto(url, settle=0)
-    t.wait_banner(6)
-    t.pump(1)
-    require(t.js("window.__overlap") <= 2, f"CMP visible first: no overlap at all ({t.js('window.__overlap')})")
-    h.close(t)
+    if h.ads:
+        # 19. A CMP that arrives late and opens its own interface: no overlap, our prompt returns --------------------------------
+        t = h.tab("absent", pre=CMP["late"])
+        t.goto(url, settle=0)
+        shown = t.wait_banner(4.5)
+        require(shown is not None, "late CMP: our banner appears first, as the CMP had not arrived")
+        t.pump(2.4)
+        require(not t.banner_visible(), "late CMP: banner steps aside while Google's interface is displayed")
+        require(t.stored() is None, "late CMP: stepping aside is not a choice")
+        back = t.wait_banner(6)
+        require(back is not None, "late CMP: banner returns once Google's interface has cleared and there is still no choice")
+        require(t.js("window.__overlap") <= 8, f"late CMP: at most about 400ms overlap between the two interfaces ({t.js('window.__overlap')} samples of 50ms)")
+        require(t.js("document.querySelectorAll('#cookieBanner').length") == 1, "late CMP: still one banner")
+        require(t.analytics_requests() == [], "late CMP: no analytics request throughout")
+        t.save_log("19-late-cmp-overlap")
+        h.close(t)
+        t = h.tab("visible")
+        t.goto(url, settle=0)
+        t.wait_banner(6)
+        t.pump(1)
+        require(t.js("window.__overlap") <= 2, f"CMP visible first: no overlap at all ({t.js('window.__overlap')})")
+        h.close(t)
 
     # 20. Expiry of a withdrawal copy never resurrects an earlier acceptance ---------------------------------------------
     IGN = "Storage.prototype.setItem=function(){};Storage.prototype.removeItem=function(){};"
@@ -855,43 +905,44 @@ def scenarios(h: Harness) -> None:
     t.pump(0.5)
     h.close(t)
 
-    # 24. The prompt returns whenever the CMP closes, however late (CMP opens after 32 seconds) ----------------------------------
-    t = h.tab("absent", pre=("window.__fcFrom=Date.now()+32000;window.__fcTo=Date.now()+35500;"
-                             "Object.defineProperty(window,'__cmpVisible',{get:function(){return Date.now()>window.__fcFrom&&Date.now()<window.__fcTo;}});"
-                             "window.__tcfapi=function(c,v,cb){if(c==='ping')cb({cmpLoaded:true,cmpStatus:'loaded',displayStatus:window.__cmpVisible?'visible':'hidden'});};"))
-    began = time.monotonic()
-    t.goto(url, settle=0)
-    require(t.wait_banner(4) is not None, "CMP after 32s: our banner appears first")
-    t.pump(max(0, 33.8 - (time.monotonic() - began)))
-    require(not t.banner_visible(), "CMP after 32s: banner steps aside once Google's interface opens, long after 30 seconds")
-    require(t.stored() is None, "CMP after 32s: stepping aside is not a choice")
-    back = t.wait_banner(8)
-    require(back is not None, "CMP after 32s: banner returns when Google's interface closes")
-    require(t.js("window.__overlap") <= 25, f"CMP after 32s: overlap bounded by the slow poll ({t.js('window.__overlap')} samples of 50ms)")
-    require(t.js("document.querySelectorAll('#cookieBanner').length") == 1 and t.analytics_requests() == [], "CMP after 32s: one banner, no analytics")
-    h.close(t)
-
-    # 25. Exactly one ping outstanding and one scheduled poll, however late the CMP answers -----------------------------------------
-    COUNT = ("window.__pings=0;window.__out=0;window.__maxOut=0;window.__pollMax=0;"
-             "(function(){var st=window.setTimeout,ct=window.clearTimeout,live={};"
-             "window.setTimeout=function(fn,ms){var id,w=fn,isPoll=typeof fn==='function'&&fn.name==='poll';"
-             "if(isPoll){w=function(){delete live[id];return fn.apply(this,arguments);};}"
-             "id=st.call(window,w,ms);if(isPoll){live[id]=1;window.__pollMax=Math.max(window.__pollMax,Object.keys(live).length);}return id;};"
-             "window.clearTimeout=function(id){delete live[id];return ct.call(window,id);};})();")
-    for delay, seconds in (1300, 11), (3000, 14):
-        stub = COUNT + ("window.__tcfapi=function(c,v,cb){if(c!=='ping')return;window.__pings++;window.__out++;window.__maxOut=Math.max(window.__maxOut,window.__out);"
-                        f"setTimeout(function(){{window.__out--;cb({{cmpLoaded:true,cmpStatus:'loaded',displayStatus:'hidden'}});}},{delay});}};")
-        t = h.tab("absent", pre=stub)
+    if h.ads:
+        # 24. The prompt returns whenever the CMP closes, however late (CMP opens after 32 seconds) ----------------------------------
+        t = h.tab("absent", pre=("window.__fcFrom=Date.now()+32000;window.__fcTo=Date.now()+35500;"
+                                 "Object.defineProperty(window,'__cmpVisible',{get:function(){return Date.now()>window.__fcFrom&&Date.now()<window.__fcTo;}});"
+                                 "window.__tcfapi=function(c,v,cb){if(c==='ping')cb({cmpLoaded:true,cmpStatus:'loaded',displayStatus:window.__cmpVisible?'visible':'hidden'});};"))
+        began = time.monotonic()
         t.goto(url, settle=0)
-        require(t.wait_banner(5) is not None, f"slow CMP ({delay}ms answers): banner appears")
-        t.pump(seconds)
-        maxout, pings, pollmax = t.js("window.__maxOut"), t.js("window.__pings"), t.js("window.__pollMax")
-        require(maxout == 1, f"slow CMP ({delay}ms answers): never more than one outstanding ping ({maxout})")
-        require(pollmax == 1, f"slow CMP ({delay}ms answers): never more than one scheduled poll ({pollmax})")
-        require(pings <= seconds * 1000 // delay + 3, f"slow CMP ({delay}ms answers): ping count stays linear in time ({pings} in {seconds}s)")
-        require(t.js("document.querySelectorAll('#cookieBanner').length") == 1 and t.banner_visible(), f"slow CMP ({delay}ms answers): one banner, still showing")
-        t.save_log(f"25-slow-cmp-{delay}ms")
+        require(t.wait_banner(4) is not None, "CMP after 32s: our banner appears first")
+        t.pump(max(0, 33.8 - (time.monotonic() - began)))
+        require(not t.banner_visible(), "CMP after 32s: banner steps aside once Google's interface opens, long after 30 seconds")
+        require(t.stored() is None, "CMP after 32s: stepping aside is not a choice")
+        back = t.wait_banner(8)
+        require(back is not None, "CMP after 32s: banner returns when Google's interface closes")
+        require(t.js("window.__overlap") <= 25, f"CMP after 32s: overlap bounded by the slow poll ({t.js('window.__overlap')} samples of 50ms)")
+        require(t.js("document.querySelectorAll('#cookieBanner').length") == 1 and t.analytics_requests() == [], "CMP after 32s: one banner, no analytics")
         h.close(t)
+
+        # 25. Exactly one ping outstanding and one scheduled poll, however late the CMP answers -----------------------------------------
+        COUNT = ("window.__pings=0;window.__out=0;window.__maxOut=0;window.__pollMax=0;"
+                 "(function(){var st=window.setTimeout,ct=window.clearTimeout,live={};"
+                 "window.setTimeout=function(fn,ms){var id,w=fn,isPoll=typeof fn==='function'&&fn.name==='poll';"
+                 "if(isPoll){w=function(){delete live[id];return fn.apply(this,arguments);};}"
+                 "id=st.call(window,w,ms);if(isPoll){live[id]=1;window.__pollMax=Math.max(window.__pollMax,Object.keys(live).length);}return id;};"
+                 "window.clearTimeout=function(id){delete live[id];return ct.call(window,id);};})();")
+        for delay, seconds in (1300, 11), (3000, 14):
+            stub = COUNT + ("window.__tcfapi=function(c,v,cb){if(c!=='ping')return;window.__pings++;window.__out++;window.__maxOut=Math.max(window.__maxOut,window.__out);"
+                            f"setTimeout(function(){{window.__out--;cb({{cmpLoaded:true,cmpStatus:'loaded',displayStatus:'hidden'}});}},{delay});}};")
+            t = h.tab("absent", pre=stub)
+            t.goto(url, settle=0)
+            require(t.wait_banner(5) is not None, f"slow CMP ({delay}ms answers): banner appears")
+            t.pump(seconds)
+            maxout, pings, pollmax = t.js("window.__maxOut"), t.js("window.__pings"), t.js("window.__pollMax")
+            require(maxout == 1, f"slow CMP ({delay}ms answers): never more than one outstanding ping ({maxout})")
+            require(pollmax == 1, f"slow CMP ({delay}ms answers): never more than one scheduled poll ({pollmax})")
+            require(pings <= seconds * 1000 // delay + 3, f"slow CMP ({delay}ms answers): ping count stays linear in time ({pings} in {seconds}s)")
+            require(t.js("document.querySelectorAll('#cookieBanner').length") == 1 and t.banner_visible(), f"slow CMP ({delay}ms answers): one banner, still showing")
+            t.save_log(f"25-slow-cmp-{delay}ms")
+            h.close(t)
 
     # 26. Expiry is enforced in a page nobody touches ---------------------------------------------------------------------------------
     for decision in ("accepted", "rejected"):
