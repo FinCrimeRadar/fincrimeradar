@@ -1,7 +1,89 @@
 {
- "run": "2026-12-31T08:57:14Z",
+ "run": "2026-12-31T09:20:50Z",
  "page": "https://fincrimeradar.org/aml-guide-part1.html",
  "mocked": false,
+ "withdrawalTiming": [
+  {
+   "preWaitSeconds": 2,
+   "observedSecondsAfterWithdrawal": 51,
+   "tabA": {
+    "decision": "rejected",
+    "gaRequests": [
+     {
+      "endpoint": "region1.google-analytics.com/g/collect",
+      "events": [
+       "page_view"
+      ],
+      "gcs": "G101",
+      "hitSequence": "1",
+      "documentPath": "/aml-guide-part1.html",
+      "initiator": "script",
+      "blockedInBrowser": "inspector",
+      "secondsFromWithdrawal": -7.458
+     }
+    ],
+    "initiatedAfterWithdrawal": 0
+   },
+   "tabB": {
+    "decision": "rejected",
+    "gaRequests": [
+     {
+      "endpoint": "region1.google-analytics.com/g/collect",
+      "events": [
+       "page_view"
+      ],
+      "gcs": "G101",
+      "hitSequence": "1",
+      "documentPath": "/knowledge.html",
+      "initiator": "script",
+      "blockedInBrowser": "inspector",
+      "secondsFromWithdrawal": -1.622
+     }
+    ],
+    "initiatedAfterWithdrawal": 0
+   }
+  },
+  {
+   "preWaitSeconds": 20,
+   "observedSecondsAfterWithdrawal": 51,
+   "tabA": {
+    "decision": "rejected",
+    "gaRequests": [
+     {
+      "endpoint": "region1.google-analytics.com/g/collect",
+      "events": [
+       "page_view"
+      ],
+      "gcs": "G101",
+      "hitSequence": "1",
+      "documentPath": "/aml-guide-part1.html",
+      "initiator": "script",
+      "blockedInBrowser": "inspector",
+      "secondsFromWithdrawal": -25.464
+     }
+    ],
+    "initiatedAfterWithdrawal": 0
+   },
+   "tabB": {
+    "decision": "rejected",
+    "gaRequests": [
+     {
+      "endpoint": "region1.google-analytics.com/g/collect",
+      "events": [
+       "page_view"
+      ],
+      "gcs": "G101",
+      "hitSequence": "1",
+      "documentPath": "/knowledge.html",
+      "initiator": "script",
+      "blockedInBrowser": "inspector",
+      "secondsFromWithdrawal": -19.746
+     }
+    ],
+    "initiatedAfterWithdrawal": 0
+   }
+  }
+ ],
  "1 first visit desktop": {
   "state": {
    "banner": true,
@@ -28,7 +110,20 @@
    "fundingchoicesmessages.google.com": 4
   },
   "adRequests": [],
-  "analyticsRequested": false
+  "analyticsRequested": false,
+  "consentToolCookies": [
+   {
+    "name": "FCCDCF",
+    "domain": ".fincrimeradar.org",
+    "path": "/",
+    "secure": false,
+    "httpOnly": false,
+    "sameSite": null,
+    "session": false,
+    "lifetimeDays": 390.0,
+    "valueShape": "[null,null,null,null,null,null,[[32,\"[\\\"<uuid>\\\",[1798708852,230000000]]\"]]]"
+   }
+  ]
  },
  "2 forced Google message desktop": {
   "state": {
@@ -112,7 +207,20 @@
    "fundingchoicesmessages.google.com": 4
   },
   "adRequests": [],
-  "analyticsRequested": false
+  "analyticsRequested": false,
+  "consentToolCookies": [
+   {
+    "name": "FCCDCF",
+    "domain": ".fincrimeradar.org",
+    "path": "/",
+    "secure": false,
+    "httpOnly": false,
+    "sameSite": null,
+    "session": false,
+    "lifetimeDays": 390.0,
+    "valueShape": "[null,null,null,null,null,null,[[32,\"[\\\"<uuid>\\\",[1798708872,641000000]]\"]]]"
+   }
+  ]
  },
  "2 forced Google message mobile": {
   "state": {
@@ -260,90 +368,6 @@
   "adRequests": [],
   "analyticsRequested": true
  },
- "7 withdrawn in tab A": {
-  "state": {
-   "banner": false,
-   "analytics": "rejected",
-   "gaDisabled": true,
-   "cookieNames": [
-    "FCCDCF"
-   ],
-   "adPrefsLinkShown": true,
-   "googleDialog": false,
-   "adTag": false,
-   "tcfapi": "function",
-   "overflowX": false,
-   "cmp": {
-    "cmpId": 300,
-    "cmpStatus": "loaded",
-    "displayStatus": "hidden",
-    "gdprApplies": true,
-    "eventStatus": null,
-    "tcStringLength": 0
-   }
-  },
-  "thirdPartyRequests": {
-   "region1.google-analytics.com": 1
-  },
-  "adRequests": [],
-  "analyticsRequested": true
- },
- "8 withdrawal seen in tab B without reload": {
-  "state": {
-   "banner": false,
-   "analytics": "rejected",
-   "gaDisabled": true,
-   "cookieNames": [
-    "FCCDCF"
-   ],
-   "adPrefsLinkShown": true,
-   "googleDialog": false,
-   "adTag": false,
-   "tcfapi": "function",
-   "overflowX": false,
-   "cmp": {
-    "cmpId": 300,
-    "cmpStatus": "loaded",
-    "displayStatus": "hidden",
-    "gdprApplies": true,
-    "eventStatus": null,
-    "tcStringLength": 0
-   }
-  },
-  "thirdPartyRequests": {
-   "region1.google-analytics.com": 1
-  },
-  "adRequests": [],
-  "analyticsRequested": true
- },
- "9 reload after withdrawal": {
-  "state": {
-   "banner": false,
-   "analytics": "rejected",
-   "gaDisabled": true,
-   "cookieNames": [
-    "FCCDCF"
-   ],
-   "adPrefsLinkShown": true,
-   "googleDialog": false,
-   "adTag": false,
-   "tcfapi": "function",
-   "overflowX": false,
-   "cmp": {
-    "cmpId": 300,
-    "cmpStatus": "loaded",
-    "displayStatus": "hidden",
-    "gdprApplies": true,
-    "eventStatus": null,
-    "tcStringLength": 0
-   }
-  },
-  "thirdPartyRequests": {
-   "fundingchoicesmessages.google.com": 3
-  },
-  "adRequests": [],
-  "analyticsRequested": false
- },
  "10 localStorage blocked first visit": {
   "state": {
    "banner": true,
@@ -446,6 +470,6 @@
   },
   "adRequests": [],
   "analyticsRequested": false,
-  "bannerAfterSeconds": 2.263249600015115
+  "bannerAfterSeconds": 2.202708500000881
  }
 }

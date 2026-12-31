@@ -158,6 +158,16 @@
     .data-table th:last-child { border-radius:0 8px 0 0; }
     .data-table td { padding:9px 13px; border-bottom:1px solid var(--border); color:var(--text); vertical-align:top; }
     .data-table tr:last-child td { border-bottom:none; }
+    /* brand.css keeps wrapped tables on one line on small screens; these cells are sentences, so they must wrap. */
+    @media (max-width:760px) { .table-scroll .aml2-retention { white-space:normal; } }
+    /* Three columns do not fit a phone, so each record type becomes a labelled block. */
+    @media (max-width:800px) {
+      .table-scroll .aml2-retention, .aml2-retention tbody, .aml2-retention tr, .aml2-retention td { display:block; }
+      .aml2-retention thead { position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); }
+      .aml2-retention tr { border:1px solid var(--border); border-radius:8px; margin-bottom:0.75rem; overflow:hidden; }
+      .aml2-retention td:nth-child(2)::before { content:'Content: '; font-weight:600; }
+      .aml2-retention td:nth-child(3)::before { content:'Retention period: '; font-weight:600; }
+    }
     .data-table tr:nth-child(even) td { background:var(--off); }
 
     /* CALLOUTS */
@@ -768,7 +778,7 @@
       <p>Record keeping is the audit trail that proves compliance. Under Regulation 40(3) MLR 2017, firms must retain the records listed in regulation 40(2) (CDD documents and information, supporting transaction records and, for certain cryptoasset transfers, the further records described below) for at least five years from the end of the business relationship or completion of an occasional transaction. Regulation 40(4) caps the period for transactions that occur within a business relationship at 10 years, it does not extend it. Other records, including SAR files, are not listed in regulation 40(2) and are covered further below. Critically, firms must also <em>delete</em> personal data obtained for the purposes of the Regulations once the period expires, subject to Regulation 40(5)'s own statutory exceptions <a href="#src-4">[4]</a>.</p>
 
       <h3>What records must be kept?</h3>
-      <table class="data-table">
+      <table class="data-table aml2-retention">
         <thead><tr><th>Record type</th><th>Content</th><th>Retention period</th></tr></thead>
         <tbody>
           <tr><td><strong>CDD documents</strong></td><td>Identity documents, verification data, beneficial ownership records</td><td><span class="badge-5yr">5 years</span> from end of relationship (reg 40(2)(a), 40(3)(b)(ii))</td></tr>
@@ -780,7 +790,7 @@
           <tr><td><strong>Transaction monitoring</strong></td><td>Alerts generated, investigations conducted, outcomes and rationale</td><td>Alert and investigation records are not themselves listed in regulation 40(2). Supporting records for monitored transactions fall within regulation 40(2)(b) (see above); how long to keep alert rationale is a firm policy decision</td></tr>
         </tbody>
       </table>
-      <p><strong>Cryptoasset transfers carry two further categories.</strong> They are kept in addition to the CDD and transaction records above, on the same regulation 40(3) and (4) basis. For an inter-cryptoasset business transfer, keep the documents and information an intermediary or beneficiary cryptoasset business receives under regulation 64C(1), (2) and (7), or on a request under regulation 64D(2)(a) or 64E(2)(a) (reg 40(2)(c)). For an unhosted wallet transfer, keep the documents and information a cryptoasset business receives on a request under regulation 64G(1) (reg 40(2)(d)) <a href="#src-4">[4]</a>.</p>
+      <p><strong>Cryptoasset transfers carry two further categories.</strong> They are kept in addition to the CDD and transaction records above, for the five year period in regulation 40(3). The 10 year ceiling in regulation 40(4) applies only where such a record relates to a transaction that occurs as part of a business relationship (regulation 40(3)(b)(i)). For an inter-cryptoasset business transfer, keep the documents and information an intermediary or beneficiary cryptoasset business receives under regulation 64C(1), (2) and (7), or on a request under regulation 64D(2)(a) or 64E(2)(a) (reg 40(2)(c)). For an unhosted wallet transfer, keep the documents and information a cryptoasset business receives on a request under regulation 64G(1) (reg 40(2)(d)) <a href="#src-4">[4]</a>.</p>
 
       <div class="callout warning">
         <div class="callout-icon">⚠️</div>

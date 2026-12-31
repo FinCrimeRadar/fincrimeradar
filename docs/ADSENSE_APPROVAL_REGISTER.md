@@ -181,7 +181,11 @@ ChatGPT's independent review of 30 December 2026, run by the founder outside Cla
 | Annex 1 firms | HOLD, minor corrections | Corrected in PR 88 | changes_required |
 | Why Stablecoins | CONDITIONAL PASS, minor refinements | Refined in PR 88 | changes_required |
 
-A second scoped review the same day produced the follow-up corrections in commit `ce1981c`. No verdict on the merged head (`6b65c06`) is recorded in this repository, and BACKLOG records the follow-up claims as awaiting manual external review. A verified ledger entry confirms one claim against its source. It is not a page verdict, a regulatory approval or a founder approval. The 30 December note above saying none of the five packages had been reviewed described the position before this review; the packages' own outcome tables remain blank for the founder to complete.
+A second scoped review the same day produced the follow-up corrections in commit `ce1981c`.
+
+**Merged head `6b65c06`: scoped PASS**, with one minor AML Part 2 refinement (naming the regulation 40(2)(c) and (d) records, done in PR 89). Reported by the founder in chat on 31 December 2026 from an external review; reviewer, tool and review time were not supplied and are not recorded. It is a scoped outcome. It is not a whole page verdict on any page and not founder approval, so the manifest statuses below are unchanged. BACKLOG's earlier statement that the follow-up claims awaited review describes the position before this report.
+
+A verified ledger entry confirms one claim against its source. It is not a page verdict, a regulatory approval or a founder approval. The 30 December note above saying none of the five packages had been reviewed described the position before this review; the packages' own outcome tables remain blank for the founder to complete.
 
 Manifest `review_evidence` wording was clarified on 31 December: statements written before the founder's later authorisation now read in the past tense. No status, date, name or verdict changed.
 
@@ -200,4 +204,4 @@ Only the first has a page level review on record. For the others, the founder ne
 | 5 | /money-mule-financial-crime-networks-handbook.html | None at page level | External review of the corrected PSR and APP statements |
 | 6 | /shadow-fleet-guide-part1.html | None at page level | External review; check consistency with A7A5 and Part 2 |
 | 7 | /investment-scam-investigation-handbook.html | None at page level | External review; clear the unconfirmed flags recorded above |
-| 8 | /aml-guide-part2.html | Remediation scope only (`cad926f`); record retention changed 31 December 2026 | External review of regulation 40 wording, including 40(2)(c) and (d) |
+| 8 | /aml-guide-part2.html | Remediation scope only (`cad926f`); record retention changed 31 December 2026 | External review of the regulation 40(2)(c), (d) and 40(4) wording added in PR 89 |

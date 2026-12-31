@@ -16744,7 +16744,7 @@
   {
     "claimId": "aml-guide-part2.mlr-reg40-2cd-cryptoasset-transfer-records.001",
     "guide": "aml-guide-part2.html",
-    "claimText": "Regulation 40(2)(c) of the Money Laundering, Terrorist Financing and Transfer of Funds (Information on the Payer) Regulations 2017 requires, for an inter-cryptoasset business transfer and in addition to the records in 40(2)(a) and (b), any documents and information received by an intermediary cryptoasset business and the cryptoasset business of a beneficiary by virtue of the obligations under regulations 64C(1), (2) and (7), or received by them pursuant to a request under regulation 64D(2)(a) or 64E(2)(a). Regulation 40(2)(d) requires, for an unhosted wallet transfer and in addition to (a) and (b), any documents and information received by a cryptoasset business pursuant to a request under regulation 64G(1). The regulation 40(3) period and the regulation 40(4) ceiling apply to them as to the other regulation 40(2) records.",
+    "claimText": "Regulation 40(2)(c) of the Money Laundering, Terrorist Financing and Transfer of Funds (Information on the Payer) Regulations 2017 requires, for an inter-cryptoasset business transfer and in addition to the records in 40(2)(a) and (b), any documents and information received by an intermediary cryptoasset business and the cryptoasset business of a beneficiary by virtue of the obligations under regulations 64C(1), (2) and (7), or received by them pursuant to a request under regulation 64D(2)(a) or 64E(2)(a). Regulation 40(2)(d) requires, for an unhosted wallet transfer and in addition to (a) and (b), any documents and information received by a cryptoasset business pursuant to a request under regulation 64G(1). The five year period in regulation 40(3) applies to them. The regulation 40(4) ten year ceiling applies only to records falling within regulation 40(3)(b)(i), records relating to a transaction which occurs as part of a business relationship; it does not apply to records relating to an occasional transaction (40(3)(a)) or to customer due diligence measures (40(3)(b)(ii)).",
     "claimType": "regulatory",
     "source": {
       "title": "MLR 2017 Regulation 40 (Record-keeping)",
@@ -16756,6 +16756,6 @@
     "reviewDue": "2027-02-01",
     "status": "verified",
     "location": "aml-guide-part2.html: record keeping step, record keeping intro, paragraph below the retention table, FAQ on retention periods",
-    "note": "Regulation 40(1) to (9) read from legislation.gov.uk XML on 31 December 2026. (c) and (d) inserted 1 September 2023 by SI 2022/860 reg 5(4)(b); terms take their regulation 64B meanings (40(9)(e)). The two unapplied SI 2026/621 effects on the XML concern reg 34A and Sch 6, not regulation 40, and commence 1 February 2027. Regulatory scope claim: flagged for manual external review."
+    "note": "Regulation 40(1) to (9) read from legislation.gov.uk XML on 31 December 2026. (c) and (d) inserted 1 September 2023 by SI 2022/860 reg 5(4)(b); terms take their regulation 64B meanings (40(9)(e)). The two unapplied SI 2026/621 effects on the XML concern reg 34A and Sch 6, not regulation 40, and commence 1 February 2027. Qualified 31 December 2026 after the independent review of PR 89 at 5e00252 (40(4) limited to 40(3)(b)(i)). Regulatory scope claim: flagged for manual external review."
   }
 ]

@@ -1,5 +1,7 @@
 # Google CMP, ads.txt and indexing investigation, 31 December 2026
 
+External review of this investigation at `5e00252`, reported by the founder on 31 December 2026: CONDITIONAL PASS; the refinements are applied here.
+
 Verdict: **HOLD**. No advertising code added, no consent control changed, nothing deployed, no AdSense resubmission.
 
 ## 1. Google consent message
@@ -16,40 +18,48 @@ Verdict: **HOLD**. No advertising code added, no consent control changed, nothin
 
 Item 7 is a latent design dependency. It is **not** why the dashboard shows zero messages today, because the loader is not on any page. Today there is simply no AdSense tag at all.
 
+### Dashboard findings (verified by the founder, 31 December 2026)
+
+- The European regulations message is **published** for fincrimeradar.org.
+- The Auto ads dashboard contains **no site rows**, so Auto ads cannot be confirmed as disabled.
+
+Claude Code has no console access and has not seen these screens.
+
 ### Hypothesis, not yet proven
 
 The missing AdSense tag is the whole reason no message is served. Not excluded:
 
 - the AdSense site status (not approved or not ready) stops delivery. The Google pages read state no such rule, and do not rule it out;
-- the message is published against a different site or property in the console;
+- whether the empty Auto ads site list means the site is not set up as expected in AdSense;
 - the `?ers=1` snippet now on the pages is the ad blocking recovery tag rather than a general message tag. No Google page read names the snippet. Compare it with the console's Privacy & messaging tagging screen.
 
 ### Ruled out
 
 Content Security Policy (no header), Referrer Policy (none set, so the browser default applies, which Google says is sufficient), region (`gdprApplies: true` in the test), homepage suppression (the privacy URL is `/privacy.html`), a second TCF CMP (the FinCrimeRadar banner is analytics only).
 
-## 2. Controlled tag experiment (needs founder approval, not run)
+## 2. Isolated tag experiment (prepared, not run, needs founder authorisation)
 
-**Stage A, test browser only, nothing deployed.** In a throwaway headless profile, inject into the live page before its own scripts run:
+`scripts/experiment_cmp_tag.py` injects the AdSense tag into the live page inside a throwaway headless browser. Nothing is deployed and no visitor is affected.
 
-```js
-(window.adsbygoogle = window.adsbygoogle || []).pauseAdRequests = 1;
-var s = document.createElement('script'); s.async = true; s.crossOrigin = 'anonymous';
-s.src = 'https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1158691611711023';
-document.documentElement.appendChild(s);
-```
+| Safeguard | What it does |
+| --- | --- |
+| Name resolution | Only fincrimeradar.org, fundingchoicesmessages.google.com and pagead2.googlesyndication.com resolve. `doubleclick.net` and all other hosts do not exist in that browser, independently of the DevTools layer |
+| Request interception, default deny | From pagead2 only script files under `/pagead/js/` and `/pagead/managed/js/` pass, so ad requests, impression pings and click URLs on that host are refused |
+| `pauseAdRequests` | Pinned to 1 before any page script; attempts to reset it are ignored and counted ([7670312](https://support.google.com/adsense/answer/7670312) documents the flag) |
+| No slot, no push, no ad click | The script adds no ad unit, never calls `adsbygoogle.push`, and clicks only the named consent dialog buttons |
 
-Google documents `pauseAdRequests` for holding ad requests while consent is collected ([7670312](https://support.google.com/adsense/answer/7670312)). It does not say the Google message renders while paused, which is what the test establishes.
+Offline self-test (31 December 2026): five attempted ad requests (fetch, beacon, image, frame, script) were stopped by interception; the pause flag held at 1 through two reset attempts, one after replacing the object; four ad hosts failed name resolution under the live rules with interception off. No Google ad tag was loaded. `python scripts/experiment_cmp_tag.py --selftest` repeats it.
+
+The live mode refuses to run without `--authorised-by`. It visits with `?fc=alwaysshow&fctype=gdpr` in four clean profiles (no choice, consent, reject, manage options) and records the dialog, TC string length, cookie names and every allowed and refused request.
 
 | Item | Detail |
 | --- | --- |
-| Precondition | Founder confirms in the console that Auto ads are off and the message is published for fincrimeradar.org |
-| Procedure | Visit with and without `?fc=alwaysshow&fctype=gdpr`; record whether the dialog renders; then consent, reject and manage options in separate clean profiles; record TC string, cookies and every request |
-| Pass | Dialog renders and no ad request (`/pagead/ads`, `doubleclick.net`) is sent in any path |
-| Risks | Google sees its tag load from an automated browser under the publisher id; Google says scripts still load while requests are paused; no visitor is exposed; effect on the AdSense account is not documented |
-| Rollback | Close the browser. Nothing persists |
+| Before running | Founder authorisation. Auto ads cannot be confirmed off; the safeguards above do not rely on it |
+| Pass | Dialog renders, and no refused or allowed request is an ad request |
+| Inconclusive | Dialog does not render: it may need a host or path that is refused. Read the refused list; widening the allowlist needs a fresh decision |
+| Residual risk | Google sees its tag and scripts load from an automated browser under the publisher id; the effect on the account is not documented. An ad request sent through an allowed script path would not be caught, and none is known |
 
-**Stage B, only if Stage A passes, separate decision.** Loading the tag for visitors sends requests to Google before consent. That needs a founder and legal decision, a privacy policy change (it currently says no AdSense code is loaded), a rework of `fcr-ads.js` and new tests. Not proposed for deployment here.
+Loading the tag for real visitors is a separate founder and legal decision: it would contradict the privacy policy's current statement and require `fcr-ads.js` to be reworked. Not proposed here.
 
 ## 3. Consent verification matrix
 
@@ -61,14 +71,31 @@ Real tests: `scripts/probe_production_consent.py`, output in `consent-matrix-pro
 | Google consent, rejection, granular choices | Production | **Not testable**: no message is served. Mocked passes do not stand in for this |
 | Google choice persistence, withdrawal, cross-tab | Production | **Not testable**, same reason |
 | Analytics reject, accept, persistence across navigation | Production | As designed |
-| Analytics withdrawal via Analytics preferences, and in a second tab | Production | Both tabs `rejected`, GA cookies removed. Steps 7 and 8 of the JSON show one GA request per tab: these were page views from the accepted state read late from the event queue. A separate timed run (two passes) saw no GA request in either tab for 15 s after withdrawal, nor after a further event and navigation |
+| Analytics withdrawal via Analytics preferences, two tabs | Production, two timed passes | Both tabs `rejected`. Every GA request was a `page_view` initiated 1.6 to 25 seconds **before** the withdrawal click; none was initiated afterwards during about 50 seconds that included a further event and a navigation. See `withdrawalTiming` in the JSON |
 | localStorage blocked | Production | Banner shown; rejection holds across reload through the fallback cookie |
 | Third party cookies restricted | Production | Same as first visit |
 | Google CMP blocked | Production, browser-level block | Analytics banner still appears, footer Google link stays hidden, no analytics or ad request |
 | CMP slow, silent, stub or throwing | Mocked only | Pass in the mocked suite |
 | Regions outside this test's, other browsers, real phones | Not run | Unverified |
 
-Also observed: Funding Choices sets a first-party `FCCDCF` cookie on the first visit, before any choice. The privacy policy describes the request to Google but does not name this cookie.
+The `withdrawalTiming` times are the browser's own request initiation times, so they do not depend on when the test read the event. The first run at `5e00252` showed one GA request per tab in two withdrawal steps because it grouped requests by read time. GA hits were blocked in the browser (`blockedInBrowser: inspector`), so GA received none of them.
+
+### The FCCDCF cookie
+
+Measured on production in clean profiles (`consentToolCookies` in the JSON):
+
+| Attribute | Observed |
+| --- | --- |
+| Set | On the first page view, before any choice. Not set when Funding Choices is blocked |
+| Domain and path | `.fincrimeradar.org`, `/` |
+| Lifetime | 390 days, persistent |
+| Flags | Not `Secure`, not `HttpOnly`, no `SameSite` attribute set |
+| Value | A UUID, different in each clean profile, and a timestamp |
+| Analytics reject | Cookie stays |
+
+**Purpose: not established.** The Google pages read (cookie policy, AdSense and Ad Manager help, Funding Choices API reference) do not name FCCDCF or FCNEC. Third party cookie databases disagree on its category and are not relied on. It is therefore not classified as strictly necessary. The privacy policy now states the observed facts.
+
+**Open for the founder:** an identifier stored before consent may need consent under UK PECR unless an exemption applies. That is a legal question this investigation does not answer.
 
 ## 4. ads.txt and crawler access
 
@@ -84,4 +111,14 @@ No change made to `ads.txt`. The AdSense "Not found" status cannot be diagnosed 
 
 ## 5. Indexing: gambling, AI agent and stablecoin freezing guides
 
-All three return 200, are in the sitemap, carry a self-referencing canonical, have no robots meta or `X-Robots-Tag`, and have internal links from the Knowledge Hub and other guides. No technical cause was found. The extensionless forms return 404, which matters only if Search Console lists those URLs. The exclusion reason, last crawl date and Google-selected canonical are needed from Search Console URL Inspection; this session has no access. The sitemap is unchanged.
+Search Console URL Inspection, supplied by the founder on 31 December 2026:
+
+| Guide | Coverage | Last crawl | Fetch and indexing | Canonical |
+| --- | --- | --- | --- | --- |
+| Gambling white label | Crawled, not indexed | 13 August 2026 | Successful, indexing allowed | Correct selected canonical |
+| AI agent transaction | Crawled, not indexed | 12 August 2026 | Successful, indexing allowed | Correct selected canonical |
+| Freezing a stablecoin | URL unknown to Google | None | No data | No data |
+
+Checked from our side: all three return 200, are in the sitemap, carry a self-referencing canonical, have no robots meta or `X-Robots-Tag`, and have internal links. No technical blocker was found.
+
+Reading, not established: the two crawled guides were last seen in August and may have changed since, so the exclusion reflects an older version. The freezing guide was added to the repository on 30 August 2026; "unknown" suggests Google has not processed a sitemap or link that lists it. Checking the sitemap's last read date in Search Console would test that. Requesting indexing is the founder's action. The sitemap is unchanged.
