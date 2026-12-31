@@ -463,6 +463,7 @@ def run() -> None:
 
         # reveal check
         navigate(cdp, url, 390)
+        # 18 content sections plus the two hero wrappers, sections so the byline detector sees the author
         revealed = cdp.evaluate(
             """(async () => {
               const sections = [...document.querySelectorAll('#main-content section')];
@@ -470,7 +471,7 @@ def run() -> None:
               await new Promise(r => setTimeout(r, 1100));
               return sections.map(s => ({id: s.id, opacity: Number(getComputedStyle(s).opacity), height: s.getBoundingClientRect().height}));
             })()""", True)
-        require(len(revealed) == 18 and all(item["opacity"] > 0 and item["height"] > 0 for item in revealed), f"lower-section reveal failed: {revealed}")
+        require(len(revealed) == 20 and all(item["opacity"] > 0 and item["height"] > 0 for item in revealed), f"lower-section reveal failed: {revealed}")
 
         # H03, A08
         navigate(cdp, url, 390)

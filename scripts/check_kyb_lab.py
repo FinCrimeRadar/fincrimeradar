@@ -40,8 +40,7 @@ FORBIDDEN_SINKS = [
     "srcdoc",
 ]
 ALLOWED_SCRIPT_SRC = (
-    "https://fundingchoicesmessages.google.com/",
-    "https://www.googletagmanager.com/",
+    "/js/consent.js",
     "/js/kyb-lab.js",
     "/js/site-chrome.js",
     "/brand.js",

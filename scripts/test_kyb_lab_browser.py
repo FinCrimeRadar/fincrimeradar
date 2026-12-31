@@ -791,7 +791,7 @@ def run() -> None:
         require(cdp.evaluate("window.__kybCalls.length") == 0, "no API request is made when the page loads")
         brand = (ROOT / "brand.css").read_text(encoding="utf-8")
         body_font = re.search(r"body\{\s*font-family:'([^']+)'", brand).group(1)
-        head_font = re.search(r"h1,h2,h3,[^{]*\{\s*font-family:'([^']+)'", brand).group(1)
+        head_font = re.search(r"h1,h2,h3[^{]*\{\s*font-family:'([^']+)'", brand).group(1)
         fonts = cdp.evaluate("({body: getComputedStyle(document.body).fontFamily, h1: getComputedStyle(document.querySelector('h1')).fontFamily, h2: getComputedStyle(document.getElementById('kybDneHeading')).fontFamily})")
         require(body_font in fonts["body"], f"body font is the brand font {body_font}, got {fonts['body']}")
         require(head_font in fonts["h1"] and head_font in fonts["h2"], f"heading font is the brand font {head_font}, got {fonts}")
@@ -802,9 +802,9 @@ def run() -> None:
         require(texts(cdp, "h1") == ["KYB Lab"], "h1")
         require(cdp.evaluate("document.querySelectorAll('.kyb-intro').length") == 1, "intro paragraph")
         require(cdp.evaluate("(() => { const a = [...document.querySelectorAll('.nav-links a')].map(x => x.textContent);"
-                             " return a.indexOf('KYB Lab') === a.indexOf('Screen') + 1; })()"),
-                "KYB Lab sits directly after Screen in the nav")
-        print("OK: page header, Beta label, nav link beside Screen")
+                             " return a.includes('KYB Lab') && !a.includes('Screen'); })()"),
+                "KYB Lab is in the nav and the paused Screen tool is not")
+        print("OK: page header, Beta label, nav link")
 
         cdp.evaluate("document.getElementById('kybNumber').focus()")
         wait_for(cdp, "window.__kybCalls.length === 1", "warm-up on first focus")
